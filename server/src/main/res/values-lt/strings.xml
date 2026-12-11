@@ -52,7 +52,6 @@
     <string name="server_run_error_rate_limit">Pasiektas užklausų dažnio limitas</string>
     <string name="server_run_error_quota">Pasiektas naudojimo limitas</string>
     <string name="server_run_error_auth">Teikėjas atmetė API raktą</string>
-    <string name="server_run_error_context_overflow">Seansas per ilgas šiam modeliui</string>
     <string name="server_run_error_invalid_request">Teikėjas atmetė užklausą</string>
     <string name="server_run_error_overloaded">Modelis perkrautas</string>
     <string name="server_run_error_internal">Teikėjo pusėje įvyko klaida</string>
@@ -62,6 +61,14 @@
     <string name="server_run_error_unavailable">Šis modelis nepasiekiamas</string>
     <string name="server_run_error_unsupported_operation">Šis modelis to negali atlikti</string>
     <string name="server_run_error_tool_execution">Įrankio klaida sustabdė vykdymą</string>
+    <string name="server_run_error_free_limit">Išnaudojote šios dienos nemokamas žinutes.</string>
+    <string name="server_run_error_free_limit_reset">Išnaudojote šios dienos nemokamas žinutes. Jos atsinaujins %1$s.</string>
+    <string name="server_run_error_go_limit">Pasiekėte savo OpenCode Go naudojimo limitą.</string>
+    <string name="server_run_error_go_limit_reset">Pasiekėte savo OpenCode Go naudojimo limitą. Jis atsinaujins %1$s.</string>
+    <string name="server_run_error_budget_limit">Darbo srities biudžetas išnaudotas · mokami modeliai pristabdyti, kol jis atsinaujins · nemokami modeliai vis dar veikia</string>
+    <string name="server_run_error_budget_limit_reset">Darbo srities biudžetas išnaudotas · mokami modeliai pristabdyti iki %1$s · nemokami modeliai vis dar veikia</string>
+    <string name="server_run_error_model_budget_limit">Modelio biudžetas išnaudotas · šis modelis pristabdytas, kol biudžetas atsinaujins</string>
+    <string name="server_run_error_model_budget_limit_reset">Modelio biudžetas išnaudotas · šis modelis pristabdytas iki %1$s</string>
     <string name="server_run_error_other">Vykdymas sustojo dėl klaidos</string>
     <string name="server_run_retry_in_seconds">%1$s · bus bandoma dar kartą po %2$d s</string>
     <string name="server_run_retry_now">%1$s · bandoma dar kartą</string>
@@ -119,7 +126,6 @@
     <!-- LiveConnection.kt -->
     <string name="server_error_pairing_expired">Šis susiejimo kodas nebegalioja arba jau panaudotas. Dar kartą paleiskite `opencode pair --remote`.</string>
     <string name="server_error_pairing_unsupported">Šis serveris nepalaiko susiejimo nuorodų. Atnaujinkite OpenCode kompiuteryje arba įveskite serverį rankiniu būdu.</string>
-    <string name="server_error_notification_previews_need_https">Šifruotoms pranešimų peržiūroms reikia HTTPS ryšio su serveriu.</string>
 
     <!-- LiveEvents.kt, LiveTransport.kt, LiveFiles.kt, MediaReferenceFetch.kt, SharedEvents.kt -->
     <string name="server_error_invalid_url">Įveskite tinkamą serverio HTTP arba HTTPS URL.</string>
@@ -127,6 +133,7 @@
     <string name="server_error_http_status">Serveris grąžino HTTP %1$d.</string>
     <string name="server_error_event_stream_http">Įvykių srautas grąžino HTTP %1$d.</string>
     <string name="server_error_event_stream_oversized_frame">Įvykių srautas atsiuntė per didelį kadrą.</string>
+    <string name="server_error_response_too_large">Serverio atsakymas per didelis šiam įrenginiui.</string>
     <string name="server_error_event_stream_ended">Įvykių srautas baigėsi.</string>
     <string name="server_error_event_stream_server_failure">Įvykių srautas pranešė apie serverio triktį.</string>
     <string name="server_tool_failed">Įrankio vykdymas nepavyko</string>
@@ -135,7 +142,6 @@
     <!-- LiveFamily.kt, LiveSessions.kt, OpenCodeReadCache.kt -->
     <string name="server_error_load_projects_and_sessions">Nepavyko įkelti projektų ir seansų</string>
     <string name="server_error_load_session_family">Nepavyko įkelti susijusių seansų</string>
-    <string name="server_error_update_session">Nepavyko atnaujinti seanso</string>
     <string name="server_error_load_session_ancestry">Nepavyko įkelti aktyvaus seanso pirminių seansų</string>
 
     <!-- LiveRequests.kt: a question settled elsewhere -->

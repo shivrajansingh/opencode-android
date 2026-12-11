@@ -34,7 +34,6 @@
     <string name="server_run_error_rate_limit">요청 횟수 한도에 도달했어요</string>
     <string name="server_run_error_quota">사용량 한도에 도달했어요</string>
     <string name="server_run_error_auth">공급자가 API 키를 거부했어요</string>
-    <string name="server_run_error_context_overflow">이 모델이 처리하기에는 세션이 너무 길어요</string>
     <string name="server_run_error_invalid_request">공급자가 요청을 거부했어요</string>
     <string name="server_run_error_overloaded">모델이 과부하 상태예요</string>
     <string name="server_run_error_internal">공급자에 문제가 생겼어요</string>
@@ -44,6 +43,14 @@
     <string name="server_run_error_unavailable">이 모델을 사용할 수 없어요</string>
     <string name="server_run_error_unsupported_operation">이 모델은 이 작업을 지원하지 않아요</string>
     <string name="server_run_error_tool_execution">도구 오류로 실행이 중단됐어요</string>
+    <string name="server_run_error_free_limit">오늘의 무료 메시지를 모두 사용했어요.</string>
+    <string name="server_run_error_free_limit_reset">오늘의 무료 메시지를 모두 사용했어요. %1$s에 초기화돼요.</string>
+    <string name="server_run_error_go_limit">OpenCode Go 사용량 한도에 도달했어요.</string>
+    <string name="server_run_error_go_limit_reset">OpenCode Go 사용량 한도에 도달했어요. %1$s에 초기화돼요.</string>
+    <string name="server_run_error_budget_limit">워크스페이스 예산 소진 · 초기화될 때까지 유료 모델 일시 정지 · 무료 모델은 계속 사용 가능</string>
+    <string name="server_run_error_budget_limit_reset">워크스페이스 예산 소진 · %1$s까지 유료 모델 일시 정지 · 무료 모델은 계속 사용 가능</string>
+    <string name="server_run_error_model_budget_limit">모델 예산 소진 · 초기화될 때까지 이 모델 일시 정지</string>
+    <string name="server_run_error_model_budget_limit_reset">모델 예산 소진 · %1$s까지 이 모델 일시 정지</string>
     <string name="server_run_error_other">오류로 실행이 중단됐어요</string>
     <string name="server_run_retry_in_seconds">%1$s · %2$d초 후 재시도</string>
     <string name="server_run_retry_now">%1$s · 재시도 중</string>
@@ -101,7 +108,6 @@
     <!-- LiveConnection.kt -->
     <string name="server_error_pairing_expired">이 페어링 코드는 만료됐거나 이미 사용됐어요. `opencode pair --remote`를 다시 실행해 주세요.</string>
     <string name="server_error_pairing_unsupported">이 서버는 페어링 링크를 지원하지 않아요. 컴퓨터의 OpenCode를 업데이트하거나 서버를 직접 입력해 주세요.</string>
-    <string name="server_error_notification_previews_need_https">암호화된 알림 미리보기에는 HTTPS 서버 연결이 필요해요.</string>
 
     <!-- LiveEvents.kt, LiveTransport.kt, LiveFiles.kt, MediaReferenceFetch.kt, SharedEvents.kt -->
     <string name="server_error_invalid_url">올바른 HTTP 또는 HTTPS 서버 URL을 입력해 주세요.</string>
@@ -109,6 +115,7 @@
     <string name="server_error_http_status">서버가 HTTP %1$d을 반환했어요.</string>
     <string name="server_error_event_stream_http">이벤트 스트림이 HTTP %1$d을 반환했어요.</string>
     <string name="server_error_event_stream_oversized_frame">이벤트 스트림이 너무 큰 프레임을 보냈어요.</string>
+    <string name="server_error_response_too_large">서버 응답이 이 기기에는 너무 커요.</string>
     <string name="server_error_event_stream_ended">이벤트 스트림이 종료됐어요.</string>
     <string name="server_error_event_stream_server_failure">이벤트 스트림에서 서버 오류를 보고했어요.</string>
     <string name="server_tool_failed">도구 실행 실패</string>
@@ -117,7 +124,6 @@
     <!-- LiveFamily.kt, LiveSessions.kt, OpenCodeReadCache.kt -->
     <string name="server_error_load_projects_and_sessions">프로젝트와 세션을 불러올 수 없어요</string>
     <string name="server_error_load_session_family">세션 그룹을 불러올 수 없어요</string>
-    <string name="server_error_update_session">세션을 업데이트할 수 없어요</string>
     <string name="server_error_load_session_ancestry">활성 세션의 상위 세션을 불러올 수 없어요</string>
 
     <!-- LiveRequests.kt: a question settled elsewhere -->

@@ -8,6 +8,26 @@
     <string name="session_background_work_expanded_description">Extins</string>
     <string name="session_background_work_open_subagent_label">Deschide sesiunea subagentului</string>
     <string name="session_background_work_show_shell_label">Arată rezultatul shell-ului</string>
+    <!-- Goal capsule and panel -->
+    <string name="session_goal_show_label">Arată obiectivul</string>
+    <string name="session_goal_following">Se urmărește obiectivul</string>
+    <string name="session_goal_paused">Obiectiv în pauză</string>
+    <string name="session_goal_reached">Obiectiv atins</string>
+    <string name="session_goal_pause">Pauză</string>
+    <string name="session_goal_resume">Reia</string>
+    <string name="session_goal_clear">Curăță</string>
+    <string name="session_goal_command_failed">Nu s-a putut actualiza obiectivul</string>
+    <string name="session_btw_show_label">Arată întrebările secundare</string>
+    <string name="session_btw_summary">Întrebări secundare</string>
+    <string name="session_btw_summary_answering">Se răspunde la o întrebare secundară</string>
+    <string name="session_btw_summary_unread">Răspuns nou la o întrebare secundară</string>
+    <string name="session_btw_summary_failed">Nu s-a putut răspunde la o întrebare secundară</string>
+    <string name="session_btw_show_answer">Arată răspunsul</string>
+    <string name="session_btw_answering">Se răspunde</string>
+    <string name="session_btw_failed">Nu s-a putut răspunde la acea întrebare</string>
+    <string name="session_btw_empty">Modelul a răspuns fără niciun text.</string>
+    <string name="session_btw_copy">Copiază răspunsul</string>
+    <string name="session_btw_forget">Uită această întrebare</string>
     <!-- The session's images and videos, paged in the full-screen viewer -->
     <string name="session_visual_attached_image">Imagine atașată</string>
     <string name="session_visual_tool_image">Imagine de la instrument</string>
@@ -71,9 +91,6 @@
     <string name="session_sheet_cost">Cost</string>
     <string name="session_sheet_media">Media</string>
     <string name="session_sheet_media_value">Fișiere și linkuri</string>
-    <string name="session_always_notify">Notifică mereu</string>
-    <string name="session_always_notify_message_phone">Primește notificări pe acest telefon când un răspuns e gata, chiar și pentru mesajele trimise de pe alt dispozitiv.</string>
-    <string name="session_always_notify_message_tablet">Primește notificări pe această tabletă când un răspuns e gata, chiar și pentru mesajele trimise de pe alt dispozitiv.</string>
     <string name="session_delete_session">Șterge sesiunea</string>
     <string name="session_rename_placeholder">Titlu</string>
     <string name="session_auto_rename">Redenumește automat</string>
@@ -266,9 +283,6 @@
     <string name="session_sheet_fork_failed_title">Nu s-a putut deriva sesiunea</string>
     <string name="session_sheet_save_export_failed">Nu s-a putut salva exportul</string>
     <string name="session_sheet_export_failed_title">Nu s-a putut exporta sesiunea</string>
-    <string name="session_sheet_notifications_off_message">Activează mai întâi notificările în Setări.</string>
-    <string name="session_sheet_always_notify_on_failed_title">Nu s-a putut activa „Notifică mereu”</string>
-    <string name="session_sheet_always_notify_off_failed_title">Nu s-a putut dezactiva „Notifică mereu”</string>
 
     <!-- Attachments -->
     <string name="session_attachment_files_unsupported">Serverul nu acceptă fișiere</string>

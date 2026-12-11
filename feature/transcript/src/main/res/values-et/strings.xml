@@ -102,6 +102,7 @@
 
     <!-- Message menus -->
     <string name="transcript_message_select">Vali</string>
+    <string name="transcript_goal_label">Eesmärk</string>
     <string name="transcript_pending_send_now">Saada kohe</string>
     <string name="transcript_pending_move_to_queue">Pane järjekorda</string>
     <string name="transcript_message_revert_to_here">Taasta sõnum</string>
@@ -132,6 +133,12 @@
     <string name="transcript_tool_search">otsi %1$s</string>
     <string name="transcript_tool_search_quoted">otsi „%1$s“</string>
     <string name="transcript_tool_group_updates">Uuendused</string>
+    <string name="transcript_thought">Mõte</string>
+    <string name="transcript_thinking">Mõtlemine</string>
+    <plurals name="transcript_thought_count">
+        <item quantity="one">%1$d mõte</item>
+        <item quantity="other">%1$d mõtet</item>
+    </plurals>
     <plurals name="transcript_tool_group_used">
         <item quantity="one">Kasutatud %1$d tööriist</item>
         <item quantity="other">Kasutatud %1$d tööriista</item>

@@ -2,6 +2,7 @@ package ai.opencode.feature.drawer
 
 import ai.opencode.core.dependencies.DateClient
 import ai.opencode.core.store.TestStore
+import ai.opencode.feature.composer.ComposerAutocompleteAction
 import ai.opencode.feature.composer.DictationFeature
 import ai.opencode.feature.composer.modelpicker.ModelDisplayNames
 import ai.opencode.feature.system.liveactivity.DictationActivityAttributes
@@ -11,10 +12,10 @@ import ai.opencode.feature.session.DraftProjectOrder
 import ai.opencode.feature.session.SessionFeature
 import ai.opencode.feature.session.currentLevelScale
 import ai.opencode.feature.session.currentModelName
+import ai.opencode.feature.session.effectiveDirectory
 import ai.opencode.feature.session.recentProjects
 import ai.opencode.feature.session.setTyped
 import ai.opencode.feature.session.taskIdentity
-import ai.opencode.feature.session.typeBelow
 import ai.opencode.core.store.PresentationAction
 import ai.opencode.feature.settings.SettingsFeature.SettingsDelegate
 import ai.opencode.feature.settings.SettingsFeature
@@ -25,7 +26,6 @@ import ai.opencode.server.OpenCodeServer
 import ai.opencode.server.model.OpenCodeHomeSnapshot
 import ai.opencode.server.model.OpenCodeModel
 import ai.opencode.server.model.OpenCodeModelCatalog
-import ai.opencode.server.model.OpenCodeNotifyPluginStatus
 import ai.opencode.server.model.OpenCodeProject
 import ai.opencode.server.model.OpenCodeSession
 import java.time.Instant
@@ -34,7 +34,6 @@ import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNotEquals
 import org.junit.Assert.assertNotNull
 import org.junit.Assert.assertNull
-import org.junit.Assert.assertTrue
 import org.junit.Rule
 import org.junit.Test
 
@@ -115,7 +114,15 @@ class NewSessionDraftTests {
         }
         fun HomeFeature.State.detail(update: (SessionFeature.State) -> SessionFeature.State) = copy(sessionDetail = update(sessionDetail!!))
         suspend fun runTaskAndLoadModels() {
-            store.send(HomeFeature.Action.detail(SessionFeature.Action.Task)) { it.detail { d -> d.copy(isLoadingModels = true) } }
+            val directory = store.state.sessionDetail?.effectiveDirectory ?: ""
+            store.send(HomeFeature.Action.detail(SessionFeature.Action.Task)) {
+                it.detail { d ->
+                    d.copy(
+                        isLoadingModels = true,
+                        autocomplete = d.autocomplete.copy(isLoadingCommands = true, loadingCommandsDirectoryKey = directory),
+                    )
+                }
+            }
             store.receive(HomeFeature.Action.detail(SessionFeature.Action.AgentsRequested))
             store.receive(
                 { it == HomeFeature.Action.detail(SessionFeature.Action.ModelsResponse(Result.success(catalog))) },
@@ -123,6 +130,17 @@ class NewSessionDraftTests {
             ) {
                 it.detail { d ->
                     d.copy(isLoadingModels = false, models = listOf(model), currentModel = model.ref, agentSelection = d.agentSelection.copy(defaultModel = model))
+                }
+            }
+            store.receive(
+                HomeFeature.Action.detail(SessionFeature.Action.Autocomplete(ComposerAutocompleteAction.CommandsLoaded(directory, emptyList()))),
+            ) {
+                it.detail { d ->
+                    d.copy(
+                        autocomplete = d.autocomplete.copy(
+                            isLoadingCommands = false, loadingCommandsDirectoryKey = null, loadedCommandsDirectoryKey = directory,
+                        ),
+                    )
                 }
             }
             store.receive(HomeFeature.Action.detail(SessionFeature.Action.AgentsResponse(Result.success(emptyList()))))
@@ -165,15 +183,7 @@ class NewSessionDraftTests {
         assertEquals(SessionFeature.State.TaskIdentity(server.persistenceID, 3, null), store.state.sessionDetail?.taskIdentity)
         runTaskAndLoadModels()
 
-        // 4. Notify plugin "Set Up" over a draft keeps what's typed there and adds its prompt below.
-        store.send(HomeFeature.Action.NotifyPluginSetUpTapped) {
-            it.copy(drawerCloseRequests = it.drawerCloseRequests + 1).detail { detail -> detail.typeBelow(HomeFeature.notifyPluginSetUpPrompt) }
-        }
-        assertTrue(store.state.sessionDetail?.draft?.startsWith("Try this") == true)
-        assertTrue(store.state.sessionDetail?.draft?.contains(OpenCodeNotifyPluginStatus.PACKAGE_ENTRY) == true)
-        assertEquals(SessionFeature.State.TaskIdentity(server.persistenceID, 3, null), store.state.sessionDetail?.taskIdentity)
-
-        // 5. Voice/deep-link openDraft from a draft gets a new taskIdentity and loads models.
+        // 4. Voice/deep-link openDraft from a draft gets a new taskIdentity and loads models.
         store.send(HomeFeature.Action.detail(SessionFeature.Action.Delegate(SessionFeature.Delegate.OpenDraft(projects[1].directory)))) {
             it.copy(detailGeneration = 4, sessionDetail = draft(projects[1], listOf(projects[1], projects[0]), 4))
         }

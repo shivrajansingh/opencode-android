@@ -219,7 +219,7 @@ class CatchUpStackController internal constructor() {
     /** Border alpha factor of the preview card (0.42 at rest, 1 in front). */
     val previewBorderFactor: Float get() = 0.42f + 0.58f * previewProgress
 
-    private val threshold: Float get() = max(containerWidth * CatchUpTunables.commitFraction, 1f)
+    private val threshold: Float get() = CatchUpSwipeMath.commitDistance(containerWidth)
 
     private val hapticDistance: Float get() = max(threshold * CatchUpTunables.hapticThreshold, 1f)
 

@@ -90,7 +90,7 @@ private fun ItemView(entry: TranscriptEntry, item: OpenCodeTranscriptItem, rowID
     val colors = OpenCodeTheme.colors
     when (item) {
         is OpenCodeTranscriptItem.UserImages, is OpenCodeTranscriptItem.UserFiles,
-        is OpenCodeTranscriptItem.UserText, is OpenCodeTranscriptItem.SendFailure,
+        is OpenCodeTranscriptItem.UserText, is OpenCodeTranscriptItem.SendFailure, is OpenCodeTranscriptItem.Reasoning,
         is OpenCodeTranscriptItem.RunRetry,
         -> Unit
 

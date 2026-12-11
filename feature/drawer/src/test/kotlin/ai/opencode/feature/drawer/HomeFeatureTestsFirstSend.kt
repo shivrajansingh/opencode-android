@@ -4,14 +4,15 @@ import ai.opencode.core.dependencies.Clock
 import ai.opencode.core.dependencies.ImmediateClock
 import ai.opencode.core.dependencies.UuidClient
 import ai.opencode.core.store.TestStore
+import ai.opencode.core.testing.eventually
 import ai.opencode.feature.composer.UndeliveredPrompts
+import ai.opencode.feature.composer.unsentDrafts
 import ai.opencode.feature.drawer.HomeFeature.Action
 import ai.opencode.feature.drawer.HomeFeatureTestSupport.Gate
 import ai.opencode.feature.drawer.HomeFeatureTestSupport.Harness
 import ai.opencode.feature.drawer.HomeFeatureTestSupport.detail
 import ai.opencode.feature.drawer.HomeFeatureTestSupport.distantPast
 import ai.opencode.feature.drawer.HomeFeatureTestSupport.homeTest
-import ai.opencode.feature.drawer.HomeFeatureTestSupport.settle
 import ai.opencode.feature.drawer.HomeFeatureTestSupport.snapshot
 import ai.opencode.feature.session.BindingAction
 import ai.opencode.feature.session.SessionFeature
@@ -126,12 +127,9 @@ class FirstSendSurvivesNavigationTests {
         store.send(Action.NewSessionTapped)
         createGate.yield()
         createGate.finish()
-        repeat(40) {
-            if (store.state.unsentDrafts.firstOrNull()?.isFailed != true) {
-                settle(1)
-                store.send(Action.UnsentDraftsChanged)
-            }
-        }
+        val serverID = store.state.server.persistenceID
+        assertTrue(eventually(wallClock = true) { h.composerPersistence.unsentDrafts(serverID).firstOrNull()?.isFailed == true })
+        store.send(Action.UnsentDraftsChanged)
         // The new session stays blank, and the failed one waits in the list.
         store.send(detail(SessionFeature.Action.Task))
         assertEquals(emptyList<String>(), store.state.sessionDetail?.failedSends?.map { it.pending.text })

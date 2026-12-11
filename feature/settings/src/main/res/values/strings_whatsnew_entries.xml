@@ -27,7 +27,7 @@
     <string name="settings_whatsnew_entry_pair_from_anywhere_title">Pair From Anywhere</string>
     <string name="settings_whatsnew_entry_pair_from_anywhere_summary">Run opencode pair --remote on your computer to connect from any network, without shared Wi-Fi or Tailscale.</string>
     <string name="settings_whatsnew_entry_pair_from_anywhere_detail_1">Scan the code it shows, or paste the link it prints.</string>
-    <string name="settings_whatsnew_entry_pair_from_anywhere_example">Run opencode pair --remote, then add the server on your phone</string>
+    <string name="settings_whatsnew_entry_pair_from_anywhere_example">Run opencode pair --remote, then add the server on your %1$s</string>
 
     <!-- 2026-10-08-04-drawer-peek -->
     <string name="settings_whatsnew_entry_drawer_peek_title">When Sessions Were Active</string>
@@ -65,18 +65,11 @@
     <string name="settings_whatsnew_entry_math_and_diagrams_example">Ask for a flowchart of how a message is sent</string>
     <string name="settings_whatsnew_entry_math_and_diagrams_prompt">Draw a flowchart of how a message is sent</string>
 
-    <!-- 2026-10-09-04-always-notify -->
-    <string name="settings_whatsnew_entry_always_notify_title">Notify When Done</string>
-    <string name="settings_whatsnew_entry_always_notify_summary">Get a notification when a session you started here finishes, with a short summary of what happened.</string>
-    <string name="settings_whatsnew_entry_always_notify_detail_1">Turn on Always Notify in a session’s sheet to hear about every reply, even ones started on your computer.</string>
-    <string name="settings_whatsnew_entry_always_notify_detail_2">Tap a notification to open its session.</string>
-    <string name="settings_whatsnew_entry_always_notify_example">Send a message, then lock your phone</string>
-
     <!-- 2026-10-09-05-server-switcher -->
     <string name="settings_whatsnew_entry_server_switcher_title">Switch Servers</string>
     <string name="settings_whatsnew_entry_server_switcher_summary">The server you’re on is the drawer’s title. Tap it to switch to another server or add one.</string>
     <string name="settings_whatsnew_entry_server_switcher_detail_1">Settings shows the connection as a live heartbeat, with the round trip beside the server’s name.</string>
-    <string name="settings_whatsnew_entry_server_switcher_detail_2">Rename a server; only this phone uses the name.</string>
+    <string name="settings_whatsnew_entry_server_switcher_detail_2">Rename a server; only this %1$s uses the name.</string>
     <string name="settings_whatsnew_entry_server_switcher_example">Open the drawer, tap the server’s name, and add your other computer</string>
 
     <!-- 2026-10-10-01-share-opened-files -->
@@ -178,13 +171,6 @@
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_3">Continue in OpenCode opens the session with what you shared in the message box.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_4">If it can’t send, Send Later sends it the next time you open the app.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_example">Share a screenshot to OpenCode, type a question, and tap Send</string>
-
-    <!-- 2026-10-12-08-app-icon-badge -->
-    <string name="settings_whatsnew_entry_app_icon_badge_title">Badge on the App Icon</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_summary">The app icon shows how many sessions are unread or waiting on you, the same count as Catch Up.</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_detail_1">Muted sessions don’t count.</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_detail_2">It needs notifications turned on.</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_example">Leave a session waiting on a question, then go to the Home Screen</string>
 
     <!-- 2026-10-12-09-drawer-keeps-keyboard -->
     <string name="settings_whatsnew_entry_drawer_keeps_keyboard_title">Keyboard Slides With the Drawer</string>
@@ -607,7 +593,7 @@
 
     <!-- 2026-10-23-04-voice-server-picker -->
     <string name="settings_whatsnew_entry_voice_server_picker_title">Choose a Voice Server</string>
-    <string name="settings_whatsnew_entry_voice_server_picker_summary">In Settings › Voice › Voice Provider, choose which saved server your calls go through, or your own OpenAI account on this phone.</string>
+    <string name="settings_whatsnew_entry_voice_server_picker_summary">In Settings › Voice › Voice Provider, choose which saved server your calls go through, or your own OpenAI account on this %1$s.</string>
 
     <!-- 2026-10-24-01-living-orb-floats -->
     <string name="settings_whatsnew_entry_living_orb_floats_title">Living Orb Floats Everywhere</string>
@@ -710,10 +696,6 @@
     <string name="settings_whatsnew_entry_first_pairing_ready_session_title">A Ready First Session</string>
     <string name="settings_whatsnew_entry_first_pairing_ready_session_summary">Pairing your first computer now opens a new session in its most recent project, with a few questions to try, and a tap confirms you’re connected. A new install also starts with What’s New already read.</string>
 
-    <!-- 2026-10-28-02-welcome-preview -->
-    <string name="settings_whatsnew_entry_welcome_preview_title">Welcome Preview</string>
-    <string name="settings_whatsnew_entry_welcome_preview_summary">A new first-run welcome shows OpenCode working on a laptop while a phone steers it, then pairs in one step. Turn on Welcome Preview in Settings › Experimental › Drawer and tap Show Welcome to see it; closing it brings you back.</string>
-
     <!-- 2026-10-29-01-composer-text-selection -->
     <string name="settings_whatsnew_entry_composer_text_selection_title">Select Text in the Composer</string>
     <string name="settings_whatsnew_entry_composer_text_selection_summary">Dragging a selection’s handles or the loupe in a draft no longer puts the keyboard away or pulls the composer up or down.</string>
@@ -730,17 +712,9 @@
     <string name="settings_whatsnew_entry_wisp_orb_title">The Voice Orb Is Now Wisp</string>
     <string name="settings_whatsnew_entry_wisp_orb_summary">The call’s orb now has Wisp’s look: a glass lens over glowing dots that both voices light, with Wisp’s moods for connecting, listening, working, speaking and waiting on you. It’s the only orb style, so the old styles and Orb settings are gone.</string>
 
-    <!-- 2026-10-31-01-encrypted-notification-previews -->
-    <string name="settings_whatsnew_entry_encrypted_notification_previews_title">Encrypted Notification Previews</string>
-    <string name="settings_whatsnew_entry_encrypted_notification_previews_summary">With the updated notification plugin and an HTTPS connection, your server encrypts the title and message for this device. If a preview can’t be opened, the notification just says “New activity.”</string>
-
     <!-- 2026-10-31-02-move-session-folder-gone -->
     <string name="settings_whatsnew_entry_move_session_folder_gone_title">Sessions Outlive Their Folder</string>
     <string name="settings_whatsnew_entry_move_session_folder_gone_summary">When a session’s folder is gone, like a removed worktree, a failed send offers to move it to its project’s folder and sends again.</string>
-
-    <!-- 2026-10-31-03-notification-plugin-setup -->
-    <string name="settings_whatsnew_entry_notification_plugin_setup_title">Set Up Notifications with OpenCode</string>
-    <string name="settings_whatsnew_entry_notification_plugin_setup_summary">In Settings → Notifications, tap Set Up with OpenCode to review a prompt that installs the missing notification plugin.</string>
 
     <!-- 2026-11-01-01-call-card-takes-over -->
     <string name="settings_whatsnew_entry_call_card_takes_over_title">The Call’s Card Takes Over the Bottom</string>
@@ -868,14 +842,14 @@
     <string name="settings_whatsnew_entry_server_addresses_title">Steadier Server Connections</string>
     <string name="settings_whatsnew_entry_server_addresses_summary">OpenCode tries all of a server’s addresses at once and uses whichever answers first, so it reconnects when you leave home without you switching your VPN off and on.</string>
     <string name="settings_whatsnew_entry_server_addresses_detail_1">An address that worked on your home network is no longer tried first everywhere else.</string>
-    <string name="settings_whatsnew_entry_server_addresses_detail_2">A brief drop, unlocking your phone or pulling down Quick Settings no longer flashes a banner. Reconnecting appears after a few seconds, and Offline after about 12, or 4 when your phone has no network.</string>
+    <string name="settings_whatsnew_entry_server_addresses_detail_2">A brief drop, unlocking your %1$s or pulling down Quick Settings no longer flashes a banner. Reconnecting appears after a few seconds, and Offline after about 12, or 4 when your %1$s has no network.</string>
     <string name="settings_whatsnew_entry_server_addresses_example">With a session open on a server paired with Tailscale, turn off Wi-Fi and keep working</string>
 
     <!-- 2026-11-07-01-server-voice -->
     <string name="settings_whatsnew_entry_server_voice_title">Calls on Your Server’s Keys</string>
-    <string name="settings_whatsnew_entry_server_voice_summary">Server Voice is now on for everyone, with no switch. Calls can use your OpenCode server’s keys, so this phone doesn’t need its own OpenAI key.</string>
-    <string name="settings_whatsnew_entry_server_voice_detail_1">With Choose Automatically on, calls use the server you’re on, then your OpenAI key on this phone, then another saved server that’s ready.</string>
-    <string name="settings_whatsnew_entry_server_voice_detail_2">If this phone and your server both have an OpenAI key, calls now use the server’s. To keep using yours, open Your OpenAI Account in Voice Provider and tap Use for Calls.</string>
+    <string name="settings_whatsnew_entry_server_voice_summary">Server Voice is now on for everyone, with no switch. Calls can use your OpenCode server’s keys, so this %1$s doesn’t need its own OpenAI key.</string>
+    <string name="settings_whatsnew_entry_server_voice_detail_1">With Choose Automatically on, calls use the server you’re on, then your OpenAI key on this %1$s, then another saved server that’s ready.</string>
+    <string name="settings_whatsnew_entry_server_voice_detail_2">If this %1$s and your server both have an OpenAI key, calls now use the server’s. To keep using yours, open Your OpenAI Account in Voice Provider and tap Use for Calls.</string>
     <string name="settings_whatsnew_entry_server_voice_detail_3">Gemini Live is now a provider too, on servers with a key for Gemini.</string>
     <string name="settings_whatsnew_entry_server_voice_detail_4">A call that can’t start says why and shows the button that fixes it.</string>
     <string name="settings_whatsnew_entry_server_voice_example">Open Settings › Voice and tap Voice Provider</string>
@@ -935,4 +909,8 @@
     <!-- 2026-11-19-01-background-scripts -->
     <string name="settings_whatsnew_entry_background_scripts_title">Scripts in Background Work</string>
     <string name="settings_whatsnew_entry_background_scripts_summary">Scripts the agent moves to the background show beside subagents and shells, and a subagent stays listed while its images, videos or scripts still run. Stop either from the list.</string>
+
+    <!-- 2026-12-01-01-resonance-onboarding -->
+    <string name="settings_whatsnew_entry_resonance_onboarding_title">New Pairing Screens</string>
+    <string name="settings_whatsnew_entry_resonance_onboarding_summary">Setting up a new phone now starts with Pair with your computer: steps for the desktop app or the CLI, then scan the code, paste the link or add the server by hand, over a field that answers your finger.</string>
 </resources>

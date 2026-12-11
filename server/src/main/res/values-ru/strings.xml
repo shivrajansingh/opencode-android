@@ -52,7 +52,6 @@
     <string name="server_run_error_rate_limit">Достигнут лимит частоты запросов</string>
     <string name="server_run_error_quota">Достигнут лимит использования</string>
     <string name="server_run_error_auth">Провайдер отклонил ключ API</string>
-    <string name="server_run_error_context_overflow">Сессия слишком длинная для этой модели</string>
     <string name="server_run_error_invalid_request">Провайдер отклонил запрос</string>
     <string name="server_run_error_overloaded">Модель перегружена</string>
     <string name="server_run_error_internal">У провайдера возникла ошибка</string>
@@ -62,6 +61,14 @@
     <string name="server_run_error_unavailable">Эта модель недоступна</string>
     <string name="server_run_error_unsupported_operation">Эта модель так не умеет</string>
     <string name="server_run_error_tool_execution">Работа остановлена из-за ошибки инструмента</string>
+    <string name="server_run_error_free_limit">Вы использовали все бесплатные сообщения на сегодня.</string>
+    <string name="server_run_error_free_limit_reset">Вы использовали все бесплатные сообщения на сегодня. Лимит обновится в %1$s.</string>
+    <string name="server_run_error_go_limit">Вы достигли лимита использования OpenCode Go.</string>
+    <string name="server_run_error_go_limit_reset">Вы достигли лимита использования OpenCode Go. Он обновится в %1$s.</string>
+    <string name="server_run_error_budget_limit">Бюджет рабочего пространства исчерпан · платные модели на паузе до сброса · бесплатные продолжают работать</string>
+    <string name="server_run_error_budget_limit_reset">Бюджет рабочего пространства исчерпан · платные модели на паузе до %1$s · бесплатные продолжают работать</string>
+    <string name="server_run_error_model_budget_limit">Бюджет модели исчерпан · эта модель на паузе до сброса</string>
+    <string name="server_run_error_model_budget_limit_reset">Бюджет модели исчерпан · эта модель на паузе до %1$s</string>
     <string name="server_run_error_other">Работа остановлена из-за ошибки</string>
     <string name="server_run_retry_in_seconds">%1$s · повтор через %2$d с</string>
     <string name="server_run_retry_now">%1$s · повтор</string>
@@ -119,7 +126,6 @@
     <!-- LiveConnection.kt -->
     <string name="server_error_pairing_expired">Этот код сопряжения истёк или уже использован. Снова выполните `opencode pair --remote`.</string>
     <string name="server_error_pairing_unsupported">Этот сервер не поддерживает ссылки для сопряжения. Обновите OpenCode на компьютере или добавьте сервер вручную.</string>
-    <string name="server_error_notification_previews_need_https">Для зашифрованного предпросмотра уведомлений нужно подключение к серверу по HTTPS.</string>
 
     <!-- LiveEvents.kt, LiveTransport.kt, LiveFiles.kt, MediaReferenceFetch.kt, SharedEvents.kt -->
     <string name="server_error_invalid_url">Введите корректный URL сервера с HTTP или HTTPS.</string>
@@ -127,6 +133,7 @@
     <string name="server_error_http_status">Сервер вернул HTTP %1$d.</string>
     <string name="server_error_event_stream_http">Поток событий вернул HTTP %1$d.</string>
     <string name="server_error_event_stream_oversized_frame">Поток событий отправил слишком большой кадр.</string>
+    <string name="server_error_response_too_large">Ответ сервера слишком большой для этого устройства.</string>
     <string name="server_error_event_stream_ended">Поток событий завершён.</string>
     <string name="server_error_event_stream_server_failure">Поток событий сообщил об ошибке сервера.</string>
     <string name="server_tool_failed">Ошибка инструмента</string>
@@ -135,7 +142,6 @@
     <!-- LiveFamily.kt, LiveSessions.kt, OpenCodeReadCache.kt -->
     <string name="server_error_load_projects_and_sessions">Не удалось загрузить проекты и сессии</string>
     <string name="server_error_load_session_family">Не удалось загрузить связанные сессии</string>
-    <string name="server_error_update_session">Не удалось обновить сессию</string>
     <string name="server_error_load_session_ancestry">Не удалось загрузить родительские сессии активной сессии</string>
 
     <!-- LiveRequests.kt: a question settled elsewhere -->

@@ -46,6 +46,12 @@
     <!-- Section headers, shortcut rows and list footer -->
     <string name="drawer_section_pinned">Bərkidilmiş</string>
     <string name="drawer_section_recents">Son istifadə olunanlar</string>
+    <string name="drawer_section_open">Açıq</string>
+    <string name="drawer_section_today">Bu gün</string>
+    <string name="drawer_section_older">Daha əvvəl</string>
+    <string name="drawer_show_all">Hamısını göstər</string>
+    <string name="drawer_all_projects">Bütün layihələr</string>
+    <string name="drawer_new_session_in_project">%1$s layihəsində yeni sessiya</string>
     <plurals name="drawer_catch_up_session_count">
         <item quantity="one">%1$d sessiya</item>
         <item quantity="other">%1$d sessiya</item>
@@ -81,6 +87,8 @@
 
     <!-- Drawer button -->
     <string name="drawer_button_open_sessions_description">Sessiyaları aç</string>
+    <string name="drawer_button_hide_sidebar_description">Yan paneli gizlət</string>
+    <string name="drawer_button_show_sidebar_description">Yan paneli göstər</string>
     <string name="drawer_button_attention_state">Bir sessiyada müdaxiləniz lazımdır</string>
     <string name="drawer_button_unread_state">Oxunmamış sessiyalar</string>
 
@@ -129,8 +137,6 @@
     <string name="drawer_row_unsent_sending_state">Göndərilir</string>
 
     <!-- Errors -->
-    <string name="drawer_notifications_request_error">İcazə istənilə bilmədi. Yenidən cəhd edin.</string>
-    <string name="drawer_notifications_open_settings_error">Tənzimləmələr açıla bilmədi. Android tənzimləmələrini açın və Bildirişlər → OpenCode seçin.</string>
     <string name="drawer_delete_session_error">“%1$s” silinə bilmədi</string>
     <plurals name="drawer_delete_sessions_error">
         <item quantity="one">%1$d sessiya silinə bilmədi</item>
@@ -169,4 +175,9 @@
     <!-- Appearance settings transcript preview -->
     <string name="drawer_appearance_preview_user_text">Sessiya ekranını yaxşılaşdırmağa kömək et. Tapdıqlarını göstər və dəyişiklikləri izah et.</string>
     <string name="drawer_appearance_preview_assistant_text">`SessionView.swift` faylında düzülüş problemini tapdım. Transkript və mesaj yazma sahəsi mövcud hündürlüyü bölüşür, buna görə klaviatura ilə bunu yaxşı sınaqdan keçirmək olar.</string>
+    <string name="drawer_appearance_preview_changes_heading">Nələri dəyişərdim</string>
+    <string name="drawer_appearance_preview_change_composer">Mesaj sahəsini klaviaturanın üzərində saxlamaq.</string>
+    <string name="drawer_appearance_preview_change_scroll">Mətn gəldikcə sürüşdürmə mövqeyini qorumaq.</string>
+    <string name="drawer_appearance_preview_change_tools">**Alət gedişatını** asan oxunan etmək.</string>
+    <string name="drawer_notifications_change_error">Bildirişləri dəyişmək mümkün olmadı. Yenidən cəhd edin.</string>
 </resources>

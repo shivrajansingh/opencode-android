@@ -3,9 +3,6 @@
     <string name="system_new_session">Yeni sessiya</string>
     <string name="system_start_call">Zəng başlat</string>
     <string name="system_open_session">Sessiyanı aç</string>
-    <string name="widget_start_call_description">Seçdiyiniz və ya son baxdığınız sessiyada səsli zəng başladır.</string>
-    <string name="widget_open_session_description">Seçdiyiniz sessiyanı açır.</string>
-    <string name="widget_new_session_description">Yeni OpenCode sessiyası açır.</string>
 
     <!-- Shared across screens -->
     <string name="system_selected_description">Seçilib</string>
@@ -82,6 +79,68 @@
     <string name="system_channel_session_runs">Sessiya icraları</string>
     <string name="system_channel_session_updates">Sessiya yeniləmələri</string>
     <string name="system_channel_shared_items">Paylaşılan elementlər</string>
+    <string name="system_channel_push_attention">Sizi gözləyir</string>
+    <string name="system_channel_push_finished">Bitdi</string>
+    <string name="system_channel_push_failed">Uğursuz</string>
+
+    <!-- Push notifications -->
+    <plurals name="system_push_permission_shell">
+        <item quantity="one">%1$d əmr icra etmək istəyir</item>
+        <item quantity="other">%1$d əmr icra etmək istəyir</item>
+    </plurals>
+    <plurals name="system_push_permission_edit">
+        <item quantity="one">%1$d fayl redaktə etmək istəyir</item>
+        <item quantity="other">%1$d fayl redaktə etmək istəyir</item>
+    </plurals>
+    <plurals name="system_push_permission_read">
+        <item quantity="one">%1$d fayl oxumaq istəyir</item>
+        <item quantity="other">%1$d fayl oxumaq istəyir</item>
+    </plurals>
+    <string name="system_push_permission_webfetch">Səhifə əldə etmək istəyir</string>
+    <string name="system_push_permission_websearch">Vebdə axtarmaq istəyir</string>
+    <string name="system_push_permission_external_directory">Layihədən kənar qovluqdan istifadə etmək istəyir</string>
+    <string name="system_push_permission_other">%1$s istifadə etmək istəyir</string>
+    <!-- %1$s is one of the "Wants to…" lines, %2$s the first command, path or address. -->
+    <string name="system_push_permission_collapsed">%1$s: %2$s</string>
+    <plurals name="system_push_more">
+        <item quantity="one">Daha %1$d</item>
+        <item quantity="other">Daha %1$d</item>
+    </plurals>
+    <string name="system_push_question_position">Sual %1$d / %2$d</string>
+    <plurals name="system_push_question_options">
+        <item quantity="one">%1$d seçim</item>
+        <item quantity="other">%1$d seçim</item>
+    </plurals>
+    <plurals name="system_push_question_more_options">
+        <item quantity="one">Daha %1$d seçim</item>
+        <item quantity="other">Daha %1$d seçim</item>
+    </plurals>
+    <plurals name="system_push_background">
+        <item quantity="one">%1$d arxa plan işi hələ də işləyir</item>
+        <item quantity="other">%1$d arxa plan işi hələ də işləyir</item>
+    </plurals>
+    <string name="system_push_finished">Bitdi</string>
+    <string name="system_push_failed">Uğursuz oldu</string>
+    <string name="system_push_failed_rate_limit">Sorğu limiti aşıldı</string>
+    <plurals name="system_push_failed_rate_limit_seconds">
+        <item quantity="one">Sorğu limiti aşıldı. %1$d saniyə sonra yenidən cəhd edin.</item>
+        <item quantity="other">Sorğu limiti aşıldı. %1$d saniyə sonra yenidən cəhd edin.</item>
+    </plurals>
+    <plurals name="system_push_failed_rate_limit_minutes">
+        <item quantity="one">Sorğu limiti aşıldı. %1$d dəqiqə sonra yenidən cəhd edin.</item>
+        <item quantity="other">Sorğu limiti aşıldı. %1$d dəqiqə sonra yenidən cəhd edin.</item>
+    </plurals>
+    <string name="system_push_failed_auth">Provayder girişi qəbul etmədi</string>
+    <string name="system_push_public_permission">İcazə lazımdır</string>
+    <string name="system_push_public_question">Sualı var</string>
+    <string name="system_push_action_allow">İcazə ver</string>
+    <string name="system_push_action_always_allow">Həmişə icazə ver</string>
+    <string name="system_push_action_deny">Rədd et</string>
+    <string name="system_push_action_reply">Cavab ver</string>
+    <string name="system_push_action_open">Aç</string>
+    <string name="system_push_hint_answer">Öz cavabınızı yazın</string>
+    <string name="system_push_hint_reply">OpenCode-a cavab verin</string>
+    <string name="system_push_send_failed">Göndərmək mümkün olmadı. Sessiyanı açmaq üçün toxunun.</string>
 
     <!-- Share sheet: notifications -->
     <string name="system_share_continue_notification_body">OpenCode-da davam etmək üçün toxunun</string>
@@ -135,5 +194,4 @@
     <string name="system_share_recents_header">Son istifadə olunanlar</string>
 
     <!-- Widget configuration -->
-    <string name="system_widget_choose_session_title">Sessiya seçin</string>
 </resources>

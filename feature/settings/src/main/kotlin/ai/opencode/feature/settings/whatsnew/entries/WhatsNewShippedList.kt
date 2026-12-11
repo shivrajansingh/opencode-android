@@ -26,6 +26,7 @@ private var builtEntries: List<WhatsNewEntry> = emptyList()
 
 private fun buildEntries(): List<WhatsNewEntry> =
     listOf(
+        WhatsNewShipped.resonanceOnboarding,
         WhatsNewShipped.backgroundScripts,
         WhatsNewShipped.drawerCallPhone,
         WhatsNewShipped.sessionMedia,
@@ -63,14 +64,11 @@ private fun buildEntries(): List<WhatsNewEntry> =
         WhatsNewShipped.voiceSaysWhatsRunning,
         WhatsNewShipped.screenshotShutter,
         WhatsNewShipped.callCardTakesOver,
-        WhatsNewShipped.notificationPluginSetup,
         WhatsNewShipped.moveSessionFolderGone,
-        WhatsNewShipped.encryptedNotificationPreviews,
         WhatsNewShipped.wispOrb,
         WhatsNewShipped.wispCallSounds,
         WhatsNewShipped.voiceWaitsForYou,
         WhatsNewShipped.composerTextSelection,
-        WhatsNewShipped.welcomePreview,
         WhatsNewShipped.firstPairingReadySession,
         WhatsNewShipped.inboxSidebarExperiment,
         WhatsNewShipped.drawerDragFollowsFinger,
@@ -180,7 +178,6 @@ private fun buildEntries(): List<WhatsNewEntry> =
         WhatsNewShipped.catchUpReturnsToDrawer,
         WhatsNewShipped.whatsNewPage,
         WhatsNewShipped.drawerKeepsKeyboard,
-        WhatsNewShipped.appIconBadge,
         WhatsNewShipped.shareSheetSends,
         WhatsNewShipped.transcriptKeyboardSpace,
         WhatsNewShipped.runErrorLine,
@@ -196,7 +193,6 @@ private fun buildEntries(): List<WhatsNewEntry> =
         WhatsNewShipped.callVoice,
         WhatsNewShipped.shareOpenedFiles,
         WhatsNewShipped.serverSwitcher,
-        WhatsNewShipped.alwaysNotify,
         WhatsNewShipped.mathAndDiagrams,
         WhatsNewShipped.shellGlyph,
         WhatsNewShipped.workingOrb,

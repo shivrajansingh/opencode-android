@@ -292,7 +292,7 @@ internal fun SessionComposerEnv.AnswerTrailingControls(bar: RequestBar) {
     val nextLabel = stringResource(CoreR.string.common_next)
     val answerRequiredState = stringResource(R.string.session_answer_required_description)
     Row(horizontalArrangement = Arrangement.spacedBy(4.dp), verticalAlignment = Alignment.CenterVertically) {
-        SecondaryMicButton()
+        if (showsMic) SecondaryMicButton()
         when (bar) {
             is RequestBar.Decline -> ComposerHidden(foldsComposerControls) {
                 val interactions = remember { MutableInteractionSource() }

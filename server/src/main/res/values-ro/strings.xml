@@ -46,7 +46,6 @@
     <string name="server_run_error_rate_limit">Limită de solicitări atinsă</string>
     <string name="server_run_error_quota">Limită de utilizare atinsă</string>
     <string name="server_run_error_auth">Furnizorul a respins cheia API</string>
-    <string name="server_run_error_context_overflow">Sesiune prea lungă pentru acest model</string>
     <string name="server_run_error_invalid_request">Furnizorul a respins solicitarea</string>
     <string name="server_run_error_overloaded">Modelul este suprasolicitat</string>
     <string name="server_run_error_internal">Furnizorul a întâmpinat o problemă</string>
@@ -56,6 +55,14 @@
     <string name="server_run_error_unavailable">Acest model nu este disponibil</string>
     <string name="server_run_error_unsupported_operation">Acest model nu poate face asta</string>
     <string name="server_run_error_tool_execution">Un instrument a eșuat și execuția s-a oprit</string>
+    <string name="server_run_error_free_limit">Ai folosit mesajele gratuite de astăzi.</string>
+    <string name="server_run_error_free_limit_reset">Ai folosit mesajele gratuite de astăzi. Se resetează la %1$s.</string>
+    <string name="server_run_error_go_limit">Ai atins limita de utilizare OpenCode Go.</string>
+    <string name="server_run_error_go_limit_reset">Ai atins limita de utilizare OpenCode Go. Se resetează la %1$s.</string>
+    <string name="server_run_error_budget_limit">Bugetul spațiului de lucru a fost atins · modelele cu plată sunt în pauză până la resetare · modelele gratuite încă funcționează</string>
+    <string name="server_run_error_budget_limit_reset">Bugetul spațiului de lucru a fost atins · modelele cu plată sunt în pauză până la %1$s · modelele gratuite încă funcționează</string>
+    <string name="server_run_error_model_budget_limit">Bugetul modelului a fost atins · acest model este în pauză până la resetare</string>
+    <string name="server_run_error_model_budget_limit_reset">Bugetul modelului a fost atins · acest model este în pauză până la %1$s</string>
     <string name="server_run_error_other">Execuția s-a oprit cu o eroare</string>
     <string name="server_run_retry_in_seconds">%1$s · se reîncearcă în %2$d s</string>
     <string name="server_run_retry_now">%1$s · se reîncearcă</string>
@@ -113,7 +120,6 @@
     <!-- LiveConnection.kt -->
     <string name="server_error_pairing_expired">Acest cod de asociere a expirat sau a fost deja folosit. Rulează din nou `opencode pair --remote`.</string>
     <string name="server_error_pairing_unsupported">Acest server nu acceptă linkuri de asociere. Actualizează OpenCode pe computer sau adaugă serverul manual.</string>
-    <string name="server_error_notification_previews_need_https">Previzualizările criptate ale notificărilor necesită o conexiune HTTPS la server.</string>
 
     <!-- LiveEvents.kt, LiveTransport.kt, LiveFiles.kt, MediaReferenceFetch.kt, SharedEvents.kt -->
     <string name="server_error_invalid_url">Introdu un URL de server HTTP sau HTTPS valid.</string>
@@ -121,6 +127,7 @@
     <string name="server_error_http_status">Serverul a returnat HTTP %1$d.</string>
     <string name="server_error_event_stream_http">Fluxul de evenimente a returnat HTTP %1$d.</string>
     <string name="server_error_event_stream_oversized_frame">Fluxul de evenimente a trimis un cadru prea mare.</string>
+    <string name="server_error_response_too_large">Răspunsul serverului este prea mare pentru acest dispozitiv.</string>
     <string name="server_error_event_stream_ended">Fluxul de evenimente s-a încheiat.</string>
     <string name="server_error_event_stream_server_failure">Fluxul de evenimente a raportat o eroare de server.</string>
     <string name="server_tool_failed">Instrumentul a eșuat</string>
@@ -129,7 +136,6 @@
     <!-- LiveFamily.kt, LiveSessions.kt, OpenCodeReadCache.kt -->
     <string name="server_error_load_projects_and_sessions">Nu s-au putut încărca proiectele și sesiunile</string>
     <string name="server_error_load_session_family">Nu s-a putut încărca familia de sesiuni</string>
-    <string name="server_error_update_session">Nu s-a putut actualiza sesiunea</string>
     <string name="server_error_load_session_ancestry">Nu s-au putut încărca sesiunile părinte ale sesiunii active</string>
 
     <!-- LiveRequests.kt: a question settled elsewhere -->

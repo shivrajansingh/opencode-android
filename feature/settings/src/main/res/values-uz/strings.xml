@@ -7,6 +7,8 @@
 
     <!-- Appearance › Themes -->
     <string name="settings_themes_title">Mavzular</string>
+    <string name="settings_themes_search_placeholder">Mavzularni qidirish</string>
+    <string name="settings_themes_no_matches">Mos mavzular yo‘q</string>
     <string name="settings_themes_preview_description">Suhbat matnini oldindan ko‘rish</string>
     <string name="settings_themes_preview_user_message">Sessiya ekranini yaxshilashga yordam bering. Topganlaringizni ko‘rsating va o‘zgarishlarni tushuntiring.</string>
     <string name="settings_themes_preview_reply">%1$s ichida joylashuv muammosini topdim. Suhbat matni va xabar yozish maydoni mavjud balandlikni bo‘lishadi, shuning uchun klaviatura bilan sinash foydali.</string>
@@ -50,29 +52,41 @@
 
     <!-- Notifications -->
     <string name="settings_notifications_title">Bildirishnomalar</string>
-    <string name="settings_notifications_device_header">Bu %1$s</string>
-    <string name="settings_notifications_device_footer">Bildirishnomalar hech narsa saqlamaydigan vositachi orqali keladi. Bu %1$s qurilmasiga faqat unda boshlangan sessiyalardan bildirishnoma keladi.</string>
-    <string name="settings_notifications_allow">Bildirishnomalarga ruxsat berish</string>
+    <string name="settings_notifications_notify_about">Nima haqida xabar berish</string>
+    <string name="settings_notifications_level_all">Hammasi</string>
+    <string name="settings_notifications_level_attention">Faqat e’tiborim kerak bo‘lganda</string>
+    <string name="settings_notifications_off_footer">Sessiya yakunlanganda, savol berganda yoki ruxsat kerak bo‘lganda bildirishnoma oling.</string>
+    <string name="settings_notifications_blocked_footer">Android sozlamalarida OpenCode uchun bildirishnomalar o‘chirilgan.</string>
+    <string name="settings_notifications_unsupported_footer">Bu server bildirishnomalarni qo‘llab-quvvatlamaydi. Kompyuteringizda OpenCode’ni yangilang.</string>
     <string name="settings_notifications_open_android_settings">Android sozlamalarini ochish</string>
-    <string name="settings_notifications_turn_on">Bildirishnomalarni yoqish</string>
-    <string name="settings_notifications_server_header">Server</string>
-    <string name="settings_notifications_set_up_footer">OpenCode’dan plaginni o‘rnatishni so‘raydigan sessiya ochiladi. Xabarni yuboring, keyin yana tekshiring.</string>
-    <string name="settings_notifications_plugin_needed_footer">Serverga OpenCode notify plagini kerak.</string>
-    <string name="settings_notifications_notify_plugin">Bildirishnoma plagini</string>
-    <string name="settings_notifications_plugin_installed">O‘rnatilgan</string>
-    <string name="settings_notifications_plugin_not_running">Ishlamayapti</string>
-    <string name="settings_notifications_plugin_not_installed">O‘rnatilmagan</string>
-    <string name="settings_notifications_plugin_check_failed">Holatni tekshirib bo‘lmadi</string>
-    <string name="settings_notifications_set_up">OpenCode bilan sozlash</string>
-    <string name="settings_notifications_check_again">Qayta tekshirish</string>
 
     <!-- Sessions -->
     <string name="settings_sessions_title">Seanslar</string>
     <string name="settings_sessions_composer_header">Xabar yozish</string>
     <string name="settings_sessions_return_key_sends">Enter bilan yuborish</string>
+    <string name="settings_sessions_dictation">Ovozli kiritish</string>
+    <string name="settings_sessions_transcript_header">Suhbat matni</string>
+    <string name="settings_sessions_verbosity">Batafsillik</string>
+    <string name="settings_sessions_verbosity_low">Past</string>
+    <string name="settings_sessions_verbosity_medium">O‘rtacha</string>
+    <string name="settings_sessions_verbosity_high">Yuqori</string>
+    <string name="settings_sessions_verbosity_low_summary">Vosita chaqiruvlari bitta qatorga yig‘iladi.</string>
+    <string name="settings_sessions_verbosity_medium_summary">Har bir vosita chaqiruvi alohida qatorda ko‘rsatiladi.</string>
+    <string name="settings_sessions_verbosity_high_summary">Shell buyruqlari, tahrirlar va fikrlarning tafsilotlari ham ko‘rsatiladi.</string>
+    <string name="settings_sessions_show_thinking">Fikrlashni ko‘rsatish</string>
     <string name="settings_sessions_new_sessions_header">Yangi sessiyalar</string>
     <string name="settings_sessions_server_default">Server standarti</string>
     <string name="settings_sessions_default_agent">Standart agent</string>
+    <string name="settings_sessions_list_header">Sessiyalar ro‘yxati</string>
+    <string name="settings_sessions_group_by">Guruhlash</string>
+    <string name="settings_sessions_open_sessions">Ochiq sessiyalar</string>
+    <string name="settings_sessions_open_sessions_footer">“Ochiq sessiyalar” siz ochgan sessiyalarni yopmaguningizcha ro‘yxat yuqorisida saqlab turadi.</string>
+    <string name="settings_sessions_servers_header">Sessiyalar ko‘rsatiladigan serverlar</string>
+    <string name="settings_sessions_servers_footer">Sessiyalar ro‘yxatida boshqa serverlaringizdagi sessiyalar ham ko‘rsatiladi. Ulardan birini ochsangiz, uning serveriga o‘tiladi.</string>
+    <plurals name="settings_sessions_servers_show_all">
+        <item quantity="one">Barcha %1$d ta serverni ko‘rsatish</item>
+        <item quantity="other">Barcha %1$d ta serverni ko‘rsatish</item>
+    </plurals>
 
     <!-- Shared values -->
     <string name="settings_value_on">Yoqilgan</string>
@@ -126,6 +140,7 @@
     <!-- Voice › API Key -->
     <string name="settings_voice_account_title">OpenAI hisobingiz</string>
     <string name="settings_voice_account_place">Bu telefonda</string>
+    <string name="settings_voice_account_place_tablet">Bu planshetda</string>
     <string name="settings_voice_account_key_footer">Qo‘ng‘iroqlar server o‘rniga OpenAI hisobingizdan foydalanadi.</string>
     <string name="settings_voice_account_use_for_calls">Qo‘ng‘iroqlar uchun ishlatish</string>
 

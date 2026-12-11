@@ -163,6 +163,7 @@
     <string name="composer_autocomplete_skill">Skill</string>
     <string name="composer_autocomplete_subagent">Subagent</string>
     <string name="composer_autocomplete_command">Command</string>
+    <string name="composer_autocomplete_btw">Ask a side question</string>
     <string name="composer_autocomplete_no_matches">No matches for “%1$s”</string>
     <string name="composer_autocomplete_skill_description">Skill, %1$s</string>
     <string name="composer_autocomplete_subagent_description">Subagent, %1$s</string>
@@ -186,9 +187,6 @@
 
     <!-- File attachments -->
     <string name="composer_file_uploading_description">Uploading, %1$s</string>
-    <!-- Diff preview -->
-    <string name="composer_diff_added_description">Added: %1$s</string>
-    <string name="composer_diff_removed_description">Removed: %1$s</string>
     <!-- Request dock -->
     <string name="composer_request_dismiss_failed">Couldn’t dismiss request</string>
     <string name="composer_request_answer_failed">Couldn’t send answer</string>

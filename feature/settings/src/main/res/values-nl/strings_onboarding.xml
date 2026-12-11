@@ -1,54 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Onboarding: Welcome -->
-    <string name="settings_onboarding_get_started">Aan de slag</string>
-    <string name="settings_onboarding_scan_pairing_code">Koppelcode scannen</string>
-    <string name="settings_onboarding_other_ways_title">Andere manieren om te verbinden</string>
-    <string name="settings_onboarding_other_ways_terminal_header">Voer dit uit in een terminal</string>
-    <string name="settings_onboarding_other_ways_terminal_footer">Je krijgt een code om te scannen of een link om te plakken. Werkt via elk netwerk.</string>
-    <string name="settings_onboarding_other_ways_paste_link">Koppellink plakken</string>
-    <string name="settings_onboarding_other_ways_enter_address">Serveradres invoeren</string>
-    <string name="settings_onboarding_other_ways_install_header">Heb je OpenCode nog niet?</string>
-    <string name="settings_onboarding_other_ways_install">Andere manieren om te installeren</string>
-    <string name="settings_onboarding_command_copy_description">%1$s kopiëren</string>
-
-    <!-- Onboarding: Welcome scene accessibility labels -->
-    <string name="settings_onboarding_scene_pairing_description">De koppelcode van OpenCode op een laptop, gescand met de camera van een telefoon</string>
-    <string name="settings_onboarding_scene_story_description">Iemand dicteert een taak op een telefoon. OpenCode voert die uit op een laptop en maakt een schermafbeelding die op de telefoon verschijnt</string>
-
-    <!-- Onboarding: Welcome scene, mock website -->
-    <string name="settings_onboarding_site_docs">Documentatie</string>
-    <string name="settings_onboarding_site_headline">De opensource\nAI-programmeeragent.</string>
-    <string name="settings_onboarding_site_subhead">Claude, GPT &amp; Gemini — terminal, desktop of telefoon.</string>
-    <string name="settings_onboarding_site_platforms">macOS &amp; Linux</string>
-    <string name="settings_onboarding_site_download_android">Downloaden voor Android</string>
-    <string name="settings_onboarding_site_couch_ready">klaar voor de bank →</string>
-
-    <!-- Onboarding: Welcome scene, mock desktop app -->
-    <string name="settings_onboarding_desktop_new_session">Nieuwe sessie</string>
-    <string name="settings_onboarding_tool_exploring">Verkennen</string>
-    <string name="settings_onboarding_tool_explored">Verkend</string>
-    <string name="settings_onboarding_tool_explored_counts">1 bestand gelezen, 1 zoekopdracht</string>
-    <string name="settings_onboarding_tool_browser">Browser</string>
-    <string name="settings_onboarding_tool_edit">Bewerken</string>
-    <string name="settings_onboarding_tool_screenshot">Schermafbeelding</string>
-    <string name="settings_onboarding_tool_running_commands">Opdrachten uitvoeren</string>
-    <string name="settings_onboarding_desktop_composer_placeholder">Vraag maar raak, / voor opdrachten, @ voor context…</string>
-    <string name="settings_onboarding_desktop_composer_follow_up_placeholder">Voeg een vervolg toe, / voor opdrachten, @ voor context…</string>
-    <string name="settings_onboarding_desktop_back_to_app">Terug naar app</string>
-    <string name="settings_onboarding_desktop_pairing_title">Koppelen</string>
-    <string name="settings_onboarding_desktop_pairing_subtitle">Verbind een ander apparaat met de OpenCode-server op deze computer.</string>
-    <string name="settings_onboarding_desktop_pair_device">Apparaat koppelen</string>
-    <string name="settings_onboarding_desktop_pair_device_message">Scan de code met de OpenCode-app op een ander apparaat of kopieer de link.</string>
-    <string name="settings_onboarding_desktop_copy_link">Link kopiëren</string>
-    <string name="settings_onboarding_desktop_pair_expires">Verloopt over 4:52 · Nieuwe code</string>
-
-    <!-- Onboarding: Welcome scene, mock phone app -->
-    <string name="settings_onboarding_phone_new_session">Nieuwe sessie</string>
-    <string name="settings_onboarding_phone_tool_explored_read_search">Verkend: 1 bestand gelezen, 1 zoekopdracht</string>
-    <string name="settings_onboarding_phone_tool_explored_read">Verkend: 1 bestand gelezen</string>
-    <string name="settings_onboarding_phone_message_placeholder">Bericht</string>
-
     <!-- What’s New -->
     <string name="settings_whatsnew_developer_updates">Updates voor ontwikkelaars</string>
     <string name="settings_whatsnew_smaller_changes">Kleinere wijzigingen</string>
@@ -56,28 +7,6 @@
     <string name="settings_whatsnew_options_description">Opties voor Wat is er nieuw</string>
     <string name="settings_whatsnew_show_in_drawer">Tonen in zijmenu</string>
     <string name="settings_whatsnew_new_state">Nieuw</string>
-
-    <!-- Onboarding: WelcomeCopy -->
-    <string name="settings_onboarding_headline">OpenCode\noveral.</string>
-    <string name="settings_onboarding_headline_spoken">OpenCode overal.</string>
-    <string name="settings_onboarding_subhead">Start taken, beantwoord vragen en beoordeel wijzigingen, ook als je niet achter je bureau zit.</string>
-    <string name="settings_onboarding_instruction">Open OpenCode op je computer en ga naar Instellingen → Koppelen.</string>
-
-    <!-- Onboarding: WelcomeStory, the mock conversation (the reply's backticks mark code) -->
-    <string name="settings_onboarding_story_prompt">Voeg een downloadknop voor Android toe en laat het me zien</string>
-    <string name="settings_onboarding_story_ship_it">Publiceer maar</string>
-    <string name="settings_onboarding_story_reply">Klaar: de knop Downloaden voor Android is toegevoegd aan `Hero.tsx` op de startpagina.</string>
-    <string name="settings_onboarding_story_title">Downloaden voor Android</string>
-
-    <!-- Onboarding: Welcome scene, mock desktop settings sidebar -->
-    <string name="settings_onboarding_desktop_nav_preferences">Voorkeuren</string>
-    <string name="settings_onboarding_desktop_nav_appearance">Uiterlijk</string>
-    <string name="settings_onboarding_desktop_nav_notifications">Meldingen</string>
-    <string name="settings_onboarding_desktop_nav_shortcuts">Snelkoppelingen</string>
-    <string name="settings_onboarding_desktop_nav_projects">Projecten</string>
-    <string name="settings_onboarding_desktop_nav_worktrees">Werkruimtes</string>
-    <string name="settings_onboarding_desktop_nav_providers">Aanbieders</string>
-    <string name="settings_onboarding_desktop_nav_models">Modellen</string>
 
     <!-- What’s New: WhatsNewActions -->
     <string name="settings_whatsnew_action_new_session">Nieuwe sessie</string>
@@ -89,4 +18,57 @@
     <string name="settings_whatsnew_action_manage_servers">Servers beheren</string>
     <string name="settings_whatsnew_action_open_page">%1$s openen</string>
     <string name="settings_whatsnew_page_servers">Servers</string>
+    <string name="settings_resonance_clipboard_empty">Je klembord is leeg</string>
+    <string name="settings_resonance_link_problem">Voer een volledige koppelingslink in uit Instellingen → Koppelen of opencode pair --remote.</string>
+    <string name="settings_resonance_title">Koppelen met je computer</string>
+    <string name="settings_resonance_mode_label">Waar OpenCode draait</string>
+    <string name="settings_resonance_mode_desktop">Desktop</string>
+    <string name="settings_resonance_mode_cli">CLI</string>
+    <string name="settings_resonance_desktop_step_open">Open **OpenCode** op je computer</string>
+    <string name="settings_resonance_desktop_step_settings">Ga naar **Instellingen → Koppelen**</string>
+    <string name="settings_resonance_desktop_step_pair">Klik op **Apparaat koppelen**</string>
+    <string name="settings_resonance_cli_step_run">Voer uit in je terminal</string>
+    <string name="settings_resonance_cli_step_scan">Scan de QR-code die verschijnt</string>
+    <string name="settings_resonance_step">%1$d, %2$s</string>
+    <string name="settings_resonance_copy_command">%1$s kopiëren</string>
+    <string name="settings_resonance_scan_code">Code scannen</string>
+    <string name="settings_resonance_add_manually">Server handmatig toevoegen</string>
+    <string name="settings_resonance_scan_hint">Richt op de code op je computer</string>
+    <string name="settings_resonance_paste_link">Link plakken</string>
+    <string name="settings_resonance_no_camera_title">Geen camera beschikbaar</string>
+    <string name="settings_resonance_camera_off_title">Cameratoegang staat uit</string>
+    <string name="settings_resonance_camera_off_message">Sta cameratoegang toe in Instellingen om een koppelcode te scannen, of plak de link.</string>
+    <string name="settings_resonance_no_camera_message">Kopieer de link die `opencode pair --remote` op je computer toont en plak hem hier.</string>
+    <string name="settings_resonance_pairing">Koppelen…</string>
+    <string name="settings_resonance_connected">Verbonden met\n%1$s</string>
+    <string name="settings_resonance_failure_title">Koppelen mislukt</string>
+    <string name="settings_resonance_copy_error_report">Foutrapport kopiëren</string>
+    <string name="settings_resonance_add_server">Server toevoegen</string>
+    <string name="settings_resonance_link_header">Koppelingslink</string>
+    <string name="settings_resonance_link_hint">Kopieer uit **Instellingen → Koppelen** op Desktop, of voer `opencode pair --remote` uit.</string>
+    <string name="settings_resonance_name_header">Servernaam (optioneel)</string>
+    <string name="settings_resonance_name_label">Servernaam</string>
+    <string name="settings_resonance_paste">Plakken</string>
+    <string name="settings_resonance_pasted">Geplakt</string>
+    <string name="settings_resonance_connect">Verbinden</string>
+    <string name="settings_resonance_address_header">Serveradres</string>
+    <string name="settings_resonance_password_header">Wachtwoord (optioneel)</string>
+    <string name="settings_resonance_hide_password">Wachtwoord verbergen</string>
+    <string name="settings_resonance_show_password">Toon wachtwoord</string>
+    <string name="settings_resonance_password_hint">Voer `opencode service get password` uit op de computer van de server om het te zien.</string>
+    <string name="settings_resonance_address_problem">Voer een geldig HTTP- of HTTPS-serveradres in.</string>
+    <string name="settings_resonance_no_link_prompt">Geen koppelingslink?</string>
+    <string name="settings_resonance_enter_address">Serveradres invoeren</string>
+    <string name="settings_resonance_have_link_prompt">Heb je een koppelingslink?</string>
+    <string name="settings_resonance_use_link">Koppelingslink gebruiken</string>
+    <string name="settings_resonance_username_header">Gebruikersnaam</string>
+    <string name="settings_resonance_headers_header">Headers</string>
+    <string name="settings_resonance_header_name">Naam</string>
+    <string name="settings_resonance_header_name_description">Naam van header %1$d</string>
+    <string name="settings_resonance_header_value">Waarde</string>
+    <string name="settings_resonance_header_value_description">Waarde van header %1$d</string>
+    <string name="settings_resonance_header_remove_description">Header %1$d verwijderen</string>
+    <string name="settings_resonance_header_add">Header toevoegen</string>
+    <string name="settings_resonance_headers_detail">Worden bij elk verzoek meegestuurd, voor een proxy vóór de server zoals Cloudflare Access.</string>
+    <string name="settings_resonance_pair">Koppelen</string>
 </resources>

@@ -27,7 +27,7 @@
     <string name="settings_whatsnew_entry_pair_from_anywhere_title">ຈັບຄູ່ຈາກທຸກບ່ອນ</string>
     <string name="settings_whatsnew_entry_pair_from_anywhere_summary">ແລ່ນ opencode pair --remote ໃນຄອມພິວເຕີ ເພື່ອເຊື່ອມຕໍ່ຈາກທຸກເຄືອຂ່າຍ ໂດຍບໍ່ຕ້ອງໃຊ້ Wi-Fi ດຽວກັນ ຫຼື Tailscale.</string>
     <string name="settings_whatsnew_entry_pair_from_anywhere_detail_1">ສະແກນລະຫັດທີ່ສະແດງ ຫຼືວາງລິ້ງທີ່ອອກມາ.</string>
-    <string name="settings_whatsnew_entry_pair_from_anywhere_example">ແລ່ນ opencode pair --remote ແລ້ວເພີ່ມເຊີບເວີໃນໂທລະສັບ</string>
+    <string name="settings_whatsnew_entry_pair_from_anywhere_example">ແລ່ນ opencode pair --remote ແລ້ວເພີ່ມເຊີບເວີໃນ %1$s ຂອງເຈົ້າ</string>
 
     <!-- 2026-10-08-04-drawer-peek -->
     <string name="settings_whatsnew_entry_drawer_peek_title">ເວລາທີ່ເຊດຊັນໃຊ້ງານ</string>
@@ -65,18 +65,11 @@
     <string name="settings_whatsnew_entry_math_and_diagrams_example">ຂໍແຜນວາດຂັ້ນຕອນການສົ່ງຂໍ້ຄວາມ</string>
     <string name="settings_whatsnew_entry_math_and_diagrams_prompt">ແຕ້ມແຜນວາດຂັ້ນຕອນການສົ່ງຂໍ້ຄວາມ</string>
 
-    <!-- 2026-10-09-04-always-notify -->
-    <string name="settings_whatsnew_entry_always_notify_title">ແຈ້ງເຕືອນເມື່ອສຳເລັດ</string>
-    <string name="settings_whatsnew_entry_always_notify_summary">ຮັບການແຈ້ງເຕືອນເມື່ອເຊດຊັນທີ່ເຈົ້າເລີ່ມຢູ່ນີ້ເຮັດສຳເລັດ ພ້ອມສະຫຼຸບສັ້ນໆວ່າໄດ້ເຮັດຫຍັງແດ່.</string>
-    <string name="settings_whatsnew_entry_always_notify_detail_1">ເປີດແຈ້ງເຕືອນສະເໝີໃນແຜງເຊດຊັນ ເພື່ອຮັບແຈ້ງທຸກຄຳຕອບ ລວມທັງຄຳຕອບທີ່ເລີ່ມຈາກຄອມພິວເຕີ.</string>
-    <string name="settings_whatsnew_entry_always_notify_detail_2">ແຕະການແຈ້ງເຕືອນເພື່ອເປີດເຊດຊັນນັ້ນ.</string>
-    <string name="settings_whatsnew_entry_always_notify_example">ສົ່ງຂໍ້ຄວາມ ແລ້ວລັອກໂທລະສັບ</string>
-
     <!-- 2026-10-09-05-server-switcher -->
     <string name="settings_whatsnew_entry_server_switcher_title">ສະຫຼັບເຊີບເວີ</string>
     <string name="settings_whatsnew_entry_server_switcher_summary">ຊື່ເຊີບເວີທີ່ໃຊ້ຢູ່ເປັນຫົວຂໍ້ຂອງແຖບເມນູຂ້າງ. ແຕະເພື່ອສະຫຼັບໄປເຊີບເວີອື່ນ ຫຼືເພີ່ມໃໝ່.</string>
     <string name="settings_whatsnew_entry_server_switcher_detail_1">ການຕັ້ງຄ່າສະແດງການເຊື່ອມຕໍ່ເປັນຈັງຫວະເຕັ້ນ ພ້ອມເວລາໄປກັບຂ້າງຊື່ເຊີບເວີ.</string>
-    <string name="settings_whatsnew_entry_server_switcher_detail_2">ປ່ຽນຊື່ເຊີບເວີໄດ້; ຊື່ນີ້ໃຊ້ສະເພາະໃນໂທລະສັບນີ້.</string>
+    <string name="settings_whatsnew_entry_server_switcher_detail_2">ປ່ຽນຊື່ເຊີບເວີ; ມີແຕ່ %1$s ນີ້ເທົ່ານັ້ນທີ່ໃຊ້ຊື່ນັ້ນ.</string>
     <string name="settings_whatsnew_entry_server_switcher_example">ເປີດແຖບເມນູຂ້າງ, ແຕະຊື່ເຊີບເວີ ແລ້ວເພີ່ມຄອມພິວເຕີອີກເຄື່ອງ</string>
 
     <!-- 2026-10-10-01-share-opened-files -->
@@ -178,13 +171,6 @@
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_3">ສືບຕໍ່ໃນ OpenCode ຈະເປີດເຊດຊັນ ພ້ອມສິ່ງທີ່ເຈົ້າແບ່ງປັນໃນຊ່ອງຂໍ້ຄວາມ.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_4">ຖ້າສົ່ງບໍ່ໄດ້, ສົ່ງພາຍຫຼັງ ຈະສົ່ງໃຫ້ເມື່ອເຈົ້າເປີດແອັບຄັ້ງຕໍ່ໄປ.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_example">ແບ່ງປັນຮູບໜ້າຈໍໄປທີ່ OpenCode, ພິມຄຳຖາມ ແລ້ວແຕະ ສົ່ງ</string>
-
-    <!-- 2026-10-12-08-app-icon-badge -->
-    <string name="settings_whatsnew_entry_app_icon_badge_title">ປ້າຍຕົວເລກເທິງໄອຄອນແອັບ</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_summary">ໄອຄອນແອັບສະແດງຈຳນວນເຊດຊັນທີ່ຍັງບໍ່ອ່ານ ຫຼືລໍຖ້າເຈົ້າ, ເທົ່າກັບຈຳນວນໃນ ຕິດຕາມອັບເດດ.</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_detail_1">ບໍ່ນັບເຊດຊັນທີ່ປິດສຽງໄວ້.</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_detail_2">ຕ້ອງເປີດການແຈ້ງເຕືອນກ່ອນ.</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_example">ປ່ອຍໃຫ້ເຊດຊັນລໍຖ້າຄຳຕອບ ແລ້ວກັບໄປໜ້າຫຼັກ</string>
 
     <!-- 2026-10-12-09-drawer-keeps-keyboard -->
     <string name="settings_whatsnew_entry_drawer_keeps_keyboard_title">ແປ້ນພິມເລື່ອນຕາມແຖບເມນູຂ້າງ</string>
@@ -607,7 +593,7 @@
 
     <!-- 2026-10-23-04-voice-server-picker -->
     <string name="settings_whatsnew_entry_voice_server_picker_title">ເລືອກເຊີບເວີສຽງ</string>
-    <string name="settings_whatsnew_entry_voice_server_picker_summary">ໃນການຕັ້ງຄ່າ › ສຽງ › ຜູ້ໃຫ້ບໍລິການສຽງ ເລືອກເຊີບເວີທີ່ບັນທຶກໄວ້ເພື່ອໃຊ້ໂທ ຫຼືໃຊ້ບັນຊີ OpenAI ຂອງເຈົ້າໃນໂທລະສັບນີ້.</string>
+    <string name="settings_whatsnew_entry_voice_server_picker_summary">ໃນ ການຕັ້ງຄ່າ › ສຽງ › ຜູ້ໃຫ້ບໍລິການສຽງ, ເລືອກວ່າຈະໃຫ້ການໂທຂອງເຈົ້າຜ່ານເຊີບເວີທີ່ບັນທຶກໄວ້ອັນໃດ, ຫຼືໃຊ້ບັນຊີ OpenAI ຂອງເຈົ້າເອງໃນ %1$s ນີ້.</string>
 
     <!-- 2026-10-24-01-living-orb-floats -->
     <string name="settings_whatsnew_entry_living_orb_floats_title">ວົງສະຖານະມີຊີວິດລອຍໄດ້ທຸກໜ້າ</string>
@@ -710,10 +696,6 @@
     <string name="settings_whatsnew_entry_first_pairing_ready_session_title">ເຊດຊັນທຳອິດພ້ອມໃຊ້</string>
     <string name="settings_whatsnew_entry_first_pairing_ready_session_summary">ເມື່ອຈັບຄູ່ຄອມພິວເຕີເຄື່ອງທຳອິດ ຕອນນີ້ຈະເປີດເຊດຊັນໃໝ່ໃນໂຄງການຫຼ້າສຸດຂອງເຄື່ອງນັ້ນ, ພ້ອມຄຳຖາມໃຫ້ລອງຖາມ ແລະແຕະເພື່ອຢືນຢັນວ່າເຊື່ອມຕໍ່ແລ້ວ. ການຕິດຕັ້ງໃໝ່ຍັງເລີ່ມດ້ວຍມີຫຍັງໃໝ່ທີ່ໝາຍວ່າອ່ານແລ້ວ.</string>
 
-    <!-- 2026-10-28-02-welcome-preview -->
-    <string name="settings_whatsnew_entry_welcome_preview_title">ຕົວຢ່າງໜ້າຕ້ອນຮັບ</string>
-    <string name="settings_whatsnew_entry_welcome_preview_summary">ໜ້າຕ້ອນຮັບໃໝ່ສຳລັບການໃຊ້ຄັ້ງທຳອິດ ສະແດງ OpenCode ເຮັດວຽກຢູ່ເທິງແລັບທັອບ ໂດຍມີໂທລະສັບຊີ້ນຳ, ແລ້ວຈັບຄູ່ໃນຂັ້ນຕອນດຽວ. ເປີດຕົວຢ່າງໜ້າຕ້ອນຮັບ ໃນການຕັ້ງຄ່າ › ທົດລອງ › ແຖບເມນູຂ້າງ ແລ້ວແຕະສະແດງໜ້າຕ້ອນຮັບເພື່ອເບິ່ງ; ປິດແລ້ວຈະກັບມາບ່ອນເກົ່າ.</string>
-
     <!-- 2026-10-29-01-composer-text-selection -->
     <string name="settings_whatsnew_entry_composer_text_selection_title">ເລືອກຂໍ້ຄວາມໃນຊ່ອງຂຽນ</string>
     <string name="settings_whatsnew_entry_composer_text_selection_summary">ການລາກຈຸດຈັບເລືອກຂໍ້ຄວາມ ຫຼືແວ່ນຂະຫຍາຍໃນຮ່າງ ຈະບໍ່ເຮັດໃຫ້ແປ້ນພິມປິດ ຫຼືຊ່ອງຂຽນຂໍ້ຄວາມເລື່ອນຂຶ້ນລົງອີກ.</string>
@@ -730,17 +712,9 @@
     <string name="settings_whatsnew_entry_wisp_orb_title">ວົງສຽງຕອນນີ້ເປັນ Wisp</string>
     <string name="settings_whatsnew_entry_wisp_orb_summary">ວົງການໂທຕອນນີ້ໃຊ້ຮູບແບບຂອງ Wisp: ເລນແກ້ວຄຸມຈຸດເຮືອງແສງທີ່ສະຫວ່າງຕາມສຽງຂອງທັງສອງຝ່າຍ, ພ້ອມທ່າທາງຂອງ Wisp ເມື່ອເຊື່ອມຕໍ່, ຟັງ, ເຮັດວຽກ, ເວົ້າ ແລະລໍຖ້າເຈົ້າ. ນີ້ແມ່ນຮູບແບບວົງພຽງແບບດຽວ, ຈຶ່ງເອົາຮູບແບບເກົ່າ ແລະການຕັ້ງຄ່າວົງອອກແລ້ວ.</string>
 
-    <!-- 2026-10-31-01-encrypted-notification-previews -->
-    <string name="settings_whatsnew_entry_encrypted_notification_previews_title">ຕົວຢ່າງແຈ້ງເຕືອນທີ່ເຂົ້າລະຫັດ</string>
-    <string name="settings_whatsnew_entry_encrypted_notification_previews_summary">ເມື່ອໃຊ້ປລັກອິນແຈ້ງເຕືອນທີ່ອັບເດດແລ້ວ ແລະການເຊື່ອມຕໍ່ HTTPS, ເຊີບເວີຈະເຂົ້າລະຫັດຊື່ ແລະຂໍ້ຄວາມສຳລັບອຸປະກອນນີ້. ຖ້າເປີດຕົວຢ່າງບໍ່ໄດ້, ການແຈ້ງເຕືອນຈະບອກພຽງວ່າ “ມີກິດຈະກຳໃໝ່.”</string>
-
     <!-- 2026-10-31-02-move-session-folder-gone -->
     <string name="settings_whatsnew_entry_move_session_folder_gone_title">ໂຟນເດີຫາຍ ເຊດຊັນຍັງຢູ່</string>
     <string name="settings_whatsnew_entry_move_session_folder_gone_summary">ເມື່ອໂຟນເດີຂອງເຊດຊັນຫາຍໄປ, ເຊັ່ນ ພື້ນທີ່ເຮັດວຽກທີ່ຖືກເອົາອອກ, ການສົ່ງທີ່ລົ້ມເຫລວຈະສະເໜີໃຫ້ຍ້າຍເຊດຊັນໄປໂຟນເດີຂອງໂຄງການ ແລ້ວສົ່ງອີກຄັ້ງ.</string>
-
-    <!-- 2026-10-31-03-notification-plugin-setup -->
-    <string name="settings_whatsnew_entry_notification_plugin_setup_title">ຕັ້ງຄ່າແຈ້ງເຕືອນດ້ວຍ OpenCode</string>
-    <string name="settings_whatsnew_entry_notification_plugin_setup_summary">ໃນການຕັ້ງຄ່າ → ການແຈ້ງເຕືອນ, ແຕະຕັ້ງຄ່າດ້ວຍ OpenCode ເພື່ອທົບທວນຄຳສັ່ງທີ່ຈະຕິດຕັ້ງປລັກອິນແຈ້ງເຕືອນທີ່ຍັງບໍ່ມີ.</string>
 
     <!-- 2026-11-01-01-call-card-takes-over -->
     <string name="settings_whatsnew_entry_call_card_takes_over_title">ບັດການໂທເຕັມສ່ວນລຸ່ມ</string>
@@ -868,14 +842,14 @@
     <string name="settings_whatsnew_entry_server_addresses_title">ເຊື່ອມຕໍ່ເຊີບເວີໄດ້ໝັ້ນຄົງຂຶ້ນ</string>
     <string name="settings_whatsnew_entry_server_addresses_summary">OpenCode ລອງທຸກທີ່ຢູ່ຂອງເຊີບເວີພ້ອມກັນ ແລະ ໃຊ້ທີ່ຢູ່ທີ່ຕອບກ່ອນ ຈຶ່ງເຊື່ອມຕໍ່ຄືນເມື່ອອອກຈາກເຮືອນໄດ້ ໂດຍບໍ່ຕ້ອງປິດແລ້ວເປີດ VPN.</string>
     <string name="settings_whatsnew_entry_server_addresses_detail_1">ທີ່ຢູ່ທີ່ໃຊ້ໄດ້ໃນເຄືອຂ່າຍເຮືອນ ຈະບໍ່ຖືກລອງກ່ອນທຸກຄັ້ງເມື່ອຢູ່ບ່ອນອື່ນອີກແລ້ວ.</string>
-    <string name="settings_whatsnew_entry_server_addresses_detail_2">ສາຍຫຼຸດຊົ່ວຄາວ, ການປົດລັອກໂທລະສັບ ຫຼື ດຶງແຜງຕັ້ງຄ່າດ່ວນລົງ ຈະບໍ່ເຮັດໃຫ້ປ້າຍແຈ້ງເຕືອນກະພິບອີກແລ້ວ. ກຳລັງເຊື່ອມຕໍ່ໃໝ່ ຈະສະແດງຫຼັງຈາກສອງສາມວິນາທີ ແລະ ອອບລາຍ ຫຼັງປະມານ 12 ວິນາທີ ຫຼື 4 ວິນາທີເມື່ອໂທລະສັບບໍ່ມີເຄືອຂ່າຍ.</string>
+    <string name="settings_whatsnew_entry_server_addresses_detail_2">ການຫຼຸດການເຊື່ອມຕໍ່ຊົ່ວຄາວ, ການປົດລັອກ %1$s ຂອງເຈົ້າ ຫຼື ການດຶງການຕັ້ງຄ່າດ່ວນລົງ ຈະບໍ່ສະແດງແຖບແຈ້ງເຕືອນຂຶ້ນມາອີກແລ້ວ. ກຳລັງເຊື່ອມຕໍ່ໃໝ່ ຈະປາກົດຫຼັງຈາກບໍ່ເທົ່າໃດວິນາທີ, ແລະ ອອບລາຍ ຫຼັງຈາກປະມານ 12 ວິນາທີ, ຫຼື 4 ວິນາທີເມື່ອ %1$s ຂອງເຈົ້າບໍ່ມີເຄືອຂ່າຍ.</string>
     <string name="settings_whatsnew_entry_server_addresses_example">ເປີດເຊດຊັນໃນເຊີບເວີທີ່ຈັບຄູ່ຜ່ານ Tailscale ແລ້ວປິດ Wi-Fi ແລະ ເຮັດວຽກຕໍ່</string>
 
     <!-- 2026-11-07-01-server-voice -->
     <string name="settings_whatsnew_entry_server_voice_title">ໂທດ້ວຍລະຫັດຂອງເຊີບເວີ</string>
-    <string name="settings_whatsnew_entry_server_voice_summary">ສຽງຜ່ານເຊີບເວີເປີດໃຫ້ທຸກຄົນໃຊ້ແລ້ວ ໂດຍບໍ່ມີສະວິດ. ການໂທໃຊ້ລະຫັດຂອງເຊີບເວີ OpenCode ໄດ້ ໂທລະສັບນີ້ຈຶ່ງບໍ່ຕ້ອງມີລະຫັດ OpenAI ຂອງຕົນເອງ.</string>
-    <string name="settings_whatsnew_entry_server_voice_detail_1">ເມື່ອເປີດ ເລືອກອັດຕະໂນມັດ ການໂທຈະໃຊ້ເຊີບເວີປັດຈຸບັນກ່ອນ ຈາກນັ້ນໃຊ້ລະຫັດ OpenAI ໃນໂທລະສັບນີ້ ແລ້ວຈຶ່ງໃຊ້ເຊີບເວີອື່ນທີ່ບັນທຶກໄວ້ແລະພ້ອມໃຊ້.</string>
-    <string name="settings_whatsnew_entry_server_voice_detail_2">ຖ້າທັງໂທລະສັບນີ້ ແລະ ເຊີບເວີມີລະຫັດ OpenAI ການໂທຈະໃຊ້ລະຫັດຂອງເຊີບເວີ. ຖ້າຢາກໃຊ້ລະຫັດຂອງເຈົ້າຕໍ່ ໃຫ້ເປີດ ບັນຊີ OpenAI ຂອງເຈົ້າ ໃນ ຜູ້ໃຫ້ບໍລິການສຽງ ແລ້ວແຕະ ໃຊ້ສຳລັບການໂທ.</string>
+    <string name="settings_whatsnew_entry_server_voice_summary">ຕອນນີ້ ສຽງເຊີບເວີ ເປີດໃຊ້ໃຫ້ທຸກຄົນແລ້ວ ໂດຍບໍ່ມີປຸ່ມເປີດປິດ. ການໂທສາມາດໃຊ້ລະຫັດຂອງເຊີບເວີ OpenCode ຂອງເຈົ້າໄດ້, ສະນັ້ນ %1$s ນີ້ຈຶ່ງບໍ່ຕ້ອງມີລະຫັດ OpenAI ຂອງຕົນເອງ.</string>
+    <string name="settings_whatsnew_entry_server_voice_detail_1">ເມື່ອເປີດ ເລືອກອັດຕະໂນມັດ, ການໂທຈະໃຊ້ເຊີບເວີທີ່ເຈົ້າກຳລັງໃຊ້ຢູ່, ຕາມດ້ວຍລະຫັດ OpenAI ຂອງເຈົ້າໃນ %1$s ນີ້, ແລ້ວຈຶ່ງໃຊ້ເຊີບເວີທີ່ບັນທຶກໄວ້ອັນອື່ນທີ່ພ້ອມແລ້ວ.</string>
+    <string name="settings_whatsnew_entry_server_voice_detail_2">ຖ້າທັງ %1$s ນີ້ ແລະ ເຊີບເວີຂອງເຈົ້າມີລະຫັດ OpenAI, ຕອນນີ້ການໂທຈະໃຊ້ຂອງເຊີບເວີ. ເພື່ອໃຊ້ຂອງເຈົ້າຕໍ່, ໃຫ້ເປີດ ບັນຊີ OpenAI ຂອງເຈົ້າ ໃນ ຜູ້ໃຫ້ບໍລິການສຽງ ແລ້ວແຕະ ໃຊ້ສຳລັບການໂທ.</string>
     <string name="settings_whatsnew_entry_server_voice_detail_3">Gemini Live ເປັນຜູ້ໃຫ້ບໍລິການອີກອັນແລ້ວ ສຳລັບເຊີບເວີທີ່ມີລະຫັດ Gemini.</string>
     <string name="settings_whatsnew_entry_server_voice_detail_4">ຖ້າເລີ່ມໂທບໍ່ໄດ້ ແອັບຈະບອກເຫດຜົນ ແລະ ສະແດງປຸ່ມເພື່ອແກ້ໄຂ.</string>
     <string name="settings_whatsnew_entry_server_voice_example">ເປີດ ການຕັ້ງຄ່າ › ສຽງ ແລ້ວແຕະ ຜູ້ໃຫ້ບໍລິການສຽງ</string>
@@ -935,4 +909,8 @@
     <!-- 2026-11-19-01-background-scripts -->
     <string name="settings_whatsnew_entry_background_scripts_title">ສະຄຣິບໃນວຽກເບື້ອງຫຼັງ</string>
     <string name="settings_whatsnew_entry_background_scripts_summary">ສະຄຣິບທີ່ຕົວແທນຍ້າຍໄປເຮັດວຽກເບື້ອງຫຼັງຈະສະແດງຂ້າງຕົວແທນຍ່ອຍແລະ shell. ຕົວແທນຍ່ອຍຈະຍັງຢູ່ໃນລາຍການ ຕາບໃດທີ່ວຽກຮູບພາບ, ວິດີໂອ ຫຼືສະຄຣິບຂອງມັນຍັງແລ່ນຢູ່. ຢຸດໄດ້ທັງສອງຈາກລາຍການ.</string>
+
+    <!-- 2026-12-01-01-resonance-onboarding -->
+    <string name="settings_whatsnew_entry_resonance_onboarding_title">ໜ້າຈໍຈັບຄູ່ໃໝ່</string>
+    <string name="settings_whatsnew_entry_resonance_onboarding_summary">ຕອນນີ້ການຕັ້ງຄ່າໂທລະສັບໃໝ່ເລີ່ມດ້ວຍ “ຈັບຄູ່ກັບຄອມພິວເຕີຂອງເຈົ້າ”: ມີຂັ້ນຕອນສຳລັບແອັບເດັສທັອບ ຫຼື CLI, ຈາກນັ້ນສະແກນລະຫັດ, ວາງລິ້ງ ຫຼື ເພີ່ມເຊີບເວີດ້ວຍຕົນເອງ ເທິງພື້ນຫຼັງທີ່ຕອບສະໜອງຕໍ່ນິ້ວມືຂອງເຈົ້າ.</string>
 </resources>

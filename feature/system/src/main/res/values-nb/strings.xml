@@ -3,9 +3,6 @@
     <string name="system_new_session">Ny sesjon</string>
     <string name="system_start_call">Start samtale</string>
     <string name="system_open_session">Åpne sesjon</string>
-    <string name="widget_start_call_description">Starter en talesamtale i en sesjon du velger, eller den du så på sist.</string>
-    <string name="widget_open_session_description">Åpner en sesjon du velger.</string>
-    <string name="widget_new_session_description">Åpner en ny OpenCode-sesjon.</string>
 
     <!-- Shared across screens -->
     <string name="system_selected_description">Valgt</string>
@@ -82,6 +79,68 @@
     <string name="system_channel_session_runs">Sesjonskjøringer</string>
     <string name="system_channel_session_updates">Sesjonsoppdateringer</string>
     <string name="system_channel_shared_items">Delte elementer</string>
+    <string name="system_channel_push_attention">Trenger deg</string>
+    <string name="system_channel_push_finished">Fullført</string>
+    <string name="system_channel_push_failed">Mislyktes</string>
+
+    <!-- Push notifications -->
+    <plurals name="system_push_permission_shell">
+        <item quantity="one">Vil kjøre %1$d kommando</item>
+        <item quantity="other">Vil kjøre %1$d kommandoer</item>
+    </plurals>
+    <plurals name="system_push_permission_edit">
+        <item quantity="one">Vil redigere %1$d fil</item>
+        <item quantity="other">Vil redigere %1$d filer</item>
+    </plurals>
+    <plurals name="system_push_permission_read">
+        <item quantity="one">Vil lese %1$d fil</item>
+        <item quantity="other">Vil lese %1$d filer</item>
+    </plurals>
+    <string name="system_push_permission_webfetch">Vil hente en side</string>
+    <string name="system_push_permission_websearch">Vil søke på nettet</string>
+    <string name="system_push_permission_external_directory">Vil bruke en mappe utenfor prosjektet</string>
+    <string name="system_push_permission_other">Vil bruke %1$s</string>
+    <!-- %1$s is one of the "Wants to…" lines, %2$s the first command, path or address. -->
+    <string name="system_push_permission_collapsed">%1$s: %2$s</string>
+    <plurals name="system_push_more">
+        <item quantity="one">%1$d til</item>
+        <item quantity="other">%1$d til</item>
+    </plurals>
+    <string name="system_push_question_position">Spørsmål %1$d av %2$d</string>
+    <plurals name="system_push_question_options">
+        <item quantity="one">%1$d alternativ</item>
+        <item quantity="other">%1$d alternativer</item>
+    </plurals>
+    <plurals name="system_push_question_more_options">
+        <item quantity="one">%1$d alternativ til</item>
+        <item quantity="other">%1$d alternativer til</item>
+    </plurals>
+    <plurals name="system_push_background">
+        <item quantity="one">%1$d bakgrunnsjobb kjører fortsatt</item>
+        <item quantity="other">%1$d bakgrunnsjobber kjører fortsatt</item>
+    </plurals>
+    <string name="system_push_finished">Fullført</string>
+    <string name="system_push_failed">Mislyktes</string>
+    <string name="system_push_failed_rate_limit">For mange forespørsler</string>
+    <plurals name="system_push_failed_rate_limit_seconds">
+        <item quantity="one">For mange forespørsler. Prøv igjen om %1$d sekund.</item>
+        <item quantity="other">For mange forespørsler. Prøv igjen om %1$d sekunder.</item>
+    </plurals>
+    <plurals name="system_push_failed_rate_limit_minutes">
+        <item quantity="one">For mange forespørsler. Prøv igjen om %1$d minutt.</item>
+        <item quantity="other">For mange forespørsler. Prøv igjen om %1$d minutter.</item>
+    </plurals>
+    <string name="system_push_failed_auth">Leverandøren godtok ikke påloggingen</string>
+    <string name="system_push_public_permission">Trenger tillatelse</string>
+    <string name="system_push_public_question">Har et spørsmål</string>
+    <string name="system_push_action_allow">Tillat</string>
+    <string name="system_push_action_always_allow">Tillat alltid</string>
+    <string name="system_push_action_deny">Avslå</string>
+    <string name="system_push_action_reply">Svar</string>
+    <string name="system_push_action_open">Åpne</string>
+    <string name="system_push_hint_answer">Skriv ditt eget svar</string>
+    <string name="system_push_hint_reply">Svar til OpenCode</string>
+    <string name="system_push_send_failed">Kunne ikke sende. Trykk for å åpne sesjonen.</string>
 
     <!-- Share sheet: notifications -->
     <string name="system_share_continue_notification_body">Trykk for å fortsette i OpenCode</string>
@@ -135,5 +194,4 @@
     <string name="system_share_recents_header">Nylige</string>
 
     <!-- Widget configuration -->
-    <string name="system_widget_choose_session_title">Velg sesjon</string>
 </resources>

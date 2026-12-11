@@ -10,20 +10,9 @@
     <string name="app_servers_title">Servery</string>
     <string name="app_servers_back_description">Zpět na %1$s</string>
     <string name="app_server_fallback_name">server</string>
-    <string name="app_connection_intro_new">Pokračujte v programování ze zařízení %1$s.</string>
     <string name="app_connection_intro_returning">Pokračujte tam, kde jste skončili, nebo spárujte další počítač.</string>
     <string name="app_connection_enter_manually">Zadat server ručně</string>
     <string name="app_connection_scan_pairing_code">Naskenovat párovací kód</string>
-
-    <!-- Setup steps -->
-    <string name="app_setup_instructions">Na počítači otevřete OpenCode a přejděte do Nastavení → Párování nebo v terminálu spusťte opencode pair --remote. Pak naskenujte kód tímto zařízením: %1$s.</string>
-    <string name="app_setup_install_title">Ještě nemáte OpenCode?</string>
-    <string name="app_setup_other_ways_to_install">Další možnosti instalace</string>
-    <string name="app_setup_terminal_title">Nebo spusťte v terminálu</string>
-    <string name="app_setup_terminal_detail">Funguje z jakékoli sítě.</string>
-    <string name="app_setup_paste_prompt">Nebo zkopírujte vypsaný odkaz a pak zvolte</string>
-    <string name="app_setup_paste">Vložit</string>
-    <string name="app_setup_copy_command_description">Kopírovat %1$s</string>
 
     <!-- Saved servers -->
     <string name="app_servers_connecting_description">Připojování</string>
@@ -86,6 +75,12 @@
     <string name="app_error_title_pair">Nepodařilo se spárovat</string>
     <string name="app_error_title_load_sessions">Nepodařilo se načíst relace</string>
     <string name="app_error_title_connect">Nepodařilo se připojit k %1$s</string>
+    <!-- Title of the onboarding's failure page when the computer didn't answer. %1$s is the computer's name. -->
+    <string name="app_resonance_title_connect">Nepodařilo se připojit k %1$s</string>
+    <!-- Stands in for the computer's name in “Couldn’t Connect to Server” when it has none. -->
+    <string name="app_resonance_server_fallback_name">serveru</string>
+    <!-- Placeholder of the onboarding's server name field before anything is typed. -->
+    <string name="app_resonance_name_prompt">Název</string>
     <string name="app_error_announcement">%1$s. %2$s</string>
 
     <!-- App messages (AppFeature) -->

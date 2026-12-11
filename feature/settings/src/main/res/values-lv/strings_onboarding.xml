@@ -1,54 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Onboarding: Welcome -->
-    <string name="settings_onboarding_get_started">Sākt</string>
-    <string name="settings_onboarding_scan_pairing_code">Skenēt pāra savienošanas kodu</string>
-    <string name="settings_onboarding_other_ways_title">Citi savienojuma veidi</string>
-    <string name="settings_onboarding_other_ways_terminal_header">Palaid šo terminālī</string>
-    <string name="settings_onboarding_other_ways_terminal_footer">Tiks parādīts skenējams kods vai ielīmējama saite. Darbojas jebkurā tīklā.</string>
-    <string name="settings_onboarding_other_ways_paste_link">Ielīmēt pāra savienošanas saiti</string>
-    <string name="settings_onboarding_other_ways_enter_address">Ievadīt servera adresi</string>
-    <string name="settings_onboarding_other_ways_install_header">Vēl nav OpenCode?</string>
-    <string name="settings_onboarding_other_ways_install">Citi instalēšanas veidi</string>
-    <string name="settings_onboarding_command_copy_description">Kopēt %1$s</string>
-
-    <!-- Onboarding: Welcome scene accessibility labels -->
-    <string name="settings_onboarding_scene_pairing_description">OpenCode pāra savienošanas kods klēpjdatorā un tālruņa kamera, kas to skenē</string>
-    <string name="settings_onboarding_scene_story_description">Cilvēks diktē uzdevumu tālrunī, OpenCode to izpilda klēpjdatorā un uzņem ekrānuzņēmumu, kas tiek nosūtīts uz tālruni</string>
-
-    <!-- Onboarding: Welcome scene, mock website -->
-    <string name="settings_onboarding_site_docs">Dokumentācija</string>
-    <string name="settings_onboarding_site_headline">Atvērtā pirmkoda\nMI programmēšanas aģents.</string>
-    <string name="settings_onboarding_site_subhead">Claude, GPT un Gemini — terminālī, datorā vai tālrunī.</string>
-    <string name="settings_onboarding_site_platforms">macOS un Linux</string>
-    <string name="settings_onboarding_site_download_android">Lejupielādēt Android versiju</string>
-    <string name="settings_onboarding_site_couch_ready">ērti arī dīvānā →</string>
-
-    <!-- Onboarding: Welcome scene, mock desktop app -->
-    <string name="settings_onboarding_desktop_new_session">Jauna sesija</string>
-    <string name="settings_onboarding_tool_exploring">Izpēta</string>
-    <string name="settings_onboarding_tool_explored">Izpētīts</string>
-    <string name="settings_onboarding_tool_explored_counts">1 lasījums, 1 meklēšana</string>
-    <string name="settings_onboarding_tool_browser">Pārlūkprogramma</string>
-    <string name="settings_onboarding_tool_edit">Rediģēt</string>
-    <string name="settings_onboarding_tool_screenshot">Ekrānuzņēmums</string>
-    <string name="settings_onboarding_tool_running_commands">Izpilda komandas</string>
-    <string name="settings_onboarding_desktop_composer_placeholder">Jautā jebko, / komandām, @ kontekstam…</string>
-    <string name="settings_onboarding_desktop_composer_follow_up_placeholder">Papildini, / komandām, @ kontekstam…</string>
-    <string name="settings_onboarding_desktop_back_to_app">Atpakaļ uz lietotni</string>
-    <string name="settings_onboarding_desktop_pairing_title">Savieno pārī</string>
-    <string name="settings_onboarding_desktop_pairing_subtitle">Pievieno citu ierīci šī datora OpenCode serverim.</string>
-    <string name="settings_onboarding_desktop_pair_device">Savienot ierīci pārī</string>
-    <string name="settings_onboarding_desktop_pair_device_message">Skenē kodu ar OpenCode lietotni citā ierīcē vai kopē saiti.</string>
-    <string name="settings_onboarding_desktop_copy_link">Kopēt saiti</string>
-    <string name="settings_onboarding_desktop_pair_expires">Derīgs vēl 4:52 · Jauns kods</string>
-
-    <!-- Onboarding: Welcome scene, mock phone app -->
-    <string name="settings_onboarding_phone_new_session">Jauna sesija</string>
-    <string name="settings_onboarding_phone_tool_explored_read_search">Izpētīts: 1 lasījums, 1 meklēšana</string>
-    <string name="settings_onboarding_phone_tool_explored_read">Izpētīts: 1 lasījums</string>
-    <string name="settings_onboarding_phone_message_placeholder">Ziņa</string>
-
     <!-- What’s New -->
     <string name="settings_whatsnew_developer_updates">Jaunumi izstrādātājiem</string>
     <string name="settings_whatsnew_smaller_changes">Mazākas izmaiņas</string>
@@ -56,28 +7,6 @@
     <string name="settings_whatsnew_options_description">Sadaļas “Kas jauns” opcijas</string>
     <string name="settings_whatsnew_show_in_drawer">Rādīt sānu panelī</string>
     <string name="settings_whatsnew_new_state">Jauns</string>
-
-    <!-- Onboarding: WelcomeCopy -->
-    <string name="settings_onboarding_headline">OpenCode\njebkur.</string>
-    <string name="settings_onboarding_headline_spoken">OpenCode jebkur.</string>
-    <string name="settings_onboarding_subhead">Sāc uzdevumus, atbildi uz jautājumiem un pārskati izmaiņas, neesot pie datora.</string>
-    <string name="settings_onboarding_instruction">Datorā atver OpenCode un dodies uz Iestatījumi → Savieno pārī.</string>
-
-    <!-- Onboarding: WelcomeStory, the mock conversation (the reply's backticks mark code) -->
-    <string name="settings_onboarding_story_prompt">Pievieno Android lejupielādes pogu un parādi man</string>
-    <string name="settings_onboarding_story_ship_it">Publicē</string>
-    <string name="settings_onboarding_story_reply">Gatavs: sākumlapas failā `Hero.tsx` pievienota poga “Lejupielādēt Android versiju”.</string>
-    <string name="settings_onboarding_story_title">Lejupielādēt Android versiju</string>
-
-    <!-- Onboarding: Welcome scene, mock desktop settings sidebar -->
-    <string name="settings_onboarding_desktop_nav_preferences">Iestatījumi</string>
-    <string name="settings_onboarding_desktop_nav_appearance">Izskats</string>
-    <string name="settings_onboarding_desktop_nav_notifications">Paziņojumi</string>
-    <string name="settings_onboarding_desktop_nav_shortcuts">Saīsnes</string>
-    <string name="settings_onboarding_desktop_nav_projects">Projekti</string>
-    <string name="settings_onboarding_desktop_nav_worktrees">Darbvietas</string>
-    <string name="settings_onboarding_desktop_nav_providers">Pakalpojumu sniedzēji</string>
-    <string name="settings_onboarding_desktop_nav_models">Modeļi</string>
 
     <!-- What’s New: WhatsNewActions -->
     <string name="settings_whatsnew_action_new_session">Jauna sesija</string>
@@ -89,4 +18,57 @@
     <string name="settings_whatsnew_action_manage_servers">Pārvaldīt serverus</string>
     <string name="settings_whatsnew_action_open_page">Atvērt %1$s</string>
     <string name="settings_whatsnew_page_servers">Serveri</string>
+    <string name="settings_resonance_clipboard_empty">Starpliktuve ir tukša</string>
+    <string name="settings_resonance_link_problem">Ievadi pilnu saiti savienošanai pārī no Iestatījumi → Savienošana pārī vai opencode pair --remote.</string>
+    <string name="settings_resonance_title">Savienot pārī ar savu datoru</string>
+    <string name="settings_resonance_mode_label">Kur darbojas OpenCode</string>
+    <string name="settings_resonance_mode_desktop">Datora lietotne</string>
+    <string name="settings_resonance_mode_cli">CLI</string>
+    <string name="settings_resonance_desktop_step_open">Atver **OpenCode** savā datorā</string>
+    <string name="settings_resonance_desktop_step_settings">Dodies uz **Iestatījumi → Savienošana pārī**</string>
+    <string name="settings_resonance_desktop_step_pair">Noklikšķini uz **Savienot ierīci pārī**</string>
+    <string name="settings_resonance_cli_step_run">Palaid savā terminālī</string>
+    <string name="settings_resonance_cli_step_scan">Noskenē parādīto QR kodu</string>
+    <string name="settings_resonance_step">%1$d., %2$s</string>
+    <string name="settings_resonance_copy_command">Kopēt %1$s</string>
+    <string name="settings_resonance_scan_code">Skenēt kodu</string>
+    <string name="settings_resonance_add_manually">Pievienot serveri manuāli</string>
+    <string name="settings_resonance_scan_hint">Pavērs pret kodu savā datorā</string>
+    <string name="settings_resonance_paste_link">Ielīmēt saiti</string>
+    <string name="settings_resonance_no_camera_title">Kamera nav pieejama</string>
+    <string name="settings_resonance_camera_off_title">Piekļuve kamerai ir izslēgta</string>
+    <string name="settings_resonance_camera_off_message">Atļauj piekļuvi kamerai iestatījumos, lai skenētu pāra savienošanas kodu, vai tā vietā ielīmē saiti.</string>
+    <string name="settings_resonance_no_camera_message">Nokopē saiti, ko datorā parāda `opencode pair --remote`, un ielīmē to šeit.</string>
+    <string name="settings_resonance_pairing">Savieno pārī…</string>
+    <string name="settings_resonance_connected">Savienots ar\n%1$s</string>
+    <string name="settings_resonance_failure_title">Neizdevās savienot pārī</string>
+    <string name="settings_resonance_copy_error_report">Kopēt kļūdas pārskatu</string>
+    <string name="settings_resonance_add_server">Pievienot serveri</string>
+    <string name="settings_resonance_link_header">Saite savienošanai pārī</string>
+    <string name="settings_resonance_link_hint">Nokopē no **Iestatījumi → Savienošana pārī** datora lietotnē vai palaid `opencode pair --remote`.</string>
+    <string name="settings_resonance_name_header">Servera nosaukums (nav obligāti)</string>
+    <string name="settings_resonance_name_label">Servera nosaukums</string>
+    <string name="settings_resonance_paste">Ielīmēt</string>
+    <string name="settings_resonance_pasted">Ielīmēts</string>
+    <string name="settings_resonance_connect">Pievienoties</string>
+    <string name="settings_resonance_address_header">Servera adrese</string>
+    <string name="settings_resonance_password_header">Parole (nav obligāti)</string>
+    <string name="settings_resonance_hide_password">Slēpt paroli</string>
+    <string name="settings_resonance_show_password">Rādīt paroli</string>
+    <string name="settings_resonance_password_hint">Lai to redzētu, palaid `opencode service get password` servera datorā.</string>
+    <string name="settings_resonance_address_problem">Ievadi derīgu HTTP vai HTTPS servera adresi.</string>
+    <string name="settings_resonance_no_link_prompt">Nav saites savienošanai pārī?</string>
+    <string name="settings_resonance_enter_address">Ievadīt servera adresi</string>
+    <string name="settings_resonance_have_link_prompt">Ir saite savienošanai pārī?</string>
+    <string name="settings_resonance_use_link">Izmantot saiti savienošanai pārī</string>
+    <string name="settings_resonance_username_header">Lietotājvārds</string>
+    <string name="settings_resonance_headers_header">Galvenes</string>
+    <string name="settings_resonance_header_name">Nosaukums</string>
+    <string name="settings_resonance_header_name_description">%1$d. galvenes nosaukums</string>
+    <string name="settings_resonance_header_value">Vērtība</string>
+    <string name="settings_resonance_header_value_description">%1$d. galvenes vērtība</string>
+    <string name="settings_resonance_header_remove_description">Noņemt %1$d. galveni</string>
+    <string name="settings_resonance_header_add">Pievienot galveni</string>
+    <string name="settings_resonance_headers_detail">Tiek sūtītas ar katru pieprasījumu starpniekserverim, piemēram, Cloudflare Access, kas atrodas pirms servera.</string>
+    <string name="settings_resonance_pair">Savienot pārī</string>
 </resources>

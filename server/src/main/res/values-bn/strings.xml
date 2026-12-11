@@ -40,7 +40,6 @@
     <string name="server_run_error_rate_limit">অনুরোধের হারের সীমায় পৌঁছেছে</string>
     <string name="server_run_error_quota">ব্যবহারের সীমায় পৌঁছেছে</string>
     <string name="server_run_error_auth">প্রদানকারী তার কী প্রত্যাখ্যান করেছে</string>
-    <string name="server_run_error_context_overflow">এই মডেলের জন্য সেশনটি খুব দীর্ঘ</string>
     <string name="server_run_error_invalid_request">প্রদানকারী অনুরোধটি প্রত্যাখ্যান করেছে</string>
     <string name="server_run_error_overloaded">মডেলে অতিরিক্ত চাপ রয়েছে</string>
     <string name="server_run_error_internal">প্রদানকারীর দিকে সমস্যা হয়েছে</string>
@@ -50,6 +49,14 @@
     <string name="server_run_error_unavailable">এই মডেলটি উপলব্ধ নয়</string>
     <string name="server_run_error_unsupported_operation">এই মডেলটি তা করতে পারে না</string>
     <string name="server_run_error_tool_execution">একটি টুল ব্যর্থ হওয়ায় কাজ থেমে গেছে</string>
+    <string name="server_run_error_free_limit">আপনি আজকের বিনামূল্যের সব বার্তা ব্যবহার করেছেন।</string>
+    <string name="server_run_error_free_limit_reset">আপনি আজকের বিনামূল্যের সব বার্তা ব্যবহার করেছেন। এগুলো %1$s-এ রিসেট হবে।</string>
+    <string name="server_run_error_go_limit">আপনি আপনার OpenCode Go ব্যবহারের সীমায় পৌঁছেছেন।</string>
+    <string name="server_run_error_go_limit_reset">আপনি আপনার OpenCode Go ব্যবহারের সীমায় পৌঁছেছেন। এটি %1$s-এ রিসেট হবে।</string>
+    <string name="server_run_error_budget_limit">ওয়ার্কস্পেস বাজেট শেষ · রিসেট না হওয়া পর্যন্ত পেইড মডেল বিরতিতে · বিনামূল্যের মডেল এখনো কাজ করে</string>
+    <string name="server_run_error_budget_limit_reset">ওয়ার্কস্পেস বাজেট শেষ · %1$s পর্যন্ত পেইড মডেল বিরতিতে · বিনামূল্যের মডেল এখনো কাজ করে</string>
+    <string name="server_run_error_model_budget_limit">মডেল বাজেট শেষ · রিসেট না হওয়া পর্যন্ত এই মডেলটি বিরতিতে আছে</string>
+    <string name="server_run_error_model_budget_limit_reset">মডেল বাজেট শেষ · %1$s পর্যন্ত এই মডেলটি বিরতিতে আছে</string>
     <string name="server_run_error_other">ত্রুটির কারণে কাজ থেমে গেছে</string>
     <string name="server_run_retry_in_seconds">%1$s · %2$d সেকেন্ড পর আবার চেষ্টা করা হবে</string>
     <string name="server_run_retry_now">%1$s · পুনরায় চেষ্টা করা হচ্ছে</string>
@@ -107,7 +114,6 @@
     <!-- LiveConnection.kt -->
     <string name="server_error_pairing_expired">এই পেয়ারিং কোডের মেয়াদ শেষ হয়েছে বা এটি আগেই ব্যবহার করা হয়েছে। আবার `opencode pair --remote` চালান।</string>
     <string name="server_error_pairing_unsupported">এই সার্ভার পেয়ারিং লিঙ্ক সমর্থন করে না। কম্পিউটারে OpenCode আপডেট করুন, অথবা সার্ভারের তথ্য নিজে লিখুন।</string>
-    <string name="server_error_notification_previews_need_https">এনক্রিপ্ট করা বিজ্ঞপ্তির পূর্বরূপের জন্য HTTPS সার্ভার সংযোগ প্রয়োজন।</string>
 
     <!-- LiveEvents.kt, LiveTransport.kt, LiveFiles.kt, MediaReferenceFetch.kt, SharedEvents.kt -->
     <string name="server_error_invalid_url">একটি বৈধ HTTP বা HTTPS সার্ভার URL লিখুন।</string>
@@ -115,6 +121,7 @@
     <string name="server_error_http_status">সার্ভার HTTP %1$d ফেরত দিয়েছে।</string>
     <string name="server_error_event_stream_http">ইভেন্ট স্ট্রিম HTTP %1$d ফেরত দিয়েছে।</string>
     <string name="server_error_event_stream_oversized_frame">ইভেন্ট স্ট্রিম অতিরিক্ত বড় একটি ফ্রেম পাঠিয়েছে।</string>
+    <string name="server_error_response_too_large">সার্ভারের প্রতিক্রিয়া এই ডিভাইসের জন্য খুব বড়।</string>
     <string name="server_error_event_stream_ended">ইভেন্ট স্ট্রিম শেষ হয়েছে।</string>
     <string name="server_error_event_stream_server_failure">ইভেন্ট স্ট্রিম সার্ভারের ব্যর্থতার কথা জানিয়েছে।</string>
     <string name="server_tool_failed">টুল ব্যর্থ হয়েছে</string>
@@ -123,7 +130,6 @@
     <!-- LiveFamily.kt, LiveSessions.kt, OpenCodeReadCache.kt -->
     <string name="server_error_load_projects_and_sessions">প্রকল্প ও সেশন লোড করা যায়নি</string>
     <string name="server_error_load_session_family">সংশ্লিষ্ট সেশনগুলো লোড করা যায়নি</string>
-    <string name="server_error_update_session">সেশন আপডেট করা যায়নি</string>
     <string name="server_error_load_session_ancestry">সক্রিয় সেশনের পূর্বসূরি সেশনগুলো লোড করা যায়নি</string>
 
     <!-- LiveRequests.kt: a question settled elsewhere -->

@@ -30,7 +30,6 @@ import ai.opencode.feature.session.dictationPhase
 import ai.opencode.feature.session.dictationPress
 import ai.opencode.feature.session.unstartedUploadIDs
 import ai.opencode.feature.settings.SettingsFeature
-import ai.opencode.feature.settings.onboarding.WelcomeFeature
 import ai.opencode.feature.system.liveactivity.DictationActivityAttributes
 import ai.opencode.feature.system.liveactivity.DictationLiveActivity
 import ai.opencode.feature.system.liveactivity.DictationLiveActivityClient
@@ -48,7 +47,6 @@ import java.util.UUID
 
 private object SessionDetailSlot
 private object SettingsSlot
-private object WelcomeSlot
 private object SubagentStackSlot
 
 internal fun HomeFeature.builtBody(): Reducer<State, Action> {
@@ -88,15 +86,7 @@ internal fun HomeFeature.builtBody(): Reducer<State, Action> {
 private fun HomeFeature.fullBody(): Reducer<State, Action> =
     ifLet<State, Action, SettingsFeature.State, SettingsFeature.Action>(
         id = SettingsSlot,
-        parent = ifLet<State, Action, WelcomeFeature.State, WelcomeFeature.Action>(
-            id = WelcomeSlot,
-            parent = homeReducers(),
-            state = { it.welcome },
-            setState = { s: State, c: WelcomeFeature.State? -> s.copy(welcome = c) },
-            action = { (it as? Action.Welcome)?.action },
-            embed = Action::Welcome,
-            child = WelcomeFeature(),
-        ),
+        parent = homeReducers(),
         state = { it.settings },
         setState = { s: State, c: SettingsFeature.State? -> s.copy(settings = c) },
         action = { (it as? Action.SettingsScreen)?.action },
@@ -240,8 +230,8 @@ private fun HomeFeature.detailSessionsCore(): Reducer<State, Action> {
         scope(
             state = { it.notifications },
             setState = { s: State, c: HomeNotificationsFeature.State -> s.copy(notificationState = c.status) },
-            action = ::notificationsAction,
-            embed = ::homeAction,
+            action = { (it as? Action.Notifications)?.action },
+            embed = Action::Notifications,
             child = notifications,
         ),
         scope(
@@ -359,27 +349,6 @@ internal fun isFastStreamAction(state: State, action: Action): Boolean = when (a
 val State.notifications: HomeNotificationsFeature.State
     get() = HomeNotificationsFeature.State(server = server, status = notificationState)
 
-private fun notificationsAction(action: Action): HomeNotificationsFeature.Action? = when (action) {
-    Action.NotificationSettingsRequested -> HomeNotificationsFeature.Action.NotificationSettingsRequested
-    is Action.NotificationPermissionLoaded -> HomeNotificationsFeature.Action.NotificationPermissionLoaded(action.permission)
-    Action.EnableNotificationsTapped -> HomeNotificationsFeature.Action.EnableNotificationsTapped
-    is Action.NotificationPermissionRequested -> HomeNotificationsFeature.Action.NotificationPermissionRequested(action.permission)
-    is Action.NotificationSettingsOpened -> HomeNotificationsFeature.Action.NotificationSettingsOpened(action.opened)
-    Action.NotifyPluginCheckRequested -> HomeNotificationsFeature.Action.NotifyPluginCheckRequested
-    is Action.NotifyPluginChecked -> HomeNotificationsFeature.Action.NotifyPluginChecked(action.status)
-    else -> null
-}
-
-private fun homeAction(action: HomeNotificationsFeature.Action): Action = when (action) {
-    HomeNotificationsFeature.Action.NotificationSettingsRequested -> Action.NotificationSettingsRequested
-    is HomeNotificationsFeature.Action.NotificationPermissionLoaded -> Action.NotificationPermissionLoaded(action.permission)
-    HomeNotificationsFeature.Action.EnableNotificationsTapped -> Action.EnableNotificationsTapped
-    is HomeNotificationsFeature.Action.NotificationPermissionRequested -> Action.NotificationPermissionRequested(action.permission)
-    is HomeNotificationsFeature.Action.NotificationSettingsOpened -> Action.NotificationSettingsOpened(action.opened)
-    HomeNotificationsFeature.Action.NotifyPluginCheckRequested -> Action.NotifyPluginCheckRequested
-    is HomeNotificationsFeature.Action.NotifyPluginChecked -> Action.NotifyPluginChecked(action.status)
-}
-
 private fun connectionAction(action: Action): HomeConnectionFeature.Action? = when (action) {
     Action.Task -> HomeConnectionFeature.Action.Task
     Action.SceneEnteredBackground -> HomeConnectionFeature.Action.SceneEnteredBackground
@@ -416,8 +385,8 @@ private fun homeAction(action: HomeConnectionFeature.Action): Action = when (act
 }
 
 /**
- * A session on screen clears its delivered notifications, an answered request clears its needs-input notifications, the icon's badge counts what Catch Up
- * holds, the share sheet offers what the drawer does, and the system publication follows the list.
+ * A session on screen clears its delivered notifications, an answered request clears its needs-input notifications, fresh state clears stale ones,
+ * the share sheet offers what the drawer does, and the system publication follows the list.
  */
 private fun Reducer<State, Action>.homeChildrenObservers(feature: HomeFeature): Reducer<State, Action> =
     onChange({ it.viewing }) { _, _, state ->
@@ -432,12 +401,7 @@ private fun Reducer<State, Action>.homeChildrenObservers(feature: HomeFeature): 
             val delivered = dependency(DeliveredNotificationsClient)
             Reduced(state, Effect.run { delivered.removeNeedsInput(answered) })
         }
-        // The icon's badge counts what Catch Up holds.
-        .onChange({ it.appBadgePublication }) { old, new, state ->
-            val next = new.ledger
-            if (next == old.ledger) return@onChange Reduced(state)
-            Reduced(state, feature.publishAppBadge(state, next))
-        }
+        .onChange({ it.isFresh }) { _, _, state -> Reduced(state, removeStaleNotifications(state)) }
         // The share sheet offers what the drawer does, kept current for a share sheet opened over the app.
         .onChange({ it.shareTargetsPublication }) { old, _, state ->
             if (!state.hasConnected) return@onChange Reduced(state)
@@ -449,6 +413,11 @@ private fun Reducer<State, Action>.homeChildrenObservers(feature: HomeFeature): 
         // Shortcuts, launcher actions and search offer what the drawer does.
         .onChange({ it.systemPublication }) { _, _, state ->
             feature.publishToSystem(state)
+            Reduced(state)
+        }
+        // The home-screen widgets show the drawer's sessions and their status.
+        .onChange({ it.widgetPublication }) { _, publication, state ->
+            if (publication != null) feature.publishToWidgets(publication, state.server)
             Reduced(state)
         }
         // Whoever moves a live call (the drawer, New Session, a draft's project) only edits its

@@ -1,54 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Onboarding: Welcome -->
-    <string name="settings_onboarding_get_started">Kom i gang</string>
-    <string name="settings_onboarding_scan_pairing_code">Scan parringskode</string>
-    <string name="settings_onboarding_other_ways_title">Andre måder at forbinde på</string>
-    <string name="settings_onboarding_other_ways_terminal_header">Kør dette i en terminal</string>
-    <string name="settings_onboarding_other_ways_terminal_footer">Det viser en kode, du kan scanne, eller et link, du kan indsætte, og virker på alle netværk.</string>
-    <string name="settings_onboarding_other_ways_paste_link">Indsæt et parringslink</string>
-    <string name="settings_onboarding_other_ways_enter_address">Indtast en serveradresse</string>
-    <string name="settings_onboarding_other_ways_install_header">Har du ikke OpenCode endnu?</string>
-    <string name="settings_onboarding_other_ways_install">Andre måder at installere på</string>
-    <string name="settings_onboarding_command_copy_description">Kopier %1$s</string>
-
-    <!-- Onboarding: Welcome scene accessibility labels -->
-    <string name="settings_onboarding_scene_pairing_description">OpenCodes parringskode på en bærbar computer og en telefons kamera, der scanner den</string>
-    <string name="settings_onboarding_scene_story_description">En person dikterer en opgave på en telefon. OpenCode udfører den på en bærbar computer og tager et skærmbillede, som sendes tilbage til telefonen</string>
-
-    <!-- Onboarding: Welcome scene, mock website -->
-    <string name="settings_onboarding_site_docs">Dokumentation</string>
-    <string name="settings_onboarding_site_headline">AI-kodeagenten\nmed åben kildekode.</string>
-    <string name="settings_onboarding_site_subhead">Claude, GPT &amp; Gemini — terminal, computer eller telefon.</string>
-    <string name="settings_onboarding_site_platforms">macOS &amp; Linux</string>
-    <string name="settings_onboarding_site_download_android">Download til Android</string>
-    <string name="settings_onboarding_site_couch_ready">klar til sofaen →</string>
-
-    <!-- Onboarding: Welcome scene, mock desktop app -->
-    <string name="settings_onboarding_desktop_new_session">Ny session</string>
-    <string name="settings_onboarding_tool_exploring">Udforsker</string>
-    <string name="settings_onboarding_tool_explored">Udforsket</string>
-    <string name="settings_onboarding_tool_explored_counts">1 læsning, 1 søgning</string>
-    <string name="settings_onboarding_tool_browser">Browser</string>
-    <string name="settings_onboarding_tool_edit">Rediger</string>
-    <string name="settings_onboarding_tool_screenshot">Skærmbillede</string>
-    <string name="settings_onboarding_tool_running_commands">Kører kommandoer</string>
-    <string name="settings_onboarding_desktop_composer_placeholder">Spørg om hvad som helst, / for kommandoer, @ for kontekst…</string>
-    <string name="settings_onboarding_desktop_composer_follow_up_placeholder">Følg op, / for kommandoer, @ for kontekst…</string>
-    <string name="settings_onboarding_desktop_back_to_app">Tilbage til appen</string>
-    <string name="settings_onboarding_desktop_pairing_title">Parring</string>
-    <string name="settings_onboarding_desktop_pairing_subtitle">Forbind en anden enhed til denne computers OpenCode-server.</string>
-    <string name="settings_onboarding_desktop_pair_device">Par en enhed</string>
-    <string name="settings_onboarding_desktop_pair_device_message">Scan koden med OpenCode-appen på en anden enhed, eller kopiér linket.</string>
-    <string name="settings_onboarding_desktop_copy_link">Kopier link</string>
-    <string name="settings_onboarding_desktop_pair_expires">Udløber om 4:52 · Ny kode</string>
-
-    <!-- Onboarding: Welcome scene, mock phone app -->
-    <string name="settings_onboarding_phone_new_session">Ny session</string>
-    <string name="settings_onboarding_phone_tool_explored_read_search">Udforsket 1 læsning, 1 søgning</string>
-    <string name="settings_onboarding_phone_tool_explored_read">Udforsket 1 læsning</string>
-    <string name="settings_onboarding_phone_message_placeholder">Besked</string>
-
     <!-- What’s New -->
     <string name="settings_whatsnew_developer_updates">Nyt fra udviklerne</string>
     <string name="settings_whatsnew_smaller_changes">Mindre ændringer</string>
@@ -56,28 +7,6 @@
     <string name="settings_whatsnew_options_description">Muligheder for Nyheder</string>
     <string name="settings_whatsnew_show_in_drawer">Vis i sidepanel</string>
     <string name="settings_whatsnew_new_state">Ny</string>
-
-    <!-- Onboarding: WelcomeCopy -->
-    <string name="settings_onboarding_headline">OpenCode\noveralt.</string>
-    <string name="settings_onboarding_headline_spoken">OpenCode overalt.</string>
-    <string name="settings_onboarding_subhead">Start opgaver, besvar spørgsmål og gennemgå ændringer, når du er væk fra skrivebordet.</string>
-    <string name="settings_onboarding_instruction">Åbn OpenCode på din computer, og gå til Indstillinger → Parring.</string>
-
-    <!-- Onboarding: WelcomeStory, the mock conversation (the reply's backticks mark code) -->
-    <string name="settings_onboarding_story_prompt">Tilføj en downloadknap til Android, og vis mig resultatet</string>
-    <string name="settings_onboarding_story_ship_it">Udgiv det</string>
-    <string name="settings_onboarding_story_reply">Færdig: Knappen Download til Android er tilføjet i `Hero.tsx` på forsiden.</string>
-    <string name="settings_onboarding_story_title">Download til Android</string>
-
-    <!-- Onboarding: Welcome scene, mock desktop settings sidebar -->
-    <string name="settings_onboarding_desktop_nav_preferences">Præferencer</string>
-    <string name="settings_onboarding_desktop_nav_appearance">Udseende</string>
-    <string name="settings_onboarding_desktop_nav_notifications">Meddelelser</string>
-    <string name="settings_onboarding_desktop_nav_shortcuts">Genveje</string>
-    <string name="settings_onboarding_desktop_nav_projects">Projekter</string>
-    <string name="settings_onboarding_desktop_nav_worktrees">Arbejdsrum</string>
-    <string name="settings_onboarding_desktop_nav_providers">Udbydere</string>
-    <string name="settings_onboarding_desktop_nav_models">Modeller</string>
 
     <!-- What’s New: WhatsNewActions -->
     <string name="settings_whatsnew_action_new_session">Ny session</string>
@@ -89,4 +18,57 @@
     <string name="settings_whatsnew_action_manage_servers">Administrer servere</string>
     <string name="settings_whatsnew_action_open_page">Åbn %1$s</string>
     <string name="settings_whatsnew_page_servers">Servere</string>
+    <string name="settings_resonance_clipboard_empty">Din udklipsholder er tom</string>
+    <string name="settings_resonance_link_problem">Indtast et fuldt parringslink fra Indstillinger → Parring eller opencode pair --remote.</string>
+    <string name="settings_resonance_title">Par med din computer</string>
+    <string name="settings_resonance_mode_label">Hvor OpenCode kører</string>
+    <string name="settings_resonance_mode_desktop">Desktop</string>
+    <string name="settings_resonance_mode_cli">CLI</string>
+    <string name="settings_resonance_desktop_step_open">Åbn **OpenCode** på din computer</string>
+    <string name="settings_resonance_desktop_step_settings">Gå til **Indstillinger → Parring**</string>
+    <string name="settings_resonance_desktop_step_pair">Klik på **Par enhed**</string>
+    <string name="settings_resonance_cli_step_run">Kør i din terminal</string>
+    <string name="settings_resonance_cli_step_scan">Scan den QR-kode, den udskriver</string>
+    <string name="settings_resonance_step">%1$d, %2$s</string>
+    <string name="settings_resonance_copy_command">Kopier %1$s</string>
+    <string name="settings_resonance_scan_code">Scan kode</string>
+    <string name="settings_resonance_add_manually">Tilføj server manuelt</string>
+    <string name="settings_resonance_scan_hint">Ret kameraet mod koden på din computer</string>
+    <string name="settings_resonance_paste_link">Indsæt link</string>
+    <string name="settings_resonance_no_camera_title">Intet kamera tilgængeligt</string>
+    <string name="settings_resonance_camera_off_title">Kameraadgang er slået fra</string>
+    <string name="settings_resonance_camera_off_message">Tillad kameraadgang i Indstillinger for at scanne en parringskode, eller indsæt linket i stedet.</string>
+    <string name="settings_resonance_no_camera_message">Kopier linket, som `opencode pair --remote` udskriver på din computer, og indsæt det her.</string>
+    <string name="settings_resonance_pairing">Parrer…</string>
+    <string name="settings_resonance_connected">Forbundet til\n%1$s</string>
+    <string name="settings_resonance_failure_title">Kunne ikke parre</string>
+    <string name="settings_resonance_copy_error_report">Kopier fejlrapport</string>
+    <string name="settings_resonance_add_server">Tilføj server</string>
+    <string name="settings_resonance_link_header">Parringslink</string>
+    <string name="settings_resonance_link_hint">Kopier fra **Indstillinger → Parring** på Desktop, eller kør `opencode pair --remote`.</string>
+    <string name="settings_resonance_name_header">Servernavn (valgfrit)</string>
+    <string name="settings_resonance_name_label">Servernavn</string>
+    <string name="settings_resonance_paste">Indsæt</string>
+    <string name="settings_resonance_pasted">Indsat</string>
+    <string name="settings_resonance_connect">Forbind</string>
+    <string name="settings_resonance_address_header">Serveradresse</string>
+    <string name="settings_resonance_password_header">Adgangskode (valgfrit)</string>
+    <string name="settings_resonance_hide_password">Skjul adgangskode</string>
+    <string name="settings_resonance_show_password">Vis adgangskode</string>
+    <string name="settings_resonance_password_hint">Kør `opencode service get password` på serverens computer for at se den.</string>
+    <string name="settings_resonance_address_problem">Indtast en gyldig HTTP- eller HTTPS-serveradresse.</string>
+    <string name="settings_resonance_no_link_prompt">Intet parringslink?</string>
+    <string name="settings_resonance_enter_address">Indtast en serveradresse</string>
+    <string name="settings_resonance_have_link_prompt">Har du et parringslink?</string>
+    <string name="settings_resonance_use_link">Brug parringslink</string>
+    <string name="settings_resonance_username_header">Brugernavn</string>
+    <string name="settings_resonance_headers_header">Headere</string>
+    <string name="settings_resonance_header_name">Navn</string>
+    <string name="settings_resonance_header_name_description">Navn på header %1$d</string>
+    <string name="settings_resonance_header_value">Værdi</string>
+    <string name="settings_resonance_header_value_description">Værdi for header %1$d</string>
+    <string name="settings_resonance_header_remove_description">Fjern header %1$d</string>
+    <string name="settings_resonance_header_add">Tilføj header</string>
+    <string name="settings_resonance_headers_detail">Sendes med hver anmodning til en proxy foran serveren, f.eks. Cloudflare Access.</string>
+    <string name="settings_resonance_pair">Par</string>
 </resources>

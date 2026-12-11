@@ -1,54 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Onboarding: Welcome -->
-    <string name="settings_onboarding_get_started">Zaczynamy</string>
-    <string name="settings_onboarding_scan_pairing_code">Zeskanuj kod parowania</string>
-    <string name="settings_onboarding_other_ways_title">Inne sposoby połączenia</string>
-    <string name="settings_onboarding_other_ways_terminal_header">Uruchom to w terminalu</string>
-    <string name="settings_onboarding_other_ways_terminal_footer">Wyświetla kod do zeskanowania lub link do wklejenia i działa w dowolnej sieci.</string>
-    <string name="settings_onboarding_other_ways_paste_link">Wklej link do parowania</string>
-    <string name="settings_onboarding_other_ways_enter_address">Wpisz adres serwera</string>
-    <string name="settings_onboarding_other_ways_install_header">Nie masz jeszcze OpenCode?</string>
-    <string name="settings_onboarding_other_ways_install">Inne sposoby instalacji</string>
-    <string name="settings_onboarding_command_copy_description">Kopiuj %1$s</string>
-
-    <!-- Onboarding: Welcome scene accessibility labels -->
-    <string name="settings_onboarding_scene_pairing_description">Kod parowania OpenCode na laptopie i aparat telefonu, który go skanuje</string>
-    <string name="settings_onboarding_scene_story_description">Ktoś dyktuje zadanie na telefonie, OpenCode wykonuje je na laptopie i robi zrzut ekranu, który trafia na telefon</string>
-
-    <!-- Onboarding: Welcome scene, mock website -->
-    <string name="settings_onboarding_site_docs">Dokumentacja</string>
-    <string name="settings_onboarding_site_headline">Agent AI do programowania\nz otwartym kodem.</string>
-    <string name="settings_onboarding_site_subhead">Claude, GPT i Gemini — w terminalu, na komputerze lub telefonie.</string>
-    <string name="settings_onboarding_site_platforms">macOS i Linux</string>
-    <string name="settings_onboarding_site_download_android">Pobierz na Androida</string>
-    <string name="settings_onboarding_site_couch_ready">prosto z kanapy →</string>
-
-    <!-- Onboarding: Welcome scene, mock desktop app -->
-    <string name="settings_onboarding_desktop_new_session">Nowa sesja</string>
-    <string name="settings_onboarding_tool_exploring">Eksplorowanie</string>
-    <string name="settings_onboarding_tool_explored">Eksplorowanie zakończone</string>
-    <string name="settings_onboarding_tool_explored_counts">1 odczyt, 1 wyszukiwanie</string>
-    <string name="settings_onboarding_tool_browser">Przeglądarka</string>
-    <string name="settings_onboarding_tool_edit">Edycja</string>
-    <string name="settings_onboarding_tool_screenshot">Zrzut ekranu</string>
-    <string name="settings_onboarding_tool_running_commands">Wykonywanie poleceń</string>
-    <string name="settings_onboarding_desktop_composer_placeholder">Zapytaj o cokolwiek, / — polecenia, @ — kontekst…</string>
-    <string name="settings_onboarding_desktop_composer_follow_up_placeholder">Dodaj dalsze instrukcje, / — polecenia, @ — kontekst…</string>
-    <string name="settings_onboarding_desktop_back_to_app">Wróć do aplikacji</string>
-    <string name="settings_onboarding_desktop_pairing_title">Parowanie</string>
-    <string name="settings_onboarding_desktop_pairing_subtitle">Połącz inne urządzenie z serwerem OpenCode na tym komputerze.</string>
-    <string name="settings_onboarding_desktop_pair_device">Sparuj urządzenie</string>
-    <string name="settings_onboarding_desktop_pair_device_message">Zeskanuj kod aplikacją OpenCode na innym urządzeniu lub skopiuj link.</string>
-    <string name="settings_onboarding_desktop_copy_link">Skopiuj link</string>
-    <string name="settings_onboarding_desktop_pair_expires">Wygasa za 4:52 · Nowy kod</string>
-
-    <!-- Onboarding: Welcome scene, mock phone app -->
-    <string name="settings_onboarding_phone_new_session">Nowa sesja</string>
-    <string name="settings_onboarding_phone_tool_explored_read_search">Eksplorowanie zakończone: 1 odczyt, 1 wyszukiwanie</string>
-    <string name="settings_onboarding_phone_tool_explored_read">Eksplorowanie zakończone: 1 odczyt</string>
-    <string name="settings_onboarding_phone_message_placeholder">Wiadomość</string>
-
     <!-- What’s New -->
     <string name="settings_whatsnew_developer_updates">Nowości dla programistów</string>
     <string name="settings_whatsnew_smaller_changes">Drobne zmiany</string>
@@ -56,28 +7,6 @@
     <string name="settings_whatsnew_options_description">Opcje sekcji „Co nowego”</string>
     <string name="settings_whatsnew_show_in_drawer">Pokaż w panelu bocznym</string>
     <string name="settings_whatsnew_new_state">Nowość</string>
-
-    <!-- Onboarding: WelcomeCopy -->
-    <string name="settings_onboarding_headline">OpenCode\nwszędzie.</string>
-    <string name="settings_onboarding_headline_spoken">OpenCode wszędzie.</string>
-    <string name="settings_onboarding_subhead">Zlecaj zadania, odpowiadaj na pytania i przeglądaj zmiany z dala od biurka.</string>
-    <string name="settings_onboarding_instruction">Na komputerze otwórz OpenCode i przejdź do Ustawienia → Parowanie.</string>
-
-    <!-- Onboarding: WelcomeStory, the mock conversation (the reply's backticks mark code) -->
-    <string name="settings_onboarding_story_prompt">Dodaj przycisk pobierania na Androida i pokaż mi</string>
-    <string name="settings_onboarding_story_ship_it">Wdrażaj</string>
-    <string name="settings_onboarding_story_reply">Gotowe: przycisk „Pobierz na Androida” dodany do `Hero.tsx` na stronie głównej.</string>
-    <string name="settings_onboarding_story_title">Pobierz na Androida</string>
-
-    <!-- Onboarding: Welcome scene, mock desktop settings sidebar -->
-    <string name="settings_onboarding_desktop_nav_preferences">Preferencje</string>
-    <string name="settings_onboarding_desktop_nav_appearance">Wygląd</string>
-    <string name="settings_onboarding_desktop_nav_notifications">Powiadomienia</string>
-    <string name="settings_onboarding_desktop_nav_shortcuts">Skróty</string>
-    <string name="settings_onboarding_desktop_nav_projects">Projekty</string>
-    <string name="settings_onboarding_desktop_nav_worktrees">Obszary robocze</string>
-    <string name="settings_onboarding_desktop_nav_providers">Dostawcy</string>
-    <string name="settings_onboarding_desktop_nav_models">Modele</string>
 
     <!-- What’s New: WhatsNewActions -->
     <string name="settings_whatsnew_action_new_session">Nowa sesja</string>
@@ -89,4 +18,57 @@
     <string name="settings_whatsnew_action_manage_servers">Zarządzaj serwerami</string>
     <string name="settings_whatsnew_action_open_page">Otwórz %1$s</string>
     <string name="settings_whatsnew_page_servers">Serwery</string>
+    <string name="settings_resonance_clipboard_empty">Schowek jest pusty</string>
+    <string name="settings_resonance_link_problem">Wpisz pełny link parowania z Ustawienia → Parowanie lub opencode pair --remote.</string>
+    <string name="settings_resonance_title">Sparuj z komputerem</string>
+    <string name="settings_resonance_mode_label">Gdzie działa OpenCode</string>
+    <string name="settings_resonance_mode_desktop">Desktop</string>
+    <string name="settings_resonance_mode_cli">CLI</string>
+    <string name="settings_resonance_desktop_step_open">Otwórz **OpenCode** na komputerze</string>
+    <string name="settings_resonance_desktop_step_settings">Przejdź do **Ustawienia → Parowanie**</string>
+    <string name="settings_resonance_desktop_step_pair">Kliknij **Sparuj urządzenie**</string>
+    <string name="settings_resonance_cli_step_run">Uruchom w terminalu</string>
+    <string name="settings_resonance_cli_step_scan">Zeskanuj wyświetlony kod QR</string>
+    <string name="settings_resonance_step">%1$d, %2$s</string>
+    <string name="settings_resonance_copy_command">Kopiuj %1$s</string>
+    <string name="settings_resonance_scan_code">Zeskanuj kod</string>
+    <string name="settings_resonance_add_manually">Dodaj serwer ręcznie</string>
+    <string name="settings_resonance_scan_hint">Skieruj aparat na kod na komputerze</string>
+    <string name="settings_resonance_paste_link">Wklej link</string>
+    <string name="settings_resonance_no_camera_title">Brak dostępnego aparatu</string>
+    <string name="settings_resonance_camera_off_title">Dostęp do aparatu wyłączony</string>
+    <string name="settings_resonance_camera_off_message">Zezwól na dostęp do aparatu w Ustawieniach, aby zeskanować kod parowania, albo wklej link.</string>
+    <string name="settings_resonance_no_camera_message">Skopiuj link wyświetlony przez `opencode pair --remote` na komputerze, a potem wklej go tutaj.</string>
+    <string name="settings_resonance_pairing">Parowanie…</string>
+    <string name="settings_resonance_connected">Połączono z\n%1$s</string>
+    <string name="settings_resonance_failure_title">Nie udało się sparować</string>
+    <string name="settings_resonance_copy_error_report">Kopiuj raport błędu</string>
+    <string name="settings_resonance_add_server">Dodaj serwer</string>
+    <string name="settings_resonance_link_header">Link parowania</string>
+    <string name="settings_resonance_link_hint">Skopiuj z **Ustawienia → Parowanie** w aplikacji Desktop lub uruchom `opencode pair --remote`.</string>
+    <string name="settings_resonance_name_header">Nazwa serwera (opcjonalnie)</string>
+    <string name="settings_resonance_name_label">Nazwa serwera</string>
+    <string name="settings_resonance_paste">Wklej</string>
+    <string name="settings_resonance_pasted">Wklejono</string>
+    <string name="settings_resonance_connect">Połącz</string>
+    <string name="settings_resonance_address_header">Adres URL serwera</string>
+    <string name="settings_resonance_password_header">Hasło (opcjonalnie)</string>
+    <string name="settings_resonance_hide_password">Ukryj hasło</string>
+    <string name="settings_resonance_show_password">Pokaż hasło</string>
+    <string name="settings_resonance_password_hint">Aby je zobaczyć, uruchom `opencode service get password` na komputerze z serwerem.</string>
+    <string name="settings_resonance_address_problem">Wpisz prawidłowy adres serwera HTTP lub HTTPS.</string>
+    <string name="settings_resonance_no_link_prompt">Nie masz linku parowania?</string>
+    <string name="settings_resonance_enter_address">Wpisz adres serwera</string>
+    <string name="settings_resonance_have_link_prompt">Masz link parowania?</string>
+    <string name="settings_resonance_use_link">Użyj linku parowania</string>
+    <string name="settings_resonance_username_header">Nazwa użytkownika</string>
+    <string name="settings_resonance_headers_header">Nagłówki</string>
+    <string name="settings_resonance_header_name">Nazwa</string>
+    <string name="settings_resonance_header_name_description">Nazwa nagłówka %1$d</string>
+    <string name="settings_resonance_header_value">Wartość</string>
+    <string name="settings_resonance_header_value_description">Wartość nagłówka %1$d</string>
+    <string name="settings_resonance_header_remove_description">Usuń nagłówek %1$d</string>
+    <string name="settings_resonance_header_add">Dodaj nagłówek</string>
+    <string name="settings_resonance_headers_detail">Wysyłane z każdym żądaniem do serwera proxy, np. Cloudflare Access, pośredniczącego w połączeniu.</string>
+    <string name="settings_resonance_pair">Sparuj</string>
 </resources>

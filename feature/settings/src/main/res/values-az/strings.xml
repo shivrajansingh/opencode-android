@@ -7,6 +7,8 @@
 
     <!-- Appearance › Themes -->
     <string name="settings_themes_title">Mövzular</string>
+    <string name="settings_themes_search_placeholder">Mövzuları axtar</string>
+    <string name="settings_themes_no_matches">Uyğun mövzu yoxdur</string>
     <string name="settings_themes_preview_description">Transkript önbaxışı</string>
     <string name="settings_themes_preview_user_message">Sessiya ekranını yaxşılaşdırmağa kömək et. Tapdıqlarını göstər və dəyişiklikləri izah et.</string>
     <string name="settings_themes_preview_reply">%1$s faylında düzən problemini tapdım. Transkript və mesaj yazma sahəsi mövcud hündürlüyü bölüşür, buna görə klaviatura düzəni sınamaq üçün faydalıdır.</string>
@@ -50,29 +52,41 @@
 
     <!-- Notifications -->
     <string name="settings_notifications_title">Bildirişlər</string>
-    <string name="settings_notifications_device_header">Bu %1$s</string>
-    <string name="settings_notifications_device_footer">Bildirişlər heç nə saxlamayan vasitəçi serverdən keçir. Bu %1$s cihazına yalnız burada başladılan sessiyalardan bildiriş gəlir.</string>
-    <string name="settings_notifications_allow">Bildirişlərə icazə ver</string>
+    <string name="settings_notifications_notify_about">Nə haqqında bildirilsin</string>
+    <string name="settings_notifications_level_all">Hər şey</string>
+    <string name="settings_notifications_level_attention">Yalnız mənə ehtiyac olanda</string>
+    <string name="settings_notifications_off_footer">Sessiya bitəndə, sual verəndə və ya icazə lazım olanda bildiriş alın.</string>
+    <string name="settings_notifications_blocked_footer">Android tənzimləmələrində OpenCode üçün bildirişlər söndürülüb.</string>
+    <string name="settings_notifications_unsupported_footer">Bu server bildirişləri dəstəkləmir. Kompüterinizdə OpenCode-u yeniləyin.</string>
     <string name="settings_notifications_open_android_settings">Android tənzimləmələrini aç</string>
-    <string name="settings_notifications_turn_on">Bildirişləri aktivləşdir</string>
-    <string name="settings_notifications_server_header">Server</string>
-    <string name="settings_notifications_set_up_footer">OpenCode-dan plagini quraşdırmağı istəyən sessiya açır. Sorğunu göndərin, sonra yenidən yoxlayın.</string>
-    <string name="settings_notifications_plugin_needed_footer">Serverə OpenCode notify plagini lazımdır.</string>
-    <string name="settings_notifications_notify_plugin">Bildiriş plagini</string>
-    <string name="settings_notifications_plugin_installed">Quraşdırılıb</string>
-    <string name="settings_notifications_plugin_not_running">İşləmir</string>
-    <string name="settings_notifications_plugin_not_installed">Quraşdırılmayıb</string>
-    <string name="settings_notifications_plugin_check_failed">Statusu yoxlamaq mümkün olmadı</string>
-    <string name="settings_notifications_set_up">OpenCode ilə quraşdır</string>
-    <string name="settings_notifications_check_again">Yenidən yoxla</string>
 
     <!-- Sessions -->
     <string name="settings_sessions_title">Sessiyalar</string>
     <string name="settings_sessions_composer_header">Mesaj yazma sahəsi</string>
     <string name="settings_sessions_return_key_sends">Enter düyməsi ilə göndər</string>
+    <string name="settings_sessions_dictation">Diktə</string>
+    <string name="settings_sessions_transcript_header">Transkript</string>
+    <string name="settings_sessions_verbosity">Təfərrüat səviyyəsi</string>
+    <string name="settings_sessions_verbosity_low">Aşağı</string>
+    <string name="settings_sessions_verbosity_medium">Orta</string>
+    <string name="settings_sessions_verbosity_high">Yüksək</string>
+    <string name="settings_sessions_verbosity_low_summary">Alət çağırışları bir sətirə yığılır.</string>
+    <string name="settings_sessions_verbosity_medium_summary">Hər alət çağırışı ayrıca sətirdə göstərilir.</string>
+    <string name="settings_sessions_verbosity_high_summary">Shell əmrləri, redaktələr və düşüncələrin təfərrüatları da göstərilir.</string>
+    <string name="settings_sessions_show_thinking">Düşünməni göstər</string>
     <string name="settings_sessions_new_sessions_header">Yeni sessiyalar</string>
     <string name="settings_sessions_server_default">Serverin standartı</string>
     <string name="settings_sessions_default_agent">Standart agent</string>
+    <string name="settings_sessions_list_header">Sessiya siyahısı</string>
+    <string name="settings_sessions_group_by">Qruplaşdır</string>
+    <string name="settings_sessions_open_sessions">Açıq sessiyalar</string>
+    <string name="settings_sessions_open_sessions_footer">Açıq sessiyalar seçimi açdığınız sessiyaları bağlayana qədər siyahının yuxarısında saxlayır.</string>
+    <string name="settings_sessions_servers_header">Sessiyaları buradan göstər</string>
+    <string name="settings_sessions_servers_footer">Sessiya siyahısı digər serverlərinizdəki sessiyaları da göstərir. Birini açdıqda onun serverinə keçilir.</string>
+    <plurals name="settings_sessions_servers_show_all">
+        <item quantity="one">Bütün %1$d serveri göstər</item>
+        <item quantity="other">Bütün %1$d serveri göstər</item>
+    </plurals>
 
     <!-- Shared values -->
     <string name="settings_value_on">Aktivdir</string>
@@ -126,6 +140,7 @@
     <!-- Voice › API Key -->
     <string name="settings_voice_account_title">OpenAI hesabınız</string>
     <string name="settings_voice_account_place">Bu telefonda</string>
+    <string name="settings_voice_account_place_tablet">Bu planşetdə</string>
     <string name="settings_voice_account_key_footer">Zənglər server əvəzinə OpenAI hesabınızdan istifadə edir.</string>
     <string name="settings_voice_account_use_for_calls">Zənglər üçün istifadə et</string>
 

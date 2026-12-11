@@ -27,7 +27,7 @@
     <string name="settings_whatsnew_entry_pair_from_anywhere_title">随处配对</string>
     <string name="settings_whatsnew_entry_pair_from_anywhere_summary">在电脑上运行 opencode pair --remote，即可从任何网络连接，无需连接同一 Wi-Fi 或使用 Tailscale。</string>
     <string name="settings_whatsnew_entry_pair_from_anywhere_detail_1">扫描显示的二维码，或粘贴输出的链接。</string>
-    <string name="settings_whatsnew_entry_pair_from_anywhere_example">运行 opencode pair --remote，然后在手机上添加服务器</string>
+    <string name="settings_whatsnew_entry_pair_from_anywhere_example">运行 opencode pair --remote，然后在你的%1$s上添加服务器</string>
 
     <!-- 2026-10-08-04-drawer-peek -->
     <string name="settings_whatsnew_entry_drawer_peek_title">会话活跃时间</string>
@@ -65,18 +65,11 @@
     <string name="settings_whatsnew_entry_math_and_diagrams_example">让智能体画出消息发送流程图</string>
     <string name="settings_whatsnew_entry_math_and_diagrams_prompt">画一张消息发送流程图</string>
 
-    <!-- 2026-10-09-04-always-notify -->
-    <string name="settings_whatsnew_entry_always_notify_title">完成时通知</string>
-    <string name="settings_whatsnew_entry_always_notify_summary">从这里发起的会话完成后，你会收到通知，并附有简短的结果摘要。</string>
-    <string name="settings_whatsnew_entry_always_notify_detail_1">在会话面板中开启“始终通知”，每次回复都会通知你，包括在电脑上发起的请求。</string>
-    <string name="settings_whatsnew_entry_always_notify_detail_2">点击通知即可打开对应会话。</string>
-    <string name="settings_whatsnew_entry_always_notify_example">发送一条消息，然后锁定手机</string>
-
     <!-- 2026-10-09-05-server-switcher -->
     <string name="settings_whatsnew_entry_server_switcher_title">切换服务器</string>
     <string name="settings_whatsnew_entry_server_switcher_summary">侧边栏标题显示当前服务器。点击即可切换或添加服务器。</string>
     <string name="settings_whatsnew_entry_server_switcher_detail_1">设置中会用实时心跳动画显示连接状态，并在服务器名称旁显示往返延迟。</string>
-    <string name="settings_whatsnew_entry_server_switcher_detail_2">服务器重命名后，新名称仅在这台手机上使用。</string>
+    <string name="settings_whatsnew_entry_server_switcher_detail_2">重命名服务器；该名称仅在此%1$s上生效。</string>
     <string name="settings_whatsnew_entry_server_switcher_example">打开侧边栏，点击服务器名称，添加你的另一台电脑</string>
 
     <!-- 2026-10-10-01-share-opened-files -->
@@ -178,13 +171,6 @@
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_3">点按“在 OpenCode 中继续”会打开会话，并将分享的内容放入消息框。</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_4">如果无法发送，选择“稍后发送”，下次打开应用时就会发送。</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_example">将截图分享到 OpenCode，输入问题，然后点按“发送”</string>
-
-    <!-- 2026-10-12-08-app-icon-badge -->
-    <string name="settings_whatsnew_entry_app_icon_badge_title">应用图标角标</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_summary">应用图标会显示未读或等待你处理的会话数量，与“查看动态”中的数量一致。</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_detail_1">已静音的会话不计入。</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_detail_2">需要开启通知。</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_example">让会话停在等待你回答问题的状态，然后返回主屏幕</string>
 
     <!-- 2026-10-12-09-drawer-keeps-keyboard -->
     <string name="settings_whatsnew_entry_drawer_keeps_keyboard_title">键盘随侧边栏滑动</string>
@@ -607,7 +593,7 @@
 
     <!-- 2026-10-23-04-voice-server-picker -->
     <string name="settings_whatsnew_entry_voice_server_picker_title">选择语音服务器</string>
-    <string name="settings_whatsnew_entry_voice_server_picker_summary">在设置 › 音色 › 语音提供商中，选择通话使用的已保存服务器，或使用此手机上你自己的 OpenAI 账号。</string>
+    <string name="settings_whatsnew_entry_voice_server_picker_summary">在“设置 › 语音 › 语音提供商”中，选择通话所使用的已保存服务器，或使用此%1$s上你自己的 OpenAI 账户。</string>
 
     <!-- 2026-10-24-01-living-orb-floats -->
     <string name="settings_whatsnew_entry_living_orb_floats_title">灵动球随处悬浮</string>
@@ -710,10 +696,6 @@
     <string name="settings_whatsnew_entry_first_pairing_ready_session_title">首次会话已就绪</string>
     <string name="settings_whatsnew_entry_first_pairing_ready_session_summary">首次配对电脑后，现在会在最近使用的项目中新建会话，提供几个可尝试的问题，轻点即可确认已连接。全新安装时，最新动态也会默认标为已读。</string>
 
-    <!-- 2026-10-28-02-welcome-preview -->
-    <string name="settings_whatsnew_entry_welcome_preview_title">欢迎页预览</string>
-    <string name="settings_whatsnew_entry_welcome_preview_summary">全新的首次启动欢迎页会展示 OpenCode 在笔记本电脑上工作、由手机引导的场景，随后一步完成配对。在设置 › 实验 › 侧边栏中开启欢迎页预览，再点击显示欢迎页即可查看；关闭后会返回原处。</string>
-
     <!-- 2026-10-29-01-composer-text-selection -->
     <string name="settings_whatsnew_entry_composer_text_selection_title">在输入框中选择文本</string>
     <string name="settings_whatsnew_entry_composer_text_selection_summary">在草稿中拖动文本选择手柄或放大镜时，不再收起键盘，也不会让输入框上下移动。</string>
@@ -730,17 +712,9 @@
     <string name="settings_whatsnew_entry_wisp_orb_title">语音悬浮球换上 Wisp 外观</string>
     <string name="settings_whatsnew_entry_wisp_orb_summary">通话悬浮球现在采用 Wisp 外观：玻璃透镜下的光点会随双方的声音亮起，并以 Wisp 的不同神态呈现连接、聆听、工作、说话和等待你回应的状态。它是唯一的悬浮球样式，旧样式和悬浮球设置已移除。</string>
 
-    <!-- 2026-10-31-01-encrypted-notification-previews -->
-    <string name="settings_whatsnew_entry_encrypted_notification_previews_title">加密通知预览</string>
-    <string name="settings_whatsnew_entry_encrypted_notification_previews_summary">更新通知插件并使用 HTTPS 连接后，服务器会为此设备加密通知标题和消息。若无法解密预览，通知只会显示“新动态”。</string>
-
     <!-- 2026-10-31-02-move-session-folder-gone -->
     <string name="settings_whatsnew_entry_move_session_folder_gone_title">文件夹没了，会话还在</string>
     <string name="settings_whatsnew_entry_move_session_folder_gone_summary">如果会话的文件夹已不存在，例如工作区已移除，发送失败时会提示将会话移到所属项目的文件夹，再次发送。</string>
-
-    <!-- 2026-10-31-03-notification-plugin-setup -->
-    <string name="settings_whatsnew_entry_notification_plugin_setup_title">用 OpenCode 设置通知</string>
-    <string name="settings_whatsnew_entry_notification_plugin_setup_summary">在设置 → 通知中，点击用 OpenCode 设置，即可查看用于安装缺失通知插件的提示词。</string>
 
     <!-- 2026-11-01-01-call-card-takes-over -->
     <string name="settings_whatsnew_entry_call_card_takes_over_title">通话卡片占据底部</string>
@@ -868,14 +842,14 @@
     <string name="settings_whatsnew_entry_server_addresses_title">服务器连接更稳定</string>
     <string name="settings_whatsnew_entry_server_addresses_summary">OpenCode 会同时尝试服务器的所有地址，使用最先响应的地址。离开家后也能重新连接，无需关闭再开启 VPN。</string>
     <string name="settings_whatsnew_entry_server_addresses_detail_1">离开家庭网络后，不再优先尝试曾在家中可用的地址。</string>
-    <string name="settings_whatsnew_entry_server_addresses_detail_2">短暂断线、解锁手机或下拉快捷设置时，不再闪现横幅。几秒后才显示“正在重新连接”，约 12 秒后显示“离线”；手机无网络时则约为 4 秒。</string>
+    <string name="settings_whatsnew_entry_server_addresses_detail_2">短暂断连、解锁%1$s或下拉快捷设置时，不再闪现横幅。几秒后会显示“正在重新连接”，约 12 秒后显示“离线”（当你的%1$s没有网络时约为 4 秒）。</string>
     <string name="settings_whatsnew_entry_server_addresses_example">在通过 Tailscale 配对的服务器上打开会话，关闭 Wi-Fi，继续工作</string>
 
     <!-- 2026-11-07-01-server-voice -->
     <string name="settings_whatsnew_entry_server_voice_title">使用服务器密钥通话</string>
-    <string name="settings_whatsnew_entry_server_voice_summary">服务器语音现已向所有人开放，不再设开关。通话可以使用 OpenCode 服务器上的密钥，手机无需单独配置 OpenAI 密钥。</string>
-    <string name="settings_whatsnew_entry_server_voice_detail_1">开启“自动选择”后，通话会优先使用当前服务器，其次使用手机上的 OpenAI 密钥，最后尝试其他已保存且可用的服务器。</string>
-    <string name="settings_whatsnew_entry_server_voice_detail_2">如果手机和服务器都配置了 OpenAI 密钥，通话现在会使用服务器的密钥。如需继续使用手机上的密钥，请在“语音提供商”中打开“你的 OpenAI 账户”，点击“用于通话”。</string>
+    <string name="settings_whatsnew_entry_server_voice_summary">服务器语音现已面向所有用户开启，无需开关。通话可使用你的 OpenCode 服务器密钥，所以此%1$s无需单独的 OpenAI 密钥。</string>
+    <string name="settings_whatsnew_entry_server_voice_detail_1">开启“自动选择”后，通话会优先使用当前连接的服务器，其次是此%1$s上的 OpenAI 密钥，最后是其他已保存且就绪的服务器。</string>
+    <string name="settings_whatsnew_entry_server_voice_detail_2">如果此%1$s和你的服务器都有 OpenAI 密钥，通话现在会使用服务器的密钥。如需继续使用你自己的密钥，请在“语音提供商”中打开“你的 OpenAI 账户”，然后点按“用于通话”。</string>
     <string name="settings_whatsnew_entry_server_voice_detail_3">配置了 Gemini 密钥的服务器，现在也可以使用 Gemini Live 作为提供商。</string>
     <string name="settings_whatsnew_entry_server_voice_detail_4">无法发起通话时，会说明原因，并提供相应的解决按钮。</string>
     <string name="settings_whatsnew_entry_server_voice_example">打开“设置 › 语音”，点击“语音提供商”</string>
@@ -935,4 +909,8 @@
     <!-- 2026-11-19-01-background-scripts -->
     <string name="settings_whatsnew_entry_background_scripts_title">后台任务中显示脚本</string>
     <string name="settings_whatsnew_entry_background_scripts_summary">智能体移至后台的脚本会与子代理和 Shell 一起显示。只要子代理的图片、视频或脚本任务仍在运行，它就会留在列表中。脚本和子代理都可以从列表中停止。</string>
+
+    <!-- 2026-12-01-01-resonance-onboarding -->
+    <string name="settings_whatsnew_entry_resonance_onboarding_title">新版配对界面</string>
+    <string name="settings_whatsnew_entry_resonance_onboarding_summary">设置新手机现在从“与你的电脑配对”开始：先看桌面端应用或 CLI 的步骤，再扫码、粘贴链接或手动添加服务器，背景还会随你的指尖实时响应。</string>
 </resources>

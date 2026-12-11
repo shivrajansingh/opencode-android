@@ -8,6 +8,26 @@
     <string name="session_background_work_expanded_description">Uitgevouwen</string>
     <string name="session_background_work_open_subagent_label">Sessie van de subagent openen</string>
     <string name="session_background_work_show_shell_label">Uitvoer van de shell tonen</string>
+    <!-- Goal capsule and panel -->
+    <string name="session_goal_show_label">Doel tonen</string>
+    <string name="session_goal_following">Bezig met doel</string>
+    <string name="session_goal_paused">Doel gepauzeerd</string>
+    <string name="session_goal_reached">Doel bereikt</string>
+    <string name="session_goal_pause">Pauzeren</string>
+    <string name="session_goal_resume">Hervatten</string>
+    <string name="session_goal_clear">Wissen</string>
+    <string name="session_goal_command_failed">Doel bijwerken mislukt</string>
+    <string name="session_btw_show_label">Vragen tussendoor tonen</string>
+    <string name="session_btw_summary">Vragen tussendoor</string>
+    <string name="session_btw_summary_answering">Vraag tussendoor wordt beantwoord</string>
+    <string name="session_btw_summary_unread">Nieuw antwoord op een vraag tussendoor</string>
+    <string name="session_btw_summary_failed">Vraag tussendoor beantwoorden mislukt</string>
+    <string name="session_btw_show_answer">Antwoord tonen</string>
+    <string name="session_btw_answering">Wordt beantwoord</string>
+    <string name="session_btw_failed">Kon die vraag niet beantwoorden</string>
+    <string name="session_btw_empty">Het model antwoordde zonder tekst.</string>
+    <string name="session_btw_copy">Antwoord kopiëren</string>
+    <string name="session_btw_forget">Deze vraag vergeten</string>
     <!-- The session's images and videos, paged in the full-screen viewer -->
     <string name="session_visual_attached_image">Bijgevoegde afbeelding</string>
     <string name="session_visual_tool_image">Afbeelding van hulpmiddel</string>
@@ -71,9 +91,6 @@
     <string name="session_sheet_cost">Kosten</string>
     <string name="session_sheet_media">Media</string>
     <string name="session_sheet_media_value">Bestanden en links</string>
-    <string name="session_always_notify">Altijd melden</string>
-    <string name="session_always_notify_message_phone">Stuur een melding naar deze telefoon wanneer een antwoord klaar is, ook als je het bericht niet vanaf hier hebt verstuurd.</string>
-    <string name="session_always_notify_message_tablet">Stuur een melding naar deze tablet wanneer een antwoord klaar is, ook als je het bericht niet vanaf hier hebt verstuurd.</string>
     <string name="session_delete_session">Sessie verwijderen</string>
     <string name="session_rename_placeholder">Titel</string>
     <string name="session_auto_rename">Automatisch hernoemen</string>
@@ -258,9 +275,6 @@
     <string name="session_sheet_fork_failed_title">Sessie afsplitsen mislukt</string>
     <string name="session_sheet_save_export_failed">Export opslaan mislukt</string>
     <string name="session_sheet_export_failed_title">Sessie exporteren mislukt</string>
-    <string name="session_sheet_notifications_off_message">Zet eerst meldingen aan in Instellingen.</string>
-    <string name="session_sheet_always_notify_on_failed_title">Altijd melden inschakelen mislukt</string>
-    <string name="session_sheet_always_notify_off_failed_title">Altijd melden uitschakelen mislukt</string>
 
     <!-- Attachments -->
     <string name="session_attachment_files_unsupported">Server ondersteunt geen bestanden</string>

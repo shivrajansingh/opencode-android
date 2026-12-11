@@ -177,6 +177,35 @@ class ServerSwitchingTests {
     }
 
     @Test
+    fun cancellingAFailedNewServerKeepsTheServerInUse() = runTest {
+        val laptop = OpenCodeServer(url = "http://192.168.1.20:4096", username = "opencode", password = "a")
+        save(laptop)
+        saveAll(listOf(laptop))
+        val state = connected(laptop).copy(isEditingServer = true, serverURL = "http://10.0.0.9:9", password = "")
+        val store = store(state) { this[OpenCodeClient] = OpenCodeClient.testValue.copy(health = { throw OpenCodeClientError("Offline") }) }
+        store.exhaustive = false
+        store.send(AppFeature.Action.ConnectButtonTapped)
+        store.receiveCase<AppFeature.Action.HealthResponse>()
+        assertNotNull("The form shows the error", store.state.errorMessage)
+        assertEquals("over the Home it kept", laptop, store.state.home?.server)
+        assertNull(store.state.home?.switchingTo)
+        store.send(AppFeature.Action.CancelEditingTapped)
+        assertEquals(laptop, store.state.home?.server)
+        assertEquals(AppFeature.State.Connection.Connected, store.state.connection)
+        assertEquals(laptop, savedServer)
+        // Cancelling before the attempt ends turns back to the server in use.
+        store.send(delegate(HomeFeature.DelegateAction.AddServerRequested))
+        store.send(AppFeature.Action.ServerURLChanged("http://10.0.0.9:9"))
+        store.send(AppFeature.Action.ConnectButtonTapped)
+        store.send(AppFeature.Action.CancelEditingTapped)
+        assertEquals(laptop, store.state.home?.server)
+        assertNull(store.state.home?.switchingTo)
+        assertNull(store.state.connectionAttempt)
+        assertEquals(AppFeature.State.Connection.Connected, store.state.connection)
+        effects.skipInFlightEffects()
+    }
+
+    @Test
     fun aServerFormFromSettingsOpensOverIt() = runTest {
         // Settings is an overlay on Home, not a sheet: the form presents over it, and Cancel returns to the server page.
         val laptop = OpenCodeServer(url = "http://192.168.1.20:4096", username = "opencode", password = "a")
@@ -214,7 +243,7 @@ class ServerSwitchingTests {
     }
 
     @Test
-    fun removingFromTheDrawerForgetsAnotherServerButNotTheOneInUse() = runTest {
+    fun removingFromTheDrawerForgetsAnotherServerAndLeavesHomeForTheOneInUse() = runTest {
         val laptop = OpenCodeServer(url = "http://192.168.1.20:4096", username = "opencode", password = "a")
         val studio = OpenCodeServer(url = "http://10.0.0.4:4096", username = "opencode", password = "b")
         val state = connected(laptop)
@@ -222,11 +251,16 @@ class ServerSwitchingTests {
         val store = store(state)
         store.exhaustive = false
 
-        store.send(delegate(HomeFeature.DelegateAction.ServerRemovalConfirmed(laptop)))
         store.send(delegate(HomeFeature.DelegateAction.ServerRemovalConfirmed(studio)))
-        store.receiveCase<AppFeature.Action.ServerDeleted>()
         assertEquals(listOf(laptop), savedServers)
         assertEquals(laptop, store.state.home?.server)
+
+        store.send(delegate(HomeFeature.DelegateAction.ServerRemovalConfirmed(laptop)))
+        assertTrue(savedServers.isEmpty())
+        assertNull(savedServer)
+        assertNull(store.state.home)
+        assertEquals(AppFeature.State.Connection.Picking, store.state.connection)
+        assertTrue(store.state.showsResonance)
         effects.skipInFlightEffects()
     }
 

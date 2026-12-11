@@ -7,6 +7,8 @@
 
     <!-- Appearance › Themes -->
     <string name="settings_themes_title">Teme</string>
+    <string name="settings_themes_search_placeholder">Caută teme</string>
+    <string name="settings_themes_no_matches">Nicio temă potrivită</string>
     <string name="settings_themes_preview_description">Previzualizare transcriere</string>
     <string name="settings_themes_preview_user_message">Ajută-mă să îmbunătățesc ecranul sesiunii. Arată-mi ce găsești și explică modificările.</string>
     <string name="settings_themes_preview_reply">Am găsit problema de aranjare în %1$s. Transcrierea și editorul de mesaje împart înălțimea disponibilă, așa că tastatura e un bun test de rezistență.</string>
@@ -51,29 +53,42 @@
 
     <!-- Notifications -->
     <string name="settings_notifications_title">Notificări</string>
-    <string name="settings_notifications_device_header">Acest %1$s</string>
-    <string name="settings_notifications_device_footer">Notificările trec printr-un releu care nu stochează nimic. Doar sesiunile pornite pe acest %1$s îi trimit notificări.</string>
-    <string name="settings_notifications_allow">Permite notificările</string>
+    <string name="settings_notifications_notify_about">Notificări pentru</string>
+    <string name="settings_notifications_level_all">Totul</string>
+    <string name="settings_notifications_level_attention">Doar când are nevoie de mine</string>
+    <string name="settings_notifications_off_footer">Primești o notificare când o sesiune se încheie, pune o întrebare sau necesită permisiune.</string>
+    <string name="settings_notifications_blocked_footer">Notificările pentru OpenCode sunt dezactivate în setările Android.</string>
+    <string name="settings_notifications_unsupported_footer">Acest server nu acceptă notificări. Actualizează OpenCode pe computerul tău.</string>
     <string name="settings_notifications_open_android_settings">Deschide setările Android</string>
-    <string name="settings_notifications_turn_on">Activează notificările</string>
-    <string name="settings_notifications_server_header">Server</string>
-    <string name="settings_notifications_set_up_footer">Deschide o sesiune cu o solicitare către OpenCode de a instala pluginul. Trimite solicitarea, apoi verifică din nou.</string>
-    <string name="settings_notifications_plugin_needed_footer">Serverul are nevoie de pluginul notify pentru OpenCode.</string>
-    <string name="settings_notifications_notify_plugin">Plugin notify</string>
-    <string name="settings_notifications_plugin_installed">Instalat</string>
-    <string name="settings_notifications_plugin_not_running">Nu rulează</string>
-    <string name="settings_notifications_plugin_not_installed">Neinstalat</string>
-    <string name="settings_notifications_plugin_check_failed">Nu s-a putut verifica starea</string>
-    <string name="settings_notifications_set_up">Configurează cu OpenCode</string>
-    <string name="settings_notifications_check_again">Verifică din nou</string>
 
     <!-- Sessions -->
     <string name="settings_sessions_title">Sesiuni</string>
     <string name="settings_sessions_composer_header">Editor de mesaje</string>
     <string name="settings_sessions_return_key_sends">Trimite cu tasta Enter</string>
+    <string name="settings_sessions_dictation">Dictare</string>
+    <string name="settings_sessions_transcript_header">Transcriere</string>
+    <string name="settings_sessions_verbosity">Nivel de detalii</string>
+    <string name="settings_sessions_verbosity_low">Scăzut</string>
+    <string name="settings_sessions_verbosity_medium">Mediu</string>
+    <string name="settings_sessions_verbosity_high">Ridicat</string>
+    <string name="settings_sessions_verbosity_low_summary">Apelurile de instrumente se restrâng pe un singur rând.</string>
+    <string name="settings_sessions_verbosity_medium_summary">Fiecare apel de instrument are propriul rând.</string>
+    <string name="settings_sessions_verbosity_high_summary">Se afișează și detaliile pentru comenzi shell, editări și gânduri.</string>
+    <string name="settings_sessions_show_thinking">Afișează gândirea</string>
     <string name="settings_sessions_new_sessions_header">Sesiuni noi</string>
     <string name="settings_sessions_server_default">Implicit pe server</string>
     <string name="settings_sessions_default_agent">Agent implicit</string>
+    <string name="settings_sessions_list_header">Listă de sesiuni</string>
+    <string name="settings_sessions_group_by">Grupează după</string>
+    <string name="settings_sessions_open_sessions">Sesiuni deschise</string>
+    <string name="settings_sessions_open_sessions_footer">„Sesiuni deschise” păstrează sesiunile pe care le deschizi în partea de sus a listei până le închizi.</string>
+    <string name="settings_sessions_servers_header">Afișează sesiuni de pe</string>
+    <string name="settings_sessions_servers_footer">Lista de sesiuni afișează și sesiuni de pe celelalte servere ale tale. Când deschizi una, treci pe serverul ei.</string>
+    <plurals name="settings_sessions_servers_show_all">
+        <item quantity="one">Afișează %1$d server</item>
+        <item quantity="few">Afișează toate cele %1$d servere</item>
+        <item quantity="other">Afișează toate cele %1$d de servere</item>
+    </plurals>
 
     <!-- Shared values -->
     <string name="settings_value_on">Activat</string>
@@ -128,6 +143,7 @@
     <!-- Voice › API Key -->
     <string name="settings_voice_account_title">Contul tău OpenAI</string>
     <string name="settings_voice_account_place">Pe acest telefon</string>
+    <string name="settings_voice_account_place_tablet">Pe această tabletă</string>
     <string name="settings_voice_account_key_footer">Apelurile folosesc contul tău OpenAI în locul unui server.</string>
     <string name="settings_voice_account_use_for_calls">Folosește pentru apeluri</string>
 

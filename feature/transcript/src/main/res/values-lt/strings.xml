@@ -106,6 +106,7 @@
 
     <!-- Message menus -->
     <string name="transcript_message_select">Pasirinkti</string>
+    <string name="transcript_goal_label">Tikslas</string>
     <string name="transcript_pending_send_now">Siųsti dabar</string>
     <string name="transcript_pending_move_to_queue">Perkelti į eilę</string>
     <string name="transcript_message_revert_to_here">Grąžinti pranešimą</string>
@@ -136,6 +137,14 @@
     <string name="transcript_tool_search">ieškoti %1$s</string>
     <string name="transcript_tool_search_quoted">ieškoti „%1$s“</string>
     <string name="transcript_tool_group_updates">Atnaujinimai</string>
+    <string name="transcript_thought">Mintis</string>
+    <string name="transcript_thinking">Mąstymas</string>
+    <plurals name="transcript_thought_count">
+        <item quantity="one">%1$d mintis</item>
+        <item quantity="few">%1$d mintys</item>
+        <item quantity="many">%1$d minties</item>
+        <item quantity="other">%1$d minčių</item>
+    </plurals>
     <plurals name="transcript_tool_group_used">
         <item quantity="one">Naudotas %1$d įrankis</item>
         <item quantity="few">Naudoti %1$d įrankiai</item>

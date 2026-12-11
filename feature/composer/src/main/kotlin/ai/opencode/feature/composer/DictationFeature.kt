@@ -209,6 +209,9 @@ object DictationFeature : Reducer<DictationFeature.State, DictationFeature.Actio
 
         /** Stop on the dictation notification: finish into the draft, never send. */
         data object StopRequested : Action
+
+        /** Tapped × on the composer's error. */
+        data object ErrorDismissed : Action
         data object Ready : Action
         data class Updated(val transcript: String, val recording: Int = 0) : Action
         data class Stopped(val errorMessage: String?, val recording: Int = 0) : Action
@@ -268,6 +271,8 @@ object DictationFeature : Reducer<DictationFeature.State, DictationFeature.Actio
                 haptics.play(Haptic.tap)
                 return finish(state, send = delivery, dictation = dictation)
             }
+
+            Action.ErrorDismissed -> return Reduced(state.copy(error = null))
 
             Action.Ready -> {
                 if (state.phase != Phase.Preparing) return Reduced(state)

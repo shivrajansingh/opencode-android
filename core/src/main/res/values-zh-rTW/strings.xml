@@ -9,18 +9,23 @@
 
     <!-- Text field -->
     <string name="core_text_field_invalid_input_description">輸入內容無效</string>
+    <!-- Session list grouping -->
+    <string name="core_session_list_grouping_none_title">無</string>
+    <string name="core_session_list_grouping_date_title">日期</string>
+    <string name="core_session_list_grouping_project_title">專案</string>
     <!-- Experimental features -->
     <string name="core_experiment_agent_selection_title">選擇代理程式</string>
     <string name="core_experiment_hide_models_title">隱藏未使用的模型</string>
+    <string name="core_experiment_auto_accept_permissions_title">自動接受權限</string>
     <string name="core_experiment_background_call_intent_title">背景通話捷徑</string>
     <string name="core_experiment_voice_session_delegator_title">OpenCode 工作階段委派工具</string>
     <string name="core_experiment_share_screen_with_agents_title">與代理程式分享螢幕</string>
     <string name="core_experiment_inbox_sidebar_title">收件匣側邊欄</string>
+    <string name="core_experiment_session_list_title">工作階段清單選項</string>
     <string name="core_experiment_session_live_activity_title">工作階段即時更新</string>
     <string name="core_experiment_sound_effects_title">音效</string>
     <string name="core_experiment_server_address_links_title">依伺服器 URL 開啟連結</string>
     <string name="core_experiment_in_app_browser_title">應用程式內瀏覽器</string>
-    <string name="core_experiment_welcome_preview_title">歡迎畫面預覽</string>
     <string name="core_experiment_since_you_left_title">離開後的動態</string>
     <string name="core_experiment_session_switcher_title">工作階段切換器</string>
     <string name="core_experiment_server_title_switch_title">標題就是切換鈕</string>

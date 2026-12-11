@@ -46,6 +46,12 @@
     <!-- Section headers, shortcut rows and list footer -->
     <string name="drawer_section_pinned">Ամրացված</string>
     <string name="drawer_section_recents">Վերջինները</string>
+    <string name="drawer_section_open">Բաց</string>
+    <string name="drawer_section_today">Այսօր</string>
+    <string name="drawer_section_older">Հին</string>
+    <string name="drawer_show_all">Ցույց տալ բոլորը</string>
+    <string name="drawer_all_projects">Բոլոր նախագծերը</string>
+    <string name="drawer_new_session_in_project">Նոր նիստ %1$s-ում</string>
     <plurals name="drawer_catch_up_session_count">
         <item quantity="one">%1$d նիստ</item>
         <item quantity="other">%1$d նիստ</item>
@@ -81,6 +87,8 @@
 
     <!-- Drawer button -->
     <string name="drawer_button_open_sessions_description">Բացել նիստերը</string>
+    <string name="drawer_button_hide_sidebar_description">Թաքցնել կողագոտին</string>
+    <string name="drawer_button_show_sidebar_description">Ցույց տալ կողագոտին</string>
     <string name="drawer_button_attention_state">Նիստերից մեկին ձեր արձագանքն է պետք</string>
     <string name="drawer_button_unread_state">Չընթերցված նիստեր</string>
 
@@ -129,8 +137,6 @@
     <string name="drawer_row_unsent_sending_state">Ուղարկվում է</string>
 
     <!-- Errors -->
-    <string name="drawer_notifications_request_error">Չհաջողվեց թույլտվություն խնդրել։ Կրկին փորձեք։</string>
-    <string name="drawer_notifications_open_settings_error">Չհաջողվեց բացել կարգավորումները։ Բացեք Android-ի կարգավորումները և ընտրեք Ծանուցումներ → OpenCode։</string>
     <string name="drawer_delete_session_error">Չհաջողվեց ջնջել «%1$s»-ը</string>
     <plurals name="drawer_delete_sessions_error">
         <item quantity="one">Չհաջողվեց ջնջել %1$d նիստ</item>
@@ -169,4 +175,9 @@
     <!-- Appearance settings transcript preview -->
     <string name="drawer_appearance_preview_user_text">Օգնիր բարելավել նիստի էկրանը։ Ցույց տուր՝ ինչ ես գտել, և բացատրիր փոփոխությունները։</string>
     <string name="drawer_appearance_preview_assistant_text">Դասավորության խնդիրը գտա `SessionView.swift`-ում։ Սղագրությունն ու հաղորդագրության խմբագրիչը կիսում են հասանելի բարձրությունը, ուստի ստեղնաշարը լավ միջոց է դասավորությունը փորձարկելու համար։</string>
+    <string name="drawer_appearance_preview_changes_heading">Ինչ կփոխեի</string>
+    <string name="drawer_appearance_preview_change_composer">Պահել խմբագրիչը ստեղնաշարից վերև։</string>
+    <string name="drawer_appearance_preview_change_scroll">Պահպանել ոլորման դիրքը տեքստի ավելանալիս։</string>
+    <string name="drawer_appearance_preview_change_tools">**Գործիքների ընթացքը** դարձնել հեշտ ընթեռնելի։</string>
+    <string name="drawer_notifications_change_error">Չհաջողվեց փոխել ծանուցումները։ Կրկին փորձեք։</string>
 </resources>

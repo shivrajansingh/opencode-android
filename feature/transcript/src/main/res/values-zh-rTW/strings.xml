@@ -100,6 +100,7 @@
 
     <!-- Message menus -->
     <string name="transcript_message_select">選取</string>
+    <string name="transcript_goal_label">目標</string>
     <string name="transcript_pending_send_now">立即傳送</string>
     <string name="transcript_pending_move_to_queue">移至佇列</string>
     <string name="transcript_message_revert_to_here">重設至此點</string>
@@ -130,6 +131,11 @@
     <string name="transcript_tool_search">搜尋 %1$s</string>
     <string name="transcript_tool_search_quoted">搜尋「%1$s」</string>
     <string name="transcript_tool_group_updates">更新</string>
+    <string name="transcript_thought">思考</string>
+    <string name="transcript_thinking">思考中</string>
+    <plurals name="transcript_thought_count">
+        <item quantity="other">%1$d 項思考</item>
+    </plurals>
     <plurals name="transcript_tool_group_used">
         <item quantity="other">已使用 %1$d 個工具</item>
     </plurals>

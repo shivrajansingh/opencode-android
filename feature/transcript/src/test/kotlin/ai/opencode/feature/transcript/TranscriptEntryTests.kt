@@ -1,6 +1,7 @@
 package ai.opencode.feature.transcript
 
 import ai.opencode.feature.transcript.markdown.OpenCodeMarkdownBlock
+import ai.opencode.feature.transcript.user.TranscriptUserMessage
 import ai.opencode.server.model.OpenCodeJSONValue
 import ai.opencode.server.model.OpenCodePendingInput
 import ai.opencode.server.model.OpenCodeQueuedInput
@@ -37,6 +38,29 @@ class TranscriptEntryTests {
         )
         assertEquals(listOf("group-build", "answer", "group-later"), entries.map { it.id })
         assertEquals(listOf("build", "done", "read"), entries[0].itemIDs)
+    }
+
+    @Test
+    fun goalObjectiveReadsAsTheUsersMessage() {
+        val goal = OpenCodeTranscriptItem.Notice("goal", "Session update · Goal: Ship it", goal = "Ship it")
+        val entries = TranscriptEntry.build(listOf(tool("read"), goal, tool("build")))
+        assertEquals(listOf("group-read", "goal", "group-build"), entries.map { it.id })
+        val message = TranscriptUserMessage.from(entries[1])
+        assertEquals("Ship it", message?.displayText)
+        assertEquals(true, message?.isGoal)
+    }
+
+    @Test
+    fun thoughtsCollapseWithTools() {
+        val items = listOf(
+            OpenCodeTranscriptItem.Reasoning("m-reasoning-0", "Look first."), tool("read"),
+            OpenCodeTranscriptItem.Reasoning("m-reasoning-1", "Now edit."),
+            OpenCodeTranscriptItem.AssistantMarkdown("answer", ""),
+        )
+        val entries = TranscriptEntry.build(items)
+        assertEquals(listOf("group-m-reasoning-0", "answer"), entries.map { it.id })
+        assertEquals(listOf("m-reasoning-0", "read", "m-reasoning-1"), entries[0].itemIDs)
+        assertEquals(0, TranscriptEntry.entryStart(2, items))
     }
 
     @Test

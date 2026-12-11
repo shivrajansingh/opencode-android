@@ -236,6 +236,7 @@ data class CachedTranscriptSnapshots(
                 when (item) {
                     is OpenCodeTranscriptItem.UserText -> size += item.text.length
                     is OpenCodeTranscriptItem.AssistantMarkdown -> size += item.text.length
+                    is OpenCodeTranscriptItem.Reasoning -> size += item.text.length
                     is OpenCodeTranscriptItem.UserImages -> for (image in item.images) size += base64Length(image.data.size)
                     is OpenCodeTranscriptItem.UserFiles -> for (file in item.files) size += file.text?.length ?: 0
                     is OpenCodeTranscriptItem.Tool -> {

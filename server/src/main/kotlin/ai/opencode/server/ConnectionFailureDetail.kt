@@ -27,7 +27,7 @@ import kotlin.coroutines.cancellation.CancellationException
 import kotlin.time.Duration.Companion.seconds
 
 /**
- * IOS `URLError.Code` values, so failure evidence and copy read the same on both platforms.
+ * IOS `URLError.Code` values, so retries and logs classify failures the same on both platforms.
  * [fromThrowable] maps the JVM/OkHttp exception to its closest code.
  */
 object UrlErrorCode {
@@ -100,6 +100,8 @@ data class ConnectionFailureDetail(
     val urlErrorCode: Int?,
     val statusCode: Int?,
     val addresses: List<String>,
+    /** The Android exception's class name, as the card names what failed. */
+    val exception: String? = null,
 ) {
     constructor(url: HttpUrl, error: Throwable, addresses: List<String> = emptyList()) : this(
         endpoint = endpointOf(url),
@@ -107,6 +109,7 @@ data class ConnectionFailureDetail(
         urlErrorCode = if (error is OpenCodeClientError) error.urlErrorCode else UrlErrorCode.fromThrowable(error),
         statusCode = (error as? OpenCodeClientError)?.statusCode,
         addresses = addresses.sorted(),
+        exception = if (error is OpenCodeClientError) error.transportException else error::class.java.simpleName,
     )
 
     val hasTailnetDNSMismatch: Boolean
@@ -116,38 +119,7 @@ data class ConnectionFailureDetail(
     val errorLabel: String
         get() {
             statusCode?.let { return "HTTP $it" }
-            val code = urlErrorCode ?: return localized(R.string.server_connection_failed)
-            val name = when (code) {
-                UrlErrorCode.TIMED_OUT -> "timedOut"
-                UrlErrorCode.CANNOT_FIND_HOST -> "cannotFindHost"
-                UrlErrorCode.CANNOT_CONNECT_TO_HOST -> "cannotConnectToHost"
-                UrlErrorCode.DNS_LOOKUP_FAILED -> "dnsLookupFailed"
-                UrlErrorCode.NETWORK_CONNECTION_LOST -> "networkConnectionLost"
-                UrlErrorCode.NOT_CONNECTED_TO_INTERNET -> "notConnectedToInternet"
-                UrlErrorCode.SECURE_CONNECTION_FAILED -> "secureConnectionFailed"
-                UrlErrorCode.SERVER_CERTIFICATE_UNTRUSTED -> "serverCertificateUntrusted"
-                UrlErrorCode.SERVER_CERTIFICATE_HAS_BAD_DATE -> "serverCertificateHasBadDate"
-                UrlErrorCode.SERVER_CERTIFICATE_HAS_UNKNOWN_ROOT -> "serverCertificateHasUnknownRoot"
-                UrlErrorCode.SERVER_CERTIFICATE_NOT_YET_VALID -> "serverCertificateNotYetValid"
-                UrlErrorCode.APP_TRANSPORT_SECURITY_REQUIRES_SECURE_CONNECTION -> "appTransportSecurityRequiresSecureConnection"
-                UrlErrorCode.CANCELLED -> "cancelled"
-                UrlErrorCode.BAD_URL -> "badURL"
-                UrlErrorCode.UNSUPPORTED_URL -> "unsupportedURL"
-                UrlErrorCode.RESOURCE_UNAVAILABLE -> "resourceUnavailable"
-                UrlErrorCode.HTTP_TOO_MANY_REDIRECTS -> "httpTooManyRedirects"
-                UrlErrorCode.REDIRECT_TO_NON_EXISTENT_LOCATION -> "redirectToNonExistentLocation"
-                UrlErrorCode.BAD_SERVER_RESPONSE -> "badServerResponse"
-                UrlErrorCode.USER_AUTHENTICATION_REQUIRED -> "userAuthenticationRequired"
-                UrlErrorCode.USER_CANCELLED_AUTHENTICATION -> "userCancelledAuthentication"
-                UrlErrorCode.CLIENT_CERTIFICATE_REJECTED -> "clientCertificateRejected"
-                UrlErrorCode.CLIENT_CERTIFICATE_REQUIRED -> "clientCertificateRequired"
-                UrlErrorCode.INTERNATIONAL_ROAMING_OFF -> "internationalRoamingOff"
-                UrlErrorCode.CALL_IS_ACTIVE -> "callIsActive"
-                UrlErrorCode.DATA_NOT_ALLOWED -> "dataNotAllowed"
-                UrlErrorCode.CANNOT_LOAD_FROM_NETWORK -> "cannotLoadFromNetwork"
-                else -> "urlLoadingFailed"
-            }
-            return "URLError $code $name"
+            return exception ?: localized(R.string.server_connection_failed)
         }
 
     val text: String

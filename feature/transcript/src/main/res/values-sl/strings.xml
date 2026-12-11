@@ -106,6 +106,7 @@
 
     <!-- Message menus -->
     <string name="transcript_message_select">Izberi</string>
+    <string name="transcript_goal_label">Cilj</string>
     <string name="transcript_pending_send_now">Pošlji zdaj</string>
     <string name="transcript_pending_move_to_queue">Premakni v čakalno vrsto</string>
     <string name="transcript_message_revert_to_here">Razveljavi sporočilo</string>
@@ -136,6 +137,14 @@
     <string name="transcript_tool_search">išči %1$s</string>
     <string name="transcript_tool_search_quoted">išči »%1$s«</string>
     <string name="transcript_tool_group_updates">Posodobitve</string>
+    <string name="transcript_thought">Misel</string>
+    <string name="transcript_thinking">Razmišljanje</string>
+    <plurals name="transcript_thought_count">
+        <item quantity="one">%1$d misel</item>
+        <item quantity="two">%1$d misli</item>
+        <item quantity="few">%1$d misli</item>
+        <item quantity="other">%1$d misli</item>
+    </plurals>
     <plurals name="transcript_tool_group_used">
         <item quantity="one">Uporabljeno %1$d orodje</item>
         <item quantity="two">Uporabljeni %1$d orodji</item>

@@ -1,54 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Onboarding: Welcome -->
-    <string name="settings_onboarding_get_started">Hefjast handa</string>
-    <string name="settings_onboarding_scan_pairing_code">Skanna pörunarkóða</string>
-    <string name="settings_onboarding_other_ways_title">Aðrar tengileiðir</string>
-    <string name="settings_onboarding_other_ways_terminal_header">Keyrðu þetta í skel</string>
-    <string name="settings_onboarding_other_ways_terminal_footer">Þá birtist kóði til að skanna eða tengill til að líma. Virkar á öllum netum.</string>
-    <string name="settings_onboarding_other_ways_paste_link">Líma pörunartengil</string>
-    <string name="settings_onboarding_other_ways_enter_address">Slá inn heimilisfang netþjóns</string>
-    <string name="settings_onboarding_other_ways_install_header">Ekki með OpenCode enn?</string>
-    <string name="settings_onboarding_other_ways_install">Aðrar uppsetningarleiðir</string>
-    <string name="settings_onboarding_command_copy_description">Afrita %1$s</string>
-
-    <!-- Onboarding: Welcome scene accessibility labels -->
-    <string name="settings_onboarding_scene_pairing_description">Pörunarkóði OpenCode á fartölvu og myndavél síma að skanna hann</string>
-    <string name="settings_onboarding_scene_story_description">Einhver les verkefni inn í síma, OpenCode vinnur það á fartölvu og tekur skjámynd sem birtist svo í símanum</string>
-
-    <!-- Onboarding: Welcome scene, mock website -->
-    <string name="settings_onboarding_site_docs">Leiðbeiningar</string>
-    <string name="settings_onboarding_site_headline">Gervigreindarfulltrúi í forritun\nmeð opnum kóða.</string>
-    <string name="settings_onboarding_site_subhead">Claude, GPT og Gemini — í skel, tölvu eða síma.</string>
-    <string name="settings_onboarding_site_platforms">macOS og Linux</string>
-    <string name="settings_onboarding_site_download_android">Sækja fyrir Android</string>
-    <string name="settings_onboarding_site_couch_ready">tilbúið í sófann →</string>
-
-    <!-- Onboarding: Welcome scene, mock desktop app -->
-    <string name="settings_onboarding_desktop_new_session">Ný seta</string>
-    <string name="settings_onboarding_tool_exploring">Að kanna</string>
-    <string name="settings_onboarding_tool_explored">Kannað</string>
-    <string name="settings_onboarding_tool_explored_counts">1 lestur, 1 leit</string>
-    <string name="settings_onboarding_tool_browser">Vafri</string>
-    <string name="settings_onboarding_tool_edit">Breyta</string>
-    <string name="settings_onboarding_tool_screenshot">Skjámynd</string>
-    <string name="settings_onboarding_tool_running_commands">Keyri skipanir</string>
-    <string name="settings_onboarding_desktop_composer_placeholder">Spyrðu að hverju sem er, / fyrir skipanir, @ fyrir samhengi…</string>
-    <string name="settings_onboarding_desktop_composer_follow_up_placeholder">Bættu við, / fyrir skipanir, @ fyrir samhengi…</string>
-    <string name="settings_onboarding_desktop_back_to_app">Til baka í forritið</string>
-    <string name="settings_onboarding_desktop_pairing_title">Pörun</string>
-    <string name="settings_onboarding_desktop_pairing_subtitle">Tengdu annað tæki við OpenCode-netþjón þessarar tölvu.</string>
-    <string name="settings_onboarding_desktop_pair_device">Para tæki</string>
-    <string name="settings_onboarding_desktop_pair_device_message">Skannaðu kóðann með OpenCode-forritinu í öðru tæki eða afritaðu tengilinn.</string>
-    <string name="settings_onboarding_desktop_copy_link">Afritaðu tengil</string>
-    <string name="settings_onboarding_desktop_pair_expires">Rennur út eftir 4:52 · Nýr kóði</string>
-
-    <!-- Onboarding: Welcome scene, mock phone app -->
-    <string name="settings_onboarding_phone_new_session">Ný seta</string>
-    <string name="settings_onboarding_phone_tool_explored_read_search">Kannað: 1 lestur, 1 leit</string>
-    <string name="settings_onboarding_phone_tool_explored_read">Kannað: 1 lestur</string>
-    <string name="settings_onboarding_phone_message_placeholder">Skilaboð</string>
-
     <!-- What’s New -->
     <string name="settings_whatsnew_developer_updates">Uppfærslur fyrir forritara</string>
     <string name="settings_whatsnew_smaller_changes">Minni breytingar</string>
@@ -56,28 +7,6 @@
     <string name="settings_whatsnew_options_description">Valkostir fyrir Hvað er nýtt</string>
     <string name="settings_whatsnew_show_in_drawer">Sýna í hliðarvalmynd</string>
     <string name="settings_whatsnew_new_state">Nýtt</string>
-
-    <!-- Onboarding: WelcomeCopy -->
-    <string name="settings_onboarding_headline">OpenCode\nhvar sem er.</string>
-    <string name="settings_onboarding_headline_spoken">OpenCode hvar sem er.</string>
-    <string name="settings_onboarding_subhead">Byrjaðu á verkefnum, svaraðu spurningum og farðu yfir breytingar þótt þú sért ekki við tölvuna.</string>
-    <string name="settings_onboarding_instruction">Opnaðu OpenCode í tölvunni og farðu í Stillingar → Pörun.</string>
-
-    <!-- Onboarding: WelcomeStory, the mock conversation (the reply's backticks mark code) -->
-    <string name="settings_onboarding_story_prompt">Bættu við hnappi til að sækja fyrir Android og sýndu mér</string>
-    <string name="settings_onboarding_story_ship_it">Settu þetta í loftið</string>
-    <string name="settings_onboarding_story_reply">Lokið: bætti hnappnum Sækja fyrir Android við í `Hero.tsx` á forsíðunni.</string>
-    <string name="settings_onboarding_story_title">Sækja fyrir Android</string>
-
-    <!-- Onboarding: Welcome scene, mock desktop settings sidebar -->
-    <string name="settings_onboarding_desktop_nav_preferences">Kjörstillingar</string>
-    <string name="settings_onboarding_desktop_nav_appearance">Útlit</string>
-    <string name="settings_onboarding_desktop_nav_notifications">Tilkynningar</string>
-    <string name="settings_onboarding_desktop_nav_shortcuts">Flýtileiðir</string>
-    <string name="settings_onboarding_desktop_nav_projects">Verkefni</string>
-    <string name="settings_onboarding_desktop_nav_worktrees">Vinnusvæði</string>
-    <string name="settings_onboarding_desktop_nav_providers">Veitendur</string>
-    <string name="settings_onboarding_desktop_nav_models">Fyrirmyndir</string>
 
     <!-- What’s New: WhatsNewActions -->
     <string name="settings_whatsnew_action_new_session">Ný seta</string>
@@ -89,4 +18,57 @@
     <string name="settings_whatsnew_action_manage_servers">Stjórna netþjónum</string>
     <string name="settings_whatsnew_action_open_page">Opna %1$s</string>
     <string name="settings_whatsnew_page_servers">Netþjónar</string>
+    <string name="settings_resonance_clipboard_empty">Klemmuspjaldið þitt er tómt</string>
+    <string name="settings_resonance_link_problem">Sláðu inn fullan pörunartengil úr Stillingar → Pörun eða opencode pair --remote.</string>
+    <string name="settings_resonance_title">Para við tölvuna þína</string>
+    <string name="settings_resonance_mode_label">Hvar OpenCode keyrir</string>
+    <string name="settings_resonance_mode_desktop">Tölvuforrit</string>
+    <string name="settings_resonance_mode_cli">CLI</string>
+    <string name="settings_resonance_desktop_step_open">Opnaðu **OpenCode** í tölvunni þinni</string>
+    <string name="settings_resonance_desktop_step_settings">Farðu í **Stillingar → Pörun**</string>
+    <string name="settings_resonance_desktop_step_pair">Smelltu á **Para tæki**</string>
+    <string name="settings_resonance_cli_step_run">Keyrðu í skelinni þinni</string>
+    <string name="settings_resonance_cli_step_scan">Skannaðu QR kóðann sem birtist</string>
+    <string name="settings_resonance_step">%1$d, %2$s</string>
+    <string name="settings_resonance_copy_command">Afrita %1$s</string>
+    <string name="settings_resonance_scan_code">Skanna kóða</string>
+    <string name="settings_resonance_add_manually">Bæta við netþjóni handvirkt</string>
+    <string name="settings_resonance_scan_hint">Beindu myndavélinni að kóðanum í tölvunni</string>
+    <string name="settings_resonance_paste_link">Líma tengil</string>
+    <string name="settings_resonance_no_camera_title">Engin myndavél tiltæk</string>
+    <string name="settings_resonance_camera_off_title">Slökkt á aðgangi að myndavél</string>
+    <string name="settings_resonance_camera_off_message">Leyfðu aðgang að myndavél í Stillingum til að skanna pörunarkóða, eða límdu tengilinn í staðinn.</string>
+    <string name="settings_resonance_no_camera_message">Afritaðu tengilinn sem `opencode pair --remote` birtir í tölvunni þinni og límdu hann hér.</string>
+    <string name="settings_resonance_pairing">Parar…</string>
+    <string name="settings_resonance_connected">Tengt við\n%1$s</string>
+    <string name="settings_resonance_failure_title">Ekki tókst að para</string>
+    <string name="settings_resonance_copy_error_report">Afrita villuskýrslu</string>
+    <string name="settings_resonance_add_server">Bæta við netþjóni</string>
+    <string name="settings_resonance_link_header">Pörunartengill</string>
+    <string name="settings_resonance_link_hint">Afritaðu úr **Stillingar → Pörun** í tölvuforritinu, eða keyrðu `opencode pair --remote`.</string>
+    <string name="settings_resonance_name_header">Nafn netþjóns (valfrjálst)</string>
+    <string name="settings_resonance_name_label">Nafn netþjóns</string>
+    <string name="settings_resonance_paste">Líma</string>
+    <string name="settings_resonance_pasted">Límt</string>
+    <string name="settings_resonance_connect">Tengdu</string>
+    <string name="settings_resonance_address_header">Heimilisfang netþjóns</string>
+    <string name="settings_resonance_password_header">Lykilorð (valfrjálst)</string>
+    <string name="settings_resonance_hide_password">Fela lykilorð</string>
+    <string name="settings_resonance_show_password">Sýna lykilorð</string>
+    <string name="settings_resonance_password_hint">Til að sjá það skaltu keyra `opencode service get password` á tölvu netþjónsins.</string>
+    <string name="settings_resonance_address_problem">Sláðu inn gilt HTTP- eða HTTPS-heimilisfang netþjóns.</string>
+    <string name="settings_resonance_no_link_prompt">Enginn pörunartengill?</string>
+    <string name="settings_resonance_enter_address">Slá inn heimilisfang netþjóns</string>
+    <string name="settings_resonance_have_link_prompt">Ertu með pörunartengil?</string>
+    <string name="settings_resonance_use_link">Nota pörunartengil</string>
+    <string name="settings_resonance_username_header">Notandanafn</string>
+    <string name="settings_resonance_headers_header">Hausar</string>
+    <string name="settings_resonance_header_name">Nafn</string>
+    <string name="settings_resonance_header_name_description">Nafn hauss %1$d</string>
+    <string name="settings_resonance_header_value">Gildi</string>
+    <string name="settings_resonance_header_value_description">Gildi hauss %1$d</string>
+    <string name="settings_resonance_header_remove_description">Fjarlægja haus %1$d</string>
+    <string name="settings_resonance_header_add">Bæta við haus</string>
+    <string name="settings_resonance_headers_detail">Sendir með hverri beiðni, fyrir milliþjón á borð við Cloudflare Access sem er fyrir framan netþjóninn.</string>
+    <string name="settings_resonance_pair">Para</string>
 </resources>

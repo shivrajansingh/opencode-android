@@ -61,7 +61,7 @@
     <string name="transcript_tool_failed">Thất bại</string>
     <string name="transcript_tool_running">Đang chạy</string>
     <string name="transcript_tool_completed">Đã hoàn tất</string>
-    <string name="transcript_subagent_open_click_label">Mở phiên của chất phụ</string>
+    <string name="transcript_subagent_open_click_label">Mở phiên của tác nhân phụ</string>
     <string name="transcript_tool_group_failed_count">%1$d thất bại</string>
     <string name="transcript_expanded">Đã mở rộng</string>
     <string name="transcript_collapsed">Đã thu gọn</string>
@@ -100,6 +100,7 @@
 
     <!-- Message menus -->
     <string name="transcript_message_select">Chọn</string>
+    <string name="transcript_goal_label">Mục tiêu</string>
     <string name="transcript_pending_send_now">Gửi ngay</string>
     <string name="transcript_pending_move_to_queue">Chuyển vào hàng đợi</string>
     <string name="transcript_message_revert_to_here">Hoàn nguyên tin nhắn</string>
@@ -130,6 +131,11 @@
     <string name="transcript_tool_search">tìm kiếm %1$s</string>
     <string name="transcript_tool_search_quoted">tìm kiếm “%1$s”</string>
     <string name="transcript_tool_group_updates">Bản cập nhật</string>
+    <string name="transcript_thought">Suy nghĩ</string>
+    <string name="transcript_thinking">Đang suy nghĩ</string>
+    <plurals name="transcript_thought_count">
+        <item quantity="other">%1$d suy nghĩ</item>
+    </plurals>
     <plurals name="transcript_tool_group_used">
         <item quantity="other">Đã dùng %1$d công cụ</item>
     </plurals>

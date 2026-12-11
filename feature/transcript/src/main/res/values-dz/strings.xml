@@ -100,6 +100,7 @@
 
     <!-- Message menus -->
     <string name="transcript_message_select">སེལ་འཐུ་འབད།</string>
+    <string name="transcript_goal_label">དམིགས་ཡུལ།</string>
     <string name="transcript_pending_send_now">ད་ལྟོ་གཏང་།</string>
     <string name="transcript_pending_move_to_queue">བསྒུག་ཐོ་ནང་སྤོ།</string>
     <string name="transcript_message_revert_to_here">འཕྲིན་དོན་ཕྱིར་ལོག་འབད།</string>
@@ -130,6 +131,11 @@
     <string name="transcript_tool_search">%1$s འཚོལ་ཞིབ་འབད།</string>
     <string name="transcript_tool_search_quoted">“%1$s” འཚོལ་ཞིབ་འབད།</string>
     <string name="transcript_tool_group_updates">དུས་མཐུན་ཚུ།</string>
+    <string name="transcript_thought">བསམ་བློ།</string>
+    <string name="transcript_thinking">བསམ་ཤེས།</string>
+    <plurals name="transcript_thought_count">
+        <item quantity="other">བསམ་བློ་ %1$d</item>
+    </plurals>
     <plurals name="transcript_tool_group_used">
         <item quantity="other">ལག་ཆ་ %1$d ལག་ལེན་འཐབ་ཡོདཔ།</item>
     </plurals>

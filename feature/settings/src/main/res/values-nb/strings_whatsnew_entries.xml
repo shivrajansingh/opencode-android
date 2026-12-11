@@ -27,7 +27,7 @@
     <string name="settings_whatsnew_entry_pair_from_anywhere_title">Koble sammen fra hvor som helst</string>
     <string name="settings_whatsnew_entry_pair_from_anywhere_summary">Kjør opencode pair --remote på datamaskinen for å koble til fra hvilket som helst nettverk, uten felles Wi-Fi eller Tailscale.</string>
     <string name="settings_whatsnew_entry_pair_from_anywhere_detail_1">Skann koden som vises, eller lim inn lenken som skrives ut.</string>
-    <string name="settings_whatsnew_entry_pair_from_anywhere_example">Kjør opencode pair --remote, og legg deretter til serveren på telefonen</string>
+    <string name="settings_whatsnew_entry_pair_from_anywhere_example">Kjør opencode pair --remote, og legg så til serveren på %1$s</string>
 
     <!-- 2026-10-08-04-drawer-peek -->
     <string name="settings_whatsnew_entry_drawer_peek_title">Sist aktive sesjoner</string>
@@ -65,18 +65,11 @@
     <string name="settings_whatsnew_entry_math_and_diagrams_example">Be om et flytskjema som viser hvordan en melding sendes</string>
     <string name="settings_whatsnew_entry_math_and_diagrams_prompt">Tegn et flytskjema som viser hvordan en melding sendes</string>
 
-    <!-- 2026-10-09-04-always-notify -->
-    <string name="settings_whatsnew_entry_always_notify_title">Varsle når ferdig</string>
-    <string name="settings_whatsnew_entry_always_notify_summary">Få et varsel når en sesjon du startet her, er ferdig, med en kort oppsummering av det som skjedde.</string>
-    <string name="settings_whatsnew_entry_always_notify_detail_1">Slå på Varsle alltid i sesjonspanelet for å få varsel om hvert svar, også når arbeidet ble startet på datamaskinen.</string>
-    <string name="settings_whatsnew_entry_always_notify_detail_2">Trykk på et varsel for å åpne sesjonen.</string>
-    <string name="settings_whatsnew_entry_always_notify_example">Send en melding, og lås deretter telefonen</string>
-
     <!-- 2026-10-09-05-server-switcher -->
     <string name="settings_whatsnew_entry_server_switcher_title">Bytt server</string>
     <string name="settings_whatsnew_entry_server_switcher_summary">Serveren du er koblet til, vises som tittelen i sidepanelet. Trykk på den for å bytte server eller legge til en ny.</string>
     <string name="settings_whatsnew_entry_server_switcher_detail_1">I Innstillinger vises tilkoblingen som en løpende puls, med tur-retur-tiden ved siden av servernavnet.</string>
-    <string name="settings_whatsnew_entry_server_switcher_detail_2">Gi en server nytt navn. Navnet brukes bare på denne telefonen.</string>
+    <string name="settings_whatsnew_entry_server_switcher_detail_2">Gi en server nytt navn – navnet brukes bare her på %1$s.</string>
     <string name="settings_whatsnew_entry_server_switcher_example">Åpne sidepanelet, trykk på servernavnet og legg til den andre datamaskinen din</string>
 
     <!-- 2026-10-10-01-share-opened-files -->
@@ -178,13 +171,6 @@
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_3">Fortsett i OpenCode åpner sesjonen med det du delte, i meldingsfeltet.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_4">Hvis det ikke kan sendes, sender Send senere det neste gang du åpner appen.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_example">Del et skjermbilde til OpenCode, skriv et spørsmål og trykk Send</string>
-
-    <!-- 2026-10-12-08-app-icon-badge -->
-    <string name="settings_whatsnew_entry_app_icon_badge_title">Merke på appikonet</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_summary">Appikonet viser hvor mange sesjoner som er uleste eller venter på deg, samme antall som i Bli oppdatert.</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_detail_1">Dempede sesjoner telles ikke med.</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_detail_2">Varsler må være slått på.</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_example">La en sesjon vente på svar på et spørsmål, og gå til startskjermen</string>
 
     <!-- 2026-10-12-09-drawer-keeps-keyboard -->
     <string name="settings_whatsnew_entry_drawer_keeps_keyboard_title">Tastaturet glir med sidepanelet</string>
@@ -607,7 +593,7 @@
 
     <!-- 2026-10-23-04-voice-server-picker -->
     <string name="settings_whatsnew_entry_voice_server_picker_title">Velg server for talesamtaler</string>
-    <string name="settings_whatsnew_entry_voice_server_picker_summary">I Innstillinger › Stemme › Taleleverandør velger du hvilken lagret server samtalene skal gå gjennom, eller din egen OpenAI-konto på denne telefonen.</string>
+    <string name="settings_whatsnew_entry_voice_server_picker_summary">I Innstillinger › Stemme › Taleleverandør kan du velge hvilken lagret server samtalene dine går gjennom, eller din egen OpenAI-konto her på %1$s.</string>
 
     <!-- 2026-10-24-01-living-orb-floats -->
     <string name="settings_whatsnew_entry_living_orb_floats_title">Levende kule flyter overalt</string>
@@ -710,10 +696,6 @@
     <string name="settings_whatsnew_entry_first_pairing_ready_session_title">Første sesjon er klar</string>
     <string name="settings_whatsnew_entry_first_pairing_ready_session_summary">Når du kobler sammen den første datamaskinen, åpnes nå en ny sesjon i det sist brukte prosjektet, med noen spørsmål du kan prøve. Ett trykk bekrefter at du er tilkoblet. Ved ny installasjon er Nyheter også merket som lest.</string>
 
-    <!-- 2026-10-28-02-welcome-preview -->
-    <string name="settings_whatsnew_entry_welcome_preview_title">Forhåndsvis velkomst</string>
-    <string name="settings_whatsnew_entry_welcome_preview_summary">En ny velkomst ved første oppstart viser OpenCode som arbeider på en bærbar PC mens en telefon styrer det, og kobler deretter sammen i ett trinn. Slå på Forhåndsvis velkomst under Innstillinger › Eksperimentell › Sidepanel og trykk på Vis velkomst for å se den. Lukk den for å gå tilbake.</string>
-
     <!-- 2026-10-29-01-composer-text-selection -->
     <string name="settings_whatsnew_entry_composer_text_selection_title">Marker tekst i skrivefeltet</string>
     <string name="settings_whatsnew_entry_composer_text_selection_summary">Når du drar markeringshåndtakene eller forstørrelsesglasset i et utkast, skjules ikke lenger tastaturet, og skrivefeltet flyttes ikke opp eller ned.</string>
@@ -730,17 +712,9 @@
     <string name="settings_whatsnew_entry_wisp_orb_title">Talekulen er nå Wisp</string>
     <string name="settings_whatsnew_entry_wisp_orb_summary">Samtalekulen har nå utseendet til Wisp: en glasslinse over glødende prikker som begge stemmene lyser opp, med Wisps uttrykk for tilkobling, lytting, arbeid, tale og venting på deg. Dette er den eneste kulestilen, så de gamle stilene og Kule-innstillingene er fjernet.</string>
 
-    <!-- 2026-10-31-01-encrypted-notification-previews -->
-    <string name="settings_whatsnew_entry_encrypted_notification_previews_title">Krypterte forhåndsvisninger av varsler</string>
-    <string name="settings_whatsnew_entry_encrypted_notification_previews_summary">Med det oppdaterte varslingsprogramtillegget og en HTTPS-tilkobling krypterer serveren tittel og melding for denne enheten. Hvis en forhåndsvisning ikke kan åpnes, viser varselet bare «Ny aktivitet».</string>
-
     <!-- 2026-10-31-02-move-session-folder-gone -->
     <string name="settings_whatsnew_entry_move_session_folder_gone_title">Sesjoner lever videre uten mappen</string>
     <string name="settings_whatsnew_entry_move_session_folder_gone_summary">Hvis sesjonens mappe er borte, for eksempel et fjernet arbeidsområde, får du ved mislykket sending tilbud om å flytte sesjonen til prosjektmappen og sende på nytt.</string>
-
-    <!-- 2026-10-31-03-notification-plugin-setup -->
-    <string name="settings_whatsnew_entry_notification_plugin_setup_title">Sett opp varsler med OpenCode</string>
-    <string name="settings_whatsnew_entry_notification_plugin_setup_summary">Under Innstillinger → Varsler trykker du på Sett opp med OpenCode for å se gjennom en instruks som installerer det manglende varslingsprogramtillegget.</string>
 
     <!-- 2026-11-01-01-call-card-takes-over -->
     <string name="settings_whatsnew_entry_call_card_takes_over_title">Samtalekortet fyller bunnen</string>
@@ -868,14 +842,14 @@
     <string name="settings_whatsnew_entry_server_addresses_title">Mer stabile servertilkoblinger</string>
     <string name="settings_whatsnew_entry_server_addresses_summary">OpenCode prøver alle serveradressene samtidig og bruker den som svarer først. Dermed kobles appen til igjen når du drar hjemmefra, uten at du må slå VPN av og på.</string>
     <string name="settings_whatsnew_entry_server_addresses_detail_1">En adresse som fungerte på hjemmenettverket, prøves ikke lenger først alle andre steder.</string>
-    <string name="settings_whatsnew_entry_server_addresses_detail_2">Et kort brudd, opplåsing av telefonen eller åpning av hurtiginnstillingene får ikke lenger et varsel til å blinke. Kobler til på nytt vises etter noen sekunder, og Frakoblet etter omtrent 12, eller 4 når telefonen ikke har nettverk.</string>
+    <string name="settings_whatsnew_entry_server_addresses_detail_2">Et kort brudd, opplåsing av %1$s eller å dra ned hurtiginnstillinger viser ikke lenger et banner et øyeblikk. «Kobler til på nytt» vises etter noen sekunder, og «Frakoblet» etter rundt 12, eller 4 når du ikke har nettverk på %1$s.</string>
     <string name="settings_whatsnew_entry_server_addresses_example">Ha en sesjon åpen på en server koblet sammen via Tailscale, slå av Wi-Fi og fortsett å jobbe</string>
 
     <!-- 2026-11-07-01-server-voice -->
     <string name="settings_whatsnew_entry_server_voice_title">Samtaler med serverens nøkler</string>
-    <string name="settings_whatsnew_entry_server_voice_summary">Stemme via server er nå på for alle, uten bryter. Samtaler kan bruke nøklene på OpenCode-serveren din, så telefonen ikke trenger en egen OpenAI-nøkkel.</string>
-    <string name="settings_whatsnew_entry_server_voice_detail_1">Med Velg automatisk på bruker samtaler først serveren du er tilkoblet, deretter OpenAI-nøkkelen på telefonen, og så en annen lagret server som er klar.</string>
-    <string name="settings_whatsnew_entry_server_voice_detail_2">Hvis både telefonen og serveren har en OpenAI-nøkkel, bruker samtaler nå serverens nøkkel. Vil du fortsette å bruke din egen, åpner du Din OpenAI-konto under Stemmeleverandør og trykker på Bruk til samtaler.</string>
+    <string name="settings_whatsnew_entry_server_voice_summary">Servertale er nå på for alle, uten bryter. Samtaler kan bruke nøklene på OpenCode-serveren din, slik at du ikke trenger egen OpenAI-nøkkel her på %1$s.</string>
+    <string name="settings_whatsnew_entry_server_voice_detail_1">Når «Velg automatisk» er på, bruker samtaler serveren du er på, deretter OpenAI-nøkkelen din her på %1$s, og så en annen lagret server som er klar.</string>
+    <string name="settings_whatsnew_entry_server_voice_detail_2">Hvis du har en OpenAI-nøkkel både her på %1$s og på serveren din, bruker samtaler nå serverens. For å fortsette å bruke din egen åpner du «OpenAI-kontoen din» i Taleleverandør og trykker på «Bruk til samtaler».</string>
     <string name="settings_whatsnew_entry_server_voice_detail_3">Gemini Live er nå også en leverandør på servere med en Gemini-nøkkel.</string>
     <string name="settings_whatsnew_entry_server_voice_detail_4">Hvis en samtale ikke kan starte, får du vite hvorfor og ser en knapp som løser problemet.</string>
     <string name="settings_whatsnew_entry_server_voice_example">Åpne Innstillinger › Stemme og trykk på Stemmeleverandør</string>
@@ -935,4 +909,8 @@
     <!-- 2026-11-19-01-background-scripts -->
     <string name="settings_whatsnew_entry_background_scripts_title">Skript i bakgrunnsarbeid</string>
     <string name="settings_whatsnew_entry_background_scripts_summary">Skript som agenten flytter til bakgrunnen, vises sammen med underagenter og skall. En underagent blir stående i listen så lenge den fortsatt jobber med bilder, videoer eller skript. Du kan stoppe både skript og underagenter fra listen.</string>
+
+    <!-- 2026-12-01-01-resonance-onboarding -->
+    <string name="settings_whatsnew_entry_resonance_onboarding_title">Nye sammenkoblingsskjermer</string>
+    <string name="settings_whatsnew_entry_resonance_onboarding_summary">Oppsett av en ny telefon starter nå med Koble sammen med datamaskinen din: trinn for skrivebordsappen eller CLI, og så skanner du koden, limer inn lenken eller legger til serveren manuelt, over et felt som reagerer på fingeren din.</string>
 </resources>

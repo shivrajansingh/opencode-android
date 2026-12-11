@@ -40,7 +40,6 @@
     <string name="server_run_error_rate_limit">Pyyntöraja saavutettu</string>
     <string name="server_run_error_quota">Käyttöraja saavutettu</string>
     <string name="server_run_error_auth">Palveluntarjoaja hylkäsi API-avaimen</string>
-    <string name="server_run_error_context_overflow">Istunto on liian pitkä tälle mallille</string>
     <string name="server_run_error_invalid_request">Palveluntarjoaja hylkäsi pyynnön</string>
     <string name="server_run_error_overloaded">Malli on ylikuormittunut</string>
     <string name="server_run_error_internal">Palveluntarjoajalla ilmeni ongelma</string>
@@ -50,6 +49,14 @@
     <string name="server_run_error_unavailable">Tämä malli ei ole käytettävissä</string>
     <string name="server_run_error_unsupported_operation">Tämä malli ei pysty siihen</string>
     <string name="server_run_error_tool_execution">Työkalu epäonnistui ja suoritus pysähtyi</string>
+    <string name="server_run_error_free_limit">Olet käyttänyt tämän päivän ilmaiset viestit.</string>
+    <string name="server_run_error_free_limit_reset">Olet käyttänyt tämän päivän ilmaiset viestit. Ne nollautuvat %1$s.</string>
+    <string name="server_run_error_go_limit">Olet saavuttanut OpenCode Go -käyttörajasi.</string>
+    <string name="server_run_error_go_limit_reset">Olet saavuttanut OpenCode Go -käyttörajasi. Se nollautuu %1$s.</string>
+    <string name="server_run_error_budget_limit">Työtilan budjetti saavutettu · maksulliset mallit keskeytetty nollautumiseen asti · ilmaiset mallit toimivat yhä</string>
+    <string name="server_run_error_budget_limit_reset">Työtilan budjetti saavutettu · maksulliset mallit keskeytetty %1$s asti · ilmaiset mallit toimivat yhä</string>
+    <string name="server_run_error_model_budget_limit">Mallin budjetti saavutettu · tämä malli on keskeytetty nollautumiseen asti</string>
+    <string name="server_run_error_model_budget_limit_reset">Mallin budjetti saavutettu · tämä malli on keskeytetty %1$s asti</string>
     <string name="server_run_error_other">Suoritus pysähtyi virheeseen</string>
     <string name="server_run_retry_in_seconds">%1$s · yritetään uudelleen %2$d s kuluttua</string>
     <string name="server_run_retry_now">%1$s · yritetään uudelleen</string>
@@ -107,7 +114,6 @@
     <!-- LiveConnection.kt -->
     <string name="server_error_pairing_expired">Tämä pariliitoskoodi on vanhentunut tai jo käytetty. Suorita `opencode pair --remote` uudelleen.</string>
     <string name="server_error_pairing_unsupported">Tämä palvelin ei tue pariliitoslinkkejä. Päivitä OpenCode tietokoneellasi tai lisää palvelin käsin.</string>
-    <string name="server_error_notification_previews_need_https">Salatut ilmoitusten esikatselut vaativat HTTPS-yhteyden palvelimeen.</string>
 
     <!-- LiveEvents.kt, LiveTransport.kt, LiveFiles.kt, MediaReferenceFetch.kt, SharedEvents.kt -->
     <string name="server_error_invalid_url">Anna kelvollinen palvelimen HTTP- tai HTTPS-URL-osoite.</string>
@@ -115,6 +121,7 @@
     <string name="server_error_http_status">Palvelin palautti HTTP-tilakoodin %1$d.</string>
     <string name="server_error_event_stream_http">Tapahtumavirta palautti HTTP-tilakoodin %1$d.</string>
     <string name="server_error_event_stream_oversized_frame">Tapahtumavirta lähetti liian suuren kehyksen.</string>
+    <string name="server_error_response_too_large">Palvelimen vastaus on liian suuri tälle laitteelle.</string>
     <string name="server_error_event_stream_ended">Tapahtumavirta päättyi.</string>
     <string name="server_error_event_stream_server_failure">Tapahtumavirta ilmoitti palvelinvirheestä.</string>
     <string name="server_tool_failed">Työkalu epäonnistui</string>
@@ -123,7 +130,6 @@
     <!-- LiveFamily.kt, LiveSessions.kt, OpenCodeReadCache.kt -->
     <string name="server_error_load_projects_and_sessions">Projektien ja istuntojen lataus epäonnistui</string>
     <string name="server_error_load_session_family">Istuntoperheen lataus epäonnistui</string>
-    <string name="server_error_update_session">Istunnon päivitys epäonnistui</string>
     <string name="server_error_load_session_ancestry">Aktiivisen istunnon edeltäjien lataus epäonnistui</string>
 
     <!-- LiveRequests.kt: a question settled elsewhere -->

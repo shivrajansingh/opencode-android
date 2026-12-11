@@ -160,6 +160,7 @@
     <string name="composer_autocomplete_skill">Kemahiran</string>
     <string name="composer_autocomplete_subagent">Subagen</string>
     <string name="composer_autocomplete_command">Arahan</string>
+    <string name="composer_autocomplete_btw">Tanya soalan sampingan</string>
     <string name="composer_autocomplete_no_matches">Tiada padanan untuk “%1$s”</string>
     <string name="composer_autocomplete_skill_description">Kemahiran, %1$s</string>
     <string name="composer_autocomplete_subagent_description">Subagen, %1$s</string>
@@ -184,8 +185,6 @@
     <!-- File attachments -->
     <string name="composer_file_uploading_description">Memuat naik, %1$s</string>
     <!-- Diff preview -->
-    <string name="composer_diff_added_description">Ditambah: %1$s</string>
-    <string name="composer_diff_removed_description">Dibuang: %1$s</string>
     <!-- Request dock -->
     <string name="composer_request_dismiss_failed">Tidak dapat mengabaikan permintaan</string>
     <string name="composer_request_answer_failed">Tidak dapat menghantar jawapan</string>

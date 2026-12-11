@@ -34,6 +34,8 @@ import ai.opencode.core.diagnostics.LabMarks
 import ai.opencode.server.model.PageShareRequest
 import ai.opencode.feature.transcript.SessionLinkTarget
 import ai.opencode.feature.composer.SharedComposerDraft
+import ai.opencode.feature.composer.sideQuestionCommand
+import ai.opencode.feature.composer.withSideQuestion
 import ai.opencode.feature.composer.SharedDraftTarget
 import ai.opencode.server.OpenCodeClientError
 import ai.opencode.server.OpenCodeServer
@@ -321,8 +323,33 @@ internal fun SessionFeature.sendComposer(
     val attachments = next.pendingAttachments
     val files = next.pendingFiles
     val quotes = next.pendingQuotes
+    val sentChips = next.autocomplete.chips
+    // A typed command resolves like one picked from the list.
+    var resolvedChips = sentChips
+    val typedHead = typed.takeWhile { !it.isWhitespace() }
+    if (typedHead.startsWith("/")) {
+        for (command in next.autocomplete.commands.withSideQuestion()) {
+            val item = AutocompleteItem.command(command)
+            if (item.draftToken == typedHead) {
+                resolvedChips = listOf(ComposerAutocompleteChip(item)) + sentChips
+                break
+            }
+        }
+    }
+    val autocompleteResolution = if (resolvedChips.isNotEmpty()) {
+        ComposerAutocompleteDraftResolution.resolve(draft = rawDraft, sentPromptText = text, chips = resolvedChips)
+    } else {
+        null
+    }
+    val sideQuestion = (autocompleteResolution as? ComposerAutocompleteDraftResolution.Command)?.execution
+        ?.takeIf { it.name == sideQuestionCommand }?.argumentsText?.trim()
     if (!next.hasPromptContent) return Reduced(forgetSharedSend(next))
     if (next.session == null && next.draftProject == null) return Reduced(forgetSharedSend(next).openProjectPicker())
+    val sideQuestionSession = next.session?.id
+    if (sideQuestion != null && (sideQuestion.isEmpty() || sideQuestionSession == null)) {
+        haptics.play(Haptic.error)
+        return Reduced(next)
+    }
     if (files.any { it.isFailed }) {
         next = forgetSharedSend(next).withSendAfterUploads(null)
         haptics.play(Haptic.error)
@@ -346,12 +373,7 @@ internal fun SessionFeature.sendComposer(
     }
     next = next.withDictationError(null)
     val savedDraft = next.draftState
-    val sentChips = next.autocomplete.chips
-    val autocompleteResolution = if (sentChips.isNotEmpty()) {
-        ComposerAutocompleteDraftResolution.resolve(draft = rawDraft, sentPromptText = text, chips = sentChips)
-    } else {
-        null
-    }
+    if (sideQuestion != null && sideQuestionSession != null) return askSideQuestion(next, sideQuestionSession, sideQuestion, stopDictating)
     next = next.copy(autocomplete = next.autocomplete.clearForSend()).withDraftState(DraftState())
     if (autocompleteResolution is ComposerAutocompleteDraftResolution.Command) {
         val command = autocompleteResolution.execution
@@ -664,7 +686,7 @@ internal fun SessionFeature.deliver(
     val job = SessionFeature.deliveryJob(
         target = target, server = server, reconcileFirst = reconcileFirst,
         openCodeClient = openCodeClient, clock = clock, networkPath = networkPath, undeliveredPrompts = undeliveredPrompts,
-        sessionNotifications = sessionNotifications, pageReader = pageReader,
+        pageReader = pageReader,
     )
     val destination = when (lane) {
         is PromptOutbox.Lane.Session -> lane.id

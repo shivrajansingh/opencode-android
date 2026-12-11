@@ -47,6 +47,12 @@
     <!-- Section headers, shortcut rows and list footer -->
     <string name="drawer_section_pinned">Fixate</string>
     <string name="drawer_section_recents">Recente</string>
+    <string name="drawer_section_open">Deschise</string>
+    <string name="drawer_section_today">Astăzi</string>
+    <string name="drawer_section_older">Mai vechi</string>
+    <string name="drawer_show_all">Afișează tot</string>
+    <string name="drawer_all_projects">Toate proiectele</string>
+    <string name="drawer_new_session_in_project">Sesiune nouă în %1$s</string>
     <plurals name="drawer_catch_up_session_count">
         <item quantity="one">%1$d sesiune</item>
         <item quantity="few">%1$d sesiuni</item>
@@ -85,6 +91,8 @@
 
     <!-- Drawer button -->
     <string name="drawer_button_open_sessions_description">Deschide sesiunile</string>
+    <string name="drawer_button_hide_sidebar_description">Ascunde panoul lateral</string>
+    <string name="drawer_button_show_sidebar_description">Arată panoul lateral</string>
     <string name="drawer_button_attention_state">O sesiune are nevoie de tine</string>
     <string name="drawer_button_unread_state">Sesiuni necitite</string>
 
@@ -133,8 +141,6 @@
     <string name="drawer_row_unsent_sending_state">Se trimite</string>
 
     <!-- Errors -->
-    <string name="drawer_notifications_request_error">Nu s-a putut solicita permisiunea. Încearcă din nou.</string>
-    <string name="drawer_notifications_open_settings_error">Nu s-au putut deschide setările. Deschide setările Android și alege Notificări → OpenCode.</string>
     <string name="drawer_delete_session_error">Nu s-a putut șterge „%1$s”</string>
     <plurals name="drawer_delete_sessions_error">
         <item quantity="one">Nu s-a putut șterge %1$d sesiune</item>
@@ -179,4 +185,9 @@
     <!-- Appearance settings transcript preview -->
     <string name="drawer_appearance_preview_user_text">Ajută-mă să îmbunătățesc ecranul sesiunii. Arată-mi ce găsești și explică modificările.</string>
     <string name="drawer_appearance_preview_assistant_text">Am găsit problema de aranjare în `SessionView.swift`. Transcrierea și editorul de mesaje împart înălțimea disponibilă, așa că tastatura e utilă pentru a testa limitele.</string>
+    <string name="drawer_appearance_preview_changes_heading">Ce aș schimba</string>
+    <string name="drawer_appearance_preview_change_composer">Păstrează editorul de mesaje deasupra tastaturii.</string>
+    <string name="drawer_appearance_preview_change_scroll">Menține poziția de derulare pe măsură ce apare textul.</string>
+    <string name="drawer_appearance_preview_change_tools">Fă **progresul instrumentelor** ușor de urmărit.</string>
+    <string name="drawer_notifications_change_error">Nu s-au putut modifica notificările. Încearcă din nou.</string>
 </resources>

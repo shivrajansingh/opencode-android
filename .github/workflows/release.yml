@@ -2,12 +2,13 @@
 # true), at noon and 6 p.m. Central or when dispatched from dev with a bump (docs/releasing.md).
 #
 # - plan and build run repo code with read-only contents and no secrets, environment or OIDC
-#   token. build makes the unsigned bundle and reports its SHA256SUMS digest.
+#   token. build makes the unsigned bundle and APK and reports their SHA256SUMS digest.
 # - publish holds the release secrets. It checks out only .github/release/, verifies the bundle
-#   against build's digest and treats it as data: it signs and uploads it, never runs it. AWS
-#   credentials are step outputs passed to the one step that reads a secret
+#   and APK against build's digest and treats them as data: it signs and uploads them, never
+#   runs them. AWS credentials are step outputs passed to the one step that reads a secret
 #   (.github/release/with-secrets.sh); nothing goes to $GITHUB_ENV.
-# - The tag and GitHub release are made last, after Play took the build.
+# - The tag and GitHub release, which carries the signed APK, are made last, after Play took the
+#   build.
 #
 # This file and .github/release/ are the security boundary for releases. The release
 # environment only allows dev, and the AWS role trusts only this file at refs/heads/dev.
@@ -97,11 +98,12 @@ jobs:
       - name: Prefer Google's Maven Central mirror
         run: install -Dm644 .github/gradle/maven-mirror.init.gradle.kts "${GRADLE_USER_HOME:-$HOME/.gradle}/init.d/maven-mirror.init.gradle.kts"
 
-      - name: Build the unsigned release bundle
+      - name: Build the unsigned release bundle and APK
         run: |
-          ./gradlew :app:bundleRelease
+          ./gradlew :app:bundleRelease :app:assembleRelease
           mkdir -p "$RUNNER_TEMP/out"
           cp app/build/outputs/bundle/release/app-release.aab "$RUNNER_TEMP/out/opencode-android.aab"
+          cp app/build/outputs/apk/release/app-release-unsigned.apk "$RUNNER_TEMP/out/opencode-android.apk"
           # R8 renames classes in release; Play needs the mapping to show readable crash traces.
           cp app/build/outputs/mapping/release/mapping.txt "$RUNNER_TEMP/out/mapping.txt"
 
@@ -165,6 +167,19 @@ jobs:
             -- bash .github/release/sign-bundle.sh \
             "$RUNNER_TEMP/in/bundle/opencode-android.aab" "$RUNNER_TEMP/opencode-android-$OC_VERSION.aab"
 
+      - name: Sign the APK with the sideload key
+        env:
+          AWS_ACCESS_KEY_ID: ${{ steps.aws.outputs.aws-access-key-id }}
+          AWS_SECRET_ACCESS_KEY: ${{ steps.aws.outputs.aws-secret-access-key }}
+          AWS_SESSION_TOKEN: ${{ steps.aws.outputs.aws-session-token }}
+        run: |
+          mkdir "$RUNNER_TEMP/release"
+          bash .github/release/with-secrets.sh \
+            ANDROID_SIDELOAD_KEYSTORE_BASE64=opencode-android/release/ANDROID_SIDELOAD_KEYSTORE_BASE64 \
+            ANDROID_SIDELOAD_KEYSTORE_PASSWORD=opencode-android/release/ANDROID_SIDELOAD_KEYSTORE_PASSWORD \
+            -- bash .github/release/sign-apk.sh \
+            "$RUNNER_TEMP/in/bundle/opencode-android.apk" "$RUNNER_TEMP/release/opencode-android.apk"
+
       - name: Upload to Google Play
         env:
           AWS_ACCESS_KEY_ID: ${{ steps.aws.outputs.aws-access-key-id }}
@@ -181,4 +196,4 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           OC_RELEASE_TAG: ${{ needs.plan.outputs.tag }}
-        run: bash .github/release/publish-github-release.sh
+        run: bash .github/release/publish-github-release.sh "$RUNNER_TEMP/release/opencode-android.apk"

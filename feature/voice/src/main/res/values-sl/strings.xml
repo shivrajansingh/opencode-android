@@ -49,7 +49,7 @@
     <string name="voice_call_history_options_description">Možnosti zgodovine</string>
     <string name="voice_call_history_delete_all">Izbriši vse</string>
     <string name="voice_call_history_empty_title">Še ni glasovnih klicev</string>
-    <string name="voice_call_history_empty_message">Klici so shranjeni na tem telefonu, da jih lahko znova poslušate.</string>
+    <string name="voice_call_history_empty_message">Klici se shranjujejo na tej napravi (%1$s), da jih lahko znova predvajate.</string>
     <string name="voice_call_history_delete_all_confirm_title">Želite izbrisati vse glasovne klice?</string>
 
     <!-- Call replay -->
@@ -104,6 +104,7 @@
     <string name="voice_provider_state_needs_update">Posodobi OpenCode</string>
     <string name="voice_provider_state_offline">Brez povezave</string>
     <string name="voice_provider_place_phone">Ta telefon</string>
+    <string name="voice_provider_place_tablet">Ta tablica</string>
     <string name="voice_provider_brand_openai_account">Vaš račun OpenAI</string>
     <string name="voice_provider_name">%1$s na %2$s</string>
     <string name="voice_provider_subtitle">Na %1$s</string>
@@ -118,6 +119,7 @@
 
     <!-- Call failure fixes and diagnosis -->
     <string name="voice_fix_set_up_on_phone">Nastavi na tem telefonu</string>
+    <string name="voice_fix_set_up_on_tablet">Nastavi na tej tablici</string>
     <string name="voice_fix_choose_provider">Izberi ponudnika</string>
     <string name="voice_fix_update_opencode">Posodobi OpenCode</string>
     <string name="voice_diagnosis_needs_update">%1$s za glasovne klice potrebuje novejši OpenCode.</string>
@@ -128,8 +130,8 @@
     <string name="voice_diagnosis_your_server_unreachable">Vaš strežnik ni dosegljiv.</string>
     <string name="voice_diagnosis_failed">%1$s ni mogel začeti klica.</string>
     <string name="voice_diagnosis_your_server_failed">Vaš strežnik ni mogel začeti klica.</string>
-    <string name="voice_diagnosis_key_rejected">OpenAI ni sprejel ključa na tem telefonu.</string>
-    <string name="voice_diagnosis_missing_phone_key">Za klice s tega telefona dodajte svoj ključ API za %1$s.</string>
+    <string name="voice_diagnosis_key_rejected">OpenAI ni sprejel ključa na tej napravi (%1$s).</string>
+    <string name="voice_diagnosis_missing_phone_key">Dodajte svoj ključ API za %1$s za klicanje s te naprave (%2$s).</string>
 
     <!-- Call errors -->
     <string name="voice_error_microphone_denied">V nastavitvah dovolite dostop do mikrofona za pogovor s sejo.</string>

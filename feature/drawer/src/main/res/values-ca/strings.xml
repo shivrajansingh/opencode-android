@@ -47,6 +47,12 @@
     <!-- Section headers, shortcut rows and list footer -->
     <string name="drawer_section_pinned">Fixades</string>
     <string name="drawer_section_recents">Recents</string>
+    <string name="drawer_section_open">Obertes</string>
+    <string name="drawer_section_today">Avui</string>
+    <string name="drawer_section_older">Anteriors</string>
+    <string name="drawer_show_all">Mostra-ho tot</string>
+    <string name="drawer_all_projects">Tots els projectes</string>
+    <string name="drawer_new_session_in_project">Nova sessió a %1$s</string>
     <plurals name="drawer_catch_up_session_count">
         <item quantity="one">%1$d sessió</item>
         <item quantity="many">%1$d sessions</item>
@@ -85,6 +91,8 @@
 
     <!-- Drawer button -->
     <string name="drawer_button_open_sessions_description">Obre les sessions</string>
+    <string name="drawer_button_hide_sidebar_description">Amaga la barra lateral</string>
+    <string name="drawer_button_show_sidebar_description">Mostra la barra lateral</string>
     <string name="drawer_button_attention_state">Una sessió necessita la teva resposta</string>
     <string name="drawer_button_unread_state">Sessions sense llegir</string>
 
@@ -133,8 +141,6 @@
     <string name="drawer_row_unsent_sending_state">S\'està enviant</string>
 
     <!-- Errors -->
-    <string name="drawer_notifications_request_error">No s\'ha pogut demanar permís. Torna-ho a provar.</string>
-    <string name="drawer_notifications_open_settings_error">No s\'ha pogut obrir la configuració. Obre la configuració d\'Android i tria Notificacions → OpenCode.</string>
     <string name="drawer_delete_session_error">No s\'ha pogut suprimir «%1$s»</string>
     <plurals name="drawer_delete_sessions_error">
         <item quantity="one">No s\'ha pogut suprimir %1$d sessió</item>
@@ -179,4 +185,9 @@
     <!-- Appearance settings transcript preview -->
     <string name="drawer_appearance_preview_user_text">Ajuda\'m a millorar la pantalla de la sessió. Mostra\'m què hi trobes i explica els canvis.</string>
     <string name="drawer_appearance_preview_assistant_text">He trobat el problema de disposició a `SessionView.swift`. La transcripció i el redactor comparteixen l\'alçada disponible, així que el teclat és una bona prova d\'estrès.</string>
+    <string name="drawer_appearance_preview_changes_heading">El que canviaria</string>
+    <string name="drawer_appearance_preview_change_composer">Mantenir el redactor per sobre del teclat.</string>
+    <string name="drawer_appearance_preview_change_scroll">Conservar la posició de desplaçament mentre arriba text.</string>
+    <string name="drawer_appearance_preview_change_tools">Fer que el **progrés de les eines** sigui fàcil de llegir.</string>
+    <string name="drawer_notifications_change_error">No s\'han pogut canviar les notificacions. Torna-ho a provar.</string>
 </resources>

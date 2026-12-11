@@ -104,6 +104,7 @@
 
     <!-- Message menus -->
     <string name="transcript_message_select">Atlasīt</string>
+    <string name="transcript_goal_label">Mērķis</string>
     <string name="transcript_pending_send_now">Sūtīt tagad</string>
     <string name="transcript_pending_move_to_queue">Pārvietot uz rindu</string>
     <string name="transcript_message_revert_to_here">Atjaunot ziņu</string>
@@ -134,6 +135,13 @@
     <string name="transcript_tool_search">meklēt %1$s</string>
     <string name="transcript_tool_search_quoted">meklēt „%1$s“</string>
     <string name="transcript_tool_group_updates">Atjauninājumi</string>
+    <string name="transcript_thought">Doma</string>
+    <string name="transcript_thinking">Domā</string>
+    <plurals name="transcript_thought_count">
+        <item quantity="zero">%1$d domu</item>
+        <item quantity="one">%1$d doma</item>
+        <item quantity="other">%1$d domas</item>
+    </plurals>
     <plurals name="transcript_tool_group_used">
         <item quantity="zero">Izmantots %1$d instrumentu</item>
         <item quantity="one">Izmantots %1$d instruments</item>

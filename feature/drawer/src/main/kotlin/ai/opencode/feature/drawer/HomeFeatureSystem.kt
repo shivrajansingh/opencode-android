@@ -20,16 +20,20 @@ import ai.opencode.feature.system.liveactivity.VoiceLiveActivityClient
 import ai.opencode.feature.voice.VoiceFeature
 import ai.opencode.feature.composer.SharedComposerDraft
 import ai.opencode.feature.composer.SharedDraftTarget
+import ai.opencode.feature.drawer.HomeFeature.State.Indicator
+import ai.opencode.feature.drawer.HomeFeature.State.StatusSnapshot
+import ai.opencode.feature.drawer.icons.ProjectAvatarPalette
+import ai.opencode.feature.system.SessionDirectory
 import ai.opencode.feature.system.SystemAction
+import ai.opencode.feature.system.widgets.home.HomeWidgetData
+import ai.opencode.feature.system.widgets.home.HomeWidgetsClient
+import ai.opencode.server.model.OpenCodeProject
+import androidx.compose.ui.graphics.toArgb
 import ai.opencode.feature.system.SystemIntegrationClient
 import ai.opencode.feature.system.SystemPublication
 import ai.opencode.feature.system.notifications.SessionNotificationsClient
-import ai.opencode.feature.system.share.ShareCredentials
-import ai.opencode.feature.system.share.ShareInboxClient
 import ai.opencode.feature.system.share.ShareTargets
 import ai.opencode.feature.system.share.ShareTargetsPublication
-import kotlinx.coroutines.currentCoroutineContext
-import kotlinx.coroutines.isActive
 import ai.opencode.feature.system.share.ReceivedShare
 import ai.opencode.feature.system.share.ShareHandoff
 import ai.opencode.feature.system.share.resolvedShareTarget
@@ -43,20 +47,10 @@ import ai.opencode.server.model.OpenCodeSession
  * the list published to the system.
  */
 
-/**
- * The share sheet's credentials, then its sends' "done" push: the callback this phone's
- * notifications use, or none while they're off.
- */
 @Suppress("UnusedReceiverParameter")
-internal fun HomeFeature.publishShareCredentials(server: OpenCodeServer): Effect<Action> {
-    val shareInbox = dependency(ShareInboxClient)
+internal fun HomeFeature.registerForPush(server: OpenCodeServer): Effect<Action> {
     val sessionNotifications = dependency(SessionNotificationsClient)
-    return Effect.run {
-        shareInbox.publishCredentials(ShareCredentials(server), true)
-        val callbackURL = sessionNotifications.callbackURL(server)
-        if (!currentCoroutineContext().isActive) return@run
-        shareInbox.publishCredentials(ShareCredentials(server, callbackURL), false)
-    }
+    return Effect.run { sessionNotifications.register(server) }
 }
 
 internal fun HomeFeature.reduceSystem(state: State, action: Action): HomeReduced = when (action) {
@@ -178,6 +172,47 @@ internal val State.systemPublication: SystemPublication
         lastViewedSessionIDs = lastViewedSessionIDs,
         voiceAvailable = systemVoiceAvailable,
     )
+
+/** What the home-screen widgets are built from; null before the list has loaded. */
+internal data class WidgetPublication(
+    val sessions: List<OpenCodeSession>,
+    val projects: List<OpenCodeProject>,
+    val status: StatusSnapshot,
+    /** Leaving the app publishes once more, which records when the list was last live. */
+    val isInBackground: Boolean,
+)
+
+internal val State.widgetPublication: WidgetPublication?
+    get() = if (snapshotLoaded) WidgetPublication(sessions, projects, statusSnapshot(), connection.isInBackground) else null
+
+/** Hands the home-screen widgets the drawer's sessions and their status. */
+@Suppress("UnusedReceiverParameter")
+internal fun HomeFeature.publishToWidgets(publication: WidgetPublication, server: OpenCodeServer) {
+    val status = publication.status
+    // Without live activity every session reads as idle.
+    if (!status.showsActivity) return
+    val projects = publication.projects.associateBy { it.id }
+    val sessions = publication.sessions.filter { it.parentID == null && !it.isArchived }.map { session ->
+        val project = projects[session.projectID]?.takeIf { it.id != SystemPublication.GLOBAL_PROJECT_ID }
+        HomeWidgetData.Session(
+            id = session.id,
+            title = session.title,
+            projectName = project?.name,
+            projectID = project?.id,
+            badge = project?.let { ProjectAvatarPalette.resolve(it.icon?.color, isDark = false).background.toArgb() },
+            status = when (status.indicator(session)) {
+                Indicator.attention -> HomeWidgetData.Status.NeedsInput
+                Indicator.running -> HomeWidgetData.Status.Working
+                Indicator.unread -> HomeWidgetData.Status.Unread
+                Indicator.none -> HomeWidgetData.Status.Idle
+            },
+            // Whole minutes, so a streaming session doesn't redraw the widgets on every message.
+            updatedAt = session.updatedAt.toEpochMilli() / 60_000 * 60_000,
+        )
+    }
+    val kept = HomeWidgetData.Server(sessions).listed.take(HomeWidgetData.MAXIMUM_SESSIONS)
+    dependency(HomeWidgetsClient).publish(SessionDirectory.serverKey(server.persistenceID), kept)
+}
 
 /**
  * What the share sheet's targets are built from: Catch Up's card isn't the session you'd share to,

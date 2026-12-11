@@ -8,6 +8,26 @@
     <string name="session_background_work_expanded_description">Prošireno</string>
     <string name="session_background_work_open_subagent_label">Otvori sesiju subagenta</string>
     <string name="session_background_work_show_shell_label">Prikaži izlaz ljuske</string>
+    <!-- Goal capsule and panel -->
+    <string name="session_goal_show_label">Prikaži cilj</string>
+    <string name="session_goal_following">Praćenje cilja</string>
+    <string name="session_goal_paused">Cilj je pauziran</string>
+    <string name="session_goal_reached">Cilj je postignut</string>
+    <string name="session_goal_pause">Pauziraj</string>
+    <string name="session_goal_resume">Nastavi</string>
+    <string name="session_goal_clear">Očisti</string>
+    <string name="session_goal_command_failed">Nije moguće ažurirati cilj</string>
+    <string name="session_btw_show_label">Prikaži usputna pitanja</string>
+    <string name="session_btw_summary">Usputna pitanja</string>
+    <string name="session_btw_summary_answering">Odgovaranje na usputno pitanje</string>
+    <string name="session_btw_summary_unread">Novi odgovor na usputno pitanje</string>
+    <string name="session_btw_summary_failed">Nije moguće odgovoriti na usputno pitanje</string>
+    <string name="session_btw_show_answer">Prikaži odgovor</string>
+    <string name="session_btw_answering">Odgovaranje</string>
+    <string name="session_btw_failed">Nije moguće odgovoriti na to pitanje</string>
+    <string name="session_btw_empty">Model je odgovorio bez teksta.</string>
+    <string name="session_btw_copy">Kopiraj odgovor</string>
+    <string name="session_btw_forget">Zaboravi ovo pitanje</string>
     <!-- The session's images and videos, paged in the full-screen viewer -->
     <string name="session_visual_attached_image">Priložena slika</string>
     <string name="session_visual_tool_image">Slika alata</string>
@@ -71,9 +91,6 @@
     <string name="session_sheet_cost">Trošak</string>
     <string name="session_sheet_media">Mediji</string>
     <string name="session_sheet_media_value">Datoteke i veze</string>
-    <string name="session_always_notify">Uvijek obavijesti</string>
-    <string name="session_always_notify_message_phone">Obavijesti ovaj telefon kad god je odgovor spreman, čak i za poruke koje niste poslali odavde.</string>
-    <string name="session_always_notify_message_tablet">Obavijesti ovaj tablet kad god je odgovor spreman, čak i za poruke koje niste poslali odavde.</string>
     <string name="session_delete_session">Izbriši sesiju</string>
     <string name="session_rename_placeholder">Naslov</string>
     <string name="session_auto_rename">Automatski preimenuj</string>
@@ -266,9 +283,6 @@
     <string name="session_sheet_fork_failed_title">Nije moguće odvojiti u novu sesiju</string>
     <string name="session_sheet_save_export_failed">Nije moguće spremiti izvoz</string>
     <string name="session_sheet_export_failed_title">Nije moguće izvesti sesiju</string>
-    <string name="session_sheet_notifications_off_message">Najprije uključite obavijesti u postavkama.</string>
-    <string name="session_sheet_always_notify_on_failed_title">Nije moguće uključiti „Uvijek obavijesti”</string>
-    <string name="session_sheet_always_notify_off_failed_title">Nije moguće isključiti „Uvijek obavijesti”</string>
 
     <!-- Attachments -->
     <string name="session_attachment_files_unsupported">Poslužitelj ne podržava datoteke</string>

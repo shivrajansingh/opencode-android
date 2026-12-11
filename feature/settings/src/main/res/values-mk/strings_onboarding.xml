@@ -1,54 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Onboarding: Welcome -->
-    <string name="settings_onboarding_get_started">Започни</string>
-    <string name="settings_onboarding_scan_pairing_code">Скенирај код за спарување</string>
-    <string name="settings_onboarding_other_ways_title">Други начини за поврзување</string>
-    <string name="settings_onboarding_other_ways_terminal_header">Изврши го ова во терминал</string>
-    <string name="settings_onboarding_other_ways_terminal_footer">Прикажува код за скенирање или врска за залепување и работи од која било мрежа.</string>
-    <string name="settings_onboarding_other_ways_paste_link">Залепи врска за спарување</string>
-    <string name="settings_onboarding_other_ways_enter_address">Внеси адреса на сервер</string>
-    <string name="settings_onboarding_other_ways_install_header">Сè уште немаш OpenCode?</string>
-    <string name="settings_onboarding_other_ways_install">Други начини за инсталирање</string>
-    <string name="settings_onboarding_command_copy_description">Копирај %1$s</string>
-
-    <!-- Onboarding: Welcome scene accessibility labels -->
-    <string name="settings_onboarding_scene_pairing_description">Код за спарување на OpenCode на лаптоп и камера на телефон што го скенира</string>
-    <string name="settings_onboarding_scene_story_description">Некој диктира задача на телефон, OpenCode ја извршува на лаптоп и прави слика од екранот, а сликата се враќа на телефонот</string>
-
-    <!-- Onboarding: Welcome scene, mock website -->
-    <string name="settings_onboarding_site_docs">Документација</string>
-    <string name="settings_onboarding_site_headline">Агент со отворен код\nза програмирање со ВИ.</string>
-    <string name="settings_onboarding_site_subhead">Claude, GPT и Gemini — во терминал, на компјутер или телефон.</string>
-    <string name="settings_onboarding_site_platforms">macOS и Linux</string>
-    <string name="settings_onboarding_site_download_android">Преземи за Android</string>
-    <string name="settings_onboarding_site_couch_ready">спремен за на кауч →</string>
-
-    <!-- Onboarding: Welcome scene, mock desktop app -->
-    <string name="settings_onboarding_desktop_new_session">Нова сесија</string>
-    <string name="settings_onboarding_tool_exploring">Истражување</string>
-    <string name="settings_onboarding_tool_explored">Истражувано</string>
-    <string name="settings_onboarding_tool_explored_counts">1 читање, 1 пребарување</string>
-    <string name="settings_onboarding_tool_browser">Прелистувач</string>
-    <string name="settings_onboarding_tool_edit">Уреди</string>
-    <string name="settings_onboarding_tool_screenshot">Слика од екранот</string>
-    <string name="settings_onboarding_tool_running_commands">Извршување наредби</string>
-    <string name="settings_onboarding_desktop_composer_placeholder">Прашај што било, / за наредби, @ за контекст…</string>
-    <string name="settings_onboarding_desktop_composer_follow_up_placeholder">Додај дополнување, / за наредби, @ за контекст…</string>
-    <string name="settings_onboarding_desktop_back_to_app">Назад кон апликацијата</string>
-    <string name="settings_onboarding_desktop_pairing_title">Спарување</string>
-    <string name="settings_onboarding_desktop_pairing_subtitle">Поврзи друг уред со OpenCode серверот на овој компјутер.</string>
-    <string name="settings_onboarding_desktop_pair_device">Спари уред</string>
-    <string name="settings_onboarding_desktop_pair_device_message">Скенирај го кодот со апликацијата OpenCode на друг уред или копирај ја врската.</string>
-    <string name="settings_onboarding_desktop_copy_link">Копирај ја врската</string>
-    <string name="settings_onboarding_desktop_pair_expires">Истекува за 4:52 · Нов код</string>
-
-    <!-- Onboarding: Welcome scene, mock phone app -->
-    <string name="settings_onboarding_phone_new_session">Нова сесија</string>
-    <string name="settings_onboarding_phone_tool_explored_read_search">Истражувано: 1 читање, 1 пребарување</string>
-    <string name="settings_onboarding_phone_tool_explored_read">Истражувано: 1 читање</string>
-    <string name="settings_onboarding_phone_message_placeholder">Порака</string>
-
     <!-- What’s New -->
     <string name="settings_whatsnew_developer_updates">Новости за програмери</string>
     <string name="settings_whatsnew_smaller_changes">Помали промени</string>
@@ -56,28 +7,6 @@
     <string name="settings_whatsnew_options_description">Опции за „Што е ново“</string>
     <string name="settings_whatsnew_show_in_drawer">Прикажи во страничното мени</string>
     <string name="settings_whatsnew_new_state">Ново</string>
-
-    <!-- Onboarding: WelcomeCopy -->
-    <string name="settings_onboarding_headline">OpenCode\nнасекаде.</string>
-    <string name="settings_onboarding_headline_spoken">OpenCode насекаде.</string>
-    <string name="settings_onboarding_subhead">Започнувај задачи, одговарај на прашања и прегледувај промени и кога не си пред компјутер.</string>
-    <string name="settings_onboarding_instruction">На компјутерот, отвори OpenCode и оди во Поставки → Спарување.</string>
-
-    <!-- Onboarding: WelcomeStory, the mock conversation (the reply's backticks mark code) -->
-    <string name="settings_onboarding_story_prompt">Додај копче за преземање за Android и покажи ми</string>
-    <string name="settings_onboarding_story_ship_it">Објави го</string>
-    <string name="settings_onboarding_story_reply">Готово: го додадов копчето „Преземи за Android“ во `Hero.tsx` на почетната страница.</string>
-    <string name="settings_onboarding_story_title">Преземи за Android</string>
-
-    <!-- Onboarding: Welcome scene, mock desktop settings sidebar -->
-    <string name="settings_onboarding_desktop_nav_preferences">Преференци</string>
-    <string name="settings_onboarding_desktop_nav_appearance">Изглед</string>
-    <string name="settings_onboarding_desktop_nav_notifications">Известувања</string>
-    <string name="settings_onboarding_desktop_nav_shortcuts">Кратенки</string>
-    <string name="settings_onboarding_desktop_nav_projects">Проекти</string>
-    <string name="settings_onboarding_desktop_nav_worktrees">Работни простори</string>
-    <string name="settings_onboarding_desktop_nav_providers">Даватели</string>
-    <string name="settings_onboarding_desktop_nav_models">Модели</string>
 
     <!-- What’s New: WhatsNewActions -->
     <string name="settings_whatsnew_action_new_session">Нова сесија</string>
@@ -89,4 +18,57 @@
     <string name="settings_whatsnew_action_manage_servers">Управувај со сервери</string>
     <string name="settings_whatsnew_action_open_page">Отвори %1$s</string>
     <string name="settings_whatsnew_page_servers">Сервери</string>
+    <string name="settings_resonance_clipboard_empty">Таблата со исечоци е празна</string>
+    <string name="settings_resonance_link_problem">Внеси целосна врска за спарување од Поставки → Спарување или opencode pair --remote.</string>
+    <string name="settings_resonance_title">Спари со твојот компјутер</string>
+    <string name="settings_resonance_mode_label">Каде работи OpenCode</string>
+    <string name="settings_resonance_mode_desktop">Десктоп</string>
+    <string name="settings_resonance_mode_cli">CLI</string>
+    <string name="settings_resonance_desktop_step_open">Отвори го **OpenCode** на твојот компјутер</string>
+    <string name="settings_resonance_desktop_step_settings">Оди во **Поставки → Спарување**</string>
+    <string name="settings_resonance_desktop_step_pair">Кликни на **Спари уред**</string>
+    <string name="settings_resonance_cli_step_run">Изврши во твојот терминал</string>
+    <string name="settings_resonance_cli_step_scan">Скенирај го QR кодот што ќе се прикаже</string>
+    <string name="settings_resonance_step">%1$d, %2$s</string>
+    <string name="settings_resonance_copy_command">Копирај %1$s</string>
+    <string name="settings_resonance_scan_code">Скенирај код</string>
+    <string name="settings_resonance_add_manually">Додај сервер рачно</string>
+    <string name="settings_resonance_scan_hint">Насочи кон кодот на твојот компјутер</string>
+    <string name="settings_resonance_paste_link">Залепи врска</string>
+    <string name="settings_resonance_no_camera_title">Нема достапна камера</string>
+    <string name="settings_resonance_camera_off_title">Пристапот до камерата е исклучен</string>
+    <string name="settings_resonance_camera_off_message">Дозволи пристап до камерата во Поставки за да скенираш код за спарување, или залепи ја врската.</string>
+    <string name="settings_resonance_no_camera_message">Копирај ја врската што `opencode pair --remote` ја прикажува на твојот компјутер, па залепи ја овде.</string>
+    <string name="settings_resonance_pairing">Спарување…</string>
+    <string name="settings_resonance_connected">Поврзано со\n%1$s</string>
+    <string name="settings_resonance_failure_title">Не успеа спарувањето</string>
+    <string name="settings_resonance_copy_error_report">Копирај извештај за грешката</string>
+    <string name="settings_resonance_add_server">Додај сервер</string>
+    <string name="settings_resonance_link_header">Врска за спарување</string>
+    <string name="settings_resonance_link_hint">Копирај од **Поставки → Спарување** на Десктоп, или изврши `opencode pair --remote`.</string>
+    <string name="settings_resonance_name_header">Име на сервер (изборно)</string>
+    <string name="settings_resonance_name_label">Име на сервер</string>
+    <string name="settings_resonance_paste">Залепи</string>
+    <string name="settings_resonance_pasted">Залепено</string>
+    <string name="settings_resonance_connect">Поврзи се</string>
+    <string name="settings_resonance_address_header">Адреса на серверот</string>
+    <string name="settings_resonance_password_header">Лозинка (изборно)</string>
+    <string name="settings_resonance_hide_password">Сокриј лозинка</string>
+    <string name="settings_resonance_show_password">Прикажи лозинка</string>
+    <string name="settings_resonance_password_hint">За да ја видиш, изврши `opencode service get password` на компјутерот на серверот.</string>
+    <string name="settings_resonance_address_problem">Внеси важечка HTTP или HTTPS адреса на серверот.</string>
+    <string name="settings_resonance_no_link_prompt">Немате врска за спарување?</string>
+    <string name="settings_resonance_enter_address">Внеси адреса на сервер</string>
+    <string name="settings_resonance_have_link_prompt">Имате врска за спарување?</string>
+    <string name="settings_resonance_use_link">Користи врска за спарување</string>
+    <string name="settings_resonance_username_header">Корисничко име</string>
+    <string name="settings_resonance_headers_header">Заглавија</string>
+    <string name="settings_resonance_header_name">Име</string>
+    <string name="settings_resonance_header_name_description">Име на заглавие %1$d</string>
+    <string name="settings_resonance_header_value">Вредност</string>
+    <string name="settings_resonance_header_value_description">Вредност на заглавие %1$d</string>
+    <string name="settings_resonance_header_remove_description">Отстрани заглавие %1$d</string>
+    <string name="settings_resonance_header_add">Додадете заглавие</string>
+    <string name="settings_resonance_headers_detail">Се испраќаат со секое барање, за посредник пред серверот како Cloudflare Access.</string>
+    <string name="settings_resonance_pair">Спари</string>
 </resources>

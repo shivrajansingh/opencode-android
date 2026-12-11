@@ -1,12 +1,12 @@
 package ai.opencode.feature.composer
 
-import ai.opencode.core.R as CoreR
 import ai.opencode.core.motion.Motion
 import ai.opencode.core.motion.MotionPhase
 import ai.opencode.core.motion.MotionTransition
 import ai.opencode.core.motion.MotionTunables
 import ai.opencode.core.motion.rememberReduceMotion
 import ai.opencode.core.ui.OpenCodeTextStyles
+import ai.opencode.core.ui.OpenCodeColors
 import ai.opencode.core.ui.OpenCodeTheme
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.core.Animatable
@@ -16,7 +16,6 @@ import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.ExperimentalFoundationApi
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
-import androidx.compose.foundation.interaction.MutableInteractionSource
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
@@ -25,7 +24,6 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.offset
 import androidx.compose.foundation.layout.padding
-import androidx.compose.foundation.layout.requiredSize
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.gestures.scrollBy
@@ -33,7 +31,6 @@ import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.LazyListState
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.lazy.rememberLazyListState
-import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.text.input.InputTransformation
 import androidx.compose.foundation.text.input.OutputTransformation
 import androidx.compose.foundation.text.input.TextFieldBuffer
@@ -43,6 +40,7 @@ import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.SideEffect
 import androidx.compose.runtime.Stable
 import androidx.compose.runtime.State
+import androidx.compose.runtime.derivedStateOf
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.key
 import androidx.compose.runtime.mutableStateOf
@@ -52,7 +50,6 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.alpha
-import androidx.compose.ui.draw.clip
 import androidx.compose.ui.draw.drawWithContent
 import androidx.compose.ui.geometry.CornerRadius
 import androidx.compose.ui.geometry.Offset
@@ -76,10 +73,7 @@ import androidx.compose.ui.input.key.isMetaPressed
 import androidx.compose.ui.input.key.isShiftPressed
 import androidx.compose.ui.input.key.key
 import androidx.compose.ui.input.key.type
-import androidx.compose.ui.layout.LayoutCoordinates
 import androidx.compose.ui.layout.layout
-import androidx.compose.ui.layout.onGloballyPositioned
-import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.Role
@@ -92,31 +86,21 @@ import androidx.compose.ui.semantics.selected
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.AnnotatedString
 import androidx.compose.ui.text.SpanStyle
-import androidx.compose.ui.text.TextLayoutResult
-import androidx.compose.ui.text.TextMeasurer
 import androidx.compose.ui.text.TextRange
-import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.input.OffsetMapping
 import androidx.compose.ui.text.input.TransformedText
 import androidx.compose.ui.text.input.VisualTransformation
-import androidx.compose.ui.text.rememberTextMeasurer
 import androidx.compose.ui.text.style.TextOverflow
-import androidx.compose.ui.unit.Density
-import androidx.compose.ui.unit.IntOffset
 import androidx.compose.ui.unit.dp
-import androidx.compose.ui.unit.sp
 import java.util.UUID
 import kotlin.math.PI
 import kotlin.math.abs
 import kotlin.math.atan2
-import kotlin.math.ceil
 import kotlin.math.cos
-import kotlin.math.floor
 import kotlin.math.hypot
 import kotlin.math.max
 import kotlin.math.min
-import kotlin.math.roundToInt
 import kotlin.math.sin
 import kotlin.math.tan
 
@@ -125,7 +109,7 @@ import kotlin.math.tan
 /**
  * Filled wrench (skill), person (subagent), file page (file), speech bubble (session), slash square
  * (command), magnifier (no matches). Every glyph is drawn on a 24 dp grid with even-odd fill at the
- * same optical weight. Rows use 22 dp, chips 14 dp ([AutocompleteChipMetrics.iconSize]).
+ * same optical weight, at 22 dp.
  */
 @Composable
 fun AutocompleteKindIcon(
@@ -353,11 +337,6 @@ object AutocompleteKindPaths {
 
 private fun rgb(r: Int, g: Int, b: Int) = Color(r, g, b)
 
-private fun tone(value: Double): Color {
-    val t = value.roundToInt().coerceIn(0, 255)
-    return Color(t, t, min(255, t + 3))
-}
-
 // MARK: - Panel
 
 /** The panel's height above the composer bar (dp): its rows up to [ComposerAutocompleteTunables.maxRows] and the top inset; 0 when closed. */
@@ -387,7 +366,7 @@ fun rememberAutocompletePanelHeight(state: ComposerAutocompleteState): State<Flo
         }
         height.animateTo(target, spec)
     }
-    return height.asState()
+    return remember { derivedStateOf { height.value.coerceAtLeast(0f) } }
 }
 
 /**
@@ -410,7 +389,7 @@ fun ComposerAutocompletePanel(
         modifier
             .fillMaxWidth()
             .layout { measurable, constraints ->
-                val heightPx = height().dp.roundToPx()
+                val heightPx = height().dp.roundToPx().coerceAtLeast(0)
                 val placeable = measurable.measure(constraints.copy(minHeight = heightPx, maxHeight = heightPx))
                 layout(placeable.width, heightPx) { placeable.place(0, 0) }
             }
@@ -633,106 +612,24 @@ private fun TitleAndLabel(
     }
 }
 
-// MARK: - Inline chips
-
-/** The inline chip font: 15 sp medium. */
-val AutocompleteChipTextStyle: TextStyle = TextStyle(fontSize = AutocompleteChipMetrics.fontSize.sp, fontWeight = FontWeight.Medium)
+// MARK: - Inline mentions
 
 /**
- * A solid opaque inline chip placed over its token range in the composer text. Tapping it removes
- * the chip; TalkBack reads its kind and title.
- */
-@Composable
-fun AutocompleteChip(
-    chip: ComposerAutocompleteChip,
-    onActivate: (UUID) -> Unit,
-    modifier: Modifier = Modifier,
-) {
-    val colors = OpenCodeTheme.colors
-    val isDark = colors.isDark
-    val background = tone(if (isDark) AutocompleteChipMetrics.chipToneDark else AutocompleteChipMetrics.chipToneLight)
-    val iconColor = if (isDark) rgb(212, 212, 216) else colors.text.copy(alpha = colors.text.alpha * 0.82f)
-    val titleColor = if (isDark) rgb(242, 242, 244) else colors.text
-    val label = chip.item.accessibilityLabel
-    Row(
-        modifier
-            .clip(RoundedCornerShape(AutocompleteChipMetrics.cornerRadius.dp))
-            .background(background)
-            .clickable(
-                interactionSource = remember { MutableInteractionSource() },
-                indication = null,
-                onClickLabel = stringResource(CoreR.string.common_remove),
-                role = Role.Button,
-            ) { onActivate(chip.id) }
-            .semantics(mergeDescendants = true) { contentDescription = label }
-            .testTag("composer-chip-${chip.item.id}")
-            .padding(start = AutocompleteChipMetrics.leadingPad.dp, end = AutocompleteChipMetrics.trailingPad.dp),
-        verticalAlignment = Alignment.CenterVertically,
-    ) {
-        AutocompleteKindIcon(chip.item.kind, AutocompleteChipMetrics.iconSize, iconColor)
-        Spacer(Modifier.width(AutocompleteChipMetrics.gap.dp))
-        Text(
-            chip.item.title,
-            modifier = Modifier.clearAndSetSemantics {},
-            style = AutocompleteChipTextStyle,
-            color = titleColor,
-            maxLines = 1,
-            softWrap = false,
-            overflow = TextOverflow.Ellipsis,
-        )
-    }
-}
-
-/**
- * How the draft is drawn while Composer Autocomplete is on: the active trigger tinted, and each
- * chip token's ink hidden, kept on one line and padded to its chip's exact width so the chip
- * overlay covers it.
+ * How the draft is drawn while Composer Autocomplete is on: the active trigger tinted and chosen
+ * mentions coloured by kind.
  */
 data class AutocompleteTextStyling(
     val text: String,
-    val trigger: AutocompleteChipRun?,
+    val trigger: TextRange?,
     val triggerColor: Color,
-    val chips: List<AutocompleteChipRun>,
-    /** Chips drawn from the start of the next line: the space before each becomes a line break. */
-    val breaksBefore: Set<UUID> = emptySet(),
-    /** The width of the space before a chip in the base font (px), for [ComposerAutocompleteTextBridge.updateLineBreaks]. */
-    val spaceWidthPx: Float = 0f,
-) {
-    /**
-     * The text as the field lays it out: [text] with the same-length substitutions the
-     * transformations make (non-breaking chip tokens, line breaks before [breaksBefore]).
-     */
-    val visualText: String by lazy {
-        val chars = text.toCharArray()
-        for (run in chips) {
-            if (run.end > chars.size || run.end <= run.start) continue
-            text.substring(run.start, run.end).toNonBreaking().forEachIndexed { i, ch -> chars[run.start + i] = ch }
-            if (run.chip?.id in breaksBefore && run.start > 0 && text[run.start - 1] == ' ') chars[run.start - 1] = '\n'
-        }
-        String(chars)
-    }
-}
-
-/** One styled run: a trigger or a chip token at UTF-16 `start until end`. */
-data class AutocompleteChipRun(
-    val chip: ComposerAutocompleteChip?,
-    val start: Int,
-    val end: Int,
-    /** The chip's full width in px (0 for a trigger). */
-    val chipWidthPx: Float = 0f,
-    /** The token's shrunk font size when it was wider than its chip, else null. */
-    val fontSize: androidx.compose.ui.unit.TextUnit? = null,
-    /** Extra advance after the token's last character, so layout reserves the chip's width. */
-    val extraSpacing: androidx.compose.ui.unit.TextUnit = 0.sp,
+    val mentions: List<AnnotatedString.Range<SpanStyle>>,
 )
 
 /**
  * Bridges the composer's text field with Composer Autocomplete.
  * - tints the active `@` or `/` trigger (`#9cc0ff` dark, system blue light);
- * - keeps chip tokens whole on one line (non-breaking characters) and reserves each chip's
- *   exact width ([outputTransformation] / [visualTransformation]);
- * - draws the solid chips over their token ranges ([AutocompleteInlineChips]);
- * - deletes a chip whole on a single backspace and confirms Return/Tab while the list is
+ * - colours chosen mentions by kind ([outputTransformation] / [visualTransformation]);
+ * - deletes a mention whole on a single backspace and confirms Return/Tab while the list is
  *   open ([inputTransformation] / [shouldChangeText]);
  * - handles hardware ↑/↓, Escape, Tab and Return ([handleKeyEvent]);
  * - reports the caret ([selectionDidChange] / [notifyCaretAfterEdit]).
@@ -755,22 +652,9 @@ class ComposerAutocompleteTextBridge {
     var onDeleteChip: ((UUID) -> Unit)? = null
     var onCaretChanged: ((Int?) -> Unit)? = null
 
-    /**
-     * Chips that would wrap mid-token where they stand, so they start the next line instead. Kept
-     * by [updateLineBreaks] from each layout.
-     */
-    var breaksBefore: Set<UUID> by mutableStateOf(emptySet())
-        internal set
-
     /** The latest styling, published by [rememberAutocompleteTextStyling]; read by the transformations. */
     var styling: AutocompleteTextStyling? by mutableStateOf(null)
         internal set
-
-    /** The text field's latest layout (pass it from `onTextLayout`). */
-    var textLayout: TextLayoutResult? by mutableStateOf(null)
-
-    /** The inner text field's coordinates ([autocompleteTextAnchor]). */
-    var textCoordinates: LayoutCoordinates? by mutableStateOf(null)
 
     private var isUpdatingProgrammaticText = false
     private var lastSentCaretOffset: Int? = null
@@ -924,108 +808,37 @@ class ComposerAutocompleteTextBridge {
         }
     }
 
-    /**
-     * Builds the styling for [text]: measures each chip's title in [AutocompleteChipTextStyle] and
-     * its token in [baseStyle], shrinking the token's font when it is wider than its chip and
-     * padding its last character's advance to the chip's width.
-     */
-    fun buildStyling(
-        text: String,
-        baseStyle: TextStyle,
-        measurer: TextMeasurer,
-        density: Density,
-        maxTextWidthPx: Float,
-        isDark: Boolean,
-    ): AutocompleteTextStyling {
-        val triggerColor = if (isDark) Color(156, 192, 255) else Color(0, 122, 255)
+    /** Builds the styling for [text]. */
+    fun buildStyling(text: String, colors: OpenCodeColors): AutocompleteTextStyling {
+        val triggerColor = if (colors.isDark) Color(156, 192, 255) else Color(0, 122, 255)
         val trigger = activeTrigger?.takeIf { isOpen && it.utf16Start >= 0 && it.utf16End <= text.length && it.utf16End > it.utf16Start }
-            ?.let { AutocompleteChipRun(null, it.utf16Start, it.utf16End) }
-        val maxTextWidthDp = (maxTextWidthPx / density.density).toDouble()
-        val runs = AutocompleteTrigger.resolvedChipRanges(text, chips)
-            .filter { it.end <= text.length && it.length > 0 }
-            .map { entry ->
-                val titleWidthDp = measurer.measure(entry.chip.item.title, AutocompleteChipTextStyle, softWrap = false, maxLines = 1, density = density)
-                    .size.width / density.density
-                val targetWidthPx = (AutocompleteChipMetrics.width(titleWidthDp.toDouble(), maxTextWidthDp) * density.density).toFloat()
-                val token = text.substring(entry.start, entry.end).toNonBreaking()
-                var style = baseStyle
-                var rawWidth = ceil(measurer.measure(token, style, softWrap = false, maxLines = 1, density = density).size.width.toDouble()).toFloat()
-                var fontSize: androidx.compose.ui.unit.TextUnit? = null
-                val baseSize = baseStyle.fontSize.takeIf { it.isSp }?.value ?: 17f
-                if (rawWidth > targetWidthPx && rawWidth > 1) {
-                    val scaled = max(8f, floor(baseSize * (targetWidthPx / rawWidth)))
-                    fontSize = scaled.sp
-                    style = style.copy(fontSize = scaled.sp)
-                    rawWidth = ceil(measurer.measure(token, style, softWrap = false, maxLines = 1, density = density).size.width.toDouble()).toFloat()
-                }
-                val extraPx = max(0f, targetWidthPx - rawWidth)
-                val extra = with(density) { extraPx.toSp() }
-                AutocompleteChipRun(entry.chip, entry.start, entry.end, targetWidthPx, fontSize, extra)
-            }
-        val spaceWidthPx = measurer.measure(" ", baseStyle, softWrap = false, maxLines = 1, density = density).size.width.toFloat()
-        val chipIDs = runs.mapNotNull { it.chip?.id }.toSet()
-        return AutocompleteTextStyling(text, trigger, triggerColor, runs, breaksBefore.intersect(chipIDs), spaceWidthPx)
-    }
-
-    /**
-     * Keeps each chip whole on one line (call it from the field's `onTextLayout`). The
-     * non-breaking substitutions remove the common break opportunities inside a token; any
-     * other (after `/`, `?`, an en dash, between CJK characters…) still lets a chip split at a
-     * line's end. Such a chip starts the next line instead: the space before it is drawn as a
-     * line break (same length, so offsets and the caret are unchanged) until the chip fits
-     * after the previous line again.
-     */
-    fun updateLineBreaks(layout: TextLayoutResult) {
-        val current = styling ?: return
-        if (!isEnabled || layout.layoutInput.text.length != current.text.length) return
-        val constraints = layout.layoutInput.constraints
-        if (!constraints.hasBoundedWidth) return
-        val maxWidth = constraints.maxWidth.toFloat()
-        val next = current.breaksBefore.toMutableSet()
-        for (run in current.chips) {
-            val id = run.chip?.id ?: continue
-            if (run.start <= 0 || current.text[run.start - 1] != ' ' || run.end > current.text.length) {
-                next -= id
-                continue
-            }
-            val startLine = layout.getLineForOffset(run.start)
-            if (id in current.breaksBefore) {
-                // Restored to a space, would it sit whole after the previous line's text?
-                val fits = startLine == 0 ||
-                    layout.getLineRight(startLine - 1) + current.spaceWidthPx + run.chipWidthPx <= maxWidth - 1f
-                if (fits) next -= id
-            } else if (layout.getLineForOffset(run.end - 1) != startLine) {
-                next += id
-            }
+            ?.let { TextRange(it.utf16Start, it.utf16End) }
+        val mentions = mutableListOf<AnnotatedString.Range<SpanStyle>>()
+        for (entry in AutocompleteTrigger.resolvedChipRanges(text, chips)) {
+            val style = mentionStyle(entry.chip.item.kind, colors) ?: continue
+            mentions += AnnotatedString.Range(style, entry.start, entry.end)
         }
-        if (next != breaksBefore) breaksBefore = next
+        return AutocompleteTextStyling(text, trigger, triggerColor, mentions)
     }
 
-    /** Applies [styling] to a buffer or builder: styles plus same-length non-breaking replacements. */
-    private inline fun applyStyling(
-        styling: AutocompleteTextStyling,
-        length: Int,
-        addStyle: (SpanStyle, Int, Int) -> Unit,
-        replace: (Int, Int, String) -> Unit,
-    ) {
+    private fun mentionStyle(kind: AutocompleteItem.Kind, colors: OpenCodeColors): SpanStyle? = when (kind) {
+        AutocompleteItem.Kind.Agent -> SpanStyle(color = colors.syntaxType)
+        AutocompleteItem.Kind.File -> SpanStyle(color = colors.syntaxNumber)
+        AutocompleteItem.Kind.Session -> SpanStyle(color = colors.secondaryText, fontWeight = FontWeight.Medium)
+        else -> null
+    }
+
+    private inline fun applyStyling(styling: AutocompleteTextStyling, length: Int, addStyle: (SpanStyle, Int, Int) -> Unit) {
         styling.trigger?.let { if (it.end <= length) addStyle(SpanStyle(color = styling.triggerColor), it.start, it.end) }
-        for (run in styling.chips) {
-            if (run.end > length) continue
-            replace(run.start, run.end, styling.text.substring(run.start, run.end).toNonBreaking())
-            addStyle(SpanStyle(color = Color.Transparent, fontSize = run.fontSize ?: androidx.compose.ui.unit.TextUnit.Unspecified), run.start, run.end)
-            if (run.extraSpacing.value > 0f) addStyle(SpanStyle(letterSpacing = run.extraSpacing), run.end - 1, run.end)
-            if (run.chip?.id in styling.breaksBefore && run.start > 0 && styling.text[run.start - 1] == ' ') {
-                replace(run.start - 1, run.start, "\n")
-            }
-        }
+        for (mention in styling.mentions) addStyle(mention.item, mention.start, mention.end)
     }
 
-    /** For a `TextFieldState` field: hides chip ink, keeps tokens whole and tints the trigger. */
+    /** For a `TextFieldState` field: tints the trigger and colours mentions. */
     val outputTransformation: OutputTransformation = object : OutputTransformation {
         override fun TextFieldBuffer.transformOutput() {
             val current = styling ?: return
             if (!isEnabled || current.text != asCharSequence().toString()) return
-            applyStyling(current, length, { style, s, e -> addStyle(style, s, e) }, { s, e, r -> replace(s, e, r) })
+            applyStyling(current, length) { style, s, e -> addStyle(style, s, e) }
         }
     }
 
@@ -1035,120 +848,32 @@ class ComposerAutocompleteTextBridge {
         if (!isEnabled || current == null || current.text != input.text) {
             TransformedText(input, OffsetMapping.Identity)
         } else {
-            val chars = input.text.toCharArray()
-            val builder = AnnotatedString.Builder()
-            val spans = mutableListOf<Triple<SpanStyle, Int, Int>>()
-            applyStyling(current, chars.size, { style, s, e -> spans += Triple(style, s, e) }) { s, _, r ->
-                r.forEachIndexed { i, ch -> chars[s + i] = ch }
-            }
-            builder.append(String(chars))
-            for (span in input.spanStyles) builder.addStyle(span.item, span.start, span.end)
-            for ((style, s, e) in spans) builder.addStyle(style, s, e)
+            val builder = AnnotatedString.Builder(input)
+            applyStyling(current, input.text.length) { style, s, e -> builder.addStyle(style, s, e) }
             TransformedText(builder.toAnnotatedString(), OffsetMapping.Identity)
         }
     }
-
-    /** The chip's rect in the text field's layout, in px. */
-    fun chipRectPx(run: AutocompleteChipRun, layout: TextLayoutResult, density: Density): Rect? {
-        if (run.end > layout.layoutInput.text.length || run.end <= run.start) return null
-        val first = layout.getBoundingBox(run.start)
-        val last = layout.getBoundingBox(run.end - 1)
-        val line = layout.getLineForOffset(run.start)
-        val midY = (layout.getLineTop(line) + layout.getLineBottom(line)) / 2f
-        val minX = min(first.left, last.left)
-        val fieldWidth = layout.size.width.toFloat()
-        val width = run.chipWidthPx
-        val height = (AutocompleteChipMetrics.scaledHeight(chipLineHeightDp) * density.density).toFloat()
-        val y = midY - height / 2f
-        val clampedX = min(max(0f, minX), max(0f, fieldWidth - width))
-        return Rect(
-            clampedX.roundToInt().toFloat(),
-            y.roundToInt().toFloat(),
-            (clampedX + width).roundToInt().toFloat(),
-            (y + height).roundToInt().toFloat(),
-        )
-    }
-
-    /** The chip font's line height in dp, measured by [rememberAutocompleteTextStyling]. */
-    internal var chipLineHeightDp: Double = 18.0
 }
-
-private fun String.toNonBreaking(): String = buildString(length) {
-    for (ch in this@toNonBreaking) {
-        append(
-            when (ch) {
-                ' ' -> '\u00A0'
-                '-' -> '\u2011'
-                else -> ch
-            },
-        )
-    }
-}
-
-/** Records the inner text field's coordinates for chip slots (put it on the text field). */
-fun Modifier.autocompleteTextAnchor(bridge: ComposerAutocompleteTextBridge): Modifier =
-    onGloballyPositioned { bridge.textCoordinates = it }
 
 /**
- * Measures and publishes the draft's styling to [bridge], so its
- * [ComposerAutocompleteTextBridge.outputTransformation] / `visualTransformation` and
- * [AutocompleteInlineChips] agree. Call it in the text input with its text and style.
+ * Builds and publishes the draft's styling to [bridge] for its
+ * [ComposerAutocompleteTextBridge.outputTransformation] / `visualTransformation`. Call it in the
+ * text input with its text.
  */
 @Composable
-fun rememberAutocompleteTextStyling(
-    bridge: ComposerAutocompleteTextBridge,
-    text: String,
-    baseStyle: TextStyle,
-): AutocompleteTextStyling? {
-    val measurer = rememberTextMeasurer()
-    val density = LocalDensity.current
-    val isDark = OpenCodeTheme.colors.isDark
-    val widthPx = bridge.textCoordinates?.size?.width?.toFloat() ?: 0f
-    val maxTextWidthPx = max(80f * density.density, widthPx)
+fun rememberAutocompleteTextStyling(bridge: ComposerAutocompleteTextBridge, text: String): AutocompleteTextStyling? {
+    val colors = OpenCodeTheme.colors
     val enabled = bridge.isEnabled
     val chips = bridge.chips
     val trigger = bridge.activeTrigger
     val open = bridge.isOpen
-    val breaks = bridge.breaksBefore
-    val styling = remember(enabled, text, chips, trigger, open, baseStyle, density, maxTextWidthPx, isDark, breaks) {
-        if (!enabled) null else bridge.buildStyling(text, baseStyle, measurer, density, maxTextWidthPx, isDark)
-    }
-    val lineHeightDp = remember(density) {
-        measurer.measure("Ag", AutocompleteChipTextStyle, density = density).size.height / density.density.toDouble()
+    val styling = remember(enabled, text, chips, trigger, open, colors) {
+        if (!enabled) null else bridge.buildStyling(text, colors)
     }
     SideEffect {
-        bridge.chipLineHeightDp = lineHeightDp
         if (bridge.styling != styling) bridge.styling = styling
     }
     return styling
-}
-
-/**
- * Draws the solid inline chips over their token ranges. Place it in the text field's decoration
- * box, over the inner text field, at its origin.
- */
-@Composable
-fun AutocompleteInlineChips(bridge: ComposerAutocompleteTextBridge, modifier: Modifier = Modifier) {
-    val styling = bridge.styling ?: return
-    val layout = bridge.textLayout ?: return
-    if (!bridge.isEnabled || styling.chips.isEmpty() || layout.layoutInput.text.text != styling.visualText) return
-    val density = LocalDensity.current
-    Box(modifier) {
-        for (run in styling.chips) {
-            val chip = run.chip ?: continue
-            val rect = bridge.chipRectPx(run, layout, density) ?: continue
-            if (rect.isEmpty) continue
-            key(chip.id) {
-                AutocompleteChip(
-                    chip = chip,
-                    onActivate = { bridge.onDeleteChip?.invoke(it) },
-                    modifier = Modifier
-                        .offset { IntOffset(rect.left.roundToInt(), rect.top.roundToInt()) }
-                        .requiredSize(with(density) { rect.width.toDp() }, with(density) { rect.height.toDp() }),
-                )
-            }
-        }
-    }
 }
 
 /** The session view's `syncComposerAutocomplete(state:)`: mirrors [state] into [bridge] and routes its callbacks to [send]. */

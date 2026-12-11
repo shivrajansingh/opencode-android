@@ -136,8 +136,8 @@ class JustifiedImageRows(rawAspects: List<Float>, width: Float, loneMaxHeight: F
             frames = listOf(Rect(0f, 0f, min(width, h * aspects[0]), h))
             height = h
         } else {
-            val target = width * 0.6f
-            val maxHeight = width * 0.9f
+            val target = min(width * 0.6f, rowTargetHeight)
+            val maxHeight = min(width * 0.9f, singleMaxHeight)
             // A row's height when it fills the width, and its cost: how far it is from the
             // target, and a steep price for a row that can't fill.
             fun rowHeight(start: Int, end: Int): Float {
@@ -199,7 +199,9 @@ class JustifiedImageRows(rawAspects: List<Float>, width: Float, loneMaxHeight: F
         const val cornerRadius: Float = 14f
         /** Shapes are laid out within this range: a stranger one gets a tile at its edge. */
         val aspectRange: ClosedFloatingPointRange<Float> = 0.2f..8f
-        /** A lone image may stand this tall (a phone screenshot would otherwise run to two screens). */
-        const val singleMaxHeight: Float = 520f
+        /** A lone image or a row stands at most this tall, as a Markdown image does; the viewer shows the full size. */
+        const val singleMaxHeight: Float = 360f
+        /** Rows aim for this height at most, so a column wider than a phone fits more images to a row. */
+        const val rowTargetHeight: Float = 280f
     }
 }

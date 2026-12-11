@@ -49,7 +49,7 @@
     <string name="voice_call_history_options_description">通话记录选项</string>
     <string name="voice_call_history_delete_all">全部删除</string>
     <string name="voice_call_history_empty_title">暂无语音通话</string>
-    <string name="voice_call_history_empty_message">通话会保存在此手机上，方便你回放。</string>
+    <string name="voice_call_history_empty_message">通话会保存在此%1$s上，方便你回放。</string>
     <string name="voice_call_history_delete_all_confirm_title">删除所有语音通话？</string>
 
     <!-- Call replay -->
@@ -98,6 +98,7 @@
     <string name="voice_provider_state_needs_update">更新 OpenCode</string>
     <string name="voice_provider_state_offline">离线</string>
     <string name="voice_provider_place_phone">此手机</string>
+    <string name="voice_provider_place_tablet">此平板</string>
     <string name="voice_provider_brand_openai_account">你的 OpenAI 账户</string>
     <string name="voice_provider_name">%2$s 上的 %1$s</string>
     <string name="voice_provider_subtitle">在 %1$s 上</string>
@@ -112,6 +113,7 @@
 
     <!-- Call failure fixes and diagnosis -->
     <string name="voice_fix_set_up_on_phone">在此手机上设置</string>
+    <string name="voice_fix_set_up_on_tablet">在此平板上设置</string>
     <string name="voice_fix_choose_provider">选择提供商</string>
     <string name="voice_fix_update_opencode">更新 OpenCode</string>
     <string name="voice_diagnosis_needs_update">%1$s 需要更新 OpenCode 才能进行语音通话。</string>
@@ -122,8 +124,8 @@
     <string name="voice_diagnosis_your_server_unreachable">无法连接到你的服务器。</string>
     <string name="voice_diagnosis_failed">%1$s 无法发起通话。</string>
     <string name="voice_diagnosis_your_server_failed">你的服务器无法发起通话。</string>
-    <string name="voice_diagnosis_key_rejected">OpenAI 拒绝了此手机上的密钥。</string>
-    <string name="voice_diagnosis_missing_phone_key">添加你的 %1$s API 密钥，即可从此手机发起通话。</string>
+    <string name="voice_diagnosis_key_rejected">OpenAI 未接受此%1$s上的密钥。</string>
+    <string name="voice_diagnosis_missing_phone_key">添加你的 %1$s API 密钥，即可从此%2$s发起通话。</string>
 
     <!-- Call errors -->
     <string name="voice_error_microphone_denied">请在设置中允许访问麦克风，即可与会话进行语音交流。</string>

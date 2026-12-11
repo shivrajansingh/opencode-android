@@ -7,7 +7,9 @@ import ai.opencode.core.haptics.Haptic
 import ai.opencode.core.haptics.HapticsClient
 import ai.opencode.core.sharing.AllExperiments
 import ai.opencode.core.sharing.SharedKey
+import ai.opencode.core.sharing.SessionListGrouping
 import ai.opencode.core.sharing.SharedKeys
+import ai.opencode.core.sharing.TranscriptVerbosity
 import ai.opencode.core.sharing.allExperimentsSkips
 import ai.opencode.core.sharing.restoreFromAll
 import ai.opencode.core.sharing.shared
@@ -79,17 +81,20 @@ class HomeSettingsFeature : Reducer<HomeSettingsFeature.State, HomeSettingsFeatu
         data class OpenAIAPIKeyChanged(val key: String?) : Action
         data class XaiAPIKeyChanged(val key: String?) : Action
         data class VerifiedVoiceKeyFingerprintChanged(val fingerprint: String?) : Action
-        data object OnboardingPlaygroundOpened : Action
-        /** Settings › Experimental › Show Welcome (Welcome Preview). */
-        data object WelcomeOpened : Action
         data class AppThemeChanged(val theme: AppTheme) : Action
         data class AppearanceColorSchemeChanged(val scheme: AppearanceColorScheme) : Action
         /** Settings › Language: null follows the system. */
         data class AppLanguageChanged(val locale: Locale?) : Action
         data class ReturnKeySendsChanged(val on: Boolean) : Action
+        data class ShowThinkingChanged(val on: Boolean) : Action
+        data class TranscriptVerbosityChanged(val verbosity: TranscriptVerbosity) : Action
         data class AgentSelectionChanged(val on: Boolean) : Action
+        data class DictationChanged(val on: Boolean) : Action
         /** Agent Selection: the agent new sessions start with ("" is the server's). */
         data class DefaultAgentChanged(val id: String) : Action
+        data class SessionListShowsOpenChanged(val on: Boolean) : Action
+        data class SessionListGroupingChanged(val grouping: SessionListGrouping) : Action
+        data class SessionListServerShownChanged(val serverID: String, val on: Boolean) : Action
     }
 
     private val haptics by Dependency(HapticsClient)
@@ -206,7 +211,6 @@ class HomeSettingsFeature : Reducer<HomeSettingsFeature.State, HomeSettingsFeatu
             is Action.XaiAPIKeyChanged -> setShared(SharedKeys.xaiAPIKey, action.key)
             is Action.VerifiedVoiceKeyFingerprintChanged ->
                 setShared(SharedKeys.verifiedVoiceKeyFingerprint, action.fingerprint)
-            Action.OnboardingPlaygroundOpened, Action.WelcomeOpened -> Unit
             is Action.AppThemeChanged ->
                 // The theme cross-fades in place: OpenCodeAppTheme observes the key.
                 if (setShared(ThemeSharedKeys.appTheme, action.theme)) haptics.play(Haptic.selection)
@@ -219,8 +223,18 @@ class HomeSettingsFeature : Reducer<HomeSettingsFeature.State, HomeSettingsFeatu
                 return Reduced(state, Effect.run { client.set(action.locale) })
             }
             is Action.ReturnKeySendsChanged -> setShared(SharedKeys.returnKeySends, action.on)
+            is Action.ShowThinkingChanged -> setShared(SharedKeys.showThinking, action.on)
+            is Action.TranscriptVerbosityChanged -> setShared(SharedKeys.transcriptVerbosity, action.verbosity)
             is Action.AgentSelectionChanged -> setShared(SharedKeys.agentSelection, action.on)
+            is Action.DictationChanged -> setShared(SharedKeys.dictation, action.on)
             is Action.DefaultAgentChanged -> setShared(SharedKeys.defaultAgentID, action.id)
+            is Action.SessionListShowsOpenChanged -> setShared(SharedKeys.sessionListShowsOpen, action.on)
+            is Action.SessionListGroupingChanged ->
+                if (setShared(SharedKeys.sessionListGrouping, action.grouping)) haptics.play(Haptic.selection)
+            is Action.SessionListServerShownChanged -> {
+                val hidden = shared(SharedKeys.sessionListHiddenServerIDs).value
+                setShared(SharedKeys.sessionListHiddenServerIDs, if (action.on) hidden - action.serverID else hidden + action.serverID)
+            }
         }
         return Reduced(state, Effect.none())
     }

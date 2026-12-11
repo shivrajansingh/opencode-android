@@ -7,6 +7,8 @@
 
     <!-- Appearance › Themes -->
     <string name="settings_themes_title">Themes</string>
+    <string name="settings_themes_search_placeholder">Search Themes</string>
+    <string name="settings_themes_no_matches">No Matching Themes</string>
     <string name="settings_themes_preview_description">Transcript preview</string>
     <string name="settings_themes_preview_user_message">Help me improve the session screen. Show me what you find and explain the changes.</string>
     <string name="settings_themes_preview_reply">I found the layout issue in %1$s. The transcript and composer share the available height, so the keyboard is a useful stress test.</string>
@@ -52,29 +54,41 @@
 
     <!-- Notifications -->
     <string name="settings_notifications_title">Notifications</string>
-    <string name="settings_notifications_device_header">This %1$s</string>
-    <string name="settings_notifications_device_footer">Notifications go through a relay that stores nothing. Only sessions started on this %1$s notify it.</string>
-    <string name="settings_notifications_allow">Allow Notifications</string>
+    <string name="settings_notifications_notify_about">Notify About</string>
+    <string name="settings_notifications_level_all">Everything</string>
+    <string name="settings_notifications_level_attention">Only When It Needs Me</string>
+    <string name="settings_notifications_off_footer">Get a notification when a session finishes, asks a question or needs permission.</string>
+    <string name="settings_notifications_blocked_footer">Notifications are turned off for OpenCode in Android settings.</string>
+    <string name="settings_notifications_unsupported_footer">This server doesn’t support notifications. Update OpenCode on your computer.</string>
     <string name="settings_notifications_open_android_settings">Open Android Settings</string>
-    <string name="settings_notifications_turn_on">Turn On Notifications</string>
-    <string name="settings_notifications_server_header">Server</string>
-    <string name="settings_notifications_set_up_footer">Opens a session that asks OpenCode to install the plugin. Send it, then check again.</string>
-    <string name="settings_notifications_plugin_needed_footer">The server needs the OpenCode notify plugin.</string>
-    <string name="settings_notifications_notify_plugin">Notify Plugin</string>
-    <string name="settings_notifications_plugin_installed">Installed</string>
-    <string name="settings_notifications_plugin_not_running">Not running</string>
-    <string name="settings_notifications_plugin_not_installed">Not installed</string>
-    <string name="settings_notifications_plugin_check_failed">Couldn’t check status</string>
-    <string name="settings_notifications_set_up">Set Up with OpenCode</string>
-    <string name="settings_notifications_check_again">Check Again</string>
 
     <!-- Sessions -->
     <string name="settings_sessions_title">Sessions</string>
     <string name="settings_sessions_composer_header">Composer</string>
     <string name="settings_sessions_return_key_sends">Return Key Sends</string>
+    <string name="settings_sessions_dictation">Dictation</string>
+    <string name="settings_sessions_transcript_header">Transcript</string>
+    <string name="settings_sessions_verbosity">Verbosity</string>
+    <string name="settings_sessions_verbosity_low">Low</string>
+    <string name="settings_sessions_verbosity_medium">Medium</string>
+    <string name="settings_sessions_verbosity_high">High</string>
+    <string name="settings_sessions_verbosity_low_summary">Tool calls fold into one line.</string>
+    <string name="settings_sessions_verbosity_medium_summary">Each tool call gets its own line.</string>
+    <string name="settings_sessions_verbosity_high_summary">Shell commands, edits and thoughts also show their details.</string>
+    <string name="settings_sessions_show_thinking">Show Thinking</string>
     <string name="settings_sessions_new_sessions_header">New Sessions</string>
     <string name="settings_sessions_server_default">Server Default</string>
     <string name="settings_sessions_default_agent">Default Agent</string>
+    <string name="settings_sessions_list_header">Session List</string>
+    <string name="settings_sessions_group_by">Group By</string>
+    <string name="settings_sessions_open_sessions">Open Sessions</string>
+    <string name="settings_sessions_open_sessions_footer">Open Sessions keeps the sessions you open at the top of the list until you close them.</string>
+    <string name="settings_sessions_servers_header">Show Sessions From</string>
+    <string name="settings_sessions_servers_footer">The session list also shows sessions from your other servers. Opening one switches to its server.</string>
+    <plurals name="settings_sessions_servers_show_all">
+        <item quantity="one">Show All %1$d Servers</item>
+        <item quantity="other">Show All %1$d Servers</item>
+    </plurals>
 
 
     <!-- Shared values -->
@@ -134,6 +148,7 @@
     <!-- Voice › API Key -->
     <string name="settings_voice_account_title">Your OpenAI Account</string>
     <string name="settings_voice_account_place">On This Phone</string>
+    <string name="settings_voice_account_place_tablet">On This Tablet</string>
     <string name="settings_voice_account_key_footer">Calls use your OpenAI account instead of a server.</string>
     <string name="settings_voice_account_use_for_calls">Use for Calls</string>
 

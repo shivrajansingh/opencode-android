@@ -47,6 +47,12 @@
     <!-- Section headers, shortcut rows and list footer -->
     <string name="drawer_section_pinned">Fissate</string>
     <string name="drawer_section_recents">Recenti</string>
+    <string name="drawer_section_open">Aperte</string>
+    <string name="drawer_section_today">Oggi</string>
+    <string name="drawer_section_older">Meno recenti</string>
+    <string name="drawer_show_all">Mostra tutto</string>
+    <string name="drawer_all_projects">Tutti i progetti</string>
+    <string name="drawer_new_session_in_project">Nuova sessione in %1$s</string>
     <plurals name="drawer_catch_up_session_count">
         <item quantity="one">%1$d sessione</item>
         <item quantity="many">%1$d sessioni</item>
@@ -85,6 +91,8 @@
 
     <!-- Drawer button -->
     <string name="drawer_button_open_sessions_description">Apri sessioni</string>
+    <string name="drawer_button_hide_sidebar_description">Nascondi barra laterale</string>
+    <string name="drawer_button_show_sidebar_description">Mostra barra laterale</string>
     <string name="drawer_button_attention_state">Una sessione richiede il tuo intervento</string>
     <string name="drawer_button_unread_state">Sessioni da leggere</string>
 
@@ -133,8 +141,6 @@
     <string name="drawer_row_unsent_sending_state">Invio</string>
 
     <!-- Errors -->
-    <string name="drawer_notifications_request_error">Impossibile richiedere l\'autorizzazione. Riprova.</string>
-    <string name="drawer_notifications_open_settings_error">Impossibile aprire le impostazioni. Apri le impostazioni di Android e scegli Notifiche → OpenCode.</string>
     <string name="drawer_delete_session_error">Impossibile eliminare “%1$s”</string>
     <plurals name="drawer_delete_sessions_error">
         <item quantity="one">Impossibile eliminare %1$d sessione</item>
@@ -179,4 +185,9 @@
     <!-- Appearance settings transcript preview -->
     <string name="drawer_appearance_preview_user_text">Aiutami a migliorare la schermata della sessione. Mostrami cosa trovi e spiega le modifiche.</string>
     <string name="drawer_appearance_preview_assistant_text">Ho trovato il problema di impaginazione in `SessionView.swift`. La trascrizione e il campo di composizione condividono l\'altezza disponibile, quindi la tastiera è un buon banco di prova.</string>
+    <string name="drawer_appearance_preview_changes_heading">Cosa cambierei</string>
+    <string name="drawer_appearance_preview_change_composer">Tenere la composizione sopra la tastiera.</string>
+    <string name="drawer_appearance_preview_change_scroll">Mantenere la posizione di scorrimento mentre arriva il testo.</string>
+    <string name="drawer_appearance_preview_change_tools">Rendere **l\'avanzamento degli strumenti** facile da leggere.</string>
+    <string name="drawer_notifications_change_error">Impossibile modificare le notifiche. Riprova.</string>
 </resources>

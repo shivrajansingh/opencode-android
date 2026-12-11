@@ -48,6 +48,9 @@ object TranscriptMetrics {
     /** The widest the transcript and composer grow, gutters included (tablets centre at it). */
     val readableColumnWidth: Dp = 720.dp
 
+    /** From this content width on, tables and a run error's action hug their content instead of spanning it. */
+    val wideColumnWidth: Dp = 600.dp
+
     /** Within a reply, paragraphs, Used N, notices and Working are 16 apart (`transcript.row.flowHalf`). */
     val flowHalf: Dp = 8.dp
     /** A user message is 20 from the reply around it (`transcript.row.turnHalf`). */

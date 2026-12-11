@@ -208,6 +208,13 @@ data class AutocompleteItem(
     }
 }
 
+/** `/btw`: the app answers it itself, so the server doesn't list it. */
+const val sideQuestionCommand = "btw"
+
+/** The app's own `/btw`, then the server's commands. */
+fun List<OpenCodeAutocompleteCommand>.withSideQuestion(): List<OpenCodeAutocompleteCommand> =
+    listOf(OpenCodeAutocompleteCommand(sideQuestionCommand, localized(R.string.composer_autocomplete_btw))) + filter { it.name != sideQuestionCommand }
+
 /** An inline chip chosen from Composer Autocomplete. */
 @Serializable
 data class ComposerAutocompleteChip(
@@ -460,7 +467,8 @@ object AutocompleteFuzzy {
         limit: Int,
     ): List<AutocompleteItem> {
         val pool: List<AutocompleteItem> = when (mode) {
-            AutocompleteTrigger.Mode.Command -> commands.map(AutocompleteItem::command)
+            // Still loading: the list opens once, with every command.
+            AutocompleteTrigger.Mode.Command -> (if (commands.isEmpty()) commands else commands.withSideQuestion()).map(AutocompleteItem::command)
             AutocompleteTrigger.Mode.Mention ->
                 skills.map(AutocompleteItem::skill) +
                     agents.filter { !it.hidden && it.mode != "primary" }.map(AutocompleteItem::agent) +

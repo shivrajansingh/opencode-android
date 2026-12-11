@@ -1,54 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Onboarding: Welcome -->
-    <string name="settings_onboarding_get_started">시작하기</string>
-    <string name="settings_onboarding_scan_pairing_code">페어링 코드 스캔</string>
-    <string name="settings_onboarding_other_ways_title">다른 연결 방법</string>
-    <string name="settings_onboarding_other_ways_terminal_header">터미널에서 실행하세요</string>
-    <string name="settings_onboarding_other_ways_terminal_footer">스캔할 코드나 붙여넣을 링크가 표시되며, 어느 네트워크에서나 연결할 수 있어요.</string>
-    <string name="settings_onboarding_other_ways_paste_link">페어링 링크 붙여넣기</string>
-    <string name="settings_onboarding_other_ways_enter_address">서버 URL 입력</string>
-    <string name="settings_onboarding_other_ways_install_header">아직 OpenCode가 없나요?</string>
-    <string name="settings_onboarding_other_ways_install">다른 설치 방법</string>
-    <string name="settings_onboarding_command_copy_description">%1$s 복사</string>
-
-    <!-- Onboarding: Welcome scene accessibility labels -->
-    <string name="settings_onboarding_scene_pairing_description">노트북에 표시된 OpenCode 페어링 코드를 휴대폰 카메라로 스캔하는 모습</string>
-    <string name="settings_onboarding_scene_story_description">휴대폰에 말로 작업을 지시하면 OpenCode가 노트북에서 작업하고 스크린샷을 찍어 휴대폰으로 보내는 모습</string>
-
-    <!-- Onboarding: Welcome scene, mock website -->
-    <string name="settings_onboarding_site_docs">문서</string>
-    <string name="settings_onboarding_site_headline">오픈 소스\nAI 코딩 에이전트.</string>
-    <string name="settings_onboarding_site_subhead">Claude, GPT, Gemini — 터미널, 데스크톱, 휴대폰에서.</string>
-    <string name="settings_onboarding_site_platforms">macOS 및 Linux</string>
-    <string name="settings_onboarding_site_download_android">Android용 다운로드</string>
-    <string name="settings_onboarding_site_couch_ready">소파에서도 편하게 →</string>
-
-    <!-- Onboarding: Welcome scene, mock desktop app -->
-    <string name="settings_onboarding_desktop_new_session">새 세션</string>
-    <string name="settings_onboarding_tool_exploring">탐색 중</string>
-    <string name="settings_onboarding_tool_explored">탐색 완료</string>
-    <string name="settings_onboarding_tool_explored_counts">읽기 1회, 검색 1회</string>
-    <string name="settings_onboarding_tool_browser">브라우저</string>
-    <string name="settings_onboarding_tool_edit">편집</string>
-    <string name="settings_onboarding_tool_screenshot">스크린샷</string>
-    <string name="settings_onboarding_tool_running_commands">명령어 실행 중</string>
-    <string name="settings_onboarding_desktop_composer_placeholder">무엇이든 물어보세요. /로 명령어, @로 컨텍스트 추가…</string>
-    <string name="settings_onboarding_desktop_composer_follow_up_placeholder">이어서 입력하세요. /로 명령어, @로 컨텍스트 추가…</string>
-    <string name="settings_onboarding_desktop_back_to_app">앱으로 돌아가기</string>
-    <string name="settings_onboarding_desktop_pairing_title">페어링</string>
-    <string name="settings_onboarding_desktop_pairing_subtitle">다른 기기를 이 컴퓨터의 OpenCode 서버에 연결하세요.</string>
-    <string name="settings_onboarding_desktop_pair_device">기기 페어링</string>
-    <string name="settings_onboarding_desktop_pair_device_message">다른 기기의 OpenCode 앱으로 코드를 스캔하거나 링크를 복사하세요.</string>
-    <string name="settings_onboarding_desktop_copy_link">링크 복사</string>
-    <string name="settings_onboarding_desktop_pair_expires">4:52 후 만료 · 새 코드</string>
-
-    <!-- Onboarding: Welcome scene, mock phone app -->
-    <string name="settings_onboarding_phone_new_session">새 세션</string>
-    <string name="settings_onboarding_phone_tool_explored_read_search">탐색 완료 · 읽기 1회, 검색 1회</string>
-    <string name="settings_onboarding_phone_tool_explored_read">탐색 완료 · 읽기 1회</string>
-    <string name="settings_onboarding_phone_message_placeholder">메시지</string>
-
     <!-- What’s New -->
     <string name="settings_whatsnew_developer_updates">개발자 업데이트</string>
     <string name="settings_whatsnew_smaller_changes">소소한 변경 사항</string>
@@ -56,28 +7,6 @@
     <string name="settings_whatsnew_options_description">새로운 소식 옵션</string>
     <string name="settings_whatsnew_show_in_drawer">탐색 패널에 표시</string>
     <string name="settings_whatsnew_new_state">새 소식</string>
-
-    <!-- Onboarding: WelcomeCopy -->
-    <string name="settings_onboarding_headline">OpenCode를\n어디서나.</string>
-    <string name="settings_onboarding_headline_spoken">OpenCode를 어디서나.</string>
-    <string name="settings_onboarding_subhead">자리를 비워도 작업을 시작하고, 질문에 답하고, 변경 사항을 검토하세요.</string>
-    <string name="settings_onboarding_instruction">컴퓨터에서 OpenCode를 열고 설정 → 페어링으로 이동하세요.</string>
-
-    <!-- Onboarding: WelcomeStory, the mock conversation (the reply's backticks mark code) -->
-    <string name="settings_onboarding_story_prompt">Android 다운로드 버튼을 추가해서 보여줘</string>
-    <string name="settings_onboarding_story_ship_it">배포해 줘</string>
-    <string name="settings_onboarding_story_reply">완료: 홈 페이지의 `Hero.tsx`에 Android용 다운로드 버튼을 추가했어요.</string>
-    <string name="settings_onboarding_story_title">Android용 다운로드</string>
-
-    <!-- Onboarding: Welcome scene, mock desktop settings sidebar -->
-    <string name="settings_onboarding_desktop_nav_preferences">환경 설정</string>
-    <string name="settings_onboarding_desktop_nav_appearance">모양</string>
-    <string name="settings_onboarding_desktop_nav_notifications">알림</string>
-    <string name="settings_onboarding_desktop_nav_shortcuts">단축키</string>
-    <string name="settings_onboarding_desktop_nav_projects">프로젝트</string>
-    <string name="settings_onboarding_desktop_nav_worktrees">작업 공간</string>
-    <string name="settings_onboarding_desktop_nav_providers">공급자</string>
-    <string name="settings_onboarding_desktop_nav_models">모델</string>
 
     <!-- What’s New: WhatsNewActions -->
     <string name="settings_whatsnew_action_new_session">새 세션</string>
@@ -89,4 +18,57 @@
     <string name="settings_whatsnew_action_manage_servers">서버 관리</string>
     <string name="settings_whatsnew_action_open_page">%1$s 열기</string>
     <string name="settings_whatsnew_page_servers">서버</string>
+    <string name="settings_resonance_clipboard_empty">클립보드가 비어 있어요</string>
+    <string name="settings_resonance_link_problem">설정 → 페어링 또는 opencode pair --remote에서 받은 전체 페어링 링크를 입력하세요.</string>
+    <string name="settings_resonance_title">컴퓨터와 페어링</string>
+    <string name="settings_resonance_mode_label">OpenCode 실행 위치</string>
+    <string name="settings_resonance_mode_desktop">데스크톱</string>
+    <string name="settings_resonance_mode_cli">CLI</string>
+    <string name="settings_resonance_desktop_step_open">컴퓨터에서 **OpenCode**를 여세요</string>
+    <string name="settings_resonance_desktop_step_settings">**설정 → 페어링**으로 이동하세요</string>
+    <string name="settings_resonance_desktop_step_pair">**기기 페어링**을 클릭하세요</string>
+    <string name="settings_resonance_cli_step_run">터미널에서 실행하세요</string>
+    <string name="settings_resonance_cli_step_scan">표시되는 QR 코드를 스캔하세요</string>
+    <string name="settings_resonance_step">%1$d, %2$s</string>
+    <string name="settings_resonance_copy_command">%1$s 복사</string>
+    <string name="settings_resonance_scan_code">코드 스캔</string>
+    <string name="settings_resonance_add_manually">서버 직접 추가</string>
+    <string name="settings_resonance_scan_hint">컴퓨터의 코드에 카메라를 비추세요</string>
+    <string name="settings_resonance_paste_link">링크 붙여넣기</string>
+    <string name="settings_resonance_no_camera_title">사용 가능한 카메라 없음</string>
+    <string name="settings_resonance_camera_off_title">카메라 권한이 꺼져 있어요</string>
+    <string name="settings_resonance_camera_off_message">설정에서 카메라 권한을 허용해 페어링 코드를 스캔하거나 대신 링크를 붙여넣으세요.</string>
+    <string name="settings_resonance_no_camera_message">컴퓨터에서 `opencode pair --remote`가 출력한 링크를 복사해 여기에 붙여넣으세요.</string>
+    <string name="settings_resonance_pairing">페어링 중…</string>
+    <string name="settings_resonance_connected">%1$s에\n연결됐어요</string>
+    <string name="settings_resonance_failure_title">페어링할 수 없어요</string>
+    <string name="settings_resonance_copy_error_report">오류 보고서 복사</string>
+    <string name="settings_resonance_add_server">서버 추가</string>
+    <string name="settings_resonance_link_header">페어링 링크</string>
+    <string name="settings_resonance_link_hint">데스크톱의 **설정 → 페어링**에서 복사하거나 `opencode pair --remote`를 실행하세요.</string>
+    <string name="settings_resonance_name_header">서버 이름 (선택 사항)</string>
+    <string name="settings_resonance_name_label">서버 이름</string>
+    <string name="settings_resonance_paste">붙여넣기</string>
+    <string name="settings_resonance_pasted">붙여넣음</string>
+    <string name="settings_resonance_connect">연결</string>
+    <string name="settings_resonance_address_header">서버 URL</string>
+    <string name="settings_resonance_password_header">비밀번호 (선택 사항)</string>
+    <string name="settings_resonance_hide_password">비밀번호 숨기기</string>
+    <string name="settings_resonance_show_password">비밀번호 보기</string>
+    <string name="settings_resonance_password_hint">확인하려면 서버 컴퓨터에서 `opencode service get password`를 실행하세요.</string>
+    <string name="settings_resonance_address_problem">올바른 HTTP 또는 HTTPS 서버 주소를 입력해 주세요.</string>
+    <string name="settings_resonance_no_link_prompt">페어링 링크가 없나요?</string>
+    <string name="settings_resonance_enter_address">서버 URL 입력</string>
+    <string name="settings_resonance_have_link_prompt">페어링 링크가 있나요?</string>
+    <string name="settings_resonance_use_link">페어링 링크 사용</string>
+    <string name="settings_resonance_username_header">사용자 이름</string>
+    <string name="settings_resonance_headers_header">헤더</string>
+    <string name="settings_resonance_header_name">이름</string>
+    <string name="settings_resonance_header_name_description">헤더 %1$d 이름</string>
+    <string name="settings_resonance_header_value">값</string>
+    <string name="settings_resonance_header_value_description">헤더 %1$d 값</string>
+    <string name="settings_resonance_header_remove_description">헤더 %1$d 제거</string>
+    <string name="settings_resonance_header_add">헤더 추가</string>
+    <string name="settings_resonance_headers_detail">Cloudflare Access 같은 서버 앞단의 프록시에 매 요청마다 전송돼요.</string>
+    <string name="settings_resonance_pair">페어링</string>
 </resources>

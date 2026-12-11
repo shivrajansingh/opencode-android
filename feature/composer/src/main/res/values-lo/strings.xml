@@ -160,6 +160,7 @@
     <string name="composer_autocomplete_skill">ທັກສະ</string>
     <string name="composer_autocomplete_subagent">ຕົວແທນຍ່ອຍ</string>
     <string name="composer_autocomplete_command">ຄໍາສັ່ງ</string>
+    <string name="composer_autocomplete_btw">ຖາມຄຳຖາມເສີມ</string>
     <string name="composer_autocomplete_no_matches">ບໍ່ມີຂໍ້ມູນທີ່ກົງກັບ “%1$s”</string>
     <string name="composer_autocomplete_skill_description">ທັກສະ, %1$s</string>
     <string name="composer_autocomplete_subagent_description">ຕົວແທນຍ່ອຍ, %1$s</string>
@@ -184,8 +185,6 @@
     <!-- File attachments -->
     <string name="composer_file_uploading_description">ກຳລັງອັບໂຫຼດ, %1$s</string>
     <!-- Diff preview -->
-    <string name="composer_diff_added_description">ເພີ່ມ: %1$s</string>
-    <string name="composer_diff_removed_description">ເອົາອອກແລ້ວ: %1$s</string>
     <!-- Request dock -->
     <string name="composer_request_dismiss_failed">ປິດຄຳຮ້ອງຂໍບໍ່ໄດ້</string>
     <string name="composer_request_answer_failed">ສົ່ງຄຳຕອບບໍ່ໄດ້</string>

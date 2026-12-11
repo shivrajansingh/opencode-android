@@ -100,6 +100,7 @@
 
     <!-- Message menus -->
     <string name="transcript_message_select">ရွေးပါ</string>
+    <string name="transcript_goal_label">ရည်မှန်းချက်</string>
     <string name="transcript_pending_send_now">အခုပို့ပါ</string>
     <string name="transcript_pending_move_to_queue">တန်းစီရန် ရွှေ့ပါ</string>
     <string name="transcript_message_revert_to_here">မက်ဆေ့ဂျ်ကို ပြန်ပြောင်းပါ။</string>
@@ -130,6 +131,11 @@
     <string name="transcript_tool_search">%1$s ကို ရှာရန်</string>
     <string name="transcript_tool_search_quoted">“%1$s” ကို ရှာရန်</string>
     <string name="transcript_tool_group_updates">အပ်ဒိတ်များ</string>
+    <string name="transcript_thought">အတွေး</string>
+    <string name="transcript_thinking">စဉ်းစားနေသည်။</string>
+    <plurals name="transcript_thought_count">
+        <item quantity="other">အတွေး %1$d ခု</item>
+    </plurals>
     <plurals name="transcript_tool_group_used">
         <item quantity="other">ကိရိယာ %1$d ခု သုံးခဲ့သည်</item>
     </plurals>

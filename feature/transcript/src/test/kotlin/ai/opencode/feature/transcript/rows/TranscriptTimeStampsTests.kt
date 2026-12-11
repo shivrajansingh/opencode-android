@@ -294,6 +294,15 @@ class TranscriptTimeStampsTests {
     }
 
     @Test
+    fun aLimitResetsAtATimeTodayOrADateAndTime() {
+        val now = at(12, 3, 19, 0)
+        fun reset(at: Instant, hour24: Boolean? = null) = TranscriptTimeStamps.reset(at, now, zone, locale, hour24).replace('\u202F', ' ')
+        assertEquals("11:56 PM", reset(at(12, 3, 23, 56)))
+        assertEquals("Dec 4, 12:56 AM", reset(at(12, 4, 0, 56)))
+        assertEquals("Dec 4, 00:56", reset(at(12, 4, 0, 56), hour24 = true))
+    }
+
+    @Test
     fun followsTheLocale() {
         val german = Locale.GERMANY
         val now = at(10, 12, 9, 41)

@@ -1,54 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Onboarding: Welcome -->
-    <string name="settings_onboarding_get_started">ເລີ່ມໃຊ້ງານ</string>
-    <string name="settings_onboarding_scan_pairing_code">ສະແກນລະຫັດຈັບຄູ່</string>
-    <string name="settings_onboarding_other_ways_title">ວິທີເຊື່ອມຕໍ່ອື່ນໆ</string>
-    <string name="settings_onboarding_other_ways_terminal_header">ແລ່ນຄຳສັ່ງນີ້ໃນສະຖານີ</string>
-    <string name="settings_onboarding_other_ways_terminal_footer">ຈະມີລະຫັດໃຫ້ສະແກນ ຫຼືລິ້ງໃຫ້ວາງ ແລະໃຊ້ໄດ້ຈາກທຸກເຄືອຂ່າຍ.</string>
-    <string name="settings_onboarding_other_ways_paste_link">ວາງລິ້ງຈັບຄູ່</string>
-    <string name="settings_onboarding_other_ways_enter_address">ໃສ່ທີ່ຢູ່ເຊີບເວີ</string>
-    <string name="settings_onboarding_other_ways_install_header">ຍັງບໍ່ມີ OpenCode ບໍ?</string>
-    <string name="settings_onboarding_other_ways_install">ວິທີຕິດຕັ້ງອື່ນໆ</string>
-    <string name="settings_onboarding_command_copy_description">ສຳເນົາ %1$s</string>
-
-    <!-- Onboarding: Welcome scene accessibility labels -->
-    <string name="settings_onboarding_scene_pairing_description">ລະຫັດຈັບຄູ່ຂອງ OpenCode ໃນແລັບທັອບ ແລະກ້ອງໂທລະສັບກຳລັງສະແກນລະຫັດນັ້ນ</string>
-    <string name="settings_onboarding_scene_story_description">ຄົນໜຶ່ງເວົ້າສັ່ງວຽກຜ່ານໂທລະສັບ, OpenCode ເຮັດວຽກນັ້ນໃນແລັບທັອບ ແລ້ວຖ່າຍຮູບໜ້າຈໍສົ່ງກັບມາທີ່ໂທລະສັບ</string>
-
-    <!-- Onboarding: Welcome scene, mock website -->
-    <string name="settings_onboarding_site_docs">ເອກະສານ</string>
-    <string name="settings_onboarding_site_headline">ຕົວແທນຂຽນໂຄດ AI\nແບບເປີດລະຫັດ.</string>
-    <string name="settings_onboarding_site_subhead">Claude, GPT ແລະ Gemini — ໃນສະຖານີ, ຄອມພິວເຕີ ຫຼືໂທລະສັບ.</string>
-    <string name="settings_onboarding_site_platforms">macOS ແລະ Linux</string>
-    <string name="settings_onboarding_site_download_android">ດາວໂຫຼດສຳລັບ Android</string>
-    <string name="settings_onboarding_site_couch_ready">ພ້ອມໃຊ້ຈາກໂຊຟາ →</string>
-
-    <!-- Onboarding: Welcome scene, mock desktop app -->
-    <string name="settings_onboarding_desktop_new_session">ເຊດຊັນໃໝ່</string>
-    <string name="settings_onboarding_tool_exploring">ການສຳຫຼວດ</string>
-    <string name="settings_onboarding_tool_explored">ສຳຫຼວດແລ້ວ</string>
-    <string name="settings_onboarding_tool_explored_counts">ອ່ານ 1, ຄົ້ນຫາ 1</string>
-    <string name="settings_onboarding_tool_browser">ເບຣາວເຊີ</string>
-    <string name="settings_onboarding_tool_edit">ແກ້ໄຂ</string>
-    <string name="settings_onboarding_tool_screenshot">ຮູບໜ້າຈໍ</string>
-    <string name="settings_onboarding_tool_running_commands">ກຳລັງແລ່ນຄຳສັ່ງ</string>
-    <string name="settings_onboarding_desktop_composer_placeholder">ຖາມໄດ້ທຸກຢ່າງ, / ສຳລັບຄຳສັ່ງ, @ ສຳລັບບໍລິບົດ…</string>
-    <string name="settings_onboarding_desktop_composer_follow_up_placeholder">ເພີ່ມຂໍ້ຄວາມຕໍ່, / ສຳລັບຄຳສັ່ງ, @ ສຳລັບບໍລິບົດ…</string>
-    <string name="settings_onboarding_desktop_back_to_app">ກັບໄປທີ່ແອັບ</string>
-    <string name="settings_onboarding_desktop_pairing_title">ກຳລັງຈັບຄູ່</string>
-    <string name="settings_onboarding_desktop_pairing_subtitle">ເຊື່ອມຕໍ່ອຸປະກອນອື່ນກັບເຊີບເວີ OpenCode ໃນເຄື່ອງນີ້.</string>
-    <string name="settings_onboarding_desktop_pair_device">ຈັບຄູ່ອຸປະກອນ</string>
-    <string name="settings_onboarding_desktop_pair_device_message">ໃຊ້ແອັບ OpenCode ໃນອຸປະກອນອື່ນສະແກນລະຫັດ ຫຼືສຳເນົາລິ້ງ.</string>
-    <string name="settings_onboarding_desktop_copy_link">ສຳເນົາລິ້ງ</string>
-    <string name="settings_onboarding_desktop_pair_expires">ໝົດອາຍຸໃນ 4:52 · ລະຫັດໃໝ່</string>
-
-    <!-- Onboarding: Welcome scene, mock phone app -->
-    <string name="settings_onboarding_phone_new_session">ເຊດຊັນໃໝ່</string>
-    <string name="settings_onboarding_phone_tool_explored_read_search">ສຳຫຼວດແລ້ວ: ອ່ານ 1, ຄົ້ນຫາ 1</string>
-    <string name="settings_onboarding_phone_tool_explored_read">ສຳຫຼວດແລ້ວ: ອ່ານ 1</string>
-    <string name="settings_onboarding_phone_message_placeholder">ຂໍ້ຄວາມ</string>
-
     <!-- What’s New -->
     <string name="settings_whatsnew_developer_updates">ອັບເດດສຳລັບນັກພັດທະນາ</string>
     <string name="settings_whatsnew_smaller_changes">ການປ່ຽນແປງເລັກນ້ອຍ</string>
@@ -56,28 +7,6 @@
     <string name="settings_whatsnew_options_description">ທາງເລືອກຂອງມີຫຍັງໃໝ່</string>
     <string name="settings_whatsnew_show_in_drawer">ສະແດງໃນແຖບເມນູຂ້າງ</string>
     <string name="settings_whatsnew_new_state">ໃໝ່</string>
-
-    <!-- Onboarding: WelcomeCopy -->
-    <string name="settings_onboarding_headline">OpenCode\nໄດ້ທຸກບ່ອນ.</string>
-    <string name="settings_onboarding_headline_spoken">OpenCode ໄດ້ທຸກບ່ອນ.</string>
-    <string name="settings_onboarding_subhead">ເລີ່ມວຽກງານ, ຕອບຄຳຖາມ ແລະທົບທວນການປ່ຽນແປງ ແມ່ນແຕ່ຕອນບໍ່ຢູ່ໂຕະເຮັດວຽກ.</string>
-    <string name="settings_onboarding_instruction">ໃນຄອມພິວເຕີ, ເປີດ OpenCode ແລ້ວໄປທີ່ ການຕັ້ງຄ່າ → ກຳລັງຈັບຄູ່.</string>
-
-    <!-- Onboarding: WelcomeStory, the mock conversation (the reply's backticks mark code) -->
-    <string name="settings_onboarding_story_prompt">ເພີ່ມປຸ່ມດາວໂຫຼດສຳລັບ Android ແລ້ວສະແດງໃຫ້ເບິ່ງ</string>
-    <string name="settings_onboarding_story_ship_it">ປ່ອຍໃຊ້ເລີຍ</string>
-    <string name="settings_onboarding_story_reply">ສຳເລັດ: ເພີ່ມປຸ່ມດາວໂຫຼດສຳລັບ Android ໃນ `Hero.tsx` ຢູ່ໜ້າຫຼັກແລ້ວ.</string>
-    <string name="settings_onboarding_story_title">ດາວໂຫຼດສຳລັບ Android</string>
-
-    <!-- Onboarding: Welcome scene, mock desktop settings sidebar -->
-    <string name="settings_onboarding_desktop_nav_preferences">ຄ່າກຳນົດ</string>
-    <string name="settings_onboarding_desktop_nav_appearance">ຮູບລັກສະນະ</string>
-    <string name="settings_onboarding_desktop_nav_notifications">ການແຈ້ງເຕືອນ</string>
-    <string name="settings_onboarding_desktop_nav_shortcuts">ທາງລັດ</string>
-    <string name="settings_onboarding_desktop_nav_projects">ໂຄງການ</string>
-    <string name="settings_onboarding_desktop_nav_worktrees">ພື້ນທີ່ເຮັດວຽກ</string>
-    <string name="settings_onboarding_desktop_nav_providers">ຜູ້ໃຫ້ບໍລິການ</string>
-    <string name="settings_onboarding_desktop_nav_models">ຕົວແບບ</string>
 
     <!-- What’s New: WhatsNewActions -->
     <string name="settings_whatsnew_action_new_session">ເຊດຊັນໃໝ່</string>
@@ -89,4 +18,57 @@
     <string name="settings_whatsnew_action_manage_servers">ຈັດການເຊີບເວີ</string>
     <string name="settings_whatsnew_action_open_page">ເປີດ %1$s</string>
     <string name="settings_whatsnew_page_servers">ເຊີບເວີ</string>
+    <string name="settings_resonance_clipboard_empty">ຄລິບບອດຂອງເຈົ້າຫວ່າງເປົ່າ</string>
+    <string name="settings_resonance_link_problem">ໃສ່ລິ້ງຈັບຄູ່ແບບເຕັມຈາກ ການຕັ້ງຄ່າ → ການຈັບຄູ່ ຫຼື opencode pair --remote.</string>
+    <string name="settings_resonance_title">ຈັບຄູ່ກັບຄອມພິວເຕີຂອງເຈົ້າ</string>
+    <string name="settings_resonance_mode_label">ບ່ອນທີ່ OpenCode ແລ່ນ</string>
+    <string name="settings_resonance_mode_desktop">ເດັສທັອບ</string>
+    <string name="settings_resonance_mode_cli">CLI</string>
+    <string name="settings_resonance_desktop_step_open">ເປີດ **OpenCode** ໃນຄອມພິວເຕີຂອງເຈົ້າ</string>
+    <string name="settings_resonance_desktop_step_settings">ໄປທີ່ **ການຕັ້ງຄ່າ → ການຈັບຄູ່**</string>
+    <string name="settings_resonance_desktop_step_pair">ຄລິກ **ຈັບຄູ່ອຸປະກອນ**</string>
+    <string name="settings_resonance_cli_step_run">ແລ່ນໃນ terminal ຂອງເຈົ້າ</string>
+    <string name="settings_resonance_cli_step_scan">ສະແກນ QR code ທີ່ສະແດງຂຶ້ນ</string>
+    <string name="settings_resonance_step">%1$d, %2$s</string>
+    <string name="settings_resonance_copy_command">ສຳເນົາ %1$s</string>
+    <string name="settings_resonance_scan_code">ສະແກນລະຫັດ</string>
+    <string name="settings_resonance_add_manually">ເພີ່ມເຊີບເວີດ້ວຍຕົນເອງ</string>
+    <string name="settings_resonance_scan_hint">ສ່ອງໃສ່ລະຫັດໃນຄອມພິວເຕີຂອງເຈົ້າ</string>
+    <string name="settings_resonance_paste_link">ວາງລິ້ງ</string>
+    <string name="settings_resonance_no_camera_title">ບໍ່ມີກ້ອງໃຫ້ໃຊ້</string>
+    <string name="settings_resonance_camera_off_title">ການເຂົ້າເຖິງກ້ອງປິດຢູ່</string>
+    <string name="settings_resonance_camera_off_message">ອະນຸຍາດໃຫ້ເຂົ້າເຖິງກ້ອງໃນການຕັ້ງຄ່າເພື່ອສະແກນລະຫັດຈັບຄູ່ ຫຼື ວາງລິ້ງແທນ.</string>
+    <string name="settings_resonance_no_camera_message">ສຳເນົາລິ້ງທີ່ `opencode pair --remote` ສະແດງໃນຄອມພິວເຕີຂອງເຈົ້າ ແລ້ວວາງໃສ່ບ່ອນນີ້.</string>
+    <string name="settings_resonance_pairing">ກຳລັງຈັບຄູ່…</string>
+    <string name="settings_resonance_connected">ເຊື່ອມຕໍ່ກັບ\n%1$s</string>
+    <string name="settings_resonance_failure_title">ຈັບຄູ່ບໍ່ໄດ້</string>
+    <string name="settings_resonance_copy_error_report">ສຳເນົາລາຍງານຄວາມຜິດພາດ</string>
+    <string name="settings_resonance_add_server">ເພີ່ມເຊີບເວີ</string>
+    <string name="settings_resonance_link_header">ລິ້ງຈັບຄູ່</string>
+    <string name="settings_resonance_link_hint">ສຳເນົາຈາກ **ການຕັ້ງຄ່າ → ການຈັບຄູ່** ໃນເດັສທັອບ ຫຼື ແລ່ນ `opencode pair --remote`.</string>
+    <string name="settings_resonance_name_header">ຊື່ເຊີບເວີ (ທາງເລືອກ)</string>
+    <string name="settings_resonance_name_label">ຊື່ເຊີບເວີ</string>
+    <string name="settings_resonance_paste">ວາງ</string>
+    <string name="settings_resonance_pasted">ວາງແລ້ວ</string>
+    <string name="settings_resonance_connect">ເຊື່ອມຕໍ່</string>
+    <string name="settings_resonance_address_header">ທີ່ຢູ່ເຊີບເວີ</string>
+    <string name="settings_resonance_password_header">ລະຫັດຜ່ານ (ທາງເລືອກ)</string>
+    <string name="settings_resonance_hide_password">ຫລົບຊ່ອນລະຫັດຜ່ານ</string>
+    <string name="settings_resonance_show_password">ສະແດງລະຫັດຜ່ານ</string>
+    <string name="settings_resonance_password_hint">ເພື່ອເບິ່ງລະຫັດຜ່ານ, ໃຫ້ແລ່ນ `opencode service get password` ໃນຄອມພິວເຕີຂອງເຊີບເວີ.</string>
+    <string name="settings_resonance_address_problem">ປ້ອນທີ່ຢູ່ເຊີບເວີ HTTP ຫຼື HTTPS ທີ່ຖືກຕ້ອງ.</string>
+    <string name="settings_resonance_no_link_prompt">ບໍ່ມີລິ້ງຈັບຄູ່ບໍ?</string>
+    <string name="settings_resonance_enter_address">ໃສ່ທີ່ຢູ່ເຊີບເວີ</string>
+    <string name="settings_resonance_have_link_prompt">ມີລິ້ງຈັບຄູ່ບໍ?</string>
+    <string name="settings_resonance_use_link">ໃຊ້ລິ້ງຈັບຄູ່</string>
+    <string name="settings_resonance_username_header">ຊື່ຜູ້ໃຊ້</string>
+    <string name="settings_resonance_headers_header">ສ່ວນຫົວ</string>
+    <string name="settings_resonance_header_name">ຊື່</string>
+    <string name="settings_resonance_header_name_description">ຊື່ສ່ວນຫົວ %1$d</string>
+    <string name="settings_resonance_header_value">ຄ່າ</string>
+    <string name="settings_resonance_header_value_description">ຄ່າສ່ວນຫົວ %1$d</string>
+    <string name="settings_resonance_header_remove_description">ເອົາສ່ວນຫົວ %1$d ອອກ</string>
+    <string name="settings_resonance_header_add">ເພີ່ມສ່ວນຫົວ</string>
+    <string name="settings_resonance_headers_detail">ສົ່ງໄປກັບທຸກຄຳຂໍ ສຳລັບພຣັອກຊີທີ່ຢູ່ໜ້າເຊີບເວີ ເຊັ່ນ Cloudflare Access.</string>
+    <string name="settings_resonance_pair">ຈັບຄູ່</string>
 </resources>

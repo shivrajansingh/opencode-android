@@ -10,20 +10,9 @@
     <string name="app_servers_title">Servere</string>
     <string name="app_servers_back_description">Înapoi la %1$s</string>
     <string name="app_server_fallback_name">server</string>
-    <string name="app_connection_intro_new">Continuă sesiunile de programare de pe %1$s.</string>
     <string name="app_connection_intro_returning">Continuă de unde ai rămas sau asociază alt computer.</string>
     <string name="app_connection_enter_manually">Introdu un server manual</string>
     <string name="app_connection_scan_pairing_code">Scanează codul de asociere</string>
-
-    <!-- Setup steps -->
-    <string name="app_setup_instructions">Pe computer, deschide OpenCode și mergi la Setări → Asociere sau rulează opencode pair --remote într-un terminal. Apoi scanează codul cu acest %1$s.</string>
-    <string name="app_setup_install_title">Nu ai încă OpenCode?</string>
-    <string name="app_setup_other_ways_to_install">Alte metode de instalare</string>
-    <string name="app_setup_terminal_title">Sau rulează asta într-un terminal</string>
-    <string name="app_setup_terminal_detail">Funcționează din orice rețea.</string>
-    <string name="app_setup_paste_prompt">Sau copiază linkul afișat, apoi</string>
-    <string name="app_setup_paste">Lipește</string>
-    <string name="app_setup_copy_command_description">Copiază %1$s</string>
 
     <!-- Saved servers -->
     <string name="app_servers_connecting_description">Se conectează</string>
@@ -86,6 +75,12 @@
     <string name="app_error_title_pair">Asocierea nu a reușit</string>
     <string name="app_error_title_load_sessions">Nu s-au putut încărca sesiunile</string>
     <string name="app_error_title_connect">Nu s-a putut conecta la %1$s</string>
+    <!-- Title of the onboarding's failure page when the computer didn't answer. %1$s is the computer's name. -->
+    <string name="app_resonance_title_connect">Conectarea la %1$s nu a reușit</string>
+    <!-- Stands in for the computer's name in “Couldn’t Connect to Server” when it has none. -->
+    <string name="app_resonance_server_fallback_name">server</string>
+    <!-- Placeholder of the onboarding's server name field before anything is typed. -->
+    <string name="app_resonance_name_prompt">Nume</string>
     <string name="app_error_announcement">%1$s. %2$s</string>
 
     <!-- App messages (AppFeature) -->

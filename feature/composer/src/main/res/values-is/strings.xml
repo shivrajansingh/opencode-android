@@ -163,6 +163,7 @@
     <string name="composer_autocomplete_skill">Færni</string>
     <string name="composer_autocomplete_subagent">Undirfulltrúi</string>
     <string name="composer_autocomplete_command">Skipun</string>
+    <string name="composer_autocomplete_btw">Spyrja hliðarspurningar</string>
     <string name="composer_autocomplete_no_matches">Engar samsvaranir fyrir „%1$s“</string>
     <string name="composer_autocomplete_skill_description">Færni, %1$s</string>
     <string name="composer_autocomplete_subagent_description">Undirfulltrúi, %1$s</string>
@@ -187,8 +188,6 @@
     <!-- File attachments -->
     <string name="composer_file_uploading_description">Hleður upp, %1$s</string>
     <!-- Diff preview -->
-    <string name="composer_diff_added_description">Bætt við: %1$s</string>
-    <string name="composer_diff_removed_description">Fjarlægt: %1$s</string>
     <!-- Request dock -->
     <string name="composer_request_dismiss_failed">Ekki tókst að loka beiðni</string>
     <string name="composer_request_answer_failed">Ekki tókst að senda svar</string>

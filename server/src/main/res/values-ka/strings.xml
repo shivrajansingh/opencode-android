@@ -40,7 +40,6 @@
     <string name="server_run_error_rate_limit">მოთხოვნების სიხშირის ლიმიტი მიღწეულია</string>
     <string name="server_run_error_quota">გამოყენების ლიმიტი მიღწეულია</string>
     <string name="server_run_error_auth">პროვაიდერმა გასაღები უარყო</string>
-    <string name="server_run_error_context_overflow">სესია ამ მოდელისთვის ზედმეტად გრძელია</string>
     <string name="server_run_error_invalid_request">პროვაიდერმა მოთხოვნა უარყო</string>
     <string name="server_run_error_overloaded">მოდელი გადატვირთულია</string>
     <string name="server_run_error_internal">პროვაიდერთან პრობლემა შეიქმნა</string>
@@ -50,6 +49,14 @@
     <string name="server_run_error_unavailable">ეს მოდელი მიუწვდომელია</string>
     <string name="server_run_error_unsupported_operation">ამ მოდელს ეს არ შეუძლია</string>
     <string name="server_run_error_tool_execution">ხელსაწყოს შეცდომის გამო მუშაობა შეწყდა</string>
+    <string name="server_run_error_free_limit">დღევანდელი უფასო შეტყობინებები ამოწურეთ.</string>
+    <string name="server_run_error_free_limit_reset">დღევანდელი უფასო შეტყობინებები ამოწურეთ. განახლდება %1$s-ზე.</string>
+    <string name="server_run_error_go_limit">OpenCode Go-ს გამოყენების ლიმიტს მიაღწიეთ.</string>
+    <string name="server_run_error_go_limit_reset">OpenCode Go-ს გამოყენების ლიმიტს მიაღწიეთ. განახლდება %1$s-ზე.</string>
+    <string name="server_run_error_budget_limit">სამუშაო სივრცის ბიუჯეტი ამოიწურა · ფასიანი მოდელები განახლებამდე შეჩერებულია · უფასო მოდელები კვლავ მუშაობს</string>
+    <string name="server_run_error_budget_limit_reset">სამუშაო სივრცის ბიუჯეტი ამოიწურა · ფასიანი მოდელები %1$s-მდე შეჩერებულია · უფასო მოდელები კვლავ მუშაობს</string>
+    <string name="server_run_error_model_budget_limit">მოდელის ბიუჯეტი ამოიწურა · ეს მოდელი განახლებამდე შეჩერებულია</string>
+    <string name="server_run_error_model_budget_limit_reset">მოდელის ბიუჯეტი ამოიწურა · ეს მოდელი %1$s-მდე შეჩერებულია</string>
     <string name="server_run_error_other">მუშაობა შეცდომით შეწყდა</string>
     <string name="server_run_retry_in_seconds">%1$s · ხელახლა ვცდილობ %2$d წმ-ში</string>
     <string name="server_run_retry_now">%1$s · ხელახლა ვცდილობ</string>
@@ -107,7 +114,6 @@
     <!-- LiveConnection.kt -->
     <string name="server_error_pairing_expired">დაწყვილების კოდს ვადა გაუვიდა ან უკვე გამოყენებულია. ხელახლა გაუშვით `opencode pair --remote`.</string>
     <string name="server_error_pairing_unsupported">ამ სერვერს დაწყვილების ბმულების მხარდაჭერა არ აქვს. განაახლეთ OpenCode კომპიუტერზე ან ხელით დაამატეთ სერვერი.</string>
-    <string name="server_error_notification_previews_need_https">შეტყობინებების დაშიფრული გადახედვისთვის საჭიროა სერვერთან HTTPS კავშირი.</string>
 
     <!-- LiveEvents.kt, LiveTransport.kt, LiveFiles.kt, MediaReferenceFetch.kt, SharedEvents.kt -->
     <string name="server_error_invalid_url">შეიყვანეთ სერვერის სწორი HTTP ან HTTPS URL.</string>
@@ -115,6 +121,7 @@
     <string name="server_error_http_status">სერვერმა დააბრუნა HTTP %1$d.</string>
     <string name="server_error_event_stream_http">მოვლენების ნაკადმა დააბრუნა HTTP %1$d.</string>
     <string name="server_error_event_stream_oversized_frame">მოვლენების ნაკადმა ზედმეტად დიდი კადრი გამოგზავნა.</string>
+    <string name="server_error_response_too_large">სერვერის პასუხი ამ მოწყობილობისთვის ზედმეტად დიდია.</string>
     <string name="server_error_event_stream_ended">მოვლენების ნაკადი დასრულდა.</string>
     <string name="server_error_event_stream_server_failure">მოვლენების ნაკადმა სერვერის შეცდომა შეატყობინა.</string>
     <string name="server_tool_failed">ხელსაწყოს მუშაობა ვერ შედგა</string>
@@ -123,7 +130,6 @@
     <!-- LiveFamily.kt, LiveSessions.kt, OpenCodeReadCache.kt -->
     <string name="server_error_load_projects_and_sessions">პროექტები და სესიები ვერ ჩაიტვირთა</string>
     <string name="server_error_load_session_family">სესიის ოჯახი ვერ ჩაიტვირთა</string>
-    <string name="server_error_update_session">სესია ვერ განახლდა</string>
     <string name="server_error_load_session_ancestry">აქტიური სესიის წინამორბედი სესიები ვერ ჩაიტვირთა</string>
 
     <!-- LiveRequests.kt: a question settled elsewhere -->

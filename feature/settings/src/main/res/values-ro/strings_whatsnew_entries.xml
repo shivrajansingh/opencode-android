@@ -27,7 +27,7 @@
     <string name="settings_whatsnew_entry_pair_from_anywhere_title">Asociere de oriunde</string>
     <string name="settings_whatsnew_entry_pair_from_anywhere_summary">Rulează opencode pair --remote pe computer ca să te conectezi din orice rețea, fără Wi-Fi comun sau Tailscale.</string>
     <string name="settings_whatsnew_entry_pair_from_anywhere_detail_1">Scanează codul afișat sau lipește linkul generat.</string>
-    <string name="settings_whatsnew_entry_pair_from_anywhere_example">Rulează opencode pair --remote, apoi adaugă serverul pe telefon</string>
+    <string name="settings_whatsnew_entry_pair_from_anywhere_example">Rulează opencode pair --remote, apoi adaugă serverul pe %1$s</string>
 
     <!-- 2026-10-08-04-drawer-peek -->
     <string name="settings_whatsnew_entry_drawer_peek_title">Când au fost active sesiunile</string>
@@ -65,18 +65,11 @@
     <string name="settings_whatsnew_entry_math_and_diagrams_example">Cere o schemă logică a trimiterii unui mesaj</string>
     <string name="settings_whatsnew_entry_math_and_diagrams_prompt">Desenează o schemă logică a trimiterii unui mesaj</string>
 
-    <!-- 2026-10-09-04-always-notify -->
-    <string name="settings_whatsnew_entry_always_notify_title">Notificare la final</string>
-    <string name="settings_whatsnew_entry_always_notify_summary">Primești o notificare când se termină o sesiune pornită aici, cu un scurt rezumat al celor întâmplate.</string>
-    <string name="settings_whatsnew_entry_always_notify_detail_1">Activează Notifică mereu în panoul sesiunii pentru a primi notificări la fiecare răspuns, chiar și pentru cele pornite de pe computer.</string>
-    <string name="settings_whatsnew_entry_always_notify_detail_2">Atinge o notificare ca să deschizi sesiunea ei.</string>
-    <string name="settings_whatsnew_entry_always_notify_example">Trimite un mesaj, apoi blochează telefonul</string>
-
     <!-- 2026-10-09-05-server-switcher -->
     <string name="settings_whatsnew_entry_server_switcher_title">Schimbă serverul</string>
     <string name="settings_whatsnew_entry_server_switcher_summary">Serverul curent apare în titlul panoului lateral. Atinge-l ca să schimbi serverul sau să adaugi unul.</string>
     <string name="settings_whatsnew_entry_server_switcher_detail_1">În Setări, conexiunea apare ca un puls animat, cu timpul dus-întors lângă numele serverului.</string>
-    <string name="settings_whatsnew_entry_server_switcher_detail_2">Redenumește un server; numele este folosit doar pe acest telefon.</string>
+    <string name="settings_whatsnew_entry_server_switcher_detail_2">Redenumește un server; numele se folosește doar aici, pe %1$s.</string>
     <string name="settings_whatsnew_entry_server_switcher_example">Deschide panoul lateral, atinge numele serverului și adaugă celălalt computer</string>
 
     <!-- 2026-10-10-01-share-opened-files -->
@@ -178,13 +171,6 @@
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_3">Continuă în OpenCode deschide sesiunea cu conținutul distribuit în caseta de mesaj.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_4">Dacă trimiterea nu reușește, Trimite mai târziu trimite mesajul data viitoare când deschizi aplicația.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_example">Distribuie o captură de ecran în OpenCode, scrie o întrebare și atinge Trimite</string>
-
-    <!-- 2026-10-12-08-app-icon-badge -->
-    <string name="settings_whatsnew_entry_app_icon_badge_title">Insignă pe pictograma aplicației</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_summary">Pictograma aplicației arată câte sesiuni sunt necitite sau te așteaptă, același număr ca în La zi.</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_detail_1">Sesiunile cu notificările oprite nu se numără.</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_detail_2">Notificările trebuie să fie activate.</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_example">Lasă o sesiune în așteptarea unui răspuns la o întrebare, apoi mergi la ecranul de pornire</string>
 
     <!-- 2026-10-12-09-drawer-keeps-keyboard -->
     <string name="settings_whatsnew_entry_drawer_keeps_keyboard_title">Tastatura glisează cu panoul lateral</string>
@@ -607,7 +593,7 @@
 
     <!-- 2026-10-23-04-voice-server-picker -->
     <string name="settings_whatsnew_entry_voice_server_picker_title">Alege un server vocal</string>
-    <string name="settings_whatsnew_entry_voice_server_picker_summary">În Setări › Voce › Furnizor vocal, alege serverul salvat prin care trec apelurile sau propriul cont OpenAI de pe acest telefon.</string>
+    <string name="settings_whatsnew_entry_voice_server_picker_summary">În Setări › Voce › Furnizor de voce, alege prin ce server salvat trec apelurile tale sau folosește propriul cont OpenAI de pe %1$s.</string>
 
     <!-- 2026-10-24-01-living-orb-floats -->
     <string name="settings_whatsnew_entry_living_orb_floats_title">Sfera animată plutește peste tot</string>
@@ -710,10 +696,6 @@
     <string name="settings_whatsnew_entry_first_pairing_ready_session_title">Prima sesiune, gata de lucru</string>
     <string name="settings_whatsnew_entry_first_pairing_ready_session_summary">Asocierea primului computer deschide acum o sesiune nouă în cel mai recent proiect al său, cu câteva întrebări de încercat, iar o atingere confirmă conexiunea. La o instalare nouă, Noutățile sunt deja marcate drept citite.</string>
 
-    <!-- 2026-10-28-02-welcome-preview -->
-    <string name="settings_whatsnew_entry_welcome_preview_title">Previzualizarea ecranului de bun venit</string>
-    <string name="settings_whatsnew_entry_welcome_preview_summary">Noul ecran de bun venit arată OpenCode lucrând pe un laptop, ghidat de pe telefon, apoi face asocierea într-un singur pas. Activează Previzualizarea ecranului de bun venit în Setări › Experimental › Panou lateral și atinge Arată ecranul de bun venit pentru a-l vedea; la închidere revii unde erai.</string>
-
     <!-- 2026-10-29-01-composer-text-selection -->
     <string name="settings_whatsnew_entry_composer_text_selection_title">Selectează text în editorul de mesaje</string>
     <string name="settings_whatsnew_entry_composer_text_selection_summary">Tragerea marcajelor de selecție sau a lupei într-o ciornă nu mai ascunde tastatura și nu mai mută editorul de mesaje în sus sau în jos.</string>
@@ -730,17 +712,9 @@
     <string name="settings_whatsnew_entry_wisp_orb_title">Sfera vocală este acum Wisp</string>
     <string name="settings_whatsnew_entry_wisp_orb_summary">Sfera apelului are acum aspectul Wisp: o lentilă de sticlă peste puncte luminoase aprinse de ambele voci, cu stările Wisp pentru conectare, ascultare, lucru, vorbire și așteptarea răspunsului tău. Este singurul stil de sferă, așa că stilurile vechi și setările Sferei au fost eliminate.</string>
 
-    <!-- 2026-10-31-01-encrypted-notification-previews -->
-    <string name="settings_whatsnew_entry_encrypted_notification_previews_title">Previzualizări criptate ale notificărilor</string>
-    <string name="settings_whatsnew_entry_encrypted_notification_previews_summary">Cu pluginul de notificări actualizat și o conexiune HTTPS, serverul criptează titlul și mesajul pentru acest dispozitiv. Dacă previzualizarea nu poate fi deschisă, notificarea afișează doar „Activitate nouă”.</string>
-
     <!-- 2026-10-31-02-move-session-folder-gone -->
     <string name="settings_whatsnew_entry_move_session_folder_gone_title">Sesiunile rămân fără folderul lor</string>
     <string name="settings_whatsnew_entry_move_session_folder_gone_summary">Când folderul unei sesiuni nu mai există, de exemplu după ștergerea unui spațiu de lucru, o trimitere eșuată îți propune să muți sesiunea în folderul proiectului și să retrimiți mesajul.</string>
-
-    <!-- 2026-10-31-03-notification-plugin-setup -->
-    <string name="settings_whatsnew_entry_notification_plugin_setup_title">Configurează notificările cu OpenCode</string>
-    <string name="settings_whatsnew_entry_notification_plugin_setup_summary">În Setări → Notificări, atinge Configurează cu OpenCode pentru a verifica o solicitare care instalează pluginul de notificări lipsă.</string>
 
     <!-- 2026-11-01-01-call-card-takes-over -->
     <string name="settings_whatsnew_entry_call_card_takes_over_title">Cardul apelului ocupă partea de jos</string>
@@ -868,14 +842,14 @@
     <string name="settings_whatsnew_entry_server_addresses_title">Conexiuni la server mai stabile</string>
     <string name="settings_whatsnew_entry_server_addresses_summary">OpenCode încearcă simultan toate adresele unui server și o folosește pe prima care răspunde, ca să se reconecteze când pleci de acasă fără să oprești și să repornești VPN-ul.</string>
     <string name="settings_whatsnew_entry_server_addresses_detail_1">O adresă care a funcționat în rețeaua de acasă nu mai este încercată prima în toate celelalte rețele.</string>
-    <string name="settings_whatsnew_entry_server_addresses_detail_2">O scurtă întrerupere, deblocarea telefonului sau deschiderea setărilor rapide nu mai afișează un banner pentru o clipă. Se reconectează apare după câteva secunde, iar Offline după aproximativ 12, sau 4 dacă telefonul nu are rețea.</string>
+    <string name="settings_whatsnew_entry_server_addresses_detail_2">O scurtă întrerupere, deblocarea ecranului de pe %1$s sau deschiderea Setărilor rapide nu mai afișează brusc un banner. „Se reconectează” apare după câteva secunde, iar „Offline” după aproximativ 12, sau după 4 când nu ai rețea pe %1$s.</string>
     <string name="settings_whatsnew_entry_server_addresses_example">Cu o sesiune deschisă pe un server asociat prin Tailscale, oprește Wi-Fi și continuă să lucrezi</string>
 
     <!-- 2026-11-07-01-server-voice -->
     <string name="settings_whatsnew_entry_server_voice_title">Apeluri cu cheile serverului</string>
-    <string name="settings_whatsnew_entry_server_voice_summary">Vocea prin server este acum activă pentru toți, fără comutator. Apelurile pot folosi cheile serverului OpenCode, deci telefonul nu mai are nevoie de propria cheie OpenAI.</string>
-    <string name="settings_whatsnew_entry_server_voice_detail_1">Cu Alege automat activat, apelurile folosesc serverul curent, apoi cheia OpenAI de pe telefon, apoi un alt server salvat, gata de utilizare.</string>
-    <string name="settings_whatsnew_entry_server_voice_detail_2">Dacă atât telefonul, cât și serverul au o cheie OpenAI, apelurile o folosesc acum pe cea a serverului. Pentru a o folosi în continuare pe a ta, deschide Contul tău OpenAI din Furnizor de voce și atinge Folosește pentru apeluri.</string>
+    <string name="settings_whatsnew_entry_server_voice_summary">Voce pe server este acum activă pentru toată lumea, fără comutator. Apelurile pot folosi cheile serverului tău OpenCode, astfel încât nu mai ai nevoie de o cheie OpenAI proprie pe %1$s.</string>
+    <string name="settings_whatsnew_entry_server_voice_detail_1">Cu „Alege automat” activat, apelurile folosesc serverul pe care te afli, apoi cheia ta OpenAI de pe %1$s, apoi un alt server salvat care este pregătit.</string>
+    <string name="settings_whatsnew_entry_server_voice_detail_2">Dacă ai o cheie OpenAI atât pe %1$s, cât și pe serverul tău, apelurile o folosesc acum pe cea a serverului. Pentru a o folosi în continuare pe a ta, deschide „Contul tău OpenAI” în Furnizor de voce și atinge „Folosește pentru apeluri”.</string>
     <string name="settings_whatsnew_entry_server_voice_detail_3">Gemini Live este acum disponibil și ca furnizor, pe serverele cu o cheie pentru Gemini.</string>
     <string name="settings_whatsnew_entry_server_voice_detail_4">Dacă un apel nu poate porni, este afișat motivul și un buton pentru rezolvarea problemei.</string>
     <string name="settings_whatsnew_entry_server_voice_example">Deschide Setări › Voce și atinge Furnizor de voce</string>
@@ -935,4 +909,8 @@
     <!-- 2026-11-19-01-background-scripts -->
     <string name="settings_whatsnew_entry_background_scripts_title">Scripturi în activitatea din fundal</string>
     <string name="settings_whatsnew_entry_background_scripts_summary">Scripturile pe care agentul le mută în fundal apar alături de subagenți și shell-uri, iar un subagent rămâne în listă cât timp imaginile, videoclipurile sau scripturile sale încă rulează. Poți opri atât scripturile, cât și subagenții din listă.</string>
+
+    <!-- 2026-12-01-01-resonance-onboarding -->
+    <string name="settings_whatsnew_entry_resonance_onboarding_title">Ecrane noi de asociere</string>
+    <string name="settings_whatsnew_entry_resonance_onboarding_summary">Configurarea unui telefon nou începe acum cu Asociază cu computerul tău: pași pentru aplicația desktop sau CLI, apoi scanezi codul, lipești linkul sau adaugi serverul manual, peste un câmp care reacționează la atingere.</string>
 </resources>

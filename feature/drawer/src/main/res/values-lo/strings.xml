@@ -45,6 +45,12 @@
     <!-- Section headers, shortcut rows and list footer -->
     <string name="drawer_section_pinned">ປັກໝຸດໄວ້</string>
     <string name="drawer_section_recents">ຫຼ້າສຸດ</string>
+    <string name="drawer_section_open">ເປີດຢູ່</string>
+    <string name="drawer_section_today">ມື້ນີ້</string>
+    <string name="drawer_section_older">ເກົ່າ</string>
+    <string name="drawer_show_all">ສະແດງທັງໝົດ</string>
+    <string name="drawer_all_projects">ໂຄງການທັງໝົດ</string>
+    <string name="drawer_new_session_in_project">ເຊດຊັນໃໝ່ໃນ %1$s</string>
     <plurals name="drawer_catch_up_session_count">
         <item quantity="other">%1$d ເຊດຊັນ</item>
     </plurals>
@@ -77,6 +83,8 @@
 
     <!-- Drawer button -->
     <string name="drawer_button_open_sessions_description">ເປີດເຊດຊັນ</string>
+    <string name="drawer_button_hide_sidebar_description">ຫລົບຊ່ອນແຖບຂ້າງ</string>
+    <string name="drawer_button_show_sidebar_description">ສະແດງແຖບຂ້າງ</string>
     <string name="drawer_button_attention_state">ມີເຊດຊັນທີ່ຕ້ອງການຄຳຕອບຈາກເຈົ້າ</string>
     <string name="drawer_button_unread_state">ເຊດຊັນທີ່ຍັງບໍ່ອ່ານ</string>
 
@@ -125,8 +133,6 @@
     <string name="drawer_row_unsent_sending_state">ກຳລັງສົ່ງ</string>
 
     <!-- Errors -->
-    <string name="drawer_notifications_request_error">ຂໍການອະນຸຍາດບໍ່ໄດ້. ລອງໃໝ່.</string>
-    <string name="drawer_notifications_open_settings_error">ເປີດການຕັ້ງຄ່າບໍ່ໄດ້. ເປີດການຕັ້ງຄ່າ Android ແລ້ວເລືອກ ການແຈ້ງເຕືອນ → OpenCode.</string>
     <string name="drawer_delete_session_error">ລຶບ “%1$s” ບໍ່ໄດ້</string>
     <plurals name="drawer_delete_sessions_error">
         <item quantity="other">ລຶບ %1$d ເຊດຊັນບໍ່ໄດ້</item>
@@ -159,4 +165,9 @@
     <!-- Appearance settings transcript preview -->
     <string name="drawer_appearance_preview_user_text">ຊ່ວຍຂ້ອຍປັບປຸງໜ້າຈໍເຊດຊັນ. ສະແດງສິ່ງທີ່ພົບ ແລະອະທິບາຍການປ່ຽນແປງ.</string>
     <string name="drawer_appearance_preview_assistant_text">ຂ້ອຍພົບບັນຫາການຈັດວາງໃນ `SessionView.swift`. ບົດຖອດສຽງ ແລະຊ່ອງຂຽນຂໍ້ຄວາມແບ່ງຄວາມສູງທີ່ມີຢູ່ຮ່ວມກັນ, ດັ່ງນັ້ນການເປີດແປ້ນພິມຈຶ່ງຊ່ວຍທົດສອບເມື່ອພື້ນທີ່ຈຳກັດໄດ້ດີ.</string>
+    <string name="drawer_appearance_preview_changes_heading">ສິ່ງທີ່ຂ້ອຍຈະປ່ຽນ</string>
+    <string name="drawer_appearance_preview_change_composer">ໃຫ້ຊ່ອງຂຽນຂໍ້ຄວາມຢູ່ເໜືອແປ້ນພິມ.</string>
+    <string name="drawer_appearance_preview_change_scroll">ຮັກສາຕຳແໜ່ງການເລື່ອນໄວ້ເມື່ອມີຂໍ້ຄວາມເຂົ້າມາ.</string>
+    <string name="drawer_appearance_preview_change_tools">ເຮັດໃຫ້ **ຄວາມຄືບໜ້າຂອງເຄື່ອງມື** ອ່ານງ່າຍ.</string>
+    <string name="drawer_notifications_change_error">ປ່ຽນການແຈ້ງເຕືອນບໍ່ໄດ້. ລອງໃໝ່.</string>
 </resources>

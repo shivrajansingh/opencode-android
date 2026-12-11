@@ -19,12 +19,14 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.systemBars
 import androidx.compose.foundation.layout.union
+import androidx.compose.foundation.layout.widthIn
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.SideEffect
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
+import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.composed
 import androidx.compose.ui.draw.drawBehind
@@ -165,6 +167,7 @@ fun CatchUpStack(
     ) {
         Box(
             Modifier
+                .align(Alignment.TopCenter)
                 .padding(insetPadding)
                 .padding(
                     start = CatchUpMetrics.sideInset,
@@ -172,6 +175,7 @@ fun CatchUpStack(
                     top = CatchUpMetrics.headerHeight,
                     bottom = CatchUpMetrics.footerHeight,
                 )
+                .widthIn(max = CatchUpMetrics.cardMaxWidth)
                 .fillMaxSize()
                 .onSizeChanged { size ->
                     val height = size.height / density.density

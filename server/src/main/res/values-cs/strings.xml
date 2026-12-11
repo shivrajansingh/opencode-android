@@ -52,7 +52,6 @@
     <string name="server_run_error_rate_limit">Dosažen limit požadavků</string>
     <string name="server_run_error_quota">Dosažen limit využití</string>
     <string name="server_run_error_auth">Poskytovatel odmítl API klíč</string>
-    <string name="server_run_error_context_overflow">Relace je pro tento model příliš dlouhá</string>
     <string name="server_run_error_invalid_request">Poskytovatel odmítl požadavek</string>
     <string name="server_run_error_overloaded">Model je přetížený</string>
     <string name="server_run_error_internal">U poskytovatele došlo k problému</string>
@@ -62,6 +61,14 @@
     <string name="server_run_error_unavailable">Tento model není dostupný</string>
     <string name="server_run_error_unsupported_operation">Tento model to neumí</string>
     <string name="server_run_error_tool_execution">Nástroj selhal a běh se zastavil</string>
+    <string name="server_run_error_free_limit">Vyčerpali jste dnešní bezplatné zprávy.</string>
+    <string name="server_run_error_free_limit_reset">Vyčerpali jste dnešní bezplatné zprávy. Obnoví se v %1$s.</string>
+    <string name="server_run_error_go_limit">Dosáhli jste limitu využití OpenCode Go.</string>
+    <string name="server_run_error_go_limit_reset">Dosáhli jste limitu využití OpenCode Go. Obnoví se v %1$s.</string>
+    <string name="server_run_error_budget_limit">Rozpočet pracovního prostoru vyčerpán · placené modely pozastaveny do obnovení · bezplatné modely stále fungují</string>
+    <string name="server_run_error_budget_limit_reset">Rozpočet pracovního prostoru vyčerpán · placené modely pozastaveny do %1$s · bezplatné modely stále fungují</string>
+    <string name="server_run_error_model_budget_limit">Rozpočet modelu vyčerpán · tento model je pozastaven do obnovení</string>
+    <string name="server_run_error_model_budget_limit_reset">Rozpočet modelu vyčerpán · tento model je pozastaven do %1$s</string>
     <string name="server_run_error_other">Běh skončil chybou</string>
     <string name="server_run_retry_in_seconds">%1$s · další pokus za %2$d s</string>
     <string name="server_run_retry_now">%1$s · opakování pokusu</string>
@@ -119,7 +126,6 @@
     <!-- LiveConnection.kt -->
     <string name="server_error_pairing_expired">Platnost tohoto párovacího kódu vypršela nebo už byl použit. Spusťte znovu `opencode pair --remote`.</string>
     <string name="server_error_pairing_unsupported">Tento server nepodporuje párovací odkazy. Aktualizujte OpenCode na počítači nebo zadejte server ručně.</string>
-    <string name="server_error_notification_previews_need_https">Šifrované náhledy oznámení vyžadují připojení k serveru přes HTTPS.</string>
 
     <!-- LiveEvents.kt, LiveTransport.kt, LiveFiles.kt, MediaReferenceFetch.kt, SharedEvents.kt -->
     <string name="server_error_invalid_url">Zadejte platnou URL serveru s HTTP nebo HTTPS.</string>
@@ -127,6 +133,7 @@
     <string name="server_error_http_status">Server vrátil HTTP %1$d.</string>
     <string name="server_error_event_stream_http">Proud událostí vrátil HTTP %1$d.</string>
     <string name="server_error_event_stream_oversized_frame">Proud událostí odeslal příliš velký rámec.</string>
+    <string name="server_error_response_too_large">Odpověď serveru je pro toto zařízení příliš velká.</string>
     <string name="server_error_event_stream_ended">Proud událostí byl ukončen.</string>
     <string name="server_error_event_stream_server_failure">Proud událostí nahlásil chybu serveru.</string>
     <string name="server_tool_failed">Nástroj selhal</string>
@@ -135,7 +142,6 @@
     <!-- LiveFamily.kt, LiveSessions.kt, OpenCodeReadCache.kt -->
     <string name="server_error_load_projects_and_sessions">Nepodařilo se načíst projekty a relace</string>
     <string name="server_error_load_session_family">Nepodařilo se načíst skupinu souvisejících relací</string>
-    <string name="server_error_update_session">Nepodařilo se aktualizovat relaci</string>
     <string name="server_error_load_session_ancestry">Nepodařilo se načíst nadřazené relace aktivní relace</string>
 
     <!-- LiveRequests.kt: a question settled elsewhere -->

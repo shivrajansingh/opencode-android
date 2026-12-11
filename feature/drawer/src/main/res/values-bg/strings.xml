@@ -46,6 +46,12 @@
     <!-- Section headers, shortcut rows and list footer -->
     <string name="drawer_section_pinned">Закачени</string>
     <string name="drawer_section_recents">Последни</string>
+    <string name="drawer_section_open">Отворени</string>
+    <string name="drawer_section_today">Днес</string>
+    <string name="drawer_section_older">По-стари</string>
+    <string name="drawer_show_all">Покажи всички</string>
+    <string name="drawer_all_projects">Всички проекти</string>
+    <string name="drawer_new_session_in_project">Нова сесия в %1$s</string>
     <plurals name="drawer_catch_up_session_count">
         <item quantity="one">%1$d сесия</item>
         <item quantity="other">%1$d сесии</item>
@@ -81,6 +87,8 @@
 
     <!-- Drawer button -->
     <string name="drawer_button_open_sessions_description">Отворете сесиите</string>
+    <string name="drawer_button_hide_sidebar_description">Скриване на страничната лента</string>
+    <string name="drawer_button_show_sidebar_description">Показване на страничната лента</string>
     <string name="drawer_button_attention_state">Сесия изисква вашия отговор</string>
     <string name="drawer_button_unread_state">Непрочетени сесии</string>
 
@@ -129,8 +137,6 @@
     <string name="drawer_row_unsent_sending_state">Изпращане</string>
 
     <!-- Errors -->
-    <string name="drawer_notifications_request_error">Неуспешно искане на разрешение. Опитайте отново.</string>
-    <string name="drawer_notifications_open_settings_error">Неуспешно отваряне на настройките. Отворете настройките на Android и изберете Известия → OpenCode.</string>
     <string name="drawer_delete_session_error">Неуспешно изтриване на „%1$s“</string>
     <plurals name="drawer_delete_sessions_error">
         <item quantity="one">Неуспешно изтриване на %1$d сесия</item>
@@ -169,4 +175,9 @@
     <!-- Appearance settings transcript preview -->
     <string name="drawer_appearance_preview_user_text">Помогни ми да подобря екрана на сесията. Покажи ми какво откриеш и обясни промените.</string>
     <string name="drawer_appearance_preview_assistant_text">Открих проблема с оформлението в `SessionView.swift`. Преписът и редакторът на съобщения си поделят наличната височина, затова клавиатурата е добър тест за ограничено пространство.</string>
+    <string name="drawer_appearance_preview_changes_heading">Какво бих променил</string>
+    <string name="drawer_appearance_preview_change_composer">Редакторът да остава над клавиатурата.</string>
+    <string name="drawer_appearance_preview_change_scroll">Позицията на превъртане да се запазва, докато пристига текст.</string>
+    <string name="drawer_appearance_preview_change_tools">**Напредъкът на инструментите** да е лесен за преглед.</string>
+    <string name="drawer_notifications_change_error">Неуспешна промяна на известията. Опитайте отново.</string>
 </resources>

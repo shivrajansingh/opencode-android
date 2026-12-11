@@ -546,8 +546,9 @@ class ComposerPersistenceTests {
             )
         }
 
-        firstStore.send(Action.Task)
+        firstStore.send(Action.Task) { it.readingCommands() }
         firstStore.receive(Action.AgentsRequested)
+        firstStore.receiveNoCommands()
         firstStore.receive({ it is Action.AgentsResponse }, "agentsResponse")
         firstStore.send(Action.SendTapped) {
             val oldSignal = it.workingRunSignal
@@ -652,8 +653,10 @@ class ComposerPersistenceTests {
                 it.copy(draftProject = secondProject, isAwaitingReply = true)
                     .sent(firstID, "Start in second project")
                     .updateWorkingRun(oldSignal)
+                    .readingCommands()
             }
             relaunchedStore.receive(Action.AgentsRequested)
+            relaunchedStore.receiveNoCommands()
 
             relaunchedStore.receive(Action.SessionCreated(createdSession)) {
                 it.copy(
@@ -711,8 +714,9 @@ class ComposerPersistenceTests {
             idleWaitNotUnderTest()
         }
 
-        firstStore.send(Action.Task)
+        firstStore.send(Action.Task) { it.readingCommands() }
         firstStore.receive(Action.AgentsRequested)
+        firstStore.receiveNoCommands()
         firstStore.receive({ it is Action.AgentsResponse }, "agentsResponse")
         firstStore.send(Action.SendTapped) {
             val oldSignal = it.workingRunSignal

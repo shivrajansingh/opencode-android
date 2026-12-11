@@ -10,20 +10,9 @@
     <string name="app_servers_title">Server</string>
     <string name="app_servers_back_description">Kembali ke %1$s</string>
     <string name="app_server_fallback_name">server</string>
-    <string name="app_connection_intro_new">Lanjutkan sesi coding dari %1$s Anda.</string>
     <string name="app_connection_intro_returning">Lanjutkan sesi terakhir, atau pasangkan komputer lain.</string>
     <string name="app_connection_enter_manually">Masukkan server secara manual</string>
     <string name="app_connection_scan_pairing_code">Pindai kode pemasangan</string>
-
-    <!-- Setup steps -->
-    <string name="app_setup_instructions">Di komputer Anda, buka OpenCode lalu masuk ke Pengaturan → Pemasangan, atau jalankan opencode pair --remote di terminal. Lalu pindai kodenya dengan %1$s ini.</string>
-    <string name="app_setup_install_title">Belum punya OpenCode?</string>
-    <string name="app_setup_other_ways_to_install">Cara lain untuk menginstal</string>
-    <string name="app_setup_terminal_title">Atau jalankan ini di terminal</string>
-    <string name="app_setup_terminal_detail">Bisa digunakan dari jaringan apa pun.</string>
-    <string name="app_setup_paste_prompt">Atau salin tautan yang ditampilkan, lalu</string>
-    <string name="app_setup_paste">Tempel</string>
-    <string name="app_setup_copy_command_description">Salin %1$s</string>
 
     <!-- Saved servers -->
     <string name="app_servers_connecting_description">Menghubungkan</string>
@@ -86,6 +75,12 @@
     <string name="app_error_title_pair">Gagal memasangkan</string>
     <string name="app_error_title_load_sessions">Gagal memuat sesi</string>
     <string name="app_error_title_connect">Gagal terhubung ke %1$s</string>
+    <!-- Title of the onboarding's failure page when the computer didn't answer. %1$s is the computer's name. -->
+    <string name="app_resonance_title_connect">Gagal terhubung ke %1$s</string>
+    <!-- Stands in for the computer's name in “Couldn’t Connect to Server” when it has none. -->
+    <string name="app_resonance_server_fallback_name">server</string>
+    <!-- Placeholder of the onboarding's server name field before anything is typed. -->
+    <string name="app_resonance_name_prompt">Nama</string>
     <string name="app_error_announcement">%1$s. %2$s</string>
 
     <!-- App messages (AppFeature) -->

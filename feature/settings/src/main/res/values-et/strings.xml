@@ -7,6 +7,8 @@
 
     <!-- Appearance › Themes -->
     <string name="settings_themes_title">Teemad</string>
+    <string name="settings_themes_search_placeholder">Otsi teemasid</string>
+    <string name="settings_themes_no_matches">Sobivaid teemasid pole</string>
     <string name="settings_themes_preview_description">Vestluse teksti eelvaade</string>
     <string name="settings_themes_preview_user_message">Aita mul seansikuva paremaks teha. Näita, mida leiad, ja selgita muudatusi.</string>
     <string name="settings_themes_preview_reply">Leidsin paigutusvea failis %1$s. Vestluse tekst ja sõnumiredaktor jagavad vaba kõrgust, nii et klaviatuuriga saab paigutust hästi proovile panna.</string>
@@ -50,29 +52,41 @@
 
     <!-- Notifications -->
     <string name="settings_notifications_title">Teavitused</string>
-    <string name="settings_notifications_device_header">See %1$s</string>
-    <string name="settings_notifications_device_footer">Teavitused liiguvad läbi vahendusserveri, mis ei salvesta midagi. Siia saadavad teavitusi ainult seadmes %1$s alustatud seansid.</string>
-    <string name="settings_notifications_allow">Luba teavitused</string>
+    <string name="settings_notifications_notify_about">Millest teavitada</string>
+    <string name="settings_notifications_level_all">Kõik</string>
+    <string name="settings_notifications_level_attention">Ainult siis, kui mind on vaja</string>
+    <string name="settings_notifications_off_footer">Saad teavituse, kui seanss lõpeb, esitab küsimuse või vajab luba.</string>
+    <string name="settings_notifications_blocked_footer">OpenCode\'i teavitused on Androidi seadetes välja lülitatud.</string>
+    <string name="settings_notifications_unsupported_footer">See server ei toeta teavitusi. Uuenda OpenCode\'i oma arvutis.</string>
     <string name="settings_notifications_open_android_settings">Ava Androidi seaded</string>
-    <string name="settings_notifications_turn_on">Lülita teavitused sisse</string>
-    <string name="settings_notifications_server_header">Server</string>
-    <string name="settings_notifications_set_up_footer">Avab seansi, kus palutakse OpenCode\'il plugin paigaldada. Saada sõnum ja kontrolli siis uuesti.</string>
-    <string name="settings_notifications_plugin_needed_footer">Server vajab OpenCode notify pluginat.</string>
-    <string name="settings_notifications_notify_plugin">Notify plugin</string>
-    <string name="settings_notifications_plugin_installed">Paigaldatud</string>
-    <string name="settings_notifications_plugin_not_running">Ei tööta</string>
-    <string name="settings_notifications_plugin_not_installed">Paigaldamata</string>
-    <string name="settings_notifications_plugin_check_failed">Oleku kontroll ebaõnnestus</string>
-    <string name="settings_notifications_set_up">Seadista OpenCode\'iga</string>
-    <string name="settings_notifications_check_again">Kontrolli uuesti</string>
 
     <!-- Sessions -->
     <string name="settings_sessions_title">Seansid</string>
     <string name="settings_sessions_composer_header">Sõnumiredaktor</string>
     <string name="settings_sessions_return_key_sends">Enter saadab sõnumi</string>
+    <string name="settings_sessions_dictation">Dikteerimine</string>
+    <string name="settings_sessions_transcript_header">Vestluse tekst</string>
+    <string name="settings_sessions_verbosity">Detailsus</string>
+    <string name="settings_sessions_verbosity_low">Madal</string>
+    <string name="settings_sessions_verbosity_medium">Keskmine</string>
+    <string name="settings_sessions_verbosity_high">Kõrge</string>
+    <string name="settings_sessions_verbosity_low_summary">Tööriistakutsed koonduvad ühele reale.</string>
+    <string name="settings_sessions_verbosity_medium_summary">Iga tööriistakutse saab oma rea.</string>
+    <string name="settings_sessions_verbosity_high_summary">Näidatakse ka shellikäskude, muudatuste ja mõtete üksikasju.</string>
+    <string name="settings_sessions_show_thinking">Näita mõtlemist</string>
     <string name="settings_sessions_new_sessions_header">Uued seansid</string>
     <string name="settings_sessions_server_default">Serveri vaikevalik</string>
     <string name="settings_sessions_default_agent">Vaikeagent</string>
+    <string name="settings_sessions_list_header">Seansiloend</string>
+    <string name="settings_sessions_group_by">Rühmita</string>
+    <string name="settings_sessions_open_sessions">Avatud seansid</string>
+    <string name="settings_sessions_open_sessions_footer">„Avatud seansid“ hoiab seansid, mille avad, loendi ülaosas, kuni need sulged.</string>
+    <string name="settings_sessions_servers_header">Näita seansse serveritest</string>
+    <string name="settings_sessions_servers_footer">Seansiloend näitab ka sinu teiste serverite seansse. Seansi avamisel minnakse üle selle serverile.</string>
+    <plurals name="settings_sessions_servers_show_all">
+        <item quantity="one">Näita %1$d serverit</item>
+        <item quantity="other">Näita kõiki %1$d serverit</item>
+    </plurals>
 
     <!-- Shared values -->
     <string name="settings_value_on">Sees</string>
@@ -126,6 +140,7 @@
     <!-- Voice › API Key -->
     <string name="settings_voice_account_title">Sinu OpenAI konto</string>
     <string name="settings_voice_account_place">Selles telefonis</string>
+    <string name="settings_voice_account_place_tablet">Selles tahvelarvutis</string>
     <string name="settings_voice_account_key_footer">Kõned kasutavad serveri asemel sinu OpenAI kontot.</string>
     <string name="settings_voice_account_use_for_calls">Kasuta kõnedeks</string>
 

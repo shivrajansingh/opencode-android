@@ -172,6 +172,11 @@ private fun UserMessage(
                         )
                     }
                 }
+                if (message.isGoal) {
+                    TranscriptGoalLabel(
+                        Modifier.padding(end = TranscriptMetrics.contentGutter, bottom = TranscriptMetrics.clustered - TranscriptMetrics.compact / 2),
+                    )
+                }
                 Column(
                     horizontalAlignment = Alignment.End,
                     verticalArrangement = Arrangement.spacedBy(UserMessageRun.spacing),

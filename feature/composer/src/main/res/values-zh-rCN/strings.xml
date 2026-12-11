@@ -160,6 +160,7 @@
     <string name="composer_autocomplete_skill">技能</string>
     <string name="composer_autocomplete_subagent">子代理</string>
     <string name="composer_autocomplete_command">命令</string>
+    <string name="composer_autocomplete_btw">顺便问个问题</string>
     <string name="composer_autocomplete_no_matches">没有与“%1$s”匹配的结果</string>
     <string name="composer_autocomplete_skill_description">技能，%1$s</string>
     <string name="composer_autocomplete_subagent_description">子代理，%1$s</string>
@@ -184,8 +185,6 @@
     <!-- File attachments -->
     <string name="composer_file_uploading_description">正在上传，%1$s</string>
     <!-- Diff preview -->
-    <string name="composer_diff_added_description">已添加：%1$s</string>
-    <string name="composer_diff_removed_description">已移除：%1$s</string>
     <!-- Request dock -->
     <string name="composer_request_dismiss_failed">无法忽略请求</string>
     <string name="composer_request_answer_failed">无法发送答案</string>

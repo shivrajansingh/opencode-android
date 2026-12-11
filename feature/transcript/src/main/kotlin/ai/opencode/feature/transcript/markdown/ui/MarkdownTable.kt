@@ -3,6 +3,7 @@ package ai.opencode.feature.transcript.markdown.ui
 import ai.opencode.core.ui.OpenCodeTextStyles
 import ai.opencode.feature.media.TranscriptMetrics
 import ai.opencode.feature.transcript.markdown.InlineText
+import ai.opencode.feature.transcript.markdown.OpenCodeMarkdownBlock.TableAlignment
 import ai.opencode.feature.transcript.selection.TranscriptSelectionLeafKey
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxWithConstraints
@@ -12,6 +13,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.layout.Layout
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.Constraints
 import androidx.compose.ui.unit.dp
 
@@ -21,7 +23,7 @@ import androidx.compose.ui.unit.dp
  * but never below a readable floor (112, or the column's natural width if smaller, and never below
  * its longest word). A table that still doesn't fit scrolls, with the next column peeking in under
  * the edge fade. Rules under the header and between rows run the block's full width and stay put
- * while the columns scroll.
+ * while the columns scroll. On a wide column the block is only as wide as its columns.
  *
  * @param selection The block's key in a reply: each cell joins the reply's one selection (its part
  *     is [TranscriptSelectionLeafKey.tablePart]). Elsewhere cells aren't selectable.
@@ -30,6 +32,7 @@ import androidx.compose.ui.unit.dp
 fun MarkdownTable(
     header: List<InlineText>,
     rows: List<List<InlineText>>,
+    alignments: List<TableAlignment>,
     selection: TranscriptSelectionLeafKey? = null,
     modifier: Modifier = Modifier,
 ) {
@@ -52,13 +55,15 @@ fun MarkdownTable(
         ),
         style, targets, density, listener, siteIcon = null,
     )
-    val presentedHeader = remember(header, targets, colors, density) { header.map { present(it, true) } }
-    val presentedRows = remember(rows, targets, colors, density) { rows.map { row -> row.map { present(it, false) } } }
+    val shownHeader = header.map { checkedFileLinks(it) }
+    val shownRows = rows.map { row -> row.map { checkedFileLinks(it) } }
+    val presentedHeader = remember(shownHeader, targets, colors, density) { shownHeader.map { present(it, true) } }
+    val presentedRows = remember(shownRows, targets, colors, density) { shownRows.map { row -> row.map { present(it, false) } } }
     ReportsSessionLinks((presentedHeader + presentedRows.flatten()).flatMap { it.sessionIDs }.distinct())
-    val columns = maxOf(header.size, rows.maxOfOrNull { it.size } ?: 0)
+    val columns = header.size
     BoxWithConstraints(modifier) {
         val viewport = maxWidth - TranscriptBandStyle.horizontalPadding * 2
-        MarkdownBand(rules = rules) {
+        MarkdownBand(rules = rules, fillsWidth = maxWidth < TranscriptMetrics.wideColumnWidth) {
             Layout(
                 content = {
                     for ((rowIndex, row) in (listOf(presentedHeader) + presentedRows).withIndex()) {
@@ -69,8 +74,14 @@ fun MarkdownTable(
                                 Box(Modifier)
                             } else {
                                 val key = selection?.copy(part = TranscriptSelectionLeafKey.tablePart(rowIndex, column))
+                                val textAlign = when (alignments[column]) {
+                                    TableAlignment.Left -> TextAlign.Left
+                                    TableAlignment.Center -> TextAlign.Center
+                                    TableAlignment.Right -> TextAlign.Right
+                                }
                                 ArrivingText(
-                                    cell, emptyList(), if (isHeader) headerStyle else cellStyle, if (isHeader) colors.secondaryText else colors.text,
+                                    cell, emptyList(), (if (isHeader) headerStyle else cellStyle).copy(textAlign = textAlign),
+                                    if (isHeader) colors.secondaryText else colors.text,
                                     selectionKey = key,
                                 )
                             }
@@ -135,7 +146,14 @@ fun MarkdownTable(
                     for (row in 0 until rowCount) {
                         var x = 0
                         for (column in 0 until columns) {
-                            placeables[row * columns + column].place(x, tops[row])
+                            val placeable = placeables[row * columns + column]
+                            val spare = widths[column] - placeable.width
+                            val inset = when (alignments[column]) {
+                                TableAlignment.Left -> 0
+                                TableAlignment.Center -> spare / 2
+                                TableAlignment.Right -> spare
+                            }
+                            placeable.place(x + inset, tops[row])
                             x += widths[column] + hSpacing
                         }
                     }

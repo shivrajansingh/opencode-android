@@ -146,6 +146,7 @@ data class PresentationOptions(
 object MarkdownPresentation {
     private val plainRun = InlineRun("")
     private const val wordJoiner = "\u2060"
+    private const val maxStyledRuns = 200
     /** No-break padding in the surrounding font: the glyph sits in a figure space. */
     const val chipLeadingPad = SessionLinkText.leadingPad
     const val chipTrailingPad = SessionLinkText.trailingPad
@@ -161,14 +162,15 @@ object MarkdownPresentation {
         links: LinkInteractionListener?,
         siteIcon: ((String) -> SiteIcon?)?,
     ): PresentedText {
+        val shaped = capStyledRuns(breakJoinerRuns(inline))
         // Plain prose has no links, chips or math to present. Keep it span-free rather than
         // building groups and an empty SpanStyle over every run; Text supplies its base style.
-        if (inline.runs.all { it.sameAttributes(plainRun) }) {
-            return PresentedText.plain(AnnotatedString(inline.text))
+        if (shaped.runs.all { it.sameAttributes(plainRun) }) {
+            return PresentedText.plain(AnnotatedString(shaped.text))
         }
         val colors = style.colors
-        val groups = group(inline.runs)
-        val hasMathRun = inline.runs.any { MathSyntax.Delimiter.from(it.languageIdentifier) != null }
+        val groups = group(shaped.runs)
+        val hasMathRun = shaped.runs.any { MathSyntax.Delimiter.from(it.languageIdentifier) != null }
         // In the transcript only (its rows redraw when an icon arrives): [siteIcon] is the list's
         // store.
         val decoratesLinks = options.linkStyle != InlineLinkStyle.Today && siteIcon != null && !hasMathRun
@@ -182,7 +184,7 @@ object MarkdownPresentation {
         var originalOffset = 0
         var hasMath = false
         val atomics = mutableListOf<AtomicRun>()
-        val totalLength = inline.text.length
+        val totalLength = shaped.text.length
 
         val text = buildAnnotatedString {
             for ((groupIndex, group) in groups.withIndex()) {
@@ -279,9 +281,57 @@ object MarkdownPresentation {
         )
     }
 
+    /** Android's Indic shaper is quadratic over consecutive joiners; a word joiner draws the same at the same length. */
+    private fun breakJoinerRuns(inline: InlineText): InlineText {
+        if (!hasJoinerRun(inline.text)) return inline
+        val runs = mutableListOf<InlineRun>()
+        var afterJoiner = false
+        for (run in inline.runs) {
+            val chars = run.text.toCharArray()
+            for (i in chars.indices) {
+                val joiner = isJoiner(chars[i])
+                if (joiner && afterJoiner) chars[i] = '\u2060'
+                afterJoiner = joiner
+            }
+            runs += run.copy(text = String(chars))
+        }
+        return InlineText(runs)
+    }
+
+    /** Android's span lookups are quadratic in a text's span count; runs past the cap show as plain text. */
+    private fun capStyledRuns(inline: InlineText): InlineText {
+        if (inline.runs.size <= maxStyledRuns) return inline
+        var styled = 0
+        val runs = ArrayList<InlineRun>(inline.runs.size)
+        for (run in inline.runs) {
+            if (!run.sameAttributes(plainRun)) styled++
+            runs += if (styled > maxStyledRuns) InlineRun(run.text) else run
+        }
+        if (styled <= maxStyledRuns) return inline
+        return InlineText.coalesced(runs)
+    }
+
+    private fun breakJoinerRuns(text: String): String {
+        if (!hasJoinerRun(text)) return text
+        val chars = text.toCharArray()
+        for (i in 1 until chars.size) {
+            if (isJoiner(chars[i]) && isJoiner(text[i - 1])) chars[i] = '\u2060'
+        }
+        return String(chars)
+    }
+
+    private fun hasJoinerRun(text: String): Boolean {
+        for (i in 1 until text.length) {
+            if (isJoiner(text[i]) && isJoiner(text[i - 1])) return true
+        }
+        return false
+    }
+
+    private fun isJoiner(char: Char): Boolean = char == '\u200C' || char == '\u200D'
+
     /** Highlighted code: the source with its tokens' theme colours. */
     fun code(code: OpenCodeMarkdownBlock.HighlightedCode, colors: OpenCodeColors): AnnotatedString = buildAnnotatedString {
-        append(code.source)
+        append(breakJoinerRuns(code.source))
         for (token in code.tokens) {
             val start = token.start.coerceIn(0, code.source.length)
             val end = token.end.coerceIn(start, code.source.length)

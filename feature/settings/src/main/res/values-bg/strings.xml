@@ -7,6 +7,8 @@
 
     <!-- Appearance › Themes -->
     <string name="settings_themes_title">Теми</string>
+    <string name="settings_themes_search_placeholder">Търсене на теми</string>
+    <string name="settings_themes_no_matches">Няма съответстващи теми</string>
     <string name="settings_themes_preview_description">Преглед на преписа</string>
     <string name="settings_themes_preview_user_message">Помогни ми да подобря екрана на сесията. Покажи какво откри и обясни промените.</string>
     <string name="settings_themes_preview_reply">Открих проблема с оформлението в %1$s. Преписът и редакторът на съобщения си поделят наличната височина, затова клавиатурата е добър тест за това.</string>
@@ -50,29 +52,41 @@
 
     <!-- Notifications -->
     <string name="settings_notifications_title">Известия</string>
-    <string name="settings_notifications_device_header">Този %1$s</string>
-    <string name="settings_notifications_device_footer">Известията минават през междинен сървър, който не съхранява нищо. Само сесиите, започнати на този %1$s, изпращат известия до него.</string>
-    <string name="settings_notifications_allow">Разрешаване на известия</string>
+    <string name="settings_notifications_notify_about">Известяване за</string>
+    <string name="settings_notifications_level_all">Всичко</string>
+    <string name="settings_notifications_level_attention">Само когато се нуждае от мен</string>
+    <string name="settings_notifications_off_footer">Получавайте известие, когато сесия завърши, зададе въпрос или изисква разрешение.</string>
+    <string name="settings_notifications_blocked_footer">Известията за OpenCode са изключени в настройките на Android.</string>
+    <string name="settings_notifications_unsupported_footer">Този сървър не поддържа известия. Актуализирайте OpenCode на компютъра си.</string>
     <string name="settings_notifications_open_android_settings">Отворете настройките на Android</string>
-    <string name="settings_notifications_turn_on">Включване на известия</string>
-    <string name="settings_notifications_server_header">Сървър</string>
-    <string name="settings_notifications_set_up_footer">Отваря сесия със заявка към OpenCode да инсталира плъгина. Изпратете я, после проверете отново.</string>
-    <string name="settings_notifications_plugin_needed_footer">Сървърът се нуждае от плъгина notify за OpenCode.</string>
-    <string name="settings_notifications_notify_plugin">Плъгин за известия</string>
-    <string name="settings_notifications_plugin_installed">Инсталиран</string>
-    <string name="settings_notifications_plugin_not_running">Не работи</string>
-    <string name="settings_notifications_plugin_not_installed">Не е инсталиран</string>
-    <string name="settings_notifications_plugin_check_failed">Неуспешна проверка на състоянието</string>
-    <string name="settings_notifications_set_up">Настройване с OpenCode</string>
-    <string name="settings_notifications_check_again">Проверете отново</string>
 
     <!-- Sessions -->
     <string name="settings_sessions_title">Сесии</string>
     <string name="settings_sessions_composer_header">Редактор на съобщения</string>
     <string name="settings_sessions_return_key_sends">Изпращане с Enter</string>
+    <string name="settings_sessions_dictation">Диктуване</string>
+    <string name="settings_sessions_transcript_header">Препис</string>
+    <string name="settings_sessions_verbosity">Подробност</string>
+    <string name="settings_sessions_verbosity_low">Ниска</string>
+    <string name="settings_sessions_verbosity_medium">Средна</string>
+    <string name="settings_sessions_verbosity_high">Висока</string>
+    <string name="settings_sessions_verbosity_low_summary">Извикванията на инструменти се свиват в един ред.</string>
+    <string name="settings_sessions_verbosity_medium_summary">Всяко извикване на инструмент е на отделен ред.</string>
+    <string name="settings_sessions_verbosity_high_summary">За shell командите, редакциите и мислите се показват и подробности.</string>
+    <string name="settings_sessions_show_thinking">Показване на мисленето</string>
     <string name="settings_sessions_new_sessions_header">Нови сесии</string>
     <string name="settings_sessions_server_default">По подразбиране за сървъра</string>
     <string name="settings_sessions_default_agent">Агент по подразбиране</string>
+    <string name="settings_sessions_list_header">Списък със сесии</string>
+    <string name="settings_sessions_group_by">Групиране по</string>
+    <string name="settings_sessions_open_sessions">Отворени сесии</string>
+    <string name="settings_sessions_open_sessions_footer">„Отворени сесии“ задържа сесиите, които отворите, най-отгоре в списъка, докато не ги затворите.</string>
+    <string name="settings_sessions_servers_header">Показване на сесии от</string>
+    <string name="settings_sessions_servers_footer">Списъкът със сесии показва и сесии от другите ви сървъри. Отварянето на някоя от тях превключва към сървъра ѝ.</string>
+    <plurals name="settings_sessions_servers_show_all">
+        <item quantity="one">Покажи %1$d сървър</item>
+        <item quantity="other">Покажи всички %1$d сървъра</item>
+    </plurals>
 
     <!-- Shared values -->
     <string name="settings_value_on">Включено</string>
@@ -126,6 +140,7 @@
     <!-- Voice › API Key -->
     <string name="settings_voice_account_title">Вашият акаунт в OpenAI</string>
     <string name="settings_voice_account_place">На този телефон</string>
+    <string name="settings_voice_account_place_tablet">На този таблет</string>
     <string name="settings_voice_account_key_footer">Обажданията използват вашия акаунт в OpenAI вместо сървър.</string>
     <string name="settings_voice_account_use_for_calls">Използване за обаждания</string>
 

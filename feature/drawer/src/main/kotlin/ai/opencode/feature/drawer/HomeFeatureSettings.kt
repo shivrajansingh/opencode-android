@@ -19,11 +19,9 @@ import ai.opencode.feature.session.isDraft
 import ai.opencode.feature.session.sessionComposer
 import ai.opencode.feature.session.typeBelow
 import ai.opencode.feature.drawer.catchup.CatchUpFeature
-import ai.opencode.feature.settings.NotifyPluginCheck
 import ai.opencode.feature.settings.ConnectionStatus
 import ai.opencode.feature.settings.HomeSettingsFeature
 import ai.opencode.feature.settings.SettingsFeature
-import ai.opencode.feature.settings.onboarding.WelcomeFeature
 import ai.opencode.feature.settings.SettingsFeature.SettingsDelegate
 import ai.opencode.feature.settings.whatsnew.WhatsNewEntry
 import ai.opencode.feature.settings.whatsnew.WhatsNewFeature
@@ -43,7 +41,6 @@ import ai.opencode.feature.voice.VoiceRoutePreferences
  */
 internal fun State.presentingSettings(settings: SettingsFeature.State): State {
     val home = settingsHome
-    val notifications = settingsNotifications
     return copy(
         settings = settings.copy(
             voice = settings.voice.copy(server = home.server ?: settings.voice.server, sessions = sessions),
@@ -52,9 +49,7 @@ internal fun State.presentingSettings(settings: SettingsFeature.State): State {
             switchingTo = home.switchingTo,
             connectionErrorMessage = home.connectionErrorMessage,
             credentialsRejected = home.credentialsRejected,
-            notificationPermission = notifications.permission,
-            isRequestingNotifications = notifications.isRequesting,
-            notificationSetupError = notifications.setupError,
+            notifications = notificationState,
         ),
     )
 }
@@ -76,22 +71,9 @@ private val State.settingsHome: SettingsFeature.Action.HomeChanged
 internal val State.settingsHomeInput: SettingsFeature.Action.HomeChanged?
     get() = if (settings == null) null else settingsHome
 
-private val State.settingsNotifications: SettingsFeature.Action.NotificationsChanged
-    get() = SettingsFeature.Action.NotificationsChanged(
-        permission = notificationPermission,
-        isRequesting = isRequestingNotifications,
-        setupError = notificationSetupError,
-        notifyPlugin = when (val check = notifyPlugin) {
-            null -> null
-            HomeNotificationsFeature.NotifyPluginCheck.Checking -> NotifyPluginCheck.Checking
-            is HomeNotificationsFeature.NotifyPluginCheck.Checked -> NotifyPluginCheck.Checked(check.status)
-            HomeNotificationsFeature.NotifyPluginCheck.Failed -> NotifyPluginCheck.Failed
-        },
-    )
-
 /** What Settings shows of Home's notification state while it's up (null while it isn't). */
 internal val State.settingsNotificationsInput: SettingsFeature.Action.NotificationsChanged?
-    get() = if (settings == null) null else settingsNotifications
+    get() = if (settings == null) null else SettingsFeature.Action.NotificationsChanged(notificationState)
 
 /** The drawer's What's New row, read again from What's New's shared keys. */
 internal fun State.refreshingWhatsNewButton(): State {
@@ -148,12 +130,11 @@ internal fun HomeFeature.reduceSettingsScreen(state: State, action: Presentation
     return when (presented) {
         // Nothing sends it.
         SettingsFeature.Action.ServersTapped -> Reduced(state)
-        // Settings › Experimental › Show Welcome: the first-run welcome, over Settings and Home.
         is SettingsFeature.Action.Settings ->
             when {
-                presented.action == HomeSettingsFeature.Action.WelcomeOpened ->
-                    Reduced(state.copy(welcome = WelcomeFeature.State(isPreview = true)))
                 presented.action.switchesOffSessionLiveActivity -> stopSessionActivity(state)
+                presented.action is HomeSettingsFeature.Action.ShowThinkingChanged -> Reduced(state, rereadTranscripts(state))
+                presented.action is HomeSettingsFeature.Action.SessionListGroupingChanged -> Reduced(state.copy(drawerProject = null, drawerProjectServer = null))
                 else -> Reduced(state)
             }
         is SettingsFeature.Action.Delegate -> when (val delegate = presented.action) {
@@ -167,10 +148,17 @@ internal fun HomeFeature.reduceSettingsScreen(state: State, action: Presentation
             SettingsDelegate.AddServer -> Reduced(state, Effect.send(Action.Delegate(DelegateAction.AddServerRequested)))
             is SettingsDelegate.RemoveServer ->
                 Reduced(state, Effect.send(Action.Delegate(DelegateAction.ServerRemovalConfirmed(delegate.server))))
-            SettingsDelegate.EnableNotificationsTapped -> Reduced(state, Effect.send(Action.EnableNotificationsTapped))
-            SettingsDelegate.NotificationSettingsRequested -> Reduced(state, Effect.send(Action.NotificationSettingsRequested))
-            SettingsDelegate.NotifyPluginCheckRequested -> Reduced(state, Effect.send(Action.NotifyPluginCheckRequested))
-            SettingsDelegate.NotifyPluginSetUpTapped -> Reduced(state, Effect.send(Action.NotifyPluginSetUpTapped))
+            SettingsDelegate.NotificationSettingsRequested -> Reduced(
+                state,
+                Effect.merge(
+                    Effect.send(Action.Notifications(HomeNotificationsFeature.Action.SettingsRequested)),
+                    Effect.send(Action.Notifications(HomeNotificationsFeature.Action.OfferRequested)),
+                ),
+            )
+            is SettingsDelegate.NotificationsToggled -> Reduced(state, Effect.send(Action.Notifications(HomeNotificationsFeature.Action.Toggled(delegate.isOn))))
+            is SettingsDelegate.NotifyAboutPicked -> Reduced(state, Effect.send(Action.Notifications(HomeNotificationsFeature.Action.LevelPicked(delegate.level))))
+            SettingsDelegate.AndroidNotificationSettingsTapped ->
+                Reduced(state, Effect.send(Action.Notifications(HomeNotificationsFeature.Action.AndroidSettingsTapped)))
             is SettingsDelegate.TryWhatsNew -> tryWhatsNew(delegate.destination, delegate.entryID, state)
         }
         else -> Reduced(state)
@@ -240,6 +228,10 @@ internal fun HomeFeature.tryWhatsNew(destination: WhatsNewEntry.Destination, ent
         is WhatsNewEntry.Destination.Open -> Reduced(s)
     }
 }
+
+/** Thoughts are read or skipped as a transcript is decoded, so open sessions read theirs again. */
+internal fun rereadTranscripts(state: State): Effect<Action> =
+    forwardToScreens(state, SessionFeature.Action.RefreshRequested(RefreshReason.Invalidation))
 
 internal val HomeSettingsFeature.Action.switchesOffSessionLiveActivity: Boolean
     get() {

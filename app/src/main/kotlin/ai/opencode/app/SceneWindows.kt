@@ -178,7 +178,8 @@ object SceneWindows {
     /** Opens [target] in a window of its own beside this one. */
     fun open(target: SessionWindowTarget) {
         if (!isSupported) return
-        val context = dependency(AppContext)
+        // Android ignores LAUNCH_ADJACENT without a source activity.
+        val context = active?.get()?.activity?.get() ?: dependency(AppContext)
         val intent = intent(context, target)
         runCatching { context.startActivity(intent) }
             .onFailure { AppLog.app.error { "Couldn’t open a window: ${it::class.java.simpleName}" } }
@@ -222,7 +223,8 @@ class RootStore(
     /** The window's task, for routing a notification tap to it. */
     var taskID: Int? = null
         private set
-    private var activity = WeakReference<Activity>(null)
+    internal var activity = WeakReference<Activity>(null)
+        private set
     var isClosed = false
         private set
 

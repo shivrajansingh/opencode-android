@@ -8,6 +8,26 @@
     <string name="session_background_work_expanded_description">已展開</string>
     <string name="session_background_work_open_subagent_label">開啟子代理的工作階段</string>
     <string name="session_background_work_show_shell_label">顯示 Shell 的輸出</string>
+    <!-- Goal capsule and panel -->
+    <string name="session_goal_show_label">顯示目標</string>
+    <string name="session_goal_following">目標進行中</string>
+    <string name="session_goal_paused">目標已暫停</string>
+    <string name="session_goal_reached">目標已達成</string>
+    <string name="session_goal_pause">暫停</string>
+    <string name="session_goal_resume">繼續</string>
+    <string name="session_goal_clear">清除</string>
+    <string name="session_goal_command_failed">無法更新目標</string>
+    <string name="session_btw_show_label">顯示順道提問</string>
+    <string name="session_btw_summary">順道提問</string>
+    <string name="session_btw_summary_answering">正在回答順道提問</string>
+    <string name="session_btw_summary_unread">順道提問有新答案</string>
+    <string name="session_btw_summary_failed">無法回答順道提問</string>
+    <string name="session_btw_show_answer">顯示答案</string>
+    <string name="session_btw_answering">回答中</string>
+    <string name="session_btw_failed">無法回答這個問題</string>
+    <string name="session_btw_empty">模型的回覆沒有任何文字。</string>
+    <string name="session_btw_copy">複製答案</string>
+    <string name="session_btw_forget">忘記這個問題</string>
     <!-- The session's images and videos, paged in the full-screen viewer -->
     <string name="session_visual_attached_image">附加圖片</string>
     <string name="session_visual_tool_image">工具圖片</string>
@@ -71,9 +91,6 @@
     <string name="session_sheet_cost">費用</string>
     <string name="session_sheet_media">媒體</string>
     <string name="session_sheet_media_value">檔案與連結</string>
-    <string name="session_always_notify">一律通知</string>
-    <string name="session_always_notify_message_phone">每次回覆完成時都通知這支手機，即使訊息不是從這裡傳送的。</string>
-    <string name="session_always_notify_message_tablet">每次回覆完成時都通知這台平板，即使訊息不是從這裡傳送的。</string>
     <string name="session_delete_session">刪除工作階段</string>
     <string name="session_rename_placeholder">標題</string>
     <string name="session_auto_rename">自動重新命名</string>
@@ -250,9 +267,6 @@
     <string name="session_sheet_fork_failed_title">無法分支工作階段</string>
     <string name="session_sheet_save_export_failed">無法儲存匯出檔案</string>
     <string name="session_sheet_export_failed_title">無法匯出工作階段</string>
-    <string name="session_sheet_notifications_off_message">請先在設定中開啟通知。</string>
-    <string name="session_sheet_always_notify_on_failed_title">無法開啟一律通知</string>
-    <string name="session_sheet_always_notify_off_failed_title">無法關閉一律通知</string>
 
     <!-- Attachments -->
     <string name="session_attachment_files_unsupported">伺服器不支援檔案</string>

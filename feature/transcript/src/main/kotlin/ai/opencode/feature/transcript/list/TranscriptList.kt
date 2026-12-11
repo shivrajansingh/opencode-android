@@ -5,6 +5,8 @@ import ai.opencode.core.diagnostics.PerfTimeline
 import ai.opencode.core.motion.Motion
 import ai.opencode.core.motion.MotionSpring
 import ai.opencode.core.motion.rememberReduceMotion
+import ai.opencode.core.sharing.SharedKeys
+import ai.opencode.core.sharing.shared
 import ai.opencode.core.ui.OpenCodeTextStyles
 import ai.opencode.core.ui.OpenCodeTheme
 import ai.opencode.core.ui.drawerPanSelectionHandles
@@ -48,6 +50,7 @@ import ai.opencode.feature.transcript.user.TranscriptMessageRow
 import ai.opencode.feature.transcript.user.TranscriptUserMessage
 import ai.opencode.feature.transcript.user.UserMessageRun
 import ai.opencode.feature.transcript.user.findActivity
+import ai.opencode.feature.transcript.user.userRunJoin
 import android.os.SystemClock
 import android.view.accessibility.AccessibilityManager
 import android.window.OnBackInvokedCallback
@@ -64,6 +67,8 @@ import androidx.compose.animation.shrinkVertically
 import androidx.compose.animation.animateContentSize
 import androidx.compose.foundation.ExperimentalFoundationApi
 import androidx.compose.foundation.gestures.ScrollableDefaults
+import androidx.compose.foundation.gestures.awaitEachGesture
+import androidx.compose.foundation.gestures.awaitFirstDown
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.ExperimentalLayoutApi
 import androidx.compose.foundation.layout.PaddingValues
@@ -101,7 +106,6 @@ import androidx.compose.runtime.retain.retain
 import androidx.compose.runtime.saveable.listSaver
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
-import androidx.compose.runtime.snapshots.Snapshot
 import androidx.compose.runtime.snapshotFlow
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -109,6 +113,8 @@ import androidx.compose.ui.geometry.Rect
 import androidx.compose.ui.geometry.isSpecified
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.input.nestedscroll.nestedScroll
+import androidx.compose.ui.input.pointer.PointerEventPass
+import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.layout.boundsInWindow
 import androidx.compose.ui.layout.onGloballyPositioned
 import androidx.compose.ui.layout.onPlaced
@@ -127,6 +133,7 @@ import androidx.lifecycle.compose.LocalLifecycleOwner
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.first
+import kotlinx.coroutines.launch
 
 @OptIn(ExperimentalFoundationApi::class)
 private fun transcriptListState(index: Int, offset: Int) = LazyListState(
@@ -274,7 +281,9 @@ private fun TranscriptListContent(
     val saveKey = "transcript-list|${configuration.server?.persistenceID}|${configuration.sessionID}"
     val position = rememberSaveable(saver = transcriptListPositionSaver, key = "$saveKey|position") { TranscriptListPosition(transcriptListState(0, 0)) }
     val listState = position.state
-    val disclosure = rememberSaveable(saver = TranscriptDisclosureState.Saver, key = "$saveKey|disclosure") { TranscriptDisclosureState() }
+    val verbosity by remember { shared(SharedKeys.transcriptVerbosity).flow }.collectAsState()
+    val disclosure = rememberSaveable(saver = TranscriptDisclosureState.Saver, key = "$saveKey|disclosure") { TranscriptDisclosureState(verbosity) }
+    disclosure.changeVerbosity(verbosity)
     val replySelection = rememberSaveable(saver = TranscriptReplySelection.Saver, key = "$saveKey|selection") { TranscriptReplySelection() }
     val scroller = remember { TranscriptListScroller(listState, scope, replySelection) }
     scroller.flingBehavior = ScrollableDefaults.flingBehavior()
@@ -302,9 +311,13 @@ private fun TranscriptListContent(
     val previousBuild = remember { PreviousBuild() }
     val workingLeft = previousBuild.showedWorking && !showsWorking
     previousBuild.showedWorking = showsWorking
+    // A queued message being sent keeps its key and moves up, so no new key arrives.
+    val endKey = items.firstOrNull()?.key
+    val endRowMoved = endKey != previousBuild.endKey
+    previousBuild.endKey = endKey
     // Rows under an undecided New mark appear at full height, so the decision measures them.
     val marksArrivals = mark != null && newDivider.decidedGeneration != mark.generation
-    if (!firstBuild && newKeys.isNotEmpty() && scroller.isFollowing) {
+    if (!firstBuild && (newKeys.isNotEmpty() || endRowMoved) && scroller.isFollowing) {
         listState.requestScrollToItem(0)
         val animates = newKeys.size <= MAX_ARRIVING_ROWS && !marksArrivals && !workingLeft && !reduceMotion
         if (animates) arrivingKeys.addAll(newKeys)
@@ -319,13 +332,8 @@ private fun TranscriptListContent(
         }
     }
 
-    // Not following: the top row holds still (the reversed list would hold the bottom one). Read without observing.
     scroller.keys = { currentItems(builder).map { it.key } }
     scroller.reduceMotion = reduceMotion
-    if (!scroller.isFollowing && !listState.isScrollInProgress && position.anchor == null) {
-        val keys = items.map { it.key }
-        Snapshot.withoutReadObservation { scroller.holdTopRow(keys) }
-    }
 
     var lastSendGeneration by remember { mutableIntStateOf(configuration.sendGeneration) }
     var sentWhileBrowsing by remember { mutableIntStateOf(0) }
@@ -333,7 +341,7 @@ private fun TranscriptListContent(
         lastSendGeneration = configuration.sendGeneration
         if (replySelection.isSelected) replySelection.clear()
         if (scroller.isAtEnd) {
-            listState.requestScrollToItem(0)
+            scroller.followEnd()
         } else {
             sentWhileBrowsing = configuration.sendGeneration
         }
@@ -434,13 +442,20 @@ private fun TranscriptListContent(
         snapshotFlow { listState.isScrollInProgress }.collect(scroller::scrollInProgressChanged)
     }
 
-    val closingRows = remember { mutableStateMapOf<Any, Boolean>() }
+    var toggledRow by remember { mutableStateOf<ToggledRow?>(null) }
     DisposableEffect(disclosure) {
         disclosure.animateToggle = { entryID, opening, _, toggle ->
-            val key = builder.messageItemKey(entryID)
-            closingRows[key] = !opening
-            scroller.rowToggled(key)
+            val row = ToggledRow(builder.messageItemKey(entryID), closing = !opening)
+            toggledRow = row
+            scroller.rowToggled(row.key)
             toggle()
+            scope.launch {
+                delay(Motion.millis(DisclosureMotion.duration(opening) * TOGGLE_MOTION_SPANS).toLong())
+                if (toggledRow === row) {
+                    toggledRow = null
+                    scroller.toggleEnded()
+                }
+            }
         }
         onDispose { disclosure.animateToggle = null }
     }
@@ -638,7 +653,19 @@ private fun TranscriptListContent(
                     modifier = Modifier.fillMaxSize().testTag("transcript-list")
                         .semantics { customActions = listOf(CustomAccessibilityAction(scrollToTopLabel, scroller::scrollToTop)) }
                         .graphicsLayer { alpha = if (restoreHide.hides) 0f else 1f }
+                        .pointerInput(scroller) {
+                            val control = TranscriptMetrics.minimumHitSide.toPx()
+                            awaitEachGesture {
+                                val down = awaitFirstDown(requireUnconsumed = false, pass = PointerEventPass.Initial)
+                                scroller.pressY = (down.position.y - control).toInt()
+                                do {
+                                    val event = awaitPointerEvent(PointerEventPass.Final)
+                                } while (event.changes.any { it.pressed })
+                                scroller.pressY = null
+                            }
+                        }
                         .onGloballyPositioned {
+                            scroller.onListPositioned(restoring = position.anchor != null)
                             imageViewport.bounds = it.boundsInWindow()
                             imageVisibility.setNeedsUpdate()
                         },
@@ -653,7 +680,9 @@ private fun TranscriptListContent(
                             .widthIn(max = TranscriptMetrics.readableColumnWidth)
                             .fillMaxWidth()
                             .padding(horizontal = gutter)
-                        RowArrival(arrives) {
+                        // Outside the row's clips, so the upper message of a run reaches into the next row whole.
+                        val join = Modifier.userRunJoin((item as? TranscriptItemID.Message)?.let { snapshot.runs[it.stableID] })
+                        RowArrival(arrives, join) {
                             when (item) {
                                 TranscriptItemID.History -> TranscriptHistoryStatusView(
                                     isLoading = configuration.isLoadingEarlier,
@@ -702,14 +731,14 @@ private fun TranscriptListContent(
                                             .then(
                                                 if (rowHeight.animatesItself || reduceMotion) Modifier
                                                 else Modifier.animateContentSize(
-                                                    rowHeightSpring(closingRows[item.key])
+                                                    rowHeightSpring(toggledRow?.takeIf { it.key == item.key }?.closing)
                                                         .spec(IntSize.VisibilityThreshold),
                                                 ),
                                             )
                                             .onSizeChanged { size ->
                                                 val old = lastHeight[0]
                                                 lastHeight[0] = size.height
-                                                if (old != 0 && old != size.height) scroller.rowResizing(item.key, size.height, jumpThreshold)
+                                                if (old != 0 && old != size.height) scroller.rowResizing(item.key, size.height)
                                             },
                                     ) {
                                         CompositionLocalProvider(
@@ -732,6 +761,7 @@ private fun TranscriptListContent(
                                                     props = props,
                                                     run = run,
                                                     revealArrival = (entry?.entry?.userMessageID ?: queued?.input?.id)?.let(agentReveal::arrival),
+                                                    drawsRunJoin = false,
                                                 )
                                             }
                                         }
@@ -795,14 +825,15 @@ private fun ClosingDivider(closes: Boolean, glowStart: Double?, onClosed: () -> 
 }
 
 @Composable
-private fun RowArrival(arrives: Boolean, content: @Composable () -> Unit) {
+private fun RowArrival(arrives: Boolean, modifier: Modifier, content: @Composable () -> Unit) {
     if (!arrives) {
-        content()
+        Box(modifier) { content() }
         return
     }
     val visible = remember { MutableTransitionState(false).apply { targetState = true } }
     AnimatedVisibility(
         visibleState = visible,
+        modifier = modifier,
         enter = expandVertically(ARRIVAL_SPRING.spec(IntSize.VisibilityThreshold), expandFrom = Alignment.Top) +
             fadeIn(tween(Motion.millis(ARRIVAL_FADE_SECONDS), easing = FastOutLinearInEasing)),
     ) {
@@ -813,6 +844,11 @@ private fun RowArrival(arrives: Boolean, content: @Composable () -> Unit) {
 /** The composer's send reset runs on this spring too, so the bubble and the card move together. */
 internal val ARRIVAL_SPRING = MotionSpring(0.17)
 private val GROWTH_SPRING = MotionSpring(0.22)
+
+private class ToggledRow(val key: Any, val closing: Boolean)
+
+/** How long a toggled row counts as moving, in lengths of its spring. */
+private const val TOGGLE_MOTION_SPANS = 2.0
 
 private fun rowHeightSpring(closing: Boolean?): MotionSpring = when (closing) {
     null -> GROWTH_SPRING
@@ -826,6 +862,7 @@ private const val MAX_ARRIVING_ROWS = 3
 
 private class PreviousBuild {
     var showedWorking = false
+    var endKey: Any? = null
 }
 
 private const val EARLIER_HISTORY_ROWS = 3

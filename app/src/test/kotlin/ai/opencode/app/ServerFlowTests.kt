@@ -11,6 +11,7 @@ import ai.opencode.feature.drawer.ServerMenuStatus
 import ai.opencode.feature.drawer.ServerReachability
 import ai.opencode.feature.drawer.ServerSwitchNote
 import ai.opencode.feature.session.ServerFlowTunables
+import ai.opencode.feature.system.NotificationDestination
 import ai.opencode.server.CachedHomeSnapshot
 import ai.opencode.server.OpenCodeClient
 import ai.opencode.server.OpenCodeClientError
@@ -138,6 +139,21 @@ class ServerFlowTests {
         assertEquals("Switched back to Laptop", store.state.home?.serverSwitchNote?.title)
         assertEquals("Studio didn’t answer in 8 s", store.state.home?.serverSwitchNote?.detail)
         assertEquals("Try Again", store.state.home?.serverSwitchNote?.action)
+        store.finish()
+    }
+
+    @Test
+    fun aSessionOnAnotherServerWaitsForTheSwitchAndIsForgottenWhenItGoesBack() = runTest {
+        val clock = TestClock()
+        val store = store(connectedState(), clock = clock) { it.copy(health = { awaitCancellation() }) }
+        val pending = NotificationDestination(serverKey = studio.persistenceID, sessionID = "ses_studio")
+        store.send(delegate(HomeFeature.DelegateAction.SessionOnServerTapped(studio, "ses_studio"))) {
+            switching(it).copy(pendingNotification = pending)
+        }
+        clock.advance(ServerFlowTunables.timeout.seconds)
+        store.receiveCase<AppFeature.Action.ServerSwitchTimedOut> {
+            switchedBack(it, ServerSwitchNote.Reason.TimedOut(ServerFlowTunables.timeout)).copy(pendingNotification = null)
+        }
         store.finish()
     }
 

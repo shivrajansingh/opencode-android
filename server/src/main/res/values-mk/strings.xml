@@ -40,7 +40,6 @@
     <string name="server_run_error_rate_limit">Достигнато е ограничувањето на зачестеност</string>
     <string name="server_run_error_quota">Достигнато е ограничувањето за користење</string>
     <string name="server_run_error_auth">Провајдерот го одби клучот</string>
-    <string name="server_run_error_context_overflow">Сесијата е предолга за овој модел</string>
     <string name="server_run_error_invalid_request">Провајдерот го одби барањето</string>
     <string name="server_run_error_overloaded">Моделот е преоптоварен</string>
     <string name="server_run_error_internal">Провајдерот имаше проблем</string>
@@ -50,6 +49,14 @@
     <string name="server_run_error_unavailable">Овој модел не е достапен</string>
     <string name="server_run_error_unsupported_operation">Овој модел не може да го направи тоа</string>
     <string name="server_run_error_tool_execution">Алатка не успеа и извршувањето запре</string>
+    <string name="server_run_error_free_limit">Ги искористи денешните бесплатни пораки.</string>
+    <string name="server_run_error_free_limit_reset">Ги искористи денешните бесплатни пораки. Се ресетираат во %1$s.</string>
+    <string name="server_run_error_go_limit">Го достигна ограничувањето за користење на OpenCode Go.</string>
+    <string name="server_run_error_go_limit_reset">Го достигна ограничувањето за користење на OpenCode Go. Се ресетира во %1$s.</string>
+    <string name="server_run_error_budget_limit">Буџетот на работниот простор е достигнат · платените модели се паузирани додека не се ресетира · бесплатните модели сѐ уште работат</string>
+    <string name="server_run_error_budget_limit_reset">Буџетот на работниот простор е достигнат · платените модели се паузирани до %1$s · бесплатните модели сѐ уште работат</string>
+    <string name="server_run_error_model_budget_limit">Буџетот на моделот е достигнат · овој модел е паузиран додека не се ресетира</string>
+    <string name="server_run_error_model_budget_limit_reset">Буџетот на моделот е достигнат · овој модел е паузиран до %1$s</string>
     <string name="server_run_error_other">Извршувањето запре со грешка</string>
     <string name="server_run_retry_in_seconds">%1$s · се обидува повторно за %2$d с</string>
     <string name="server_run_retry_now">%1$s · се обидува повторно</string>
@@ -107,7 +114,6 @@
     <!-- LiveConnection.kt -->
     <string name="server_error_pairing_expired">Кодот за спарување истече или веќе е искористен. Изврши `opencode pair --remote` повторно.</string>
     <string name="server_error_pairing_unsupported">Овој сервер не поддржува врски за спарување. Ажурирај го OpenCode на компјутерот или внеси го серверот рачно.</string>
-    <string name="server_error_notification_previews_need_https">За шифрирани прегледи на известувањата е потребна HTTPS врска со серверот.</string>
 
     <!-- LiveEvents.kt, LiveTransport.kt, LiveFiles.kt, MediaReferenceFetch.kt, SharedEvents.kt -->
     <string name="server_error_invalid_url">Внеси важечки HTTP или HTTPS URL на серверот.</string>
@@ -115,6 +121,7 @@
     <string name="server_error_http_status">Серверот врати HTTP %1$d.</string>
     <string name="server_error_event_stream_http">Текот на настани врати HTTP %1$d.</string>
     <string name="server_error_event_stream_oversized_frame">Текот на настани испрати преголема рамка.</string>
+    <string name="server_error_response_too_large">Одговорот од серверот е преголем за овој уред.</string>
     <string name="server_error_event_stream_ended">Текот на настани заврши.</string>
     <string name="server_error_event_stream_server_failure">Текот на настани пријави грешка на серверот.</string>
     <string name="server_tool_failed">Алатката не успеа</string>
@@ -123,7 +130,6 @@
     <!-- LiveFamily.kt, LiveSessions.kt, OpenCodeReadCache.kt -->
     <string name="server_error_load_projects_and_sessions">Не успеа вчитувањето на проектите и сесиите</string>
     <string name="server_error_load_session_family">Не успеа вчитувањето на групата поврзани сесии</string>
-    <string name="server_error_update_session">Не успеа ажурирањето на сесијата</string>
     <string name="server_error_load_session_ancestry">Не успеа вчитувањето на матичните сесии на активната сесија</string>
 
     <!-- LiveRequests.kt: a question settled elsewhere -->

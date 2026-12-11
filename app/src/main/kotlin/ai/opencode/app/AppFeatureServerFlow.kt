@@ -17,7 +17,11 @@ import kotlin.time.Duration.Companion.seconds
 // A switch from the drawer keeps the Home it left, and goes back to it if the server fails or
 // doesn't answer in [ServerFlowTunables.timeout].
 
-internal fun AppFeature.switchServer(server: OpenCodeServer, state: AppFeature.State): Reduced<AppFeature.State, AppFeature.Action> {
+internal fun AppFeature.switchServer(
+    server: OpenCodeServer,
+    state: AppFeature.State,
+    preservingPending: Boolean = false,
+): Reduced<AppFeature.State, AppFeature.Action> {
     val home = state.home ?: return Reduced(state)
     var next = state.copy(home = home.copy(serverSwitchNote = null))
     // Picking the server in use while another connects turns back.
@@ -29,7 +33,7 @@ internal fun AppFeature.switchServer(server: OpenCodeServer, state: AppFeature.S
     next = next.copy(returnServer = home.server)
     val keepsHome = next.keepsHome(switchingTo = server)
     if (keepsHome) next = next.showingSwitch(server)
-    val connecting = selectServer(server, next, keepingHome = keepsHome)
+    val connecting = selectServer(server, next, preservingPending = preservingPending, keepingHome = keepsHome)
     val attempt = connecting.state.connectionAttempt
     if (!keepsHome || attempt == null) return connecting
     val clock = dependency(Clock)
@@ -71,6 +75,7 @@ internal fun switchBack(state: AppFeature.State, reason: ServerSwitchNote.Reason
         connectionAttempt = null,
         connection = AppFeature.State.Connection.Connected,
         returnServer = null,
+        pendingNotification = state.pendingNotification?.takeIf { it.serverKey != target.persistenceID },
     ).load(home.server)
     // The target's health check remembered it as the server to reopen.
     if (next.savedServer.value?.persistenceID != home.server.persistenceID) next.savedServer.set(home.server)

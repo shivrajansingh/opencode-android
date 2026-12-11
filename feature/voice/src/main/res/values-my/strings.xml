@@ -49,7 +49,7 @@
     <string name="voice_call_history_options_description">မှတ်တမ်း ရွေးချယ်စရာများ</string>
     <string name="voice_call_history_delete_all">အားလုံး ဖျက်ပါ</string>
     <string name="voice_call_history_empty_title">အသံခေါ်ဆိုမှု မရှိသေးပါ</string>
-    <string name="voice_call_history_empty_message">ပြန်နားထောင်နိုင်ရန် ခေါ်ဆိုမှုများကို ဤဖုန်းတွင် သိမ်းထားသည်။</string>
+    <string name="voice_call_history_empty_message">ခေါ်ဆိုမှုများကို ပြန်ဖွင့်နိုင်ရန် ဤ%1$sတွင် သိမ်းထားသည်။</string>
     <string name="voice_call_history_delete_all_confirm_title">အသံခေါ်ဆိုမှုအားလုံးကို ဖျက်မလား?</string>
 
     <!-- Call replay -->
@@ -98,6 +98,7 @@
     <string name="voice_provider_state_needs_update">OpenCode ကို အပ်ဒိတ်လုပ်ပါ</string>
     <string name="voice_provider_state_offline">အော့ဖ်လိုင်း</string>
     <string name="voice_provider_place_phone">ဤဖုန်း</string>
+    <string name="voice_provider_place_tablet">ဤတက်ဘလက်</string>
     <string name="voice_provider_brand_openai_account">သင့် OpenAI အကောင့်</string>
     <string name="voice_provider_name">%2$s ရှိ %1$s</string>
     <string name="voice_provider_subtitle">%1$s တွင်</string>
@@ -112,6 +113,7 @@
 
     <!-- Call failure fixes and diagnosis -->
     <string name="voice_fix_set_up_on_phone">ဤဖုန်းတွင် စနစ်ထည့်သွင်းပါ</string>
+    <string name="voice_fix_set_up_on_tablet">ဤတက်ဘလက်တွင် စနစ်ထည့်သွင်းပါ</string>
     <string name="voice_fix_choose_provider">ပံ့ပိုးပေးသူကို ရွေးပါ</string>
     <string name="voice_fix_update_opencode">OpenCode ကို အပ်ဒိတ်လုပ်ပါ</string>
     <string name="voice_diagnosis_needs_update">အသံခေါ်ဆိုရန် %1$s တွင် ပိုသစ်သော OpenCode လိုအပ်သည်။</string>
@@ -122,8 +124,8 @@
     <string name="voice_diagnosis_your_server_unreachable">သင့်ဆာဗာကို မချိတ်ဆက်နိုင်ပါ။</string>
     <string name="voice_diagnosis_failed">%1$s က ခေါ်ဆိုမှုကို မစတင်နိုင်ပါ။</string>
     <string name="voice_diagnosis_your_server_failed">သင့်ဆာဗာက ခေါ်ဆိုမှုကို မစတင်နိုင်ပါ။</string>
-    <string name="voice_diagnosis_key_rejected">OpenAI က ဤဖုန်းရှိ သော့ကို လက်မခံပါ။</string>
-    <string name="voice_diagnosis_missing_phone_key">ဤဖုန်းမှ ခေါ်ဆိုရန် သင့် %1$s API သော့ကို ထည့်ပါ။</string>
+    <string name="voice_diagnosis_key_rejected">OpenAI က ဤ%1$sရှိ သော့ကို လက်မခံပါ။</string>
+    <string name="voice_diagnosis_missing_phone_key">ဤ%2$sမှ ခေါ်ဆိုရန် သင့် %1$s API သော့ကို ထည့်ပါ။</string>
 
     <!-- Call errors -->
     <string name="voice_error_microphone_denied">သင့်စက်ရှင်နှင့် စကားပြောရန် ဆက်တင်များတွင် မိုက်ခရိုဖုန်း သုံးခွင့်ပြုပါ။</string>

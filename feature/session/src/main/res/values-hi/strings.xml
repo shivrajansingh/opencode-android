@@ -8,6 +8,26 @@
     <string name="session_background_work_expanded_description">विस्तृत</string>
     <string name="session_background_work_open_subagent_label">सबएजेंट का सेशन खोलें</string>
     <string name="session_background_work_show_shell_label">शेल का आउटपुट दिखाएँ</string>
+    <!-- Goal capsule and panel -->
+    <string name="session_goal_show_label">लक्ष्य दिखाएँ</string>
+    <string name="session_goal_following">लक्ष्य पर काम जारी</string>
+    <string name="session_goal_paused">लक्ष्य रुका हुआ है</string>
+    <string name="session_goal_reached">लक्ष्य पूरा हुआ</string>
+    <string name="session_goal_pause">रोकें</string>
+    <string name="session_goal_resume">जारी रखें</string>
+    <string name="session_goal_clear">साफ़ करें</string>
+    <string name="session_goal_command_failed">लक्ष्य अपडेट नहीं किया जा सका</string>
+    <string name="session_btw_show_label">अलग प्रश्न दिखाएँ</string>
+    <string name="session_btw_summary">अलग प्रश्न</string>
+    <string name="session_btw_summary_answering">अलग प्रश्न का उत्तर दिया जा रहा है</string>
+    <string name="session_btw_summary_unread">अलग प्रश्न का नया उत्तर</string>
+    <string name="session_btw_summary_failed">अलग प्रश्न का उत्तर नहीं दिया जा सका</string>
+    <string name="session_btw_show_answer">उत्तर दिखाएँ</string>
+    <string name="session_btw_answering">उत्तर दिया जा रहा है</string>
+    <string name="session_btw_failed">उस प्रश्न का उत्तर नहीं दिया जा सका</string>
+    <string name="session_btw_empty">मॉडल ने बिना किसी टेक्स्ट के जवाब दिया।</string>
+    <string name="session_btw_copy">उत्तर कॉपी करें</string>
+    <string name="session_btw_forget">यह प्रश्न भूल जाएँ</string>
     <!-- The session's images and videos, paged in the full-screen viewer -->
     <string name="session_visual_attached_image">संलग्न छवि</string>
     <string name="session_visual_tool_image">टूल की छवि</string>
@@ -71,9 +91,6 @@
     <string name="session_sheet_cost">लागत</string>
     <string name="session_sheet_media">मीडिया</string>
     <string name="session_sheet_media_value">फ़ाइलें और लिंक</string>
-    <string name="session_always_notify">हमेशा सूचना दें</string>
-    <string name="session_always_notify_message_phone">हर जवाब पूरा होने पर इस फ़ोन पर सूचना दें, भले ही संदेश यहाँ से न भेजा गया हो।</string>
-    <string name="session_always_notify_message_tablet">हर जवाब पूरा होने पर इस टैबलेट पर सूचना दें, भले ही संदेश यहाँ से न भेजा गया हो।</string>
     <string name="session_delete_session">सेशन हटाएं</string>
     <string name="session_rename_placeholder">शीर्षक</string>
     <string name="session_auto_rename">अपने आप नाम बदलें</string>
@@ -258,9 +275,6 @@
     <string name="session_sheet_fork_failed_title">सेशन फ़ोर्क नहीं किया जा सका</string>
     <string name="session_sheet_save_export_failed">निर्यात सहेजा नहीं जा सका</string>
     <string name="session_sheet_export_failed_title">सेशन निर्यात नहीं किया जा सका</string>
-    <string name="session_sheet_notifications_off_message">पहले सेटिंग्स में सूचनाएँ चालू करें।</string>
-    <string name="session_sheet_always_notify_on_failed_title">‘हमेशा सूचना दें’ चालू नहीं किया जा सका</string>
-    <string name="session_sheet_always_notify_off_failed_title">‘हमेशा सूचना दें’ बंद नहीं किया जा सका</string>
 
     <!-- Attachments -->
     <string name="session_attachment_files_unsupported">सर्वर फ़ाइलों का समर्थन नहीं करता</string>

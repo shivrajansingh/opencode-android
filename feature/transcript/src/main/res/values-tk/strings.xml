@@ -102,6 +102,7 @@
 
     <!-- Message menus -->
     <string name="transcript_message_select">Saýla</string>
+    <string name="transcript_goal_label">Maksat</string>
     <string name="transcript_pending_send_now">Häzir iber</string>
     <string name="transcript_pending_move_to_queue">Nobata geçir</string>
     <string name="transcript_message_revert_to_here">Habary yzyna öwürmek</string>
@@ -132,6 +133,12 @@
     <string name="transcript_tool_search">%1$s gözle</string>
     <string name="transcript_tool_search_quoted">“%1$s” gözle</string>
     <string name="transcript_tool_group_updates">Täzelenmeler</string>
+    <string name="transcript_thought">Pikir</string>
+    <string name="transcript_thinking">Pikir ýöretme</string>
+    <plurals name="transcript_thought_count">
+        <item quantity="one">%1$d pikir</item>
+        <item quantity="other">%1$d pikir</item>
+    </plurals>
     <plurals name="transcript_tool_group_used">
         <item quantity="one">%1$d gural ulanyldy</item>
         <item quantity="other">%1$d gural ulanyldy</item>

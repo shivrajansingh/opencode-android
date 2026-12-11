@@ -1,8 +1,12 @@
 package ai.opencode.server
 
 import ai.opencode.core.dependencies.ImmediateClock
+import ai.opencode.core.dependencies.withDependencies
 import ai.opencode.core.diagnostics.DiagnosticsEvent
 import ai.opencode.core.diagnostics.DiagnosticsRecorder
+import ai.opencode.core.sharing.SharedKeys
+import ai.opencode.core.sharing.SharedStore
+import ai.opencode.core.sharing.shared
 import ai.opencode.core.testing.TestIsolationRule
 import ai.opencode.server.live.ACTIVE_ANCESTRY_CONCURRENCY
 import ai.opencode.server.live.OpenCodeReadCache
@@ -680,6 +684,12 @@ class OpenCodeClientDecodingTests {
         }
     }
 
+    @Test
+    fun goalKickoffCarriesItsObjective() {
+        val history = decode("""{"data":[{"id":"msg_g","type":"synthetic","text":"<raw>model-facing</raw>","description":"Goal: Ship the release","metadata":{"source":"goal","goalID":"goal_1"}}]}""")
+        assertEquals("Ship the release", (history.singleOrNull() as? OpenCodeTranscriptItem.Notice)?.goal)
+    }
+
     /** Prompts another session's agent forwarded, and a subagent's first prompt from its parent, are known as agents' messages; typed ones aren't. */
     @Test
     fun userMessagesKnowWhenAnAgentSentThem() = runTest {
@@ -912,6 +922,30 @@ class OpenCodeClientDecodingTests {
     }
 
     @Test
+    fun decodesThoughtsOnlyWhileThinkingIsShown() {
+        val page = """
+            {"data":[
+              {"id":"msg_a","type":"assistant","content":[
+                {"type":"reasoning","text":"","state":{"reasoningEncryptedContent":"opaque"}},
+                {"type":"reasoning","text":" Check the tests first. "},
+                {"type":"text","text":"Done"}
+              ]}
+            ]}
+        """.trimIndent()
+        assertEquals(listOf("msg_a-text-0"), decode(page).map { it.id })
+        withDependencies({ this[SharedStore] = SharedStore.inMemory() }) {
+            shared(SharedKeys.showThinking).set(true)
+            assertEquals(
+                listOf(
+                    OpenCodeTranscriptItem.Reasoning("msg_a-reasoning-1", "Check the tests first."),
+                    OpenCodeTranscriptItem.AssistantMarkdown("msg_a-text-0", "Done"),
+                ),
+                decode(page),
+            )
+        }
+    }
+
+    @Test
     fun decodesDetailedToolStatesAndShellOutput() {
         val items = decode(
             """
@@ -1054,6 +1088,20 @@ class OpenCodeClientDecodingTests {
     }
 
     @Test
+    fun aUsageLimitCarriesWhenItResets() {
+        val items = decode(
+            """
+            {"data":[
+              {"id":"msg_budget","type":"assistant","content":[],"error":{"type":"provider.budget-limit","message":"Workspace usage limit reached.","response":{"body":"{\"resetsAt\":\"2027-01-01T00:00:00.000Z\"}"}}},
+              {"id":"msg_free","type":"assistant","content":[],"time":{"created":1000,"completed":2000},"error":{"type":"provider.free-limit","message":"Free usage limit reached.","retryAfterMs":60000}}
+            ]}
+            """.trimIndent(),
+        )
+        val errors = items.filterIsInstance<OpenCodeTranscriptItem.RunError>().map { it.error }
+        assertEquals(listOf(Instant.ofEpochMilli(62_000), Instant.parse("2027-01-01T00:00:00Z")), errors.map { it.resetAt })
+    }
+
+    @Test
     fun runErrorsReadInPlainWordsWithTheirRawCodeKept() {
         val items = decode(
             """
@@ -1077,13 +1125,13 @@ class OpenCodeClientDecodingTests {
         assertEquals(
             listOf(
                 "Interrupted",
-                "Rate limit reached",
-                "Session too long for this model",
-                "Safety filter blocked the reply",
-                "Connection to the model dropped",
-                "This model isn’t available",
+                "Rate limited {\"code\":429}",
+                "prompt is too long: 214733 tokens > 200000 maximum",
+                "Provider blocked the response",
+                "Connection lost while reading the response: ECONNRESET",
+                "Model unavailable: fixture/x",
             ),
-            errors.map { it.second.line },
+            errors.map { it.second.line() },
         )
         assertEquals(
             listOf(

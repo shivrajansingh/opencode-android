@@ -40,7 +40,6 @@
     <string name="server_run_error_rate_limit">Sorğu tezliyi limitinə çatdınız</string>
     <string name="server_run_error_quota">İstifadə limitinə çatdınız</string>
     <string name="server_run_error_auth">Provayder açarı qəbul etmədi</string>
-    <string name="server_run_error_context_overflow">Sessiya bu model üçün çox uzundur</string>
     <string name="server_run_error_invalid_request">Provayder sorğunu rədd etdi</string>
     <string name="server_run_error_overloaded">Model həddindən artıq yüklənib</string>
     <string name="server_run_error_internal">Provayderdə problem yarandı</string>
@@ -50,6 +49,14 @@
     <string name="server_run_error_unavailable">Bu model əlçatan deyil</string>
     <string name="server_run_error_unsupported_operation">Bu model bunu edə bilmir</string>
     <string name="server_run_error_tool_execution">Alətdə xəta yarandı və icra dayandı</string>
+    <string name="server_run_error_free_limit">Bugünkü pulsuz mesajlarınız bitdi.</string>
+    <string name="server_run_error_free_limit_reset">Bugünkü pulsuz mesajlarınız bitdi. Sıfırlanma vaxtı: %1$s.</string>
+    <string name="server_run_error_go_limit">OpenCode Go istifadə limitinə çatdınız.</string>
+    <string name="server_run_error_go_limit_reset">OpenCode Go istifadə limitinə çatdınız. Sıfırlanma vaxtı: %1$s.</string>
+    <string name="server_run_error_budget_limit">İş sahəsi büdcəsinə çatıldı · sıfırlanana qədər ödənişli modellərə fasilə verilib · pulsuz modellər hələ də işləyir</string>
+    <string name="server_run_error_budget_limit_reset">İş sahəsi büdcəsinə çatıldı · ödənişli modellərə fasilə verilib (sıfırlanma: %1$s) · pulsuz modellər hələ də işləyir</string>
+    <string name="server_run_error_model_budget_limit">Model büdcəsinə çatıldı · sıfırlanana qədər bu modelə fasilə verilib</string>
+    <string name="server_run_error_model_budget_limit_reset">Model büdcəsinə çatıldı · bu modelə fasilə verilib (sıfırlanma: %1$s)</string>
     <string name="server_run_error_other">İcra xəta ilə dayandı</string>
     <string name="server_run_retry_in_seconds">%1$s · %2$d san. sonra yenidən cəhd ediləcək</string>
     <string name="server_run_retry_now">%1$s · yenidən cəhd edilir</string>
@@ -107,7 +114,6 @@
     <!-- LiveConnection.kt -->
     <string name="server_error_pairing_expired">Bu cütləşdirmə kodunun vaxtı bitib və ya artıq istifadə olunub. `opencode pair --remote` əmrini yenidən işlədin.</string>
     <string name="server_error_pairing_unsupported">Bu server cütləşdirmə linklərini dəstəkləmir. Kompüterinizdə OpenCode-u yeniləyin və ya serveri əl ilə daxil edin.</string>
-    <string name="server_error_notification_previews_need_https">Şifrələnmiş bildiriş önbaxışları üçün serverə HTTPS bağlantısı lazımdır.</string>
 
     <!-- LiveEvents.kt, LiveTransport.kt, LiveFiles.kt, MediaReferenceFetch.kt, SharedEvents.kt -->
     <string name="server_error_invalid_url">Düzgün HTTP və ya HTTPS server URL-i daxil edin.</string>
@@ -115,6 +121,7 @@
     <string name="server_error_http_status">Server HTTP %1$d qaytardı.</string>
     <string name="server_error_event_stream_http">Hadisə axını HTTP %1$d qaytardı.</string>
     <string name="server_error_event_stream_oversized_frame">Hadisə axını həddindən artıq böyük kadr göndərdi.</string>
+    <string name="server_error_response_too_large">Serverin cavabı bu cihaz üçün çox böyükdür.</string>
     <string name="server_error_event_stream_ended">Hadisə axını bitdi.</string>
     <string name="server_error_event_stream_server_failure">Hadisə axını server xətası bildirdi.</string>
     <string name="server_tool_failed">Alət uğursuz oldu</string>
@@ -123,7 +130,6 @@
     <!-- LiveFamily.kt, LiveSessions.kt, OpenCodeReadCache.kt -->
     <string name="server_error_load_projects_and_sessions">Layihələr və sessiyalar yüklənə bilmədi</string>
     <string name="server_error_load_session_family">Sessiya ailəsi yüklənə bilmədi</string>
-    <string name="server_error_update_session">Sessiya yenilənə bilmədi</string>
     <string name="server_error_load_session_ancestry">Aktiv sessiyanın üst sessiyaları yüklənə bilmədi</string>
 
     <!-- LiveRequests.kt: a question settled elsewhere -->

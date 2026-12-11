@@ -27,7 +27,7 @@
     <string name="settings_whatsnew_entry_pair_from_anywhere_title">Çifto nga kudo</string>
     <string name="settings_whatsnew_entry_pair_from_anywhere_summary">Ekzekuto opencode pair --remote në kompjuter për t’u lidhur nga çdo rrjet, pa qenë në të njëjtin Wi-Fi dhe pa Tailscale.</string>
     <string name="settings_whatsnew_entry_pair_from_anywhere_detail_1">Skano kodin që shfaqet ose ngjit lidhjen që jepet.</string>
-    <string name="settings_whatsnew_entry_pair_from_anywhere_example">Ekzekuto opencode pair --remote, pastaj shto serverin në telefon</string>
+    <string name="settings_whatsnew_entry_pair_from_anywhere_example">Ekzekuto opencode pair --remote, pastaj shto serverin në %1$s</string>
 
     <!-- 2026-10-08-04-drawer-peek -->
     <string name="settings_whatsnew_entry_drawer_peek_title">Kur ishin aktive sesionet</string>
@@ -65,18 +65,11 @@
     <string name="settings_whatsnew_entry_math_and_diagrams_example">Kërko një diagram rrjedhe që tregon si dërgohet një mesazh</string>
     <string name="settings_whatsnew_entry_math_and_diagrams_prompt">Vizato një diagram rrjedhe që tregon si dërgohet një mesazh</string>
 
-    <!-- 2026-10-09-04-always-notify -->
-    <string name="settings_whatsnew_entry_always_notify_title">Njofto kur mbaron</string>
-    <string name="settings_whatsnew_entry_always_notify_summary">Merr një njoftim kur mbaron një sesion që nise këtu, me një përmbledhje të shkurtër të asaj që u bë.</string>
-    <string name="settings_whatsnew_entry_always_notify_detail_1">Aktivizo Njofto gjithmonë në panelin e sesionit për t’u njoftuar për çdo përgjigje, edhe ato të nisura nga kompjuteri.</string>
-    <string name="settings_whatsnew_entry_always_notify_detail_2">Prek një njoftim për të hapur sesionin e tij.</string>
-    <string name="settings_whatsnew_entry_always_notify_example">Dërgo një mesazh, pastaj kyç telefonin</string>
-
     <!-- 2026-10-09-05-server-switcher -->
     <string name="settings_whatsnew_entry_server_switcher_title">Ndërro serverin</string>
     <string name="settings_whatsnew_entry_server_switcher_summary">Serveri ku je lidhur shfaqet si titull i panelit anësor. Preke për të kaluar te një tjetër ose për të shtuar një server.</string>
     <string name="settings_whatsnew_entry_server_switcher_detail_1">Cilësimet e tregojnë lidhjen si një puls të drejtpërdrejtë, me kohën e vajtje-ardhjes pranë emrit të serverit.</string>
-    <string name="settings_whatsnew_entry_server_switcher_detail_2">Riemërto një server; emri përdoret vetëm në këtë telefon.</string>
+    <string name="settings_whatsnew_entry_server_switcher_detail_2">Riemërto një server; emrin e përdor vetëm ky %1$s.</string>
     <string name="settings_whatsnew_entry_server_switcher_example">Hap panelin anësor, prek emrin e serverit dhe shto kompjuterin tjetër</string>
 
     <!-- 2026-10-10-01-share-opened-files -->
@@ -178,13 +171,6 @@
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_3">Vazhdo në OpenCode hap sesionin me përmbajtjen që ndave në kutinë e mesazhit.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_4">Nëse dërgimi dështon, Dërgo më vonë e dërgon herën tjetër që hap aplikacionin.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_example">Ndaj një pamje ekrani me OpenCode, shkruaj një pyetje dhe prek Dërgo</string>
-
-    <!-- 2026-10-12-08-app-icon-badge -->
-    <string name="settings_whatsnew_entry_app_icon_badge_title">Numëruesi në ikonën e aplikacionit</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_summary">Ikona e aplikacionit tregon sa sesione janë të palexuara ose presin përgjigjen tënde, njësoj si te Shiko të rejat.</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_detail_1">Sesionet pa zë nuk numërohen.</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_detail_2">Njoftimet duhet të jenë të aktivizuara.</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_example">Lër një sesion në pritje të përgjigjes për një pyetje, pastaj shko në ekranin kryesor</string>
 
     <!-- 2026-10-12-09-drawer-keeps-keyboard -->
     <string name="settings_whatsnew_entry_drawer_keeps_keyboard_title">Tastiera rrëshqet me panelin anësor</string>
@@ -607,7 +593,7 @@
 
     <!-- 2026-10-23-04-voice-server-picker -->
     <string name="settings_whatsnew_entry_voice_server_picker_title">Zgjidh një server për zërin</string>
-    <string name="settings_whatsnew_entry_voice_server_picker_summary">Te Cilësimet › Zëri › Ofruesi i zërit, zgjidh serverin e ruajtur për thirrjet ose llogarinë tënde OpenAI në këtë telefon.</string>
+    <string name="settings_whatsnew_entry_voice_server_picker_summary">Te Cilësimet › Zëri › Ofruesi i zërit, zgjidh përmes cilit server të ruajtur kalojnë thirrjet e tua, ose përdor llogarinë tënde OpenAI në këtë %1$s.</string>
 
     <!-- 2026-10-24-01-living-orb-floats -->
     <string name="settings_whatsnew_entry_living_orb_floats_title">Sfera e gjallë qëndron mbi çdo ekran</string>
@@ -710,10 +696,6 @@
     <string name="settings_whatsnew_entry_first_pairing_ready_session_title">Sesioni i parë gati për ty</string>
     <string name="settings_whatsnew_entry_first_pairing_ready_session_summary">Çiftimi i kompjuterit të parë tani hap një sesion të ri në projektin e tij më të fundit, me disa pyetje për t’i provuar, dhe një prekje konfirmon lidhjen. Në një instalim të ri, edhe Çfarë ka të re nis si e lexuar.</string>
 
-    <!-- 2026-10-28-02-welcome-preview -->
-    <string name="settings_whatsnew_entry_welcome_preview_title">Pamja paraprake e mirëseardhjes</string>
-    <string name="settings_whatsnew_entry_welcome_preview_summary">Mirëseardhja e re në hapjen e parë tregon OpenCode duke punuar në një laptop, ndërsa një telefon e drejton, pastaj kryen çiftimin me një hap. Aktivizo Pamjen paraprake të mirëseardhjes te Cilësimet › Eksperimentale › Paneli anësor dhe prek Trego mirëseardhjen për ta parë; mbylle për t’u kthyer.</string>
-
     <!-- 2026-10-29-01-composer-text-selection -->
     <string name="settings_whatsnew_entry_composer_text_selection_title">Zgjidh tekst në fushën e shkrimit</string>
     <string name="settings_whatsnew_entry_composer_text_selection_summary">Zvarritja e dorezave të përzgjedhjes ose e lupës në një draft nuk e fsheh më tastierën dhe as nuk e lëviz fushën e shkrimit lart e poshtë.</string>
@@ -730,17 +712,9 @@
     <string name="settings_whatsnew_entry_wisp_orb_title">Sfera zanore tani është Wisp</string>
     <string name="settings_whatsnew_entry_wisp_orb_summary">Sfera e thirrjes tani ka pamjen e Wisp: një lente qelqi mbi pika ndriçuese që reagojnë ndaj të dy zërave, me gjendjet e Wisp gjatë lidhjes, dëgjimit, punës, të folurit dhe pritjes së përgjigjes sate. Ky është i vetmi stil sfere, ndaj stilet e vjetra dhe cilësimet e Sferës janë hequr.</string>
 
-    <!-- 2026-10-31-01-encrypted-notification-previews -->
-    <string name="settings_whatsnew_entry_encrypted_notification_previews_title">Pamje paraprake të enkriptuara në njoftime</string>
-    <string name="settings_whatsnew_entry_encrypted_notification_previews_summary">Me shtojcën e përditësuar të njoftimeve dhe një lidhje HTTPS, serveri yt enkripton titullin dhe mesazhin për këtë pajisje. Nëse pamja paraprake nuk hapet, njoftimi thotë vetëm “Aktivitet i ri”.</string>
-
     <!-- 2026-10-31-02-move-session-folder-gone -->
     <string name="settings_whatsnew_entry_move_session_folder_gone_title">Sesionet mbeten edhe pa dosjen</string>
     <string name="settings_whatsnew_entry_move_session_folder_gone_summary">Kur dosja e një sesioni nuk ekziston më, për shembull pas heqjes së një hapësire pune, një dërgim i dështuar ofron ta zhvendosë te dosja e projektit dhe ta dërgojë sërish.</string>
-
-    <!-- 2026-10-31-03-notification-plugin-setup -->
-    <string name="settings_whatsnew_entry_notification_plugin_setup_title">Konfiguro njoftimet me OpenCode</string>
-    <string name="settings_whatsnew_entry_notification_plugin_setup_summary">Te Cilësimet → Njoftimet, prek Konfiguro me OpenCode për të rishikuar një kërkesë që instalon shtojcën e munguar të njoftimeve.</string>
 
     <!-- 2026-11-01-01-call-card-takes-over -->
     <string name="settings_whatsnew_entry_call_card_takes_over_title">Karta e thirrjes mbush pjesën e poshtme</string>
@@ -868,14 +842,14 @@
     <string name="settings_whatsnew_entry_server_addresses_title">Lidhje më të qëndrueshme me serverin</string>
     <string name="settings_whatsnew_entry_server_addresses_summary">OpenCode provon njëkohësisht të gjitha adresat e serverit dhe përdor të parën që përgjigjet, që të rilidhet kur del nga shtëpia pa pasur nevojë të fikësh e të ndezësh VPN-në.</string>
     <string name="settings_whatsnew_entry_server_addresses_detail_1">Një adresë që funksionoi në rrjetin e shtëpisë nuk provohet më e para kudo tjetër.</string>
-    <string name="settings_whatsnew_entry_server_addresses_detail_2">Një ndërprerje e shkurtër, zhbllokimi i telefonit ose hapja e Cilësimeve të shpejta nuk shfaq më njoftim për një çast. Po rilidhet shfaqet pas disa sekondash dhe Jashtë linje pas rreth 12 sekondash, ose 4 kur telefoni nuk ka rrjet.</string>
+    <string name="settings_whatsnew_entry_server_addresses_detail_2">Kur ka një ndërprerje të shkurtër, kur zhbllokon këtë %1$s ose kur tërheq poshtë Cilësimet e shpejta, nuk shfaqet më një baner. \"Po rilidhet\" shfaqet pas disa sekondash, ndërsa \"Jashtë linje\" pas rreth 12 sekondash, ose 4 kur ky %1$s nuk ka rrjet.</string>
     <string name="settings_whatsnew_entry_server_addresses_example">Me një sesion të hapur në një server të çiftuar me Tailscale, fik Wi-Fi dhe vazhdo punën</string>
 
     <!-- 2026-11-07-01-server-voice -->
     <string name="settings_whatsnew_entry_server_voice_title">Thirrje me tastet e serverit</string>
-    <string name="settings_whatsnew_entry_server_voice_summary">Zëri përmes serverit tani është aktiv për të gjithë, pa çelës. Thirrjet mund të përdorin tastet e serverit tënd OpenCode, ndaj këtij telefoni nuk i duhet një tast OpenAI më vete.</string>
-    <string name="settings_whatsnew_entry_server_voice_detail_1">Me Zgjidh automatikisht të aktivizuar, thirrjet përdorin serverin ku je lidhur, pastaj tastin tënd OpenAI në këtë telefon, e më pas një server tjetër të ruajtur që është gati.</string>
-    <string name="settings_whatsnew_entry_server_voice_detail_2">Nëse telefoni dhe serveri yt kanë secili një tast OpenAI, thirrjet tani përdorin atë të serverit. Për të vazhduar me tëndin, hap Llogaria jote OpenAI te Ofruesi i zërit dhe prek Përdor për thirrje.</string>
+    <string name="settings_whatsnew_entry_server_voice_summary">Zëri i serverit tani është aktiv për të gjithë, pa buton aktivizimi. Thirrjet mund të përdorin tastet e serverit tënd OpenCode, kështu që ky %1$s nuk ka nevojë për tastin e vet OpenAI.</string>
+    <string name="settings_whatsnew_entry_server_voice_detail_1">Me \"Zgjidh automatikisht\" aktiv, thirrjet përdorin serverin ku je, pastaj tastin tënd OpenAI në këtë %1$s, dhe më pas një server tjetër të ruajtur që është gati.</string>
+    <string name="settings_whatsnew_entry_server_voice_detail_2">Nëse edhe ky %1$s edhe serveri yt kanë një tast OpenAI, thirrjet tani përdorin atë të serverit. Për të vazhduar me tëndin, hap \"Llogaria jote OpenAI\" te Ofruesi i zërit dhe prek \"Përdor për thirrje\".</string>
     <string name="settings_whatsnew_entry_server_voice_detail_3">Gemini Live tani është gjithashtu ofrues, në serverët me një tast për Gemini.</string>
     <string name="settings_whatsnew_entry_server_voice_detail_4">Kur një thirrje nuk mund të nisë, shfaqet arsyeja dhe butoni për ta zgjidhur.</string>
     <string name="settings_whatsnew_entry_server_voice_example">Hap Cilësimet › Zëri dhe prek Ofruesi i zërit</string>
@@ -935,4 +909,8 @@
     <!-- 2026-11-19-01-background-scripts -->
     <string name="settings_whatsnew_entry_background_scripts_title">Skriptet në punën në sfond</string>
     <string name="settings_whatsnew_entry_background_scripts_summary">Skriptet që agjenti kalon në sfond shfaqen pranë nënagjentëve dhe shell-eve. Një nënagjent mbetet në listë ndërsa imazhet, videot ose skriptet e tij janë ende në punë. Ndalo cilindo nga lista.</string>
+
+    <!-- 2026-12-01-01-resonance-onboarding -->
+    <string name="settings_whatsnew_entry_resonance_onboarding_title">Ekrane të reja çiftimi</string>
+    <string name="settings_whatsnew_entry_resonance_onboarding_summary">Konfigurimi i një telefoni të ri tani nis me «Çifto me kompjuterin tënd»: hapa për aplikacionin desktop ose CLI, pastaj skano kodin, ngjit lidhjen ose shto serverin me dorë, mbi një fushë që i përgjigjet gishtit tënd.</string>
 </resources>

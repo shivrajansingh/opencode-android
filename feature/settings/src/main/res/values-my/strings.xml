@@ -7,6 +7,8 @@
 
     <!-- Appearance › Themes -->
     <string name="settings_themes_title">အပြင်အဆင်များ</string>
+    <string name="settings_themes_search_placeholder">အပြင်အဆင်များကို ရှာဖွေပါ</string>
+    <string name="settings_themes_no_matches">ကိုက်ညီသော အပြင်အဆင် မရှိပါ</string>
     <string name="settings_themes_preview_description">စကားပြောမှတ်တမ်း အစမ်းကြည့်ရန်</string>
     <string name="settings_themes_preview_user_message">စက်ရှင်မျက်နှာပြင် ပိုကောင်းအောင် ကူညီပေးပါ။ တွေ့ရှိချက်တွေကို ပြပြီး အပြောင်းအလဲတွေကို ရှင်းပြပါ။</string>
     <string name="settings_themes_preview_reply">%1$s မှာ အပြင်အဆင်ပြဿနာကို တွေ့ပါပြီ။ စကားပြောမှတ်တမ်းနဲ့ စာရေးကွက်က ရနိုင်တဲ့အမြင့်ကို မျှသုံးထားလို့ ကီးဘုတ်ဖွင့်ပြီး စမ်းကြည့်တာက အဆင်ပြေမပြေ စစ်ဖို့ အသုံးဝင်ပါတယ်။</string>
@@ -49,29 +51,40 @@
 
     <!-- Notifications -->
     <string name="settings_notifications_title">အကြောင်းကြားချက်များ</string>
-    <string name="settings_notifications_device_header">ဤ %1$s</string>
-    <string name="settings_notifications_device_footer">အကြောင်းကြားချက်တွေကို ဘာမှမသိမ်းဆည်းတဲ့ ကြားခံကနေ ပို့ပေးပါတယ်။ ဒီ %1$s မှာ စတင်ထားတဲ့ စက်ရှင်တွေအတွက်ပဲ ဒီစက်ကို အသိပေးပါမယ်။</string>
-    <string name="settings_notifications_allow">အကြောင်းကြားချက်များကို ခွင့်ပြုပါ</string>
+    <string name="settings_notifications_notify_about">အကြောင်းကြားမည့်အရာ</string>
+    <string name="settings_notifications_level_all">အရာအားလုံး</string>
+    <string name="settings_notifications_level_attention">မိမိကို လိုအပ်သည့်အခါမှသာ</string>
+    <string name="settings_notifications_off_footer">စက်ရှင်တစ်ခု ပြီးဆုံးသည့်အခါ၊ မေးခွန်းမေးသည့်အခါ သို့မဟုတ် ခွင့်ပြုချက် လိုအပ်သည့်အခါ အကြောင်းကြားချက် ရယူပါ။</string>
+    <string name="settings_notifications_blocked_footer">Android ဆက်တင်များတွင် OpenCode အတွက် အကြောင်းကြားချက်များကို ပိတ်ထားသည်။</string>
+    <string name="settings_notifications_unsupported_footer">ဤဆာဗာသည် အကြောင်းကြားချက်များကို မပံ့ပိုးပါ။ သင့်ကွန်ပျူတာတွင် OpenCode ကို အပ်ဒိတ်လုပ်ပါ။</string>
     <string name="settings_notifications_open_android_settings">Android ဆက်တင်များကို ဖွင့်ပါ</string>
-    <string name="settings_notifications_turn_on">အကြောင်းကြားချက်များကို ဖွင့်ပါ</string>
-    <string name="settings_notifications_server_header">ဆာဗာ</string>
-    <string name="settings_notifications_set_up_footer">ပလပ်အင်ထည့်သွင်းဖို့ OpenCode ကို တောင်းဆိုမယ့် စက်ရှင်တစ်ခု ဖွင့်ပေးမည်။ မက်ဆေ့ဂျ်ကို ပို့ပြီး ပြန်စစ်ပါ။</string>
-    <string name="settings_notifications_plugin_needed_footer">ဆာဗာမှာ OpenCode အကြောင်းကြားပလပ်အင် လိုအပ်ပါတယ်။</string>
-    <string name="settings_notifications_notify_plugin">အကြောင်းကြားပလပ်အင်</string>
-    <string name="settings_notifications_plugin_installed">ထည့်သွင်းထားသည်</string>
-    <string name="settings_notifications_plugin_not_running">အလုပ်မလုပ်နေပါ</string>
-    <string name="settings_notifications_plugin_not_installed">မထည့်သွင်းရသေးပါ</string>
-    <string name="settings_notifications_plugin_check_failed">အခြေအနေကို မစစ်နိုင်ပါ</string>
-    <string name="settings_notifications_set_up">OpenCode ဖြင့် စီစဉ်ပါ</string>
-    <string name="settings_notifications_check_again">ပြန်စစ်ပါ</string>
 
     <!-- Sessions -->
     <string name="settings_sessions_title">ဆက်ရှင်များ</string>
     <string name="settings_sessions_composer_header">စာရေးကွက်</string>
     <string name="settings_sessions_return_key_sends">Return နှိပ်လျှင် ပို့မည်</string>
+    <string name="settings_sessions_dictation">အသံဖြင့် စာရိုက်ခြင်း</string>
+    <string name="settings_sessions_transcript_header">စကားပြောမှတ်တမ်း</string>
+    <string name="settings_sessions_verbosity">အသေးစိတ်အဆင့်</string>
+    <string name="settings_sessions_verbosity_low">နိမ့်</string>
+    <string name="settings_sessions_verbosity_medium">အလယ်အလတ်</string>
+    <string name="settings_sessions_verbosity_high">မြင့်</string>
+    <string name="settings_sessions_verbosity_low_summary">ကိရိယာ ခေါ်သုံးမှုများကို တစ်ကြောင်းတည်းတွင် ချုံ့ပြသည်။</string>
+    <string name="settings_sessions_verbosity_medium_summary">ကိရိယာ ခေါ်သုံးမှုတစ်ခုစီကို သီးခြားတစ်ကြောင်းစီ ပြသည်။</string>
+    <string name="settings_sessions_verbosity_high_summary">Shell အမိန့်များ၊ တည်းဖြတ်မှုများနှင့် အတွေးများ၏ အသေးစိတ်ကိုပါ ပြသည်။</string>
+    <string name="settings_sessions_show_thinking">စဉ်းစားမှုကို ပြပါ</string>
     <string name="settings_sessions_new_sessions_header">စက်ရှင်အသစ်များ</string>
     <string name="settings_sessions_server_default">ဆာဗာ မူရင်း</string>
     <string name="settings_sessions_default_agent">မူရင်း အေးဂျင့်</string>
+    <string name="settings_sessions_list_header">စက်ရှင်စာရင်း</string>
+    <string name="settings_sessions_group_by">အုပ်စုဖွဲ့ရန်</string>
+    <string name="settings_sessions_open_sessions">ဖွင့်ထားသော စက်ရှင်များ</string>
+    <string name="settings_sessions_open_sessions_footer">ဖွင့်ထားသော စက်ရှင်များသည် သင်ဖွင့်သည့် စက်ရှင်များကို မပိတ်မချင်း စာရင်းအပေါ်ဆုံးတွင် ထားပေးသည်။</string>
+    <string name="settings_sessions_servers_header">စက်ရှင်များ ပြမည့် ဆာဗာများ</string>
+    <string name="settings_sessions_servers_footer">စက်ရှင်စာရင်းတွင် သင့်အခြားဆာဗာများမှ စက်ရှင်များကိုလည်း ပြသသည်။ တစ်ခုကို ဖွင့်လိုက်လျှင် ၎င်း၏ ဆာဗာသို့ ပြောင်းသွားမည်။</string>
+    <plurals name="settings_sessions_servers_show_all">
+        <item quantity="other">ဆာဗာ %1$d ခုလုံးကို ပြပါ</item>
+    </plurals>
 
     <!-- Shared values -->
     <string name="settings_value_on">ဖွင့်</string>
@@ -124,6 +137,7 @@
     <!-- Voice › API Key -->
     <string name="settings_voice_account_title">သင့် OpenAI အကောင့်</string>
     <string name="settings_voice_account_place">ဤဖုန်းတွင်</string>
+    <string name="settings_voice_account_place_tablet">ဤတက်ဘလက်တွင်</string>
     <string name="settings_voice_account_key_footer">ခေါ်ဆိုမှုများအတွက် ဆာဗာအစား သင့် OpenAI အကောင့်ကို သုံးမည်။</string>
     <string name="settings_voice_account_use_for_calls">ခေါ်ဆိုမှုများအတွက် သုံးပါ</string>
 

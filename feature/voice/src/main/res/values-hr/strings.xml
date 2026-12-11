@@ -49,7 +49,7 @@
     <string name="voice_call_history_options_description">Opcije povijesti</string>
     <string name="voice_call_history_delete_all">Izbriši sve</string>
     <string name="voice_call_history_empty_title">Još nema glasovnih poziva</string>
-    <string name="voice_call_history_empty_message">Pozivi se spremaju na ovaj telefon kako biste ih mogli ponovno slušati.</string>
+    <string name="voice_call_history_empty_message">Pozivi se spremaju na ovaj %1$s pa ih možete ponovno preslušati.</string>
     <string name="voice_call_history_delete_all_confirm_title">Izbrisati sve glasovne pozive?</string>
 
     <!-- Call replay -->
@@ -102,6 +102,7 @@
     <string name="voice_provider_state_needs_update">Ažuriraj OpenCode</string>
     <string name="voice_provider_state_offline">Izvan mreže</string>
     <string name="voice_provider_place_phone">Ovaj telefon</string>
+    <string name="voice_provider_place_tablet">Ovaj tablet</string>
     <string name="voice_provider_brand_openai_account">Vaš OpenAI račun</string>
     <string name="voice_provider_name">%1$s na %2$s</string>
     <string name="voice_provider_subtitle">Na %1$s</string>
@@ -116,6 +117,7 @@
 
     <!-- Call failure fixes and diagnosis -->
     <string name="voice_fix_set_up_on_phone">Postavi na ovom telefonu</string>
+    <string name="voice_fix_set_up_on_tablet">Postavi na ovom tabletu</string>
     <string name="voice_fix_choose_provider">Odaberite pružatelja usluga</string>
     <string name="voice_fix_update_opencode">Ažuriraj OpenCode</string>
     <string name="voice_diagnosis_needs_update">%1$s treba noviji OpenCode za glasovne pozive.</string>
@@ -126,8 +128,8 @@
     <string name="voice_diagnosis_your_server_unreachable">Nije moguće povezati se s vašim poslužiteljem.</string>
     <string name="voice_diagnosis_failed">%1$s nije uspio pokrenuti poziv.</string>
     <string name="voice_diagnosis_your_server_failed">Vaš poslužitelj nije uspio pokrenuti poziv.</string>
-    <string name="voice_diagnosis_key_rejected">OpenAI nije prihvatio ključ na ovom telefonu.</string>
-    <string name="voice_diagnosis_missing_phone_key">Dodajte svoj ključ API za %1$s za pozive s ovog telefona.</string>
+    <string name="voice_diagnosis_key_rejected">OpenAI nije prihvatio ključ spremljen na ovaj %1$s.</string>
+    <string name="voice_diagnosis_missing_phone_key">Dodajte svoj ključ API za %1$s kako biste ovaj %2$s mogli koristiti za pozive.</string>
 
     <!-- Call errors -->
     <string name="voice_error_microphone_denied">Dopustite pristup mikrofonu u postavkama za razgovor sa svojom sesijom.</string>

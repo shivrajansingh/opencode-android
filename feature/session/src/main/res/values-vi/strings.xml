@@ -3,11 +3,31 @@
     <!-- Agent activity glyph -->
     <string name="session_activity_running_description">Đang chạy</string>
     <!-- Background work panel -->
-    <string name="session_background_work_show_label">Hiện chất phụ, script và vỏ bọc đang chạy</string>
+    <string name="session_background_work_show_label">Hiện tác nhân phụ, script và shell đang chạy</string>
     <string name="session_background_work_collapsed_description">Đã thu gọn</string>
     <string name="session_background_work_expanded_description">Đã mở rộng</string>
-    <string name="session_background_work_open_subagent_label">Mở phiên của chất phụ</string>
-    <string name="session_background_work_show_shell_label">Hiện đầu ra của vỏ bọc</string>
+    <string name="session_background_work_open_subagent_label">Mở phiên của tác nhân phụ</string>
+    <string name="session_background_work_show_shell_label">Hiện đầu ra của shell</string>
+    <!-- Goal capsule and panel -->
+    <string name="session_goal_show_label">Hiện mục tiêu</string>
+    <string name="session_goal_following">Đang theo mục tiêu</string>
+    <string name="session_goal_paused">Đã tạm dừng mục tiêu</string>
+    <string name="session_goal_reached">Đã đạt mục tiêu</string>
+    <string name="session_goal_pause">Tạm dừng</string>
+    <string name="session_goal_resume">Tiếp tục</string>
+    <string name="session_goal_clear">Xóa</string>
+    <string name="session_goal_command_failed">Không thể cập nhật mục tiêu</string>
+    <string name="session_btw_show_label">Hiện câu hỏi bên lề</string>
+    <string name="session_btw_summary">Câu hỏi bên lề</string>
+    <string name="session_btw_summary_answering">Đang trả lời câu hỏi bên lề</string>
+    <string name="session_btw_summary_unread">Câu trả lời mới cho câu hỏi bên lề</string>
+    <string name="session_btw_summary_failed">Không thể trả lời câu hỏi bên lề</string>
+    <string name="session_btw_show_answer">Hiện câu trả lời</string>
+    <string name="session_btw_answering">Đang trả lời</string>
+    <string name="session_btw_failed">Không thể trả lời câu hỏi đó</string>
+    <string name="session_btw_empty">Mô hình đã phản hồi nhưng không có văn bản.</string>
+    <string name="session_btw_copy">Sao chép câu trả lời</string>
+    <string name="session_btw_forget">Quên câu hỏi này</string>
     <!-- The session's images and videos, paged in the full-screen viewer -->
     <string name="session_visual_attached_image">Hình ảnh đính kèm</string>
     <string name="session_visual_tool_image">Hình ảnh từ công cụ</string>
@@ -71,9 +91,6 @@
     <string name="session_sheet_cost">Chi phí</string>
     <string name="session_sheet_media">Đa phương tiện</string>
     <string name="session_sheet_media_value">Tệp và liên kết</string>
-    <string name="session_always_notify">Luôn thông báo</string>
-    <string name="session_always_notify_message_phone">Thông báo trên điện thoại này mỗi khi có phản hồi xong, kể cả khi bạn gửi tin nhắn từ nơi khác.</string>
-    <string name="session_always_notify_message_tablet">Thông báo trên máy tính bảng này mỗi khi có phản hồi xong, kể cả khi bạn gửi tin nhắn từ nơi khác.</string>
     <string name="session_delete_session">Xóa phiên</string>
     <string name="session_rename_placeholder">Tiêu đề</string>
     <string name="session_auto_rename">Tự động đổi tên</string>
@@ -137,16 +154,16 @@
     <string name="session_load_failed_title">Không thể tải phiên</string>
     <string name="session_location_share_failed_title">Không thể chia sẻ vị trí</string>
     <!-- Shell output -->
-    <string name="session_shell_stop_confirm_title">Dừng vỏ bọc này?</string>
+    <string name="session_shell_stop_confirm_title">Dừng shell này?</string>
     <string name="session_shell_stop_confirm_message">Lệnh sẽ kết thúc ngay. Kết quả ở đây vẫn được giữ cho đến khi bạn đóng.</string>
-    <string name="session_shell_stop">Dừng vỏ bọc</string>
+    <string name="session_shell_stop">Dừng shell</string>
     <string name="session_shell_copy_output">Sao chép kết quả</string>
     <string name="session_shell_share_output">Chia sẻ kết quả</string>
     <string name="session_shell_earlier_output_hidden">Kết quả trước đó đã bị ẩn</string>
     <string name="session_shell_showing_last_output">Đang hiển thị 4 MB cuối</string>
     <string name="session_shell_load_earlier">Tải phần trước</string>
     <string name="session_shell_output_unavailable_title">Không có kết quả</string>
-    <string name="session_shell_output_unavailable_message">Máy chủ không còn lưu đầu ra của vỏ bọc này.</string>
+    <string name="session_shell_output_unavailable_message">Máy chủ không còn lưu đầu ra của shell này.</string>
     <string name="session_shell_no_output_yet_title">Chưa có kết quả</string>
     <string name="session_shell_no_output_title">Không có kết quả</string>
     <string name="session_shell_no_output_yet_message">Kết quả sẽ hiện ở đây khi lệnh xuất ra.</string>
@@ -188,10 +205,10 @@
 
     <!-- Background work panel -->
     <plurals name="session_background_work_subagent_count">
-        <item quantity="other">%1$d chất phụ</item>
+        <item quantity="other">%1$d tác nhân phụ</item>
     </plurals>
     <plurals name="session_background_work_shell_count">
-        <item quantity="other">%1$d vỏ bọc</item>
+        <item quantity="other">%1$d shell</item>
     </plurals>
     <plurals name="session_background_work_script_count">
         <item quantity="other">%1$d script</item>
@@ -201,10 +218,10 @@
     <string name="session_background_work_elapsed_minutes">%1$dp %2$ss</string>
     <string name="session_background_work_elapsed_hours">%1$dg %2$sp</string>
     <string name="session_background_work_stop_script_label">Dừng script</string>
-    <string name="session_background_work_stop_subagent_label">Dừng chất phụ</string>
+    <string name="session_background_work_stop_subagent_label">Dừng tác nhân phụ</string>
     <string name="session_background_work_stop_shell_label">Dừng shell</string>
     <string name="session_background_work_stop_script_failed">Không thể dừng script</string>
-    <string name="session_background_work_stop_subagent_failed">Không thể dừng chất phụ</string>
+    <string name="session_background_work_stop_subagent_failed">Không thể dừng tác nhân phụ</string>
 
     <!-- Composer buttons -->
     <string name="session_send_message_description">Gửi tin nhắn</string>
@@ -250,9 +267,6 @@
     <string name="session_sheet_fork_failed_title">Không thể tách nhánh phiên</string>
     <string name="session_sheet_save_export_failed">Không thể lưu bản xuất</string>
     <string name="session_sheet_export_failed_title">Không thể xuất phiên</string>
-    <string name="session_sheet_notifications_off_message">Hãy bật thông báo trong Cài đặt trước.</string>
-    <string name="session_sheet_always_notify_on_failed_title">Không thể bật Luôn thông báo</string>
-    <string name="session_sheet_always_notify_off_failed_title">Không thể tắt Luôn thông báo</string>
 
     <!-- Attachments -->
     <string name="session_attachment_files_unsupported">Máy chủ không hỗ trợ tệp</string>
@@ -285,7 +299,7 @@
     <!-- Shell output -->
     <string name="session_shell_refresh_failed">Không thể làm mới kết quả</string>
     <string name="session_shell_load_earlier_failed">Không thể tải kết quả trước đó</string>
-    <string name="session_shell_stop_failed">Không thể dừng vỏ bọc</string>
+    <string name="session_shell_stop_failed">Không thể dừng shell</string>
     <string name="session_quote_remove_description">Xóa trích dẫn</string>
     <string name="session_quote_comment_placeholder">Thêm bình luận (tùy chọn)…</string>
     <string name="session_media_title">Tệp phương tiện của phiên</string>

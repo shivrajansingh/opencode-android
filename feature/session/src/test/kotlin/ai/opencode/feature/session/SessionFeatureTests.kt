@@ -463,6 +463,50 @@ class SessionFeatureTests {
         assertEquals(listOf(1), store.state.items.mapNotNull { (it as? OpenCodeTranscriptItem.Tool)?.call?.imageAttachments?.size })
     }
 
+    @Test fun aFinishedThoughtJoinsItsMessagesRows() = sessionTest { h ->
+        val session = testSession(id = "ses_stream", title = "Stream")
+        val user = OpenCodeTranscriptItem.UserText(id = "msg_user", text = "Hello")
+        val store = h.store(h.makeState(session = session, cachedItems = listOf(user)))
+        store.exhaustive = false
+
+        store.send(
+            Action.ContentBatch(
+                sessionID = session.id,
+                events = listOf(
+                    OpenCodeLiveContentEvent.ReasoningEnded(messageID = "msg_reply", ordinal = 0),
+                    OpenCodeLiveContentEvent.ReasoningEnded(messageID = "msg_reply", ordinal = 1, text = " Check the tests. "),
+                ),
+            ),
+        )
+        assertEquals(listOf(user, OpenCodeTranscriptItem.Reasoning("msg_reply-reasoning-1", "Check the tests.")), store.state.items)
+    }
+
+    @Test fun aThoughtStreamsIntoItsRowUntilItEnds() = sessionTest { h ->
+        val session = testSession(id = "ses_stream", title = "Stream")
+        val user = OpenCodeTranscriptItem.UserText(id = "msg_user", text = "Hello")
+        val store = h.store(h.makeState(session = session, cachedItems = listOf(user)))
+        store.exhaustive = false
+        suspend fun batch(vararg events: OpenCodeLiveContentEvent) { store.send(Action.ContentBatch(sessionID = session.id, events = events.toList())) }
+
+        batch(
+            OpenCodeLiveContentEvent.ReasoningStarted(messageID = "msg_reply", ordinal = 0),
+            OpenCodeLiveContentEvent.ReasoningDelta(messageID = "msg_reply", ordinal = 0),
+        )
+        assertEquals(listOf(user), store.state.items)
+
+        batch(OpenCodeLiveContentEvent.ReasoningDelta(messageID = "msg_reply", ordinal = 0, delta = "Check "))
+        batch(OpenCodeLiveContentEvent.ReasoningDelta(messageID = "msg_reply", ordinal = 0, delta = "the"))
+        assertEquals(
+            listOf(user, OpenCodeTranscriptItem.Reasoning("msg_reply-reasoning-0", "Check the", inProgress = true)),
+            store.state.items,
+        )
+        assertEquals("Check the", store.state.liveText["msg_reply-reasoning-0"])
+
+        batch(OpenCodeLiveContentEvent.ReasoningEnded(messageID = "msg_reply", ordinal = 0, text = "Check the tests."))
+        assertEquals(listOf(user, OpenCodeTranscriptItem.Reasoning("msg_reply-reasoning-0", "Check the tests.")), store.state.items)
+        assertEquals(emptyMap<String, String>(), store.state.liveText)
+    }
+
     @Test fun nearbySettlementsForOneMessageCoalesceIntoOneRead() = sessionTest { h ->
         val clock = TestClock()
         val session = testSession(id = "ses_stream", title = "Stream")

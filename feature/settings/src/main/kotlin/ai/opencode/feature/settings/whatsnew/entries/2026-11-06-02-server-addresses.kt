@@ -1,6 +1,7 @@
 package ai.opencode.feature.settings.whatsnew.entries
 
 import ai.opencode.core.strings.localized
+import ai.opencode.core.ui.ThisDevice
 import ai.opencode.feature.settings.R
 import ai.opencode.feature.settings.whatsnew.WhatsNewEntry
 import ai.opencode.feature.settings.whatsnew.WhatsNewEntry.Companion.feature
@@ -17,7 +18,7 @@ internal val WhatsNewShipped.serverAddresses: WhatsNewEntry
         summary = localized(R.string.settings_whatsnew_entry_server_addresses_summary),
         details = listOf(
             localized(R.string.settings_whatsnew_entry_server_addresses_detail_1),
-            localized(R.string.settings_whatsnew_entry_server_addresses_detail_2),
+            localized(R.string.settings_whatsnew_entry_server_addresses_detail_2, ThisDevice.casualName),
         ),
         example = localized(R.string.settings_whatsnew_entry_server_addresses_example),
     )

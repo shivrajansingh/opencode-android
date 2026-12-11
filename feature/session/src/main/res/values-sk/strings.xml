@@ -8,6 +8,26 @@
     <string name="session_background_work_expanded_description">Rozbalené</string>
     <string name="session_background_work_open_subagent_label">Otvoriť reláciu subagenta</string>
     <string name="session_background_work_show_shell_label">Zobraziť výstup shellu</string>
+    <!-- Goal capsule and panel -->
+    <string name="session_goal_show_label">Zobraziť cieľ</string>
+    <string name="session_goal_following">Sledovanie cieľa</string>
+    <string name="session_goal_paused">Cieľ pozastavený</string>
+    <string name="session_goal_reached">Cieľ dosiahnutý</string>
+    <string name="session_goal_pause">Pozastaviť</string>
+    <string name="session_goal_resume">Pokračovať</string>
+    <string name="session_goal_clear">Vymazať</string>
+    <string name="session_goal_command_failed">Nepodarilo sa aktualizovať cieľ</string>
+    <string name="session_btw_show_label">Zobraziť vedľajšie otázky</string>
+    <string name="session_btw_summary">Vedľajšie otázky</string>
+    <string name="session_btw_summary_answering">Odpovedá na vedľajšiu otázku</string>
+    <string name="session_btw_summary_unread">Nová odpoveď na vedľajšiu otázku</string>
+    <string name="session_btw_summary_failed">Nepodarilo sa odpovedať na vedľajšiu otázku</string>
+    <string name="session_btw_show_answer">Zobraziť odpoveď</string>
+    <string name="session_btw_answering">Odpovedá</string>
+    <string name="session_btw_failed">Na túto otázku sa nepodarilo odpovedať</string>
+    <string name="session_btw_empty">Model odpovedal bez textu.</string>
+    <string name="session_btw_copy">Kopírovať odpoveď</string>
+    <string name="session_btw_forget">Zabudnúť na túto otázku</string>
     <!-- The session's images and videos, paged in the full-screen viewer -->
     <string name="session_visual_attached_image">Priložený obrázok</string>
     <string name="session_visual_tool_image">Obrázok z nástroja</string>
@@ -71,9 +91,6 @@
     <string name="session_sheet_cost">Náklady</string>
     <string name="session_sheet_media">Médiá</string>
     <string name="session_sheet_media_value">Súbory a odkazy</string>
-    <string name="session_always_notify">Vždy upozorniť</string>
-    <string name="session_always_notify_message_phone">Upozorniť tento telefón po dokončení každej odpovede, aj na správy odoslané odinakiaľ.</string>
-    <string name="session_always_notify_message_tablet">Upozorniť tento tablet po dokončení každej odpovede, aj na správy odoslané odinakiaľ.</string>
     <string name="session_delete_session">Odstrániť reláciu</string>
     <string name="session_rename_placeholder">Názov</string>
     <string name="session_auto_rename">Automaticky premenovať</string>
@@ -274,9 +291,6 @@
     <string name="session_sheet_fork_failed_title">Nepodarilo sa vytvoriť vetvu relácie</string>
     <string name="session_sheet_save_export_failed">Nepodarilo sa uložiť export</string>
     <string name="session_sheet_export_failed_title">Nepodarilo sa exportovať reláciu</string>
-    <string name="session_sheet_notifications_off_message">Najprv zapnite upozornenia v nastaveniach.</string>
-    <string name="session_sheet_always_notify_on_failed_title">Nepodarilo sa zapnúť „Vždy upozorniť“</string>
-    <string name="session_sheet_always_notify_off_failed_title">Nepodarilo sa vypnúť „Vždy upozorniť“</string>
 
     <!-- Attachments -->
     <string name="session_attachment_files_unsupported">Server nepodporuje súbory</string>

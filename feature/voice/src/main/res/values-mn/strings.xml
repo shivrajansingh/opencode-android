@@ -49,7 +49,7 @@
     <string name="voice_call_history_options_description">Түүхийн сонголтууд</string>
     <string name="voice_call_history_delete_all">Бүгдийг устгах</string>
     <string name="voice_call_history_empty_title">Одоогоор дуут дуудлага алга</string>
-    <string name="voice_call_history_empty_message">Дахин сонсохын тулд дуудлагыг энэ утсанд хадгална.</string>
+    <string name="voice_call_history_empty_message">Дуудлагууд энэ %1$s дээр хадгалагддаг тул та дахин сонсож болно.</string>
     <string name="voice_call_history_delete_all_confirm_title">Бүх дуут дуудлагыг устгах уу?</string>
 
     <!-- Call replay -->
@@ -100,6 +100,7 @@
     <string name="voice_provider_state_needs_update">OpenCode-ийг шинэчлэх</string>
     <string name="voice_provider_state_offline">Офлайн</string>
     <string name="voice_provider_place_phone">Энэ утас</string>
+    <string name="voice_provider_place_tablet">Энэ таблет</string>
     <string name="voice_provider_brand_openai_account">Таны OpenAI бүртгэл</string>
     <string name="voice_provider_name">%2$s дээрх %1$s</string>
     <string name="voice_provider_subtitle">%1$s дээр</string>
@@ -114,6 +115,7 @@
 
     <!-- Call failure fixes and diagnosis -->
     <string name="voice_fix_set_up_on_phone">Энэ утсан дээр тохируулах</string>
+    <string name="voice_fix_set_up_on_tablet">Энэ таблет дээр тохируулах</string>
     <string name="voice_fix_choose_provider">Үйлчилгээ үзүүлэгч сонгох</string>
     <string name="voice_fix_update_opencode">OpenCode-ийг шинэчлэх</string>
     <string name="voice_diagnosis_needs_update">%1$s дээр дуут дуудлага хийхэд OpenCode-ийн шинэ хувилбар хэрэгтэй.</string>
@@ -124,8 +126,8 @@
     <string name="voice_diagnosis_your_server_unreachable">Таны сервер рүү холбогдож чадсангүй.</string>
     <string name="voice_diagnosis_failed">%1$s дуудлагыг эхлүүлж чадсангүй.</string>
     <string name="voice_diagnosis_your_server_failed">Таны сервер дуудлагыг эхлүүлж чадсангүй.</string>
-    <string name="voice_diagnosis_key_rejected">OpenAI энэ утсан дээрх түлхүүрийг зөвшөөрсөнгүй.</string>
-    <string name="voice_diagnosis_missing_phone_key">Энэ утаснаас дуудлага хийхийн тулд %1$s API түлхүүрээ нэмнэ үү.</string>
+    <string name="voice_diagnosis_key_rejected">OpenAI энэ %1$s дээрх түлхүүрийг хүлээж авсангүй.</string>
+    <string name="voice_diagnosis_missing_phone_key">Энэ %2$s дээрээс дуудлага хийхийн тулд %1$s API түлхүүрээ нэмнэ үү.</string>
 
     <!-- Call errors -->
     <string name="voice_error_microphone_denied">Сесстэйгээ ярихын тулд Тохиргоо дотроос микрофон ашиглахыг зөвшөөрнө үү.</string>

@@ -27,7 +27,7 @@
     <string name="settings_whatsnew_entry_pair_from_anywhere_title">Párosítás bárhonnan</string>
     <string name="settings_whatsnew_entry_pair_from_anywhere_summary">Futtassa az opencode pair --remote parancsot a számítógépén, és csatlakozzon bármely hálózatról, közös Wi-Fi vagy Tailscale nélkül.</string>
     <string name="settings_whatsnew_entry_pair_from_anywhere_detail_1">Olvassa be a megjelenő kódot, vagy illessze be a kiírt linket.</string>
-    <string name="settings_whatsnew_entry_pair_from_anywhere_example">Futtassa az opencode pair --remote parancsot, majd adja hozzá a kiszolgálót a telefonján</string>
+    <string name="settings_whatsnew_entry_pair_from_anywhere_example">Futtassa az opencode pair --remote parancsot, majd adja hozzá a szervert a %1$s segítségével</string>
 
     <!-- 2026-10-08-04-drawer-peek -->
     <string name="settings_whatsnew_entry_drawer_peek_title">Legutóbbi aktivitás</string>
@@ -65,18 +65,11 @@
     <string name="settings_whatsnew_entry_math_and_diagrams_example">Kérjen folyamatábrát az üzenetküldés menetéről</string>
     <string name="settings_whatsnew_entry_math_and_diagrams_prompt">Rajzolj folyamatábrát az üzenetküldés menetéről</string>
 
-    <!-- 2026-10-09-04-always-notify -->
-    <string name="settings_whatsnew_entry_always_notify_title">Értesítés, ha elkészült</string>
-    <string name="settings_whatsnew_entry_always_notify_summary">Értesítést kap, ha egy itt indított munkamenet végzett, az elvégzett munka rövid összefoglalójával.</string>
-    <string name="settings_whatsnew_entry_always_notify_detail_1">Kapcsolja be a Mindig értesítsen lehetőséget a munkamenet adatlapján, hogy minden válaszról értesüljön, a számítógépen indítottakról is.</string>
-    <string name="settings_whatsnew_entry_always_notify_detail_2">Koppintson egy értesítésre a hozzá tartozó munkamenet megnyitásához.</string>
-    <string name="settings_whatsnew_entry_always_notify_example">Küldjön üzenetet, majd zárolja a telefonját</string>
-
     <!-- 2026-10-09-05-server-switcher -->
     <string name="settings_whatsnew_entry_server_switcher_title">Váltás a kiszolgálók között</string>
     <string name="settings_whatsnew_entry_server_switcher_summary">Az oldalmenü címe az aktuális kiszolgáló neve. Koppintson rá másik kiszolgáló választásához vagy új hozzáadásához.</string>
     <string name="settings_whatsnew_entry_server_switcher_detail_1">A Beállításokban élő pulzusjel mutatja a kapcsolatot, a kiszolgáló neve mellett pedig az oda-vissza válaszidő látható.</string>
-    <string name="settings_whatsnew_entry_server_switcher_detail_2">Átnevezheti a kiszolgálót; az új név csak ezen a telefonon érvényes.</string>
+    <string name="settings_whatsnew_entry_server_switcher_detail_2">Nevezzen át egy szervert; a nevet csak ez a %1$s használja.</string>
     <string name="settings_whatsnew_entry_server_switcher_example">Nyissa meg az oldalmenüt, koppintson a kiszolgáló nevére, és adja hozzá a másik számítógépét</string>
 
     <!-- 2026-10-10-01-share-opened-files -->
@@ -178,13 +171,6 @@
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_3">A Folytatás az OpenCode-ban megnyitja a munkamenetet, a megosztott tartalommal az üzenetmezőben.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_4">Ha a küldés nem sikerül, a Küldés később az alkalmazás következő megnyitásakor küldi el.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_example">Osszon meg egy képernyőképet az OpenCode-dal, írjon hozzá kérdést, majd koppintson a Küldés gombra</string>
-
-    <!-- 2026-10-12-08-app-icon-badge -->
-    <string name="settings_whatsnew_entry_app_icon_badge_title">Jelvény az alkalmazásikonon</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_summary">Az alkalmazásikon az olvasatlan vagy Önre váró munkamenetek számát mutatja, ugyanannyit, mint az Áttekintés.</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_detail_1">A némított munkamenetek nem számítanak bele.</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_detail_2">Ehhez engedélyezni kell az értesítéseket.</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_example">Hagyjon megválaszolatlanul egy kérdést egy munkamenetben, majd lépjen a kezdőképernyőre</string>
 
     <!-- 2026-10-12-09-drawer-keeps-keyboard -->
     <string name="settings_whatsnew_entry_drawer_keeps_keyboard_title">Az oldalmenüvel csúszó billentyűzet</string>
@@ -607,7 +593,7 @@
 
     <!-- 2026-10-23-04-voice-server-picker -->
     <string name="settings_whatsnew_entry_voice_server_picker_title">Hangkiszolgáló kiválasztása</string>
-    <string name="settings_whatsnew_entry_voice_server_picker_summary">A Beállítások › Hang › Hangszolgáltató alatt kiválaszthatja, melyik mentett kiszolgálón vagy a telefonon beállított saját OpenAI-fiókján keresztül menjenek a hívások.</string>
+    <string name="settings_whatsnew_entry_voice_server_picker_summary">A Beállítások › Hang › Hangszolgáltató menüben kiválaszthatja, melyik mentett szerveren keresztül menjenek a hívásai, vagy hogy ez a %1$s a saját OpenAI-fiókját használja.</string>
 
     <!-- 2026-10-24-01-living-orb-floats -->
     <string name="settings_whatsnew_entry_living_orb_floats_title">Az élő gömb mindenhol lebeg</string>
@@ -710,10 +696,6 @@
     <string name="settings_whatsnew_entry_first_pairing_ready_session_title">Az első munkamenet már készen vár</string>
     <string name="settings_whatsnew_entry_first_pairing_ready_session_summary">Az első számítógép párosításakor új munkamenet nyílik a legutóbbi projektben, néhány kipróbálható kérdéssel. Egy koppintással ellenőrizheti a kapcsolatot. Friss telepítéskor az Újdonságok eleve olvasottként jelenik meg.</string>
 
-    <!-- 2026-10-28-02-welcome-preview -->
-    <string name="settings_whatsnew_entry_welcome_preview_title">Az üdvözlőképernyő előnézete</string>
-    <string name="settings_whatsnew_entry_welcome_preview_summary">Az új üdvözlőképernyőn az OpenCode egy laptopon dolgozik, miközben telefonról irányítják, majd egy lépésben párosítható. Kapcsolja be az Üdvözlőképernyő előnézetét a Beállítások › Kísérleti › Oldalmenü alatt, majd koppintson az Üdvözlőképernyő megjelenítése lehetőségre. Bezáráskor ide tér vissza.</string>
-
     <!-- 2026-10-29-01-composer-text-selection -->
     <string name="settings_whatsnew_entry_composer_text_selection_title">Szövegkijelölés az üzenetszerkesztőben</string>
     <string name="settings_whatsnew_entry_composer_text_selection_summary">A piszkozatban a kijelölőfogantyúk vagy a nagyító húzása már nem rejti el a billentyűzetet, és nem mozgatja fel-le az üzenetszerkesztőt.</string>
@@ -730,17 +712,9 @@
     <string name="settings_whatsnew_entry_wisp_orb_title">A hívásgömb mostantól Wisp</string>
     <string name="settings_whatsnew_entry_wisp_orb_summary">A hívás gömbje most a Wisp megjelenését kapta: üveglencse alatt fénylő pontokat, amelyeket mindkét hang felvillant. A Wisp hangulatai jelzik a kapcsolódást, figyelést, munkát, beszédet és az Önre várást. Ez az egyetlen gömbstílus, így a régi stílusok és a Gömb beállításai megszűntek.</string>
 
-    <!-- 2026-10-31-01-encrypted-notification-previews -->
-    <string name="settings_whatsnew_entry_encrypted_notification_previews_title">Titkosított értesítési előnézetek</string>
-    <string name="settings_whatsnew_entry_encrypted_notification_previews_summary">A frissített értesítési bővítménnyel és HTTPS-kapcsolattal a kiszolgáló erre az eszközre titkosítja a címet és az üzenetet. Ha az előnézet nem nyitható meg, az értesítésben csak „Új tevékenység” látható.</string>
-
     <!-- 2026-10-31-02-move-session-folder-gone -->
     <string name="settings_whatsnew_entry_move_session_folder_gone_title">A munkamenet túléli a mappáját</string>
     <string name="settings_whatsnew_entry_move_session_folder_gone_summary">Ha a munkamenet mappája már nem létezik, például törölték a munkaterületét, a sikertelen küldés felajánlja az áthelyezést a projekt mappájába, majd újraküldi az üzenetet.</string>
-
-    <!-- 2026-10-31-03-notification-plugin-setup -->
-    <string name="settings_whatsnew_entry_notification_plugin_setup_title">Értesítések beállítása az OpenCode-dal</string>
-    <string name="settings_whatsnew_entry_notification_plugin_setup_summary">A Beállítások → Értesítések alatt koppintson a Beállítás az OpenCode-dal lehetőségre. Itt átnézheti a hiányzó értesítési bővítményt telepítő utasítást.</string>
 
     <!-- 2026-11-01-01-call-card-takes-over -->
     <string name="settings_whatsnew_entry_call_card_takes_over_title">A híváskártya kitölti a képernyő alját</string>
@@ -868,14 +842,14 @@
     <string name="settings_whatsnew_entry_server_addresses_title">Stabilabb kiszolgálókapcsolat</string>
     <string name="settings_whatsnew_entry_server_addresses_summary">Az OpenCode egyszerre próbálja a kiszolgáló összes címét, és az elsőként válaszolót használja. Így otthonról elindulva a VPN ki-be kapcsolása nélkül is újracsatlakozik.</string>
     <string name="settings_whatsnew_entry_server_addresses_detail_1">Az otthoni hálózaton működő címet máshol már nem próbálja elsőként.</string>
-    <string name="settings_whatsnew_entry_server_addresses_detail_2">Rövid megszakadás, a telefon feloldása vagy a gyorsbeállítások lehúzása már nem villant fel értesítési sávot. Az Újracsatlakozás néhány másodperc után jelenik meg, a Nincs kapcsolat pedig körülbelül 12, hálózat nélkül 4 másodperc után.</string>
+    <string name="settings_whatsnew_entry_server_addresses_detail_2">Rövid megszakadás, a %1$s feloldása vagy a Gyorsbeállítások lehúzása esetén már nem villan fel figyelmeztető sáv. Az Újracsatlakozás néhány másodperc után jelenik meg, a Nincs kapcsolat pedig körülbelül 12, illetve 4 másodperc után, ha a %1$s nem csatlakozik hálózathoz.</string>
     <string name="settings_whatsnew_entry_server_addresses_example">Egy Tailscale-lel párosított kiszolgáló nyitott munkamenetében kapcsolja ki a Wi-Fi-t, és dolgozzon tovább</string>
 
     <!-- 2026-11-07-01-server-voice -->
     <string name="settings_whatsnew_entry_server_voice_title">Hívások a kiszolgáló kulcsaival</string>
-    <string name="settings_whatsnew_entry_server_voice_summary">A kiszolgálón keresztüli hanghívás már mindenkinél elérhető, külön kapcsoló nélkül. A hívások az OpenCode-kiszolgáló kulcsait is használhatják, így ezen a telefonon nem kell külön OpenAI-kulcs.</string>
-    <string name="settings_whatsnew_entry_server_voice_detail_1">Automatikus választásnál a hívások először az aktuális kiszolgálót, majd a telefonon tárolt OpenAI-kulcsot, végül egy másik, elérhető mentett kiszolgálót használják.</string>
-    <string name="settings_whatsnew_entry_server_voice_detail_2">Ha a telefonon és a kiszolgálón is van OpenAI-kulcs, a hívások mostantól a kiszolgálóét használják. A sajátjához nyissa meg a Hangszolgáltató alatt a Saját OpenAI-fiók oldalt, majd koppintson a Használat hívásokhoz lehetőségre.</string>
+    <string name="settings_whatsnew_entry_server_voice_summary">A szerveroldali hang mostantól mindenkinél be van kapcsolva, külön kapcsoló nélkül. A hívások használhatják az OpenCode-szervere kulcsait, így ez a %1$s nem igényel saját OpenAI-kulcsot.</string>
+    <string name="settings_whatsnew_entry_server_voice_detail_1">Bekapcsolt Automatikus kiválasztás mellett a hívások először az aktuális szervert használják, majd a %1$s saját OpenAI-kulcsát, végül egy másik, használatra kész mentett szervert.</string>
+    <string name="settings_whatsnew_entry_server_voice_detail_2">Ha ez a %1$s és a szervere is rendelkezik OpenAI-kulccsal, a hívások mostantól a szerver kulcsát használják. Ha továbbra is a sajátját szeretné használni, a Hangszolgáltató menüben nyissa meg az Ön OpenAI-fiókja elemet, majd koppintson a Használat hívásokhoz gombra.</string>
     <string name="settings_whatsnew_entry_server_voice_detail_3">A Gemini Live is választható szolgáltató azokon a kiszolgálókon, amelyeken van Gemini-kulcs.</string>
     <string name="settings_whatsnew_entry_server_voice_detail_4">Ha egy hívás nem indítható, megjelenik az oka és a megoldáshoz vezető gomb.</string>
     <string name="settings_whatsnew_entry_server_voice_example">Nyissa meg a Beállítások › Hang oldalt, és koppintson a Hangszolgáltató lehetőségre</string>
@@ -935,4 +909,8 @@
     <!-- 2026-11-19-01-background-scripts -->
     <string name="settings_whatsnew_entry_background_scripts_title">Szkriptek a háttérmunkák között</string>
     <string name="settings_whatsnew_entry_background_scripts_summary">Az ügynök által háttérbe helyezett szkriptek az alügynökök és shellek mellett jelennek meg. Az alügynök a listán marad, amíg a képei, videói vagy szkriptjei futnak. Mindkettő leállítható a listából.</string>
+
+    <!-- 2026-12-01-01-resonance-onboarding -->
+    <string name="settings_whatsnew_entry_resonance_onboarding_title">Új párosítási képernyők</string>
+    <string name="settings_whatsnew_entry_resonance_onboarding_summary">Új telefon beállítása mostantól a „Párosítás a számítógéppel” képernyővel indul: lépések az asztali alkalmazáshoz vagy a CLI-hez, majd a kód beolvasása, a link beillesztése vagy a szerver kézi hozzáadása, egy olyan mező felett, amely reagál az ujjára.</string>
 </resources>

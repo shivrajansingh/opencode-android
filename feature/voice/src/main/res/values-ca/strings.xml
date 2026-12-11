@@ -49,7 +49,7 @@
     <string name="voice_call_history_options_description">Opcions de l\'historial</string>
     <string name="voice_call_history_delete_all">Suprimeix-ho tot</string>
     <string name="voice_call_history_empty_title">Encara no hi ha trucades de veu</string>
-    <string name="voice_call_history_empty_message">Les trucades es desen en aquest mòbil perquè les puguis tornar a escoltar.</string>
+    <string name="voice_call_history_empty_message">Les trucades es desen en aquest dispositiu (%1$s) perquè les puguis tornar a reproduir.</string>
     <string name="voice_call_history_delete_all_confirm_title">Vols suprimir totes les trucades de veu?</string>
 
     <!-- Call replay -->
@@ -102,6 +102,7 @@
     <string name="voice_provider_state_needs_update">Actualitza OpenCode</string>
     <string name="voice_provider_state_offline">Sense connexió</string>
     <string name="voice_provider_place_phone">Aquest mòbil</string>
+    <string name="voice_provider_place_tablet">Aquesta tauleta</string>
     <string name="voice_provider_brand_openai_account">El teu compte d\'OpenAI</string>
     <string name="voice_provider_name">%1$s a %2$s</string>
     <string name="voice_provider_subtitle">A %1$s</string>
@@ -116,6 +117,7 @@
 
     <!-- Call failure fixes and diagnosis -->
     <string name="voice_fix_set_up_on_phone">Configura en aquest mòbil</string>
+    <string name="voice_fix_set_up_on_tablet">Configura en aquesta tauleta</string>
     <string name="voice_fix_choose_provider">Tria el proveïdor</string>
     <string name="voice_fix_update_opencode">Actualitza OpenCode</string>
     <string name="voice_diagnosis_needs_update">%1$s necessita una versió més recent d\'OpenCode per a les trucades de veu.</string>
@@ -126,8 +128,8 @@
     <string name="voice_diagnosis_your_server_unreachable">No s\'ha pogut connectar amb el teu servidor.</string>
     <string name="voice_diagnosis_failed">%1$s no ha pogut iniciar la trucada.</string>
     <string name="voice_diagnosis_your_server_failed">El teu servidor no ha pogut iniciar la trucada.</string>
-    <string name="voice_diagnosis_key_rejected">OpenAI no ha acceptat la tecla d\'aquest mòbil.</string>
-    <string name="voice_diagnosis_missing_phone_key">Afegeix la teva tecla API de %1$s per trucar des d\'aquest mòbil.</string>
+    <string name="voice_diagnosis_key_rejected">OpenAI no ha acceptat la tecla d\'aquest dispositiu (%1$s).</string>
+    <string name="voice_diagnosis_missing_phone_key">Afegeix la teva tecla API de %1$s per trucar des d\'aquest dispositiu (%2$s).</string>
 
     <!-- Call errors -->
     <string name="voice_error_microphone_denied">Permet l\'accés al micròfon a Configuració per parlar amb la teva sessió.</string>

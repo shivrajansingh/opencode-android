@@ -9,18 +9,23 @@
 
     <!-- Text field -->
     <string name="core_text_field_invalid_input_description">अमान्य इनपुट</string>
+    <!-- Session list grouping -->
+    <string name="core_session_list_grouping_none_title">कोई नहीं</string>
+    <string name="core_session_list_grouping_date_title">तारीख</string>
+    <string name="core_session_list_grouping_project_title">प्रोजेक्ट</string>
     <!-- Experimental features -->
     <string name="core_experiment_agent_selection_title">एजेंट का चयन</string>
     <string name="core_experiment_hide_models_title">इस्तेमाल न होने वाले मॉडल छिपाएँ</string>
+    <string name="core_experiment_auto_accept_permissions_title">अनुमतियाँ स्वतः स्वीकार करें</string>
     <string name="core_experiment_background_call_intent_title">बैकग्राउंड कॉल शॉर्टकट</string>
     <string name="core_experiment_voice_session_delegator_title">OpenCode सेशन डेलीगेटर</string>
     <string name="core_experiment_share_screen_with_agents_title">एजेंट के साथ स्क्रीन शेयर करें</string>
     <string name="core_experiment_inbox_sidebar_title">इनबॉक्स साइडबार</string>
+    <string name="core_experiment_session_list_title">सेशन सूची के विकल्प</string>
     <string name="core_experiment_session_live_activity_title">सेशन के लाइव अपडेट</string>
     <string name="core_experiment_sound_effects_title">ध्वनि प्रभाव</string>
     <string name="core_experiment_server_address_links_title">सर्वर पते के आधार पर लिंक खोलें</string>
     <string name="core_experiment_in_app_browser_title">ऐप में ब्राउज़र</string>
-    <string name="core_experiment_welcome_preview_title">स्वागत स्क्रीन का पूर्वावलोकन</string>
     <string name="core_experiment_since_you_left_title">आपके जाने के बाद</string>
     <string name="core_experiment_session_switcher_title">सेशन स्विचर</string>
     <string name="core_experiment_server_title_switch_title">शीर्षक से सर्वर बदलें</string>

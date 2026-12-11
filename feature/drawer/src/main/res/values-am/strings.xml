@@ -46,6 +46,12 @@
     <!-- Section headers, shortcut rows and list footer -->
     <string name="drawer_section_pinned">የተሰኩ</string>
     <string name="drawer_section_recents">የቅርብ ጊዜ</string>
+    <string name="drawer_section_open">ክፍት</string>
+    <string name="drawer_section_today">ዛሬ</string>
+    <string name="drawer_section_older">የቆየ</string>
+    <string name="drawer_show_all">ሁሉንም አሳይ</string>
+    <string name="drawer_all_projects">ሁሉም ፕሮጀክቶች</string>
+    <string name="drawer_new_session_in_project">በ%1$s ውስጥ አዲስ ክፍለ ጊዜ</string>
     <plurals name="drawer_catch_up_session_count">
         <item quantity="one">%1$d ክፍለ ጊዜ</item>
         <item quantity="other">%1$d ክፍለ ጊዜዎች</item>
@@ -81,6 +87,8 @@
 
     <!-- Drawer button -->
     <string name="drawer_button_open_sessions_description">ክፍለ ጊዜዎችን ክፈት</string>
+    <string name="drawer_button_hide_sidebar_description">የጎን አሞሌውን ደብቅ</string>
+    <string name="drawer_button_show_sidebar_description">የጎን አሞሌውን አሳይ</string>
     <string name="drawer_button_attention_state">አንድ ክፍለ ጊዜ የእርስዎን ግቤት ይፈልጋል</string>
     <string name="drawer_button_unread_state">ያልተነበቡ ክፍለ ጊዜዎች</string>
 
@@ -129,8 +137,6 @@
     <string name="drawer_row_unsent_sending_state">በመላክ ላይ</string>
 
     <!-- Errors -->
-    <string name="drawer_notifications_request_error">ፈቃድ መጠየቅ አልተቻለም። እንደገና ሞክር።</string>
-    <string name="drawer_notifications_open_settings_error">ቅንብሮችን መክፈት አልተቻለም። የAndroid ቅንብሮችን ክፈትና ማሳወቂያዎች → OpenCode ምረጥ።</string>
     <string name="drawer_delete_session_error">“%1$s”ን መሰረዝ አልተቻለም</string>
     <plurals name="drawer_delete_sessions_error">
         <item quantity="one">%1$d ክፍለ ጊዜን መሰረዝ አልተቻለም</item>
@@ -169,4 +175,9 @@
     <!-- Appearance settings transcript preview -->
     <string name="drawer_appearance_preview_user_text">የክፍለ ጊዜውን ማያ ገጽ ለማሻሻል እርዳኝ። ያገኘኸውን አሳየኝና ለውጦቹን አብራራ።</string>
     <string name="drawer_appearance_preview_assistant_text">የአቀማመጡን ችግር በ`SessionView.swift` ውስጥ አግኝቻለሁ። የውይይት ጽሑፉና የመልዕክት መጻፊያው ያለውን ቁመት ስለሚጋሩ፣ የቁልፍ ሰሌዳውን መክፈት አቀማመጡን ለመፈተሽ ይጠቅማል።</string>
+    <string name="drawer_appearance_preview_changes_heading">የምቀይራቸው ነገሮች</string>
+    <string name="drawer_appearance_preview_change_composer">መጻፊያውን ከቁልፍ ሰሌዳው በላይ ማቆየት።</string>
+    <string name="drawer_appearance_preview_change_scroll">ጽሑፍ ሲመጣ የማሸብለያ ቦታውን መጠበቅ።</string>
+    <string name="drawer_appearance_preview_change_tools">**የመሳሪያ ሂደትን** ለማየት ቀላል ማድረግ።</string>
+    <string name="drawer_notifications_change_error">ማሳወቂያዎችን መቀየር አልተቻለም። እንደገና ሞክር።</string>
 </resources>

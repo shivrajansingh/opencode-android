@@ -10,20 +10,9 @@
     <string name="app_servers_title">Ambætarar</string>
     <string name="app_servers_back_description">Aftur til %1$s</string>
     <string name="app_server_fallback_name">ambætari</string>
-    <string name="app_connection_intro_new">Halt fram við kodusetunum á tínum %1$s.</string>
     <string name="app_connection_intro_returning">Halt fram, har tú slepti, ella para eina aðra teldu.</string>
     <string name="app_connection_enter_manually">Skriva ambætara inn sjálv/ur</string>
     <string name="app_connection_scan_pairing_code">Skanna paringarkotu</string>
-
-    <!-- Setup steps -->
-    <string name="app_setup_instructions">Opna OpenCode á telduni og far til Innstillingar → Paring, ella koyr opencode pair --remote í eini farstøð. Skanna síðani kotuna við hesum %1$s.</string>
-    <string name="app_setup_install_title">Hevur tú ikki OpenCode enn?</string>
-    <string name="app_setup_other_ways_to_install">Aðrir hættir at leggja inn</string>
-    <string name="app_setup_terminal_title">Ella koyr hetta í eini farstøð</string>
-    <string name="app_setup_terminal_detail">Tað riggar á øllum netum.</string>
-    <string name="app_setup_paste_prompt">Ella avrita leinkjuna, sum verður víst, og síðani</string>
-    <string name="app_setup_paste">Set inn</string>
-    <string name="app_setup_copy_command_description">Avrita %1$s</string>
 
     <!-- Saved servers -->
     <string name="app_servers_connecting_description">Fær samband</string>
@@ -86,6 +75,12 @@
     <string name="app_error_title_pair">Kundi ikki para</string>
     <string name="app_error_title_load_sessions">Kundi ikki heinta setur</string>
     <string name="app_error_title_connect">Kundi ikki fáa samband við %1$s</string>
+    <!-- Title of the onboarding's failure page when the computer didn't answer. %1$s is the computer's name. -->
+    <string name="app_resonance_title_connect">Kundi ikki fáa samband við %1$s</string>
+    <!-- Stands in for the computer's name in “Couldn’t Connect to Server” when it has none. -->
+    <string name="app_resonance_server_fallback_name">ambætaran</string>
+    <!-- Placeholder of the onboarding's server name field before anything is typed. -->
+    <string name="app_resonance_name_prompt">Navn</string>
     <string name="app_error_announcement">%1$s. %2$s</string>
 
     <!-- App messages (AppFeature) -->

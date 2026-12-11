@@ -163,6 +163,7 @@
     <string name="composer_autocomplete_skill">Färdighet</string>
     <string name="composer_autocomplete_subagent">Underagent</string>
     <string name="composer_autocomplete_command">Kommando</string>
+    <string name="composer_autocomplete_btw">Ställ en sidofråga</string>
     <string name="composer_autocomplete_no_matches">Inga träffar för ”%1$s”</string>
     <string name="composer_autocomplete_skill_description">Färdighet, %1$s</string>
     <string name="composer_autocomplete_subagent_description">Underagent, %1$s</string>
@@ -187,8 +188,6 @@
     <!-- File attachments -->
     <string name="composer_file_uploading_description">Laddar upp, %1$s</string>
     <!-- Diff preview -->
-    <string name="composer_diff_added_description">Tillagd: %1$s</string>
-    <string name="composer_diff_removed_description">Borttagen: %1$s</string>
     <!-- Request dock -->
     <string name="composer_request_dismiss_failed">Kunde inte avfärda förfrågan</string>
     <string name="composer_request_answer_failed">Kunde inte skicka svaret</string>

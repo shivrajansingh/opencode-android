@@ -1,54 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Onboarding: Welcome -->
-    <string name="settings_onboarding_get_started">Kom í gongd</string>
-    <string name="settings_onboarding_scan_pairing_code">Skanna paringarkotu</string>
-    <string name="settings_onboarding_other_ways_title">Aðrir mátar at fáa samband</string>
-    <string name="settings_onboarding_other_ways_terminal_header">Koyr hetta í eini farstøð</string>
-    <string name="settings_onboarding_other_ways_terminal_footer">Tað vísir eina kotu at skanna ella eina leinkju at seta inn og riggar á øllum netum.</string>
-    <string name="settings_onboarding_other_ways_paste_link">Set paringarleinkju inn</string>
-    <string name="settings_onboarding_other_ways_enter_address">Skriva ambætaraadressu</string>
-    <string name="settings_onboarding_other_ways_install_header">Hevur tú ikki OpenCode enn?</string>
-    <string name="settings_onboarding_other_ways_install">Aðrir mátar at leggja inn</string>
-    <string name="settings_onboarding_command_copy_description">Avrita %1$s</string>
-
-    <!-- Onboarding: Welcome scene accessibility labels -->
-    <string name="settings_onboarding_scene_pairing_description">Paringarkotan hjá OpenCode á eini farteldu og myndatólið á eini telefon, sum skannar hana</string>
-    <string name="settings_onboarding_scene_story_description">Onkur sigur eina uppgávu í telefonina. OpenCode ger hana á eini farteldu og tekur eina skíggjamynd, sum verður send aftur til telefonina</string>
-
-    <!-- Onboarding: Welcome scene, mock website -->
-    <string name="settings_onboarding_site_docs">Skjalfesting</string>
-    <string name="settings_onboarding_site_headline">KI-koduagentur\nvið opnum keldukoda.</string>
-    <string name="settings_onboarding_site_subhead">Claude, GPT &amp; Gemini — farstøð, telda ella telefon.</string>
-    <string name="settings_onboarding_site_platforms">macOS &amp; Linux</string>
-    <string name="settings_onboarding_site_download_android">Tak niður til Android</string>
-    <string name="settings_onboarding_site_couch_ready">klárt til sofuna →</string>
-
-    <!-- Onboarding: Welcome scene, mock desktop app -->
-    <string name="settings_onboarding_desktop_new_session">Nýggj setan</string>
-    <string name="settings_onboarding_tool_exploring">Kanna</string>
-    <string name="settings_onboarding_tool_explored">Kannað</string>
-    <string name="settings_onboarding_tool_explored_counts">1 lesing, 1 leiting</string>
-    <string name="settings_onboarding_tool_browser">Kaga</string>
-    <string name="settings_onboarding_tool_edit">Rætta</string>
-    <string name="settings_onboarding_tool_screenshot">Skíggjamynd</string>
-    <string name="settings_onboarding_tool_running_commands">Koyrir skipanir</string>
-    <string name="settings_onboarding_desktop_composer_placeholder">Spyr um hvat sum helst, / fyri skipanir, @ fyri samanhang…</string>
-    <string name="settings_onboarding_desktop_composer_follow_up_placeholder">Legg afturat, / fyri skipanir, @ fyri samanhang…</string>
-    <string name="settings_onboarding_desktop_back_to_app">Aftur til forritið</string>
-    <string name="settings_onboarding_desktop_pairing_title">Paring</string>
-    <string name="settings_onboarding_desktop_pairing_subtitle">Knýt annað tól at OpenCode-ambætaranum á hesi telduni.</string>
-    <string name="settings_onboarding_desktop_pair_device">Para eitt tól</string>
-    <string name="settings_onboarding_desktop_pair_device_message">Skanna kotuna við OpenCode-forritinum á einum øðrum tóli, ella avrita leinkjuna.</string>
-    <string name="settings_onboarding_desktop_copy_link">Avrita leinkju</string>
-    <string name="settings_onboarding_desktop_pair_expires">Gongur út um 4:52 · Nýggj kota</string>
-
-    <!-- Onboarding: Welcome scene, mock phone app -->
-    <string name="settings_onboarding_phone_new_session">Nýggj setan</string>
-    <string name="settings_onboarding_phone_tool_explored_read_search">Kannað 1 lesing, 1 leiting</string>
-    <string name="settings_onboarding_phone_tool_explored_read">Kannað 1 lesing</string>
-    <string name="settings_onboarding_phone_message_placeholder">Boð</string>
-
     <!-- What’s New -->
     <string name="settings_whatsnew_developer_updates">Dagføringar frá mennaranum</string>
     <string name="settings_whatsnew_smaller_changes">Smærri broytingar</string>
@@ -56,28 +7,6 @@
     <string name="settings_whatsnew_options_description">Møguleikar fyri Hvat er nýtt</string>
     <string name="settings_whatsnew_show_in_drawer">Vís í síðukarminum</string>
     <string name="settings_whatsnew_new_state">Nýtt</string>
-
-    <!-- Onboarding: WelcomeCopy -->
-    <string name="settings_onboarding_headline">OpenCode\nallastaðni.</string>
-    <string name="settings_onboarding_headline_spoken">OpenCode allastaðni.</string>
-    <string name="settings_onboarding_subhead">Byrja uppgávur, svara spurningum og kanna broytingar, tá tú ikki ert við skriviborðið.</string>
-    <string name="settings_onboarding_instruction">Opna OpenCode á telduni og far til Innstillingar → Paring.</string>
-
-    <!-- Onboarding: WelcomeStory, the mock conversation (the reply's backticks mark code) -->
-    <string name="settings_onboarding_story_prompt">Legg ein knøtt at taka niður til Android afturat og vís mær</string>
-    <string name="settings_onboarding_story_ship_it">Legg tað út</string>
-    <string name="settings_onboarding_story_reply">Liðugt: legði knøttin Tak niður til Android afturat í `Hero.tsx` á forsíðuni.</string>
-    <string name="settings_onboarding_story_title">Tak niður til Android</string>
-
-    <!-- Onboarding: Welcome scene, mock desktop settings sidebar -->
-    <string name="settings_onboarding_desktop_nav_preferences">Sertokkar</string>
-    <string name="settings_onboarding_desktop_nav_appearance">Útsjónd</string>
-    <string name="settings_onboarding_desktop_nav_notifications">Fráboðanir</string>
-    <string name="settings_onboarding_desktop_nav_shortcuts">Snarvegir</string>
-    <string name="settings_onboarding_desktop_nav_projects">Verkætlanir</string>
-    <string name="settings_onboarding_desktop_nav_worktrees">Workspaces</string>
-    <string name="settings_onboarding_desktop_nav_providers">Veitarar</string>
-    <string name="settings_onboarding_desktop_nav_models">Fyrimyndir</string>
 
     <!-- What’s New: WhatsNewActions -->
     <string name="settings_whatsnew_action_new_session">Nýggj setan</string>
@@ -89,4 +18,57 @@
     <string name="settings_whatsnew_action_manage_servers">Umsit ambætarar</string>
     <string name="settings_whatsnew_action_open_page">Opna %1$s</string>
     <string name="settings_whatsnew_page_servers">Ambætarar</string>
+    <string name="settings_resonance_clipboard_empty">Klippiborðið hjá tær er tómt</string>
+    <string name="settings_resonance_link_problem">Skriva eitt fult paringarleinki frá Innstillingar → Paring ella opencode pair --remote.</string>
+    <string name="settings_resonance_title">Para við tína teldu</string>
+    <string name="settings_resonance_mode_label">Hvar OpenCode koyrir</string>
+    <string name="settings_resonance_mode_desktop">Skriviborð</string>
+    <string name="settings_resonance_mode_cli">CLI</string>
+    <string name="settings_resonance_desktop_step_open">Opna **OpenCode** á tíni teldu</string>
+    <string name="settings_resonance_desktop_step_settings">Far til **Innstillingar → Paring**</string>
+    <string name="settings_resonance_desktop_step_pair">Trýst á **Para tól**</string>
+    <string name="settings_resonance_cli_step_run">Koyr í tíni farstøð</string>
+    <string name="settings_resonance_cli_step_scan">Skanna QR-kotuna, sum hon vísir</string>
+    <string name="settings_resonance_step">%1$d, %2$s</string>
+    <string name="settings_resonance_copy_command">Avrita %1$s</string>
+    <string name="settings_resonance_scan_code">Skanna kotu</string>
+    <string name="settings_resonance_add_manually">Legg ambætara til manuelt</string>
+    <string name="settings_resonance_scan_hint">Peika á kotuna á tíni teldu</string>
+    <string name="settings_resonance_paste_link">Set leinkju inn</string>
+    <string name="settings_resonance_no_camera_title">Einki myndatól tøkt</string>
+    <string name="settings_resonance_camera_off_title">Atgongd til myndatól er sløkt</string>
+    <string name="settings_resonance_camera_off_message">Loyv atgongd til myndatól í Innstillingum fyri at skanna eina paringarkotu, ella set leinkjuna inn í staðin.</string>
+    <string name="settings_resonance_no_camera_message">Avrita leinkjuna, sum `opencode pair --remote` vísir á tíni teldu, og set hana inn her.</string>
+    <string name="settings_resonance_pairing">Parar…</string>
+    <string name="settings_resonance_connected">Samband við\n%1$s</string>
+    <string name="settings_resonance_failure_title">Kundi ikki para</string>
+    <string name="settings_resonance_copy_error_report">Avrita feilfrágreiðing</string>
+    <string name="settings_resonance_add_server">Legg ambætara til</string>
+    <string name="settings_resonance_link_header">Paringarleinki</string>
+    <string name="settings_resonance_link_hint">Avrita frá **Innstillingar → Paring** á skriviborðinum, ella koyr `opencode pair --remote`.</string>
+    <string name="settings_resonance_name_header">Ambætaranavn (valfrítt)</string>
+    <string name="settings_resonance_name_label">Ambætaranavn</string>
+    <string name="settings_resonance_paste">Set inn</string>
+    <string name="settings_resonance_pasted">Sett inn</string>
+    <string name="settings_resonance_connect">Set samband</string>
+    <string name="settings_resonance_address_header">Ambætaraadressa</string>
+    <string name="settings_resonance_password_header">Loyniorð</string>
+    <string name="settings_resonance_hide_password">Goym loyniorð</string>
+    <string name="settings_resonance_show_password">Vís loyniorð</string>
+    <string name="settings_resonance_password_hint">Fyri at síggja tað, koyr `opencode service get password` á telduni hjá ambætaranum.</string>
+    <string name="settings_resonance_address_problem">Skriva eina gilda HTTP- ella HTTPS-ambætaraadressu.</string>
+    <string name="settings_resonance_no_link_prompt">Einki paringarleinki?</string>
+    <string name="settings_resonance_enter_address">Skriva ambætaraadressu</string>
+    <string name="settings_resonance_have_link_prompt">Hevur tú eitt paringarleinki?</string>
+    <string name="settings_resonance_use_link">Brúka paringarleinki</string>
+    <string name="settings_resonance_username_header">Brúkaranavn</string>
+    <string name="settings_resonance_headers_header">Hausar</string>
+    <string name="settings_resonance_header_name">Navn</string>
+    <string name="settings_resonance_header_name_description">Navn á hausi %1$d</string>
+    <string name="settings_resonance_header_value">Virði</string>
+    <string name="settings_resonance_header_value_description">Virði í hausi %1$d</string>
+    <string name="settings_resonance_header_remove_description">Tak haus %1$d burtur</string>
+    <string name="settings_resonance_header_add">Legg haus afturat</string>
+    <string name="settings_resonance_headers_detail">Verða sendir við hvørjari umbøn til ein millumambætara framman fyri ambætaran, t.d. Cloudflare Access.</string>
+    <string name="settings_resonance_pair">Para</string>
 </resources>

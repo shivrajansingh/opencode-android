@@ -10,20 +10,9 @@
     <string name="app_servers_title">Serveriai</string>
     <string name="app_servers_back_description">Atgal į %1$s</string>
     <string name="app_server_fallback_name">serveris</string>
-    <string name="app_connection_intro_new">Tęskite programavimo seansus savo įrenginyje (%1$s).</string>
     <string name="app_connection_intro_returning">Tęskite, kur baigėte, arba susiekite kitą kompiuterį.</string>
     <string name="app_connection_enter_manually">Įvesti serverį rankiniu būdu</string>
     <string name="app_connection_scan_pairing_code">Nuskaityti susiejimo kodą</string>
-
-    <!-- Setup steps -->
-    <string name="app_setup_instructions">Kompiuteryje atidarykite OpenCode ir eikite į Nustatymai → Susiejimas arba terminale paleiskite opencode pair --remote. Tada nuskaitykite kodą šiuo įrenginiu (%1$s).</string>
-    <string name="app_setup_install_title">Dar neturite OpenCode?</string>
-    <string name="app_setup_other_ways_to_install">Kiti diegimo būdai</string>
-    <string name="app_setup_terminal_title">Arba paleiskite tai terminale</string>
-    <string name="app_setup_terminal_detail">Veikia bet kuriame tinkle.</string>
-    <string name="app_setup_paste_prompt">Arba nukopijuokite išvestą nuorodą, tada</string>
-    <string name="app_setup_paste">Įklijuoti</string>
-    <string name="app_setup_copy_command_description">Kopijuoti %1$s</string>
 
     <!-- Saved servers -->
     <string name="app_servers_connecting_description">Jungiamasi</string>
@@ -86,6 +75,12 @@
     <string name="app_error_title_pair">Nepavyko susieti</string>
     <string name="app_error_title_load_sessions">Nepavyko įkelti seansų</string>
     <string name="app_error_title_connect">Nepavyko prisijungti prie %1$s</string>
+    <!-- Title of the onboarding's failure page when the computer didn't answer. %1$s is the computer's name. -->
+    <string name="app_resonance_title_connect">Nepavyko prisijungti prie %1$s</string>
+    <!-- Stands in for the computer's name in “Couldn’t Connect to Server” when it has none. -->
+    <string name="app_resonance_server_fallback_name">serverio</string>
+    <!-- Placeholder of the onboarding's server name field before anything is typed. -->
+    <string name="app_resonance_name_prompt">Pavadinimas</string>
     <string name="app_error_announcement">%1$s. %2$s</string>
 
     <!-- App messages (AppFeature) -->

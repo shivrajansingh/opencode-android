@@ -35,6 +35,8 @@ data class OpenCodeClientError(
     val connectionFailures: List<ConnectionFailureDetail> = emptyList(),
     /** The `URLError` code equivalent of the transport exception (see [UrlErrorCode]). */
     val urlErrorCode: Int? = null,
+    /** The transport exception's class name, for the connection error card. */
+    val transportException: String? = null,
     /** The request this answered was already settled, or is gone, on the server: trying again can't help. */
     val requestSettled: Boolean = false,
 ) : Exception(message) {
@@ -95,6 +97,13 @@ data class OpenCodeClientError(
                     ?.takeIf { it.isString }?.content
             }.getOrNull()
             return tag == "LocationNotFoundError"
+        }
+
+        /** The message of the server's tagged `CommandExecutionError`: why a command failed, such as its usage. */
+        fun commandFailureMessage(body: ByteArray): String? {
+            val tagged = runCatching { Json.parseToJsonElement(body.decodeToString()) as? JsonObject }.getOrNull() ?: return null
+            if ((tagged["_tag"] as? JsonPrimitive)?.content != "CommandExecutionError") return null
+            return (tagged["message"] as? JsonPrimitive)?.takeIf { it.isString }?.content
         }
 
         /** A request that got no answer from the server. */

@@ -27,7 +27,7 @@
     <string name="settings_whatsnew_entry_pair_from_anywhere_title">ဘယ်နေရာမှမဆို တွဲချိတ်ပါ</string>
     <string name="settings_whatsnew_entry_pair_from_anywhere_summary">Wi-Fi တစ်ခုတည်း သို့မဟုတ် Tailscale မလိုဘဲ မည်သည့်ကွန်ရက်မှမဆို ချိတ်ဆက်ရန် ကွန်ပျူတာတွင် opencode pair --remote ကို လုပ်ဆောင်ပါ။</string>
     <string name="settings_whatsnew_entry_pair_from_anywhere_detail_1">ပေါ်လာသည့် ကုဒ်ကို စကင်ဖတ်ပါ၊ သို့မဟုတ် ဖော်ပြထားသည့် လင့်ခ်ကို ကူးထည့်ပါ။</string>
-    <string name="settings_whatsnew_entry_pair_from_anywhere_example">opencode pair --remote ကို လုပ်ဆောင်ပြီး ဖုန်းတွင် ဆာဗာထည့်ပါ</string>
+    <string name="settings_whatsnew_entry_pair_from_anywhere_example">opencode pair --remote ကို လုပ်ဆောင်ပြီး သင့်%1$sတွင် ဆာဗာထည့်ပါ</string>
 
     <!-- 2026-10-08-04-drawer-peek -->
     <string name="settings_whatsnew_entry_drawer_peek_title">နောက်ဆုံး အသုံးပြုချိန်</string>
@@ -65,18 +65,11 @@
     <string name="settings_whatsnew_entry_math_and_diagrams_example">မက်ဆေ့ဂျ်ပို့ပုံကို လုပ်ငန်းစဉ်ပြ ပုံကြမ်းဖြင့် ပြခိုင်းပါ</string>
     <string name="settings_whatsnew_entry_math_and_diagrams_prompt">မက်ဆေ့ဂျ်ပို့ပုံကို လုပ်ငန်းစဉ်ပြ ပုံကြမ်း ရေးဆွဲပေးပါ</string>
 
-    <!-- 2026-10-09-04-always-notify -->
-    <string name="settings_whatsnew_entry_always_notify_title">ပြီးလျှင် အသိပေးပါ</string>
-    <string name="settings_whatsnew_entry_always_notify_summary">ဤနေရာမှ စတင်ထားသော စက်ရှင် အလုပ်ပြီးလျှင် လုပ်ဆောင်ခဲ့သည့် အကျဉ်းချုပ်နှင့်အတူ အကြောင်းကြားချက် ရမည်။</string>
-    <string name="settings_whatsnew_entry_always_notify_detail_1">ကွန်ပျူတာမှ စတင်ထားသည့် အလုပ်များအပါအဝင် ပြန်စာတိုင်းအတွက် အသိပေးချက်ရရန် စက်ရှင်အကန့်တွင် အမြဲအသိပေးရန်ကို ဖွင့်ပါ။</string>
-    <string name="settings_whatsnew_entry_always_notify_detail_2">သက်ဆိုင်ရာ စက်ရှင်ကို ဖွင့်ရန် အကြောင်းကြားချက်ကို နှိပ်ပါ။</string>
-    <string name="settings_whatsnew_entry_always_notify_example">မက်ဆေ့ဂျ်တစ်စောင် ပို့ပြီး ဖုန်းကို လော့ခ်ချပါ</string>
-
     <!-- 2026-10-09-05-server-switcher -->
     <string name="settings_whatsnew_entry_server_switcher_title">ဆာဗာပြောင်းပါ</string>
     <string name="settings_whatsnew_entry_server_switcher_summary">လက်ရှိဆာဗာအမည်ကို ဘေးအကန့်ခေါင်းစဉ်အဖြစ် ပြထားသည်။ အခြားဆာဗာသို့ ပြောင်းရန် သို့မဟုတ် အသစ်ထည့်ရန် ၎င်းကို နှိပ်ပါ။</string>
     <string name="settings_whatsnew_entry_server_switcher_detail_1">ဆက်တင်များတွင် ချိတ်ဆက်မှုကို နှလုံးခုန်သကဲ့သို့ လှုပ်ရှားပြပြီး ဆာဗာအမည်ဘေးတွင် အသွားအပြန် ကြာချိန်ကို ပြထားသည်။</string>
-    <string name="settings_whatsnew_entry_server_switcher_detail_2">ဆာဗာအမည် ပြောင်းနိုင်သည်။ ထိုအမည်ကို ဤဖုန်းတွင်သာ သုံးမည်။</string>
+    <string name="settings_whatsnew_entry_server_switcher_detail_2">ဆာဗာကို အမည်ပြောင်းပါက ဤ%1$sတွင်သာ ထိုအမည်ကို သုံးမည်။</string>
     <string name="settings_whatsnew_entry_server_switcher_example">ဘေးအကန့်ကို ဖွင့်ပြီး ဆာဗာအမည်ကို နှိပ်ကာ သင့်အခြားကွန်ပျူတာကို ထည့်ပါ</string>
 
     <!-- 2026-10-10-01-share-opened-files -->
@@ -178,13 +171,6 @@
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_3">“OpenCode တွင် ဆက်ရန်” က သင်မျှဝေထားသည့်အရာကို မက်ဆေ့ဂျ်အကွက်ထဲ ထည့်ပြီး စက်ရှင်ကို ဖွင့်ပေးသည်။</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_4">ပို့မရပါက “နောက်မှပို့ပါ” ကို နှိပ်ထားလျှင် အက်ပ်ကို နောက်တစ်ကြိမ်ဖွင့်ချိန်တွင် ပို့ပေးမည်။</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_example">ဖန်သားပြင်ပုံကို OpenCode သို့ မျှဝေပြီး မေးခွန်းရေးကာ “ပို့ပါ” ကို နှိပ်ပါ</string>
-
-    <!-- 2026-10-12-08-app-icon-badge -->
-    <string name="settings_whatsnew_entry_app_icon_badge_title">အက်ပ်သင်္ကေတပေါ်က အရေအတွက်</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_summary">အက်ပ်သင်္ကေတတွင် မဖတ်ရသေးသော သို့မဟုတ် သင့်ကို စောင့်နေသော စက်ရှင်အရေအတွက်ကို “အမီလိုက်ကြည့်ရန်” နှင့် တူညီစွာ ပြထားသည်။</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_detail_1">အကြောင်းကြားချက် ပိတ်ထားသော စက်ရှင်များကို မထည့်တွက်ပါ။</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_detail_2">အကြောင်းကြားချက်များ ဖွင့်ထားရန် လိုသည်။</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_example">မေးခွန်းအဖြေကို စောင့်နေသည့် စက်ရှင်တစ်ခုကို ထားခဲ့ပြီး ပင်မဖန်သားပြင်သို့ သွားပါ</string>
 
     <!-- 2026-10-12-09-drawer-keeps-keyboard -->
     <string name="settings_whatsnew_entry_drawer_keeps_keyboard_title">ဘေးအကန့်နှင့်အတူ ကီးဘုတ်လျှောရွေ့ခြင်း</string>
@@ -607,7 +593,7 @@
 
     <!-- 2026-10-23-04-voice-server-picker -->
     <string name="settings_whatsnew_entry_voice_server_picker_title">အသံဆာဗာကို ရွေးပါ</string>
-    <string name="settings_whatsnew_entry_voice_server_picker_summary">ဆက်တင်များ › အသံ › အသံ ပံ့ပိုးပေးသူ တွင် ခေါ်ဆိုမှုများအတွက် သိမ်းထားသည့် ဆာဗာတစ်ခု သို့မဟုတ် ဤဖုန်းရှိ သင့်ကိုယ်ပိုင် OpenAI အကောင့်ကို ရွေးပါ။</string>
+    <string name="settings_whatsnew_entry_voice_server_picker_summary">ဆက်တင်များ › အသံ › အသံဝန်ဆောင်မှုပေးသူ တွင် သင့်ခေါ်ဆိုမှုများ သုံးမည့် သိမ်းထားသော ဆာဗာ သို့မဟုတ် ဤ%1$sပေါ်ရှိ သင့်ကိုယ်ပိုင် OpenAI အကောင့်ကို ရွေးချယ်ပါ။</string>
 
     <!-- 2026-10-24-01-living-orb-floats -->
     <string name="settings_whatsnew_entry_living_orb_floats_title">သက်ဝင်စက်လုံး နေရာတိုင်းမှာ ပေါ်နေမည်</string>
@@ -710,10 +696,6 @@
     <string name="settings_whatsnew_entry_first_pairing_ready_session_title">အဆင်သင့်ဖြစ်နေသော ပထမစက်ရှင်</string>
     <string name="settings_whatsnew_entry_first_pairing_ready_session_summary">ပထမဆုံးကွန်ပျူတာကို တွဲချိတ်လျှင် ၎င်း၏ နောက်ဆုံးသုံးထားသည့် ပရောဂျက်တွင် စက်ရှင်အသစ် ဖွင့်ပေးပြီး စမ်းမေးရန် မေးခွန်းအနည်းငယ် ပြပါမည်။ တစ်ချက်နှိပ်၍ ချိတ်ဆက်ပြီးကြောင်း အတည်ပြုနိုင်ပါသည်။ အသစ်ထည့်သွင်းထားသော အက်ပ်တွင်လည်း ဘာတွေ အသစ်ပါလဲကို ဖတ်ပြီးဟု သတ်မှတ်ထားပါမည်။</string>
 
-    <!-- 2026-10-28-02-welcome-preview -->
-    <string name="settings_whatsnew_entry_welcome_preview_title">ကြိုဆိုမျက်နှာပြင် အစမ်းကြည့်</string>
-    <string name="settings_whatsnew_entry_welcome_preview_summary">ပထမဆုံးဖွင့်ချိန် ကြိုဆိုမျက်နှာပြင်အသစ်က လက်ပ်တော့ပေါ်ရှိ OpenCode ကို ဖုန်းဖြင့် လမ်းညွှန်နေပုံ ပြပြီး တစ်ဆင့်တည်းဖြင့် တွဲချိတ်ပေးပါမည်။ ကြည့်ရန် ဆက်တင်များ › သမ္ဘာ › ဘေးအကန့် တွင် ကြိုဆိုမျက်နှာပြင် အစမ်းကြည့်ကို ဖွင့်ပြီး ကြိုဆိုမျက်နှာပြင်ကို ပြပါကို နှိပ်ပါ။ ပိတ်လျှင် မူလနေရာသို့ ပြန်ရောက်ပါမည်။</string>
-
     <!-- 2026-10-29-01-composer-text-selection -->
     <string name="settings_whatsnew_entry_composer_text_selection_title">စာရေးကွက်တွင် စာသားရွေးပါ</string>
     <string name="settings_whatsnew_entry_composer_text_selection_summary">မူကြမ်းထဲတွင် စာသားရွေးချယ်မှုအစွန်းများ သို့မဟုတ် မှန်ဘီလူးကို ဆွဲရွှေ့လည်း ကီးဘုတ် မပိတ်တော့သလို စာရေးကွက်လည်း အပေါ်အောက် မရွေ့တော့ပါ။</string>
@@ -730,17 +712,9 @@
     <string name="settings_whatsnew_entry_wisp_orb_title">အသံစက်လုံးက ယခု Wisp ဖြစ်ပါပြီ</string>
     <string name="settings_whatsnew_entry_wisp_orb_summary">ခေါ်ဆိုမှုစက်လုံးသည် ယခု Wisp ပုံစံဖြစ်ပါပြီ။ နှစ်ဖက်အသံကြောင့် လင်းလာသည့် အစက်များအပေါ် ဖန်မှန်ဘီလူး ဖုံးထားပြီး ချိတ်ဆက်ခြင်း၊ နားထောင်ခြင်း၊ အလုပ်လုပ်ခြင်း၊ စကားပြောခြင်းနှင့် သင့်ကို စောင့်ခြင်းတို့အတွက် Wisp ၏ အမူအရာများ ပြပါမည်။ စက်လုံးပုံစံ တစ်မျိုးတည်းသာရှိတော့၍ ပုံစံဟောင်းများနှင့် စက်လုံးဆက်တင်များကို ဖယ်ရှားထားပါသည်။</string>
 
-    <!-- 2026-10-31-01-encrypted-notification-previews -->
-    <string name="settings_whatsnew_entry_encrypted_notification_previews_title">စာဝှက်ထားသော အကြောင်းကြားချက် အစမ်းကြည့်</string>
-    <string name="settings_whatsnew_entry_encrypted_notification_previews_summary">အပ်ဒိတ်လုပ်ထားသော အကြောင်းကြားချက်ပလပ်အင်နှင့် HTTPS ချိတ်ဆက်မှုကို သုံးလျှင် ဆာဗာက ခေါင်းစဉ်နှင့် မက်ဆေ့ဂျ်ကို ဤစက်အတွက် စာဝှက်ပေးပါမည်။ အစမ်းကြည့်စာကို ဖွင့်မရလျှင် အကြောင်းကြားချက်တွင် “လှုပ်ရှားမှုအသစ်” ဟုသာ ပြပါမည်။</string>
-
     <!-- 2026-10-31-02-move-session-folder-gone -->
     <string name="settings_whatsnew_entry_move_session_folder_gone_title">ဖိုင်တွဲမရှိလည်း စက်ရှင် ဆက်သုံးနိုင်</string>
     <string name="settings_whatsnew_entry_move_session_folder_gone_summary">အလုပ်နေရာ ဖယ်ရှားထားခြင်းကဲ့သို့ စက်ရှင်၏ ဖိုင်တွဲမရှိတော့လျှင် ပို့မအောင်မြင်သည့်အခါ ပရောဂျက်၏ ဖိုင်တွဲသို့ စက်ရှင်ကို ရွှေ့ပြီး ပြန်ပို့ရန် ကမ်းလှမ်းပါမည်။</string>
-
-    <!-- 2026-10-31-03-notification-plugin-setup -->
-    <string name="settings_whatsnew_entry_notification_plugin_setup_title">OpenCode ဖြင့် အကြောင်းကြားချက်များ စနစ်ထည့်သွင်းပါ</string>
-    <string name="settings_whatsnew_entry_notification_plugin_setup_summary">ဆက်တင်များ → အကြောင်းကြားချက်များ တွင် OpenCode ဖြင့် စနစ်ထည့်သွင်းပါကို နှိပ်ပြီး လိုအပ်နေသော အကြောင်းကြားချက်ပလပ်အင် ထည့်သွင်းပေးမည့် အချက်ပြစာကို ပြန်လည်သုံးသပ်ပါ။</string>
 
     <!-- 2026-11-01-01-call-card-takes-over -->
     <string name="settings_whatsnew_entry_call_card_takes_over_title">ခေါ်ဆိုမှုကတ်က အောက်ခြေကို နေရာယူ</string>
@@ -868,14 +842,14 @@
     <string name="settings_whatsnew_entry_server_addresses_title">ပိုတည်ငြိမ်သော ဆာဗာချိတ်ဆက်မှု</string>
     <string name="settings_whatsnew_entry_server_addresses_summary">OpenCode က ဆာဗာလိပ်စာအားလုံးကို တစ်ပြိုင်နက် ချိတ်ကြည့်ပြီး အရင်ဆုံးတုံ့ပြန်သည့် လိပ်စာကို သုံးသည်။ ထို့ကြောင့် အိမ်မှထွက်လျှင် VPN ကို ပိတ်ဖွင့်လုပ်စရာမလိုဘဲ ပြန်ချိတ်ဆက်ပေးသည်။</string>
     <string name="settings_whatsnew_entry_server_addresses_detail_1">အိမ်ကွန်ရက်တွင် အလုပ်ဖြစ်ခဲ့သည့် လိပ်စာကို အခြားနေရာတိုင်း၌ အရင်ဆုံး ချိတ်ကြည့်ခြင်း မရှိတော့ပါ။</string>
-    <string name="settings_whatsnew_entry_server_addresses_detail_2">ခဏလိုင်းပြတ်ခြင်း၊ ဖုန်းသော့ဖွင့်ခြင်း၊ အမြန်ဆက်တင်များကို ဆွဲချခြင်းတို့ကြောင့် အကြောင်းကြားဘား ခဏပေါ်ခြင်း မရှိတော့ပါ။ စက္ကန့်အနည်းငယ်ကြာမှ ပြန်ချိတ်ဆက်နေသည် ဟု ပြပြီး ၁၂ စက္ကန့်ခန့်၊ ဖုန်းကွန်ရက်မရှိလျှင် ၄ စက္ကန့်ခန့်ကြာမှ အော့ဖ်လိုင်း ဟု ပြသည်။</string>
+    <string name="settings_whatsnew_entry_server_addresses_detail_2">ခဏတာ ချိတ်ဆက်မှု ပြတ်တောက်ခြင်း၊ သင့်%1$sကို လော့ခ်ဖွင့်ခြင်း သို့မဟုတ် အမြန်ဆက်တင်များ ဆွဲချခြင်းတို့တွင် ဘန်နာ ရုတ်တရက် ပေါ်တော့မည် မဟုတ်ပါ။ စက္ကန့်အနည်းငယ်အကြာတွင် “ပြန်ချိတ်ဆက်နေသည်” ဟု ပေါ်လာပြီး 12 စက္ကန့်ခန့်အကြာတွင် (သင့်%1$sတွင် ကွန်ရက်မရှိပါက 4 စက္ကန့်အကြာတွင်) “အော့ဖ်လိုင်း” ဟု ပေါ်မည်။</string>
     <string name="settings_whatsnew_entry_server_addresses_example">Tailscale ဖြင့် တွဲချိတ်ထားသော ဆာဗာတွင် စက်ရှင်တစ်ခု ဖွင့်ထားပြီး Wi-Fi ကို ပိတ်ကာ အလုပ်ဆက်လုပ်ကြည့်ပါ</string>
 
     <!-- 2026-11-07-01-server-voice -->
     <string name="settings_whatsnew_entry_server_voice_title">ဆာဗာ၏ သော့များဖြင့် ခေါ်ဆိုပါ</string>
-    <string name="settings_whatsnew_entry_server_voice_summary">ဆာဗာမှ အသံခေါ်ဆိုမှုကို ယခု အားလုံးအတွက် ဖွင့်ပေးထားပြီး အဖွင့်အပိတ်ခလုတ် မရှိတော့ပါ။ ခေါ်ဆိုမှုများတွင် OpenCode ဆာဗာ၏ သော့များကို သုံးနိုင်သဖြင့် ဤဖုန်းတွင် သီးသန့် OpenAI သော့ မလိုပါ။</string>
-    <string name="settings_whatsnew_entry_server_voice_detail_1">အလိုအလျောက်ရွေးရန်ကို ဖွင့်ထားလျှင် ခေါ်ဆိုမှုများအတွက် လက်ရှိဆာဗာ၊ ထို့နောက် ဤဖုန်းရှိ OpenAI သော့၊ ထို့နောက် အသင့်ရှိသော အခြားသိမ်းထားသည့်ဆာဗာဟူ၍ အစဉ်လိုက် သုံးသည်။</string>
-    <string name="settings_whatsnew_entry_server_voice_detail_2">ဤဖုန်းနှင့် ဆာဗာ နှစ်ခုလုံးတွင် OpenAI သော့ရှိလျှင် ယခု ဆာဗာ၏သော့ကို သုံးမည်။ သင့်သော့ကို ဆက်သုံးရန် အသံဝန်ဆောင်မှုပေးသူရှိ သင့် OpenAI အကောင့်ကို ဖွင့်ပြီး ခေါ်ဆိုမှုအတွက် သုံးပါ ကို နှိပ်ပါ။</string>
+    <string name="settings_whatsnew_entry_server_voice_summary">ဆာဗာ အသံကို ခလုတ်မလိုဘဲ လူတိုင်းအတွက် ယခု ဖွင့်ထားပြီးဖြစ်သည်။ ခေါ်ဆိုမှုများတွင် သင့် OpenCode ဆာဗာ၏ သော့များကို သုံးနိုင်သောကြောင့် ဤ%1$sတွင် ကိုယ်ပိုင် OpenAI သော့ မလိုအပ်တော့ပါ။</string>
+    <string name="settings_whatsnew_entry_server_voice_detail_1">“အလိုအလျောက် ရွေးချယ်ရန်” ဖွင့်ထားပါက ခေါ်ဆိုမှုများတွင် သင်လက်ရှိသုံးနေသော ဆာဗာ၊ ထို့နောက် ဤ%1$sပေါ်ရှိ သင့် OpenAI သော့၊ ထို့နောက် အဆင်သင့်ဖြစ်နေသော အခြားသိမ်းထားသည့် ဆာဗာကို အစဉ်လိုက် သုံးမည်။</string>
+    <string name="settings_whatsnew_entry_server_voice_detail_2">ဤ%1$sနှင့် သင့်ဆာဗာ နှစ်ခုလုံးတွင် OpenAI သော့ ရှိနေပါက ခေါ်ဆိုမှုများတွင် ဆာဗာ၏ သော့ကို ယခု သုံးမည်။ သင့်သော့ကို ဆက်သုံးလိုပါက အသံဝန်ဆောင်မှုပေးသူ ထဲရှိ “သင့် OpenAI အကောင့်” ကို ဖွင့်ပြီး “ခေါ်ဆိုမှုများအတွက် သုံးပါ” ကို နှိပ်ပါ။</string>
     <string name="settings_whatsnew_entry_server_voice_detail_3">Gemini သော့ရှိသည့် ဆာဗာများတွင် Gemini Live ကိုလည်း ဝန်ဆောင်မှုပေးသူအဖြစ် သုံးနိုင်ပါပြီ။</string>
     <string name="settings_whatsnew_entry_server_voice_detail_4">ခေါ်ဆိုမှု စမရလျှင် အကြောင်းရင်းကို ပြောပြပြီး ဖြေရှင်းနိုင်မည့် ခလုတ်ကို ပြပေးသည်။</string>
     <string name="settings_whatsnew_entry_server_voice_example">ဆက်တင်များ › အသံ ကို ဖွင့်ပြီး အသံဝန်ဆောင်မှုပေးသူကို နှိပ်ပါ</string>
@@ -935,4 +909,8 @@
     <!-- 2026-11-19-01-background-scripts -->
     <string name="settings_whatsnew_entry_background_scripts_title">နောက်ကွယ်လုပ်ဆောင်မှုထဲရှိ script များ</string>
     <string name="settings_whatsnew_entry_background_scripts_summary">အေးဂျင့်က နောက်ကွယ်သို့ ရွှေ့ထားသည့် script များကို အေးဂျင့်ခွဲများ၊ shell များနှင့်အတူ ပြပါမည်။ အေးဂျင့်ခွဲ၏ ပုံ၊ ဗီဒီယို သို့မဟုတ် script များ လုပ်ဆောင်နေသေးလျှင် ထိုအေးဂျင့်ခွဲကို စာရင်းတွင် ဆက်ပြထားပါမည်။ နှစ်မျိုးလုံးကို စာရင်းမှ ရပ်နိုင်ပါသည်။</string>
+
+    <!-- 2026-12-01-01-resonance-onboarding -->
+    <string name="settings_whatsnew_entry_resonance_onboarding_title">တွဲချိတ်မှု မျက်နှာပြင်အသစ်များ</string>
+    <string name="settings_whatsnew_entry_resonance_onboarding_summary">ဖုန်းအသစ် သတ်မှတ်ခြင်းသည် ယခုအခါ “သင့်ကွန်ပျူတာနှင့် တွဲချိတ်ပါ” ဖြင့် စတင်သည်: ဒက်စ်တော့အက်ပ် သို့မဟုတ် CLI အတွက် အဆင့်များ ပါဝင်ပြီး ထို့နောက် သင့်လက်ချောင်းကို တုံ့ပြန်သည့် နောက်ခံပြင်ပေါ်တွင် ကုဒ်စကင်ဖတ်ခြင်း၊ လင့်ခ်ကူးထည့်ခြင်း သို့မဟုတ် ဆာဗာကို ကိုယ်တိုင်ထည့်ခြင်းတို့ လုပ်ဆောင်နိုင်သည်။</string>
 </resources>

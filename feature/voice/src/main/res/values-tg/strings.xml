@@ -49,7 +49,7 @@
     <string name="voice_call_history_options_description">Имконоти таърих</string>
     <string name="voice_call_history_delete_all">Ҳамаро нест кунед</string>
     <string name="voice_call_history_empty_title">Ҳанӯз занги овозӣ нест</string>
-    <string name="voice_call_history_empty_message">Зангҳо дар ин телефон захира мешаванд, то онҳоро дубора гӯш кунед.</string>
+    <string name="voice_call_history_empty_message">Зангҳо дар ин %1$s захира мешаванд, то онҳоро дубора гӯш кунед.</string>
     <string name="voice_call_history_delete_all_confirm_title">Ҳамаи зангҳои овозиро нест мекунед?</string>
 
     <!-- Call replay -->
@@ -100,6 +100,7 @@
     <string name="voice_provider_state_needs_update">OpenCode-ро навсозӣ кунед</string>
     <string name="voice_provider_state_offline">Офлайн</string>
     <string name="voice_provider_place_phone">Ин телефон</string>
+    <string name="voice_provider_place_tablet">Ин планшет</string>
     <string name="voice_provider_brand_openai_account">Ҳисоби OpenAI-и шумо</string>
     <string name="voice_provider_name">%1$s дар %2$s</string>
     <string name="voice_provider_subtitle">Дар %1$s</string>
@@ -114,6 +115,7 @@
 
     <!-- Call failure fixes and diagnosis -->
     <string name="voice_fix_set_up_on_phone">Дар ин телефон танзим кунед</string>
+    <string name="voice_fix_set_up_on_tablet">Дар ин планшет танзим кунед</string>
     <string name="voice_fix_choose_provider">Таъминкунандаро интихоб кунед</string>
     <string name="voice_fix_update_opencode">OpenCode-ро навсозӣ кунед</string>
     <string name="voice_diagnosis_needs_update">Барои зангҳои овозӣ ба %1$s версияи навтари OpenCode лозим аст.</string>
@@ -124,8 +126,8 @@
     <string name="voice_diagnosis_your_server_unreachable">Ба сервери шумо пайваст шудан нашуд.</string>
     <string name="voice_diagnosis_failed">%1$s зангро оғоз карда натавонист.</string>
     <string name="voice_diagnosis_your_server_failed">Сервери шумо зангро оғоз карда натавонист.</string>
-    <string name="voice_diagnosis_key_rejected">OpenAI калиди ин телефонро қабул накард.</string>
-    <string name="voice_diagnosis_missing_phone_key">Барои занг аз ин телефон API калиди %1$s-и худро илова кунед.</string>
+    <string name="voice_diagnosis_key_rejected">OpenAI калидро дар ин %1$s қабул накард.</string>
+    <string name="voice_diagnosis_missing_phone_key">Барои занг задан аз ин %2$s, API калиди %1$s-и худро илова кунед.</string>
 
     <!-- Call errors -->
     <string name="voice_error_microphone_denied">Барои суҳбат бо сессия дар танзимот дастрасӣ ба микрофонро иҷозат диҳед.</string>

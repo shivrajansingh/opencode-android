@@ -7,6 +7,8 @@
 
     <!-- Appearance › Themes -->
     <string name="settings_themes_title">Temas</string>
+    <string name="settings_themes_search_placeholder">Buscar temas</string>
+    <string name="settings_themes_no_matches">Nenhum tema correspondente</string>
     <string name="settings_themes_preview_description">Prévia da transcrição</string>
     <string name="settings_themes_preview_user_message">Me ajude a melhorar a tela da sessão. Mostre o que encontrar e explique as mudanças.</string>
     <string name="settings_themes_preview_reply">Encontrei o problema de layout em %1$s. A transcrição e o editor de mensagens dividem a altura disponível, então o teclado é um bom teste de limite.</string>
@@ -51,29 +53,42 @@
 
     <!-- Notifications -->
     <string name="settings_notifications_title">Notificações</string>
-    <string name="settings_notifications_device_header">Este %1$s</string>
-    <string name="settings_notifications_device_footer">As notificações passam por um intermediário que não armazena nada. Só sessões iniciadas neste %1$s enviam notificações para ele.</string>
-    <string name="settings_notifications_allow">Permitir notificações</string>
+    <string name="settings_notifications_notify_about">Notificar sobre</string>
+    <string name="settings_notifications_level_all">Tudo</string>
+    <string name="settings_notifications_level_attention">Só quando precisar de mim</string>
+    <string name="settings_notifications_off_footer">Receba uma notificação quando uma sessão terminar, fizer uma pergunta ou precisar de permissão.</string>
+    <string name="settings_notifications_blocked_footer">As notificações do OpenCode estão desativadas nas configurações do Android.</string>
+    <string name="settings_notifications_unsupported_footer">Este servidor não tem suporte a notificações. Atualize o OpenCode no seu computador.</string>
     <string name="settings_notifications_open_android_settings">Abrir configurações do Android</string>
-    <string name="settings_notifications_turn_on">Ativar notificações</string>
-    <string name="settings_notifications_server_header">Servidor</string>
-    <string name="settings_notifications_set_up_footer">Abre uma sessão com um pedido para o OpenCode instalar o plugin. Envie o pedido e verifique novamente.</string>
-    <string name="settings_notifications_plugin_needed_footer">O servidor precisa do plugin notify do OpenCode.</string>
-    <string name="settings_notifications_notify_plugin">Plugin notify</string>
-    <string name="settings_notifications_plugin_installed">Instalado</string>
-    <string name="settings_notifications_plugin_not_running">Não está em execução</string>
-    <string name="settings_notifications_plugin_not_installed">Não instalado</string>
-    <string name="settings_notifications_plugin_check_failed">Não foi possível verificar o status</string>
-    <string name="settings_notifications_set_up">Configurar com o OpenCode</string>
-    <string name="settings_notifications_check_again">Verificar novamente</string>
 
     <!-- Sessions -->
     <string name="settings_sessions_title">Sessões</string>
     <string name="settings_sessions_composer_header">Editor de mensagens</string>
     <string name="settings_sessions_return_key_sends">Enviar com a tecla Enter</string>
+    <string name="settings_sessions_dictation">Ditado</string>
+    <string name="settings_sessions_transcript_header">Transcrição</string>
+    <string name="settings_sessions_verbosity">Detalhamento</string>
+    <string name="settings_sessions_verbosity_low">Baixo</string>
+    <string name="settings_sessions_verbosity_medium">Médio</string>
+    <string name="settings_sessions_verbosity_high">Alto</string>
+    <string name="settings_sessions_verbosity_low_summary">Chamadas de ferramenta são agrupadas em uma linha.</string>
+    <string name="settings_sessions_verbosity_medium_summary">Cada chamada de ferramenta tem sua própria linha.</string>
+    <string name="settings_sessions_verbosity_high_summary">Comandos do shell, edições e pensamentos também mostram os detalhes.</string>
+    <string name="settings_sessions_show_thinking">Mostrar raciocínio</string>
     <string name="settings_sessions_new_sessions_header">Novas sessões</string>
     <string name="settings_sessions_server_default">Padrão do servidor</string>
     <string name="settings_sessions_default_agent">Agente padrão</string>
+    <string name="settings_sessions_list_header">Lista de sessões</string>
+    <string name="settings_sessions_group_by">Agrupar por</string>
+    <string name="settings_sessions_open_sessions">Sessões abertas</string>
+    <string name="settings_sessions_open_sessions_footer">Sessões abertas mantém as sessões que você abre no topo da lista até você fechá-las.</string>
+    <string name="settings_sessions_servers_header">Mostrar sessões de</string>
+    <string name="settings_sessions_servers_footer">A lista de sessões também mostra sessões dos seus outros servidores. Abrir uma sessão muda para o servidor dela.</string>
+    <plurals name="settings_sessions_servers_show_all">
+        <item quantity="one">Mostrar %1$d servidor</item>
+        <item quantity="many">Mostrar todos os %1$d servidores</item>
+        <item quantity="other">Mostrar todos os %1$d servidores</item>
+    </plurals>
 
     <!-- Shared values -->
     <string name="settings_value_on">Ativado</string>
@@ -128,6 +143,7 @@
     <!-- Voice › API Key -->
     <string name="settings_voice_account_title">Sua conta OpenAI</string>
     <string name="settings_voice_account_place">Neste celular</string>
+    <string name="settings_voice_account_place_tablet">Neste tablet</string>
     <string name="settings_voice_account_key_footer">As chamadas usam sua conta OpenAI em vez de um servidor.</string>
     <string name="settings_voice_account_use_for_calls">Usar nas chamadas</string>
 

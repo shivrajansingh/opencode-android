@@ -47,6 +47,12 @@
     <!-- Section headers, shortcut rows and list footer -->
     <string name="drawer_section_pinned">Prikvačeno</string>
     <string name="drawer_section_recents">Nedavni</string>
+    <string name="drawer_section_open">Otvorene</string>
+    <string name="drawer_section_today">Danas</string>
+    <string name="drawer_section_older">Starije</string>
+    <string name="drawer_show_all">Prikaži sve</string>
+    <string name="drawer_all_projects">Svi projekti</string>
+    <string name="drawer_new_session_in_project">Nova sesija u projektu %1$s</string>
     <plurals name="drawer_catch_up_session_count">
         <item quantity="one">%1$d sesija</item>
         <item quantity="few">%1$d sesije</item>
@@ -85,6 +91,8 @@
 
     <!-- Drawer button -->
     <string name="drawer_button_open_sessions_description">Otvori sesije</string>
+    <string name="drawer_button_hide_sidebar_description">Sakrij bočnu traku</string>
+    <string name="drawer_button_show_sidebar_description">Prikaži bočnu traku</string>
     <string name="drawer_button_attention_state">Sesiji je potreban vaš unos</string>
     <string name="drawer_button_unread_state">Nepročitane sesije</string>
 
@@ -133,8 +141,6 @@
     <string name="drawer_row_unsent_sending_state">Slanje</string>
 
     <!-- Errors -->
-    <string name="drawer_notifications_request_error">Nije moguće zatražiti dopuštenje. Pokušaj ponovno.</string>
-    <string name="drawer_notifications_open_settings_error">Nije moguće otvoriti postavke. Otvorite postavke Androida i odaberite Obavijesti → OpenCode.</string>
     <string name="drawer_delete_session_error">Nije moguće izbrisati „%1$s”</string>
     <plurals name="drawer_delete_sessions_error">
         <item quantity="one">Nije moguće izbrisati %1$d sesiju</item>
@@ -179,4 +185,9 @@
     <!-- Appearance settings transcript preview -->
     <string name="drawer_appearance_preview_user_text">Pomozi mi poboljšati zaslon sesije. Pokaži mi što pronađeš i objasni promjene.</string>
     <string name="drawer_appearance_preview_assistant_text">Pronašao sam problem s rasporedom u datoteci `SessionView.swift`. Transkript i unos poruke dijele dostupnu visinu, pa je tipkovnica dobar test za provjeru rasporeda.</string>
+    <string name="drawer_appearance_preview_changes_heading">Što bih promijenio</string>
+    <string name="drawer_appearance_preview_change_composer">Drži unos poruke iznad tipkovnice.</string>
+    <string name="drawer_appearance_preview_change_scroll">Zadrži položaj pomicanja dok tekst pristiže.</string>
+    <string name="drawer_appearance_preview_change_tools">Neka **napredak alata** bude pregledan.</string>
+    <string name="drawer_notifications_change_error">Nije moguće promijeniti obavijesti. Pokušaj ponovno.</string>
 </resources>

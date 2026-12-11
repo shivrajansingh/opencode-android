@@ -7,6 +7,8 @@
 
     <!-- Appearance › Themes -->
     <string name="settings_themes_title">Temu</string>
+    <string name="settings_themes_search_placeholder">Leita eftir temum</string>
+    <string name="settings_themes_no_matches">Eingi samsvarandi temu</string>
     <string name="settings_themes_preview_description">Forskoðan av samrøðuteksti</string>
     <string name="settings_themes_preview_user_message">Hjálp mær at bøta um setuskíggjan. Vís mær, hvat tú finnur, og greið frá broytingunum.</string>
     <string name="settings_themes_preview_reply">Eg fann trupulleikan við uppsetingini í %1$s. Samrøðuteksturin og skriviteigurin deilast um tøku hæddina, so knappaborðið er ein góð roynd undir trýsti.</string>
@@ -50,29 +52,41 @@
 
     <!-- Notifications -->
     <string name="settings_notifications_title">Fráboðanir</string>
-    <string name="settings_notifications_device_header">Hesin %1$s</string>
-    <string name="settings_notifications_device_footer">Fráboðanir fara um ein millumambætara, sum einki goymir. Bert setur, sum eru byrjaðar á hesum %1$s, senda fráboðanir higar.</string>
-    <string name="settings_notifications_allow">Loyv fráboðanum</string>
+    <string name="settings_notifications_notify_about">Boða frá um</string>
+    <string name="settings_notifications_level_all">Alt</string>
+    <string name="settings_notifications_level_attention">Bert tá ið brúk er fyri mær</string>
+    <string name="settings_notifications_off_footer">Fá eina fráboðan, tá ið ein seta endar, setir ein spurning ella krevur loyvi.</string>
+    <string name="settings_notifications_blocked_footer">Fráboðanir eru sløktar fyri OpenCode í Android-innstillingunum.</string>
+    <string name="settings_notifications_unsupported_footer">Hesin ambætarin stuðlar ikki fráboðanum. Dagfør OpenCode á tíni teldu.</string>
     <string name="settings_notifications_open_android_settings">Opna Android-innstillingar</string>
-    <string name="settings_notifications_turn_on">Tendra fráboðanir</string>
-    <string name="settings_notifications_server_header">Ambætari</string>
-    <string name="settings_notifications_set_up_footer">Opnar eina setu, sum biður OpenCode leggja tilskotið inn. Send boðini og kanna so aftur.</string>
-    <string name="settings_notifications_plugin_needed_footer">Ambætarin krevur OpenCode-tilskotið til fráboðanir.</string>
-    <string name="settings_notifications_notify_plugin">Fráboðanartilskot</string>
-    <string name="settings_notifications_plugin_installed">Lagt inn</string>
-    <string name="settings_notifications_plugin_not_running">Koyrir ikki</string>
-    <string name="settings_notifications_plugin_not_installed">Ikki lagt inn</string>
-    <string name="settings_notifications_plugin_check_failed">Kundi ikki kanna støðuna</string>
-    <string name="settings_notifications_set_up">Set upp við OpenCode</string>
-    <string name="settings_notifications_check_again">Kanna aftur</string>
 
     <!-- Sessions -->
     <string name="settings_sessions_title">Setur</string>
     <string name="settings_sessions_composer_header">Skriviteigur</string>
     <string name="settings_sessions_return_key_sends">Enter sendir</string>
+    <string name="settings_sessions_dictation">Taluinnsláttur</string>
+    <string name="settings_sessions_transcript_header">Samrøðutekstur</string>
+    <string name="settings_sessions_verbosity">Smálutastig</string>
+    <string name="settings_sessions_verbosity_low">Lágt</string>
+    <string name="settings_sessions_verbosity_medium">Miðal</string>
+    <string name="settings_sessions_verbosity_high">Høgt</string>
+    <string name="settings_sessions_verbosity_low_summary">Tólkøll verða løgd saman á eina linju.</string>
+    <string name="settings_sessions_verbosity_medium_summary">Hvørt tólkall fær sína egnu linju.</string>
+    <string name="settings_sessions_verbosity_high_summary">Shell-skipanir, rættingar og tankar vísa eisini smálutirnar.</string>
+    <string name="settings_sessions_show_thinking">Vís hugsan</string>
     <string name="settings_sessions_new_sessions_header">Nýggjar setur</string>
     <string name="settings_sessions_server_default">Forsett hjá ambætara</string>
     <string name="settings_sessions_default_agent">Forsettur agentur</string>
+    <string name="settings_sessions_list_header">Setulisti</string>
+    <string name="settings_sessions_group_by">Bólka eftir</string>
+    <string name="settings_sessions_open_sessions">Opnar setur</string>
+    <string name="settings_sessions_open_sessions_footer">Opnar setur heldur setunum, sum tú opnar, ovast á listanum, til tú letur tær aftur.</string>
+    <string name="settings_sessions_servers_header">Vís setur frá</string>
+    <string name="settings_sessions_servers_footer">Setulistin vísir eisini setur frá tínum øðrum ambætarum. Opnar tú eina, verður skift til ambætaran hjá henni.</string>
+    <plurals name="settings_sessions_servers_show_all">
+        <item quantity="one">Vís %1$d ambætara</item>
+        <item quantity="other">Vís allar %1$d ambætararnar</item>
+    </plurals>
 
     <!-- Shared values -->
     <string name="settings_value_on">Tendrað</string>
@@ -126,6 +140,7 @@
     <!-- Voice › API Key -->
     <string name="settings_voice_account_title">Tín OpenAI-konta</string>
     <string name="settings_voice_account_place">Á hesi telefonini</string>
+    <string name="settings_voice_account_place_tablet">Á hesum teldlinum</string>
     <string name="settings_voice_account_key_footer">Samrøður brúka tína OpenAI-kontu í staðin fyri ein ambætara.</string>
     <string name="settings_voice_account_use_for_calls">Brúka til samrøður</string>
 

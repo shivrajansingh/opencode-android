@@ -46,7 +46,7 @@ import kotlin.coroutines.resume
 import kotlin.coroutines.resumeWithException
 
 fun OpenCodeServer.fileReadRequest(target: AgentFileReference.Target): Request? =
-    fileReadRequest(location = target.location, relativePath = target.relativePath)
+    target.machinePath?.let(::machineFileReadRequest) ?: fileReadRequest(location = target.location, relativePath = target.relativePath)
 
 /** Why a file the agent named couldn't open. */
 sealed class AgentFileError : Exception() {

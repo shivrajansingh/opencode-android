@@ -74,6 +74,7 @@ import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
@@ -312,6 +313,7 @@ private fun SessionMediaContent(store: StoreOf<State, Action>, filter: SessionMe
             pager = pager,
             counts = tabs.associateWith { SessionMedia.filtered(all, it).size },
             onPick = pickTab,
+            modifier = Modifier.align(Alignment.CenterHorizontally).widthIn(max = TranscriptMetrics.readableColumnWidth),
         )
         HorizontalPager(
             state = pager,
@@ -326,17 +328,18 @@ private fun SessionMediaContent(store: StoreOf<State, Action>, filter: SessionMe
         ) { page ->
             val pageFilter = tabs[page]
             val shown = remember(all, pageFilter) { SessionMedia.filtered(all, pageFilter) }
-            Box(Modifier.fillMaxSize().testTag("session-media-page-${pageFilter.id}"), contentAlignment = Alignment.TopCenter) {
+            BoxWithConstraints(Modifier.fillMaxSize().testTag("session-media-page-${pageFilter.id}")) {
                 val bottom = WindowInsets.navigationBars.asPaddingValues().calculateBottomPadding()
+                val side = ((maxWidth - TranscriptMetrics.readableColumnWidth) / 2).coerceAtLeast(0.dp)
                 if (pageFilter == SessionMedia.Filter.media && shown.isNotEmpty()) {
                     // One list of months for both layouts: the same items in the same order.
                     val months = remember(shown, now) { SessionMedia.months(shown, now) }
                     when (layout) {
-                        SessionMedia.Layout.tiles -> SessionMediaGrid(months, model, previews, bottom, gridState, open, earlier = { SessionMediaEarlier(store, model) })
+                        SessionMedia.Layout.tiles -> SessionMediaGrid(months, model, previews, side, bottom, gridState, open, earlier = { SessionMediaEarlier(store, model) })
                         SessionMedia.Layout.list -> LazyColumn(
-                            Modifier.fillMaxSize().widthIn(max = TranscriptMetrics.readableColumnWidth).testTag("session-media-media-list"),
+                            Modifier.fillMaxSize().testTag("session-media-media-list"),
                             state = mediaListState,
-                            contentPadding = PaddingValues(bottom = bottom + 24.dp),
+                            contentPadding = PaddingValues(start = side, end = side, bottom = bottom + 24.dp),
                         ) {
                             for ((index, month) in months.withIndex()) {
                                 month.label?.let { label -> stickyHeader(key = "month-$index-$label", contentType = "month") { SessionMediaMonthLabel(label) } }
@@ -349,13 +352,13 @@ private fun SessionMediaContent(store: StoreOf<State, Action>, filter: SessionMe
                     }
                 } else {
                     LazyColumn(
-                        Modifier.fillMaxSize().widthIn(max = TranscriptMetrics.readableColumnWidth).testTag("session-media-list"),
+                        Modifier.fillMaxSize().testTag("session-media-list"),
                         state = when (pageFilter) {
                             SessionMedia.Filter.files -> filesListState
                             SessionMedia.Filter.links -> linksListState
                             SessionMedia.Filter.media -> mediaListState
                         },
-                        contentPadding = PaddingValues(top = 8.dp, bottom = bottom + 24.dp),
+                        contentPadding = PaddingValues(start = side, end = side, top = 8.dp, bottom = bottom + 24.dp),
                     ) {
                         if (shown.isEmpty()) {
                             item(key = "empty") { SessionMediaEmpty(pageFilter, model.hasEarlier) }
@@ -421,6 +424,7 @@ private fun SessionMediaGrid(
     months: List<SessionMedia.Month>,
     model: SessionMediaModel,
     previews: AgentImagePreviews,
+    side: Dp,
     bottom: Dp,
     grid: LazyGridState,
     open: (SessionMedia.Item) -> Unit,
@@ -444,7 +448,7 @@ private fun SessionMediaGrid(
             visibility.setNeedsUpdate()
         },
         grid,
-        contentPadding = PaddingValues(start = SessionMediaGridInset, end = SessionMediaGridInset, bottom = bottom + 24.dp),
+        contentPadding = PaddingValues(start = side + SessionMediaGridInset, end = side + SessionMediaGridInset, bottom = bottom + 24.dp),
         horizontalArrangement = Arrangement.spacedBy(SessionMediaTileGutter),
         verticalArrangement = Arrangement.spacedBy(SessionMediaTileGutter),
     ) {

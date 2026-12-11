@@ -46,6 +46,12 @@
     <!-- Section headers, shortcut rows and list footer -->
     <string name="drawer_section_pinned">Mahkamlangan</string>
     <string name="drawer_section_recents">Oxirgilar</string>
+    <string name="drawer_section_open">Ochiq</string>
+    <string name="drawer_section_today">Bugun</string>
+    <string name="drawer_section_older">Eskiroq</string>
+    <string name="drawer_show_all">Hammasini ko‘rsatish</string>
+    <string name="drawer_all_projects">Barcha loyihalar</string>
+    <string name="drawer_new_session_in_project">%1$s’da yangi sessiya</string>
     <plurals name="drawer_catch_up_session_count">
         <item quantity="one">%1$d ta sessiya</item>
         <item quantity="other">%1$d ta sessiya</item>
@@ -81,6 +87,8 @@
 
     <!-- Drawer button -->
     <string name="drawer_button_open_sessions_description">Sessiyalarni ochish</string>
+    <string name="drawer_button_hide_sidebar_description">Yon panelni yashirish</string>
+    <string name="drawer_button_show_sidebar_description">Yon panelni ko‘rsatish</string>
     <string name="drawer_button_attention_state">Sessiyada javobingiz kerak</string>
     <string name="drawer_button_unread_state">O‘qilmagan sessiyalar</string>
 
@@ -129,8 +137,6 @@
     <string name="drawer_row_unsent_sending_state">Yuborilmoqda</string>
 
     <!-- Errors -->
-    <string name="drawer_notifications_request_error">Ruxsat so‘rab bo‘lmadi. Qayta urinib ko‘ring.</string>
-    <string name="drawer_notifications_open_settings_error">Sozlamalarni ochib bo‘lmadi. Android sozlamalarini ochib, Bildirishnomalar → OpenCode bandini tanlang.</string>
     <string name="drawer_delete_session_error">“%1$s”ni o‘chirib bo‘lmadi</string>
     <plurals name="drawer_delete_sessions_error">
         <item quantity="one">%1$d ta sessiyani o‘chirib bo‘lmadi</item>
@@ -169,4 +175,9 @@
     <!-- Appearance settings transcript preview -->
     <string name="drawer_appearance_preview_user_text">Sessiya ekranini yaxshilashga yordam bering. Topganlaringizni ko‘rsating va o‘zgarishlarni tushuntiring.</string>
     <string name="drawer_appearance_preview_assistant_text">Joylashuvdagi muammoni `SessionView.swift` faylida topdim. Suhbat matni va xabar yozish maydoni mavjud balandlikni bo‘lishadi, shuning uchun klaviatura bilan sinash foydali.</string>
+    <string name="drawer_appearance_preview_changes_heading">Nimalarni o‘zgartirardim</string>
+    <string name="drawer_appearance_preview_change_composer">Xabar yozish maydonini klaviatura ustida ushlab turish.</string>
+    <string name="drawer_appearance_preview_change_scroll">Matn kelayotganda aylantirish o‘rnini saqlab qolish.</string>
+    <string name="drawer_appearance_preview_change_tools">**Vosita jarayonini** ko‘zdan kechirishni osonlashtirish.</string>
+    <string name="drawer_notifications_change_error">Bildirishnomalarni o‘zgartirib bo‘lmadi. Qayta urinib ko‘ring.</string>
 </resources>

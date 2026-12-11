@@ -1,54 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Onboarding: Welcome -->
-    <string name="settings_onboarding_get_started">Başla</string>
-    <string name="settings_onboarding_scan_pairing_code">Jübütleşdiriş koduny skanirläň</string>
-    <string name="settings_onboarding_other_ways_title">Birikmegiň beýleki ýollary</string>
-    <string name="settings_onboarding_other_ways_terminal_header">Muny terminalda işlediň</string>
-    <string name="settings_onboarding_other_ways_terminal_footer">Skanirlemek üçin kod ýa-da goýmak üçin baglanyşyk görkezýär we islendik torda işleýär.</string>
-    <string name="settings_onboarding_other_ways_paste_link">Jübütleşdiriş baglanyşygyny goý</string>
-    <string name="settings_onboarding_other_ways_enter_address">Serwer salgysyny giriziň</string>
-    <string name="settings_onboarding_other_ways_install_header">Entek OpenCode ýokmy?</string>
-    <string name="settings_onboarding_other_ways_install">Gurnamagyň beýleki ýollary</string>
-    <string name="settings_onboarding_command_copy_description">%1$s göçüriň</string>
-
-    <!-- Onboarding: Welcome scene accessibility labels -->
-    <string name="settings_onboarding_scene_pairing_description">Noutbukdaky OpenCode jübütleşdiriş kody we ony skanirleýän telefon kamerasy</string>
-    <string name="settings_onboarding_scene_story_description">Biri telefona wezipäni aýdýar, OpenCode ony noutbukda ýerine ýetirip, ekranyň suratyny alýar we surat telefona gelýär</string>
-
-    <!-- Onboarding: Welcome scene, mock website -->
-    <string name="settings_onboarding_site_docs">Resminamalar</string>
-    <string name="settings_onboarding_site_headline">Açyk çeşmeli\nAI kod ýazyjy agent.</string>
-    <string name="settings_onboarding_site_subhead">Claude, GPT we Gemini — terminalda, kompýuterde ýa-da telefonda.</string>
-    <string name="settings_onboarding_site_platforms">macOS we Linux</string>
-    <string name="settings_onboarding_site_download_android">Android üçin ýükläp al</string>
-    <string name="settings_onboarding_site_couch_ready">diwanda hem taýýar →</string>
-
-    <!-- Onboarding: Welcome scene, mock desktop app -->
-    <string name="settings_onboarding_desktop_new_session">Täze sessiýa</string>
-    <string name="settings_onboarding_tool_exploring">Gözleg</string>
-    <string name="settings_onboarding_tool_explored">Gözleg</string>
-    <string name="settings_onboarding_tool_explored_counts">1 okama, 1 gözleg</string>
-    <string name="settings_onboarding_tool_browser">Brauzer</string>
-    <string name="settings_onboarding_tool_edit">Redaktirläň</string>
-    <string name="settings_onboarding_tool_screenshot">Ekran suraty</string>
-    <string name="settings_onboarding_tool_running_commands">Işleýän buýruklar</string>
-    <string name="settings_onboarding_desktop_composer_placeholder">Islendik zat soraň, buýruklar üçin /, kontekst üçin @…</string>
-    <string name="settings_onboarding_desktop_composer_follow_up_placeholder">Dowamyny ýazyň, buýruklar üçin /, kontekst üçin @…</string>
-    <string name="settings_onboarding_desktop_back_to_app">Programma dolan</string>
-    <string name="settings_onboarding_desktop_pairing_title">Jübütleşdirilýär</string>
-    <string name="settings_onboarding_desktop_pairing_subtitle">Başga enjamy bu kompýuteriň OpenCode serwerine birikdiriň.</string>
-    <string name="settings_onboarding_desktop_pair_device">Enjamy jübütleşdir</string>
-    <string name="settings_onboarding_desktop_pair_device_message">Başga enjamdaky OpenCode programmasy bilen kody skanirläň ýa-da baglanyşygy göçüriň.</string>
-    <string name="settings_onboarding_desktop_copy_link">Baglanyşygy göçüriň</string>
-    <string name="settings_onboarding_desktop_pair_expires">4:52 soň möhleti gutarýar · Täze kod</string>
-
-    <!-- Onboarding: Welcome scene, mock phone app -->
-    <string name="settings_onboarding_phone_new_session">Täze sessiýa</string>
-    <string name="settings_onboarding_phone_tool_explored_read_search">Gözleg: 1 okama, 1 gözleg</string>
-    <string name="settings_onboarding_phone_tool_explored_read">Gözleg: 1 okama</string>
-    <string name="settings_onboarding_phone_message_placeholder">Habar</string>
-
     <!-- What’s New -->
     <string name="settings_whatsnew_developer_updates">Işläp düzüjiler üçin täzelenmeler</string>
     <string name="settings_whatsnew_smaller_changes">Ownuk üýtgeşmeler</string>
@@ -56,28 +7,6 @@
     <string name="settings_whatsnew_options_description">Täzelikler sazlamalary</string>
     <string name="settings_whatsnew_show_in_drawer">Gapdal panelde görkez</string>
     <string name="settings_whatsnew_new_state">Täze</string>
-
-    <!-- Onboarding: WelcomeCopy -->
-    <string name="settings_onboarding_headline">OpenCode\nislendik ýerde.</string>
-    <string name="settings_onboarding_headline_spoken">OpenCode islendik ýerde.</string>
-    <string name="settings_onboarding_subhead">Kompýuteriň başynda bolmasaňyz hem wezipeleri başladyň, soraglara jogap beriň we üýtgeşmeleri gözden geçiriň.</string>
-    <string name="settings_onboarding_instruction">Kompýuteriňizde OpenCode açyň we Sazlamalar → Jübütleşdirilýär bölümine geçiň.</string>
-
-    <!-- Onboarding: WelcomeStory, the mock conversation (the reply's backticks mark code) -->
-    <string name="settings_onboarding_story_prompt">Android üçin ýükläp alyş düwmesini goş we maňa görkez</string>
-    <string name="settings_onboarding_story_ship_it">Goýber</string>
-    <string name="settings_onboarding_story_reply">Taýýar: baş sahypadaky `Hero.tsx` faýlyna Android üçin ýükläp al düwmesi goşuldy.</string>
-    <string name="settings_onboarding_story_title">Android üçin ýükläp al</string>
-
-    <!-- Onboarding: Welcome scene, mock desktop settings sidebar -->
-    <string name="settings_onboarding_desktop_nav_preferences">Saýlamalar</string>
-    <string name="settings_onboarding_desktop_nav_appearance">Daş görnüşi</string>
-    <string name="settings_onboarding_desktop_nav_notifications">Bildirişler</string>
-    <string name="settings_onboarding_desktop_nav_shortcuts">Salgylanmalar</string>
-    <string name="settings_onboarding_desktop_nav_projects">Taslamalar</string>
-    <string name="settings_onboarding_desktop_nav_worktrees">Workspace-lar</string>
-    <string name="settings_onboarding_desktop_nav_providers">Üpjün edijiler</string>
-    <string name="settings_onboarding_desktop_nav_models">Modeller</string>
 
     <!-- What’s New: WhatsNewActions -->
     <string name="settings_whatsnew_action_new_session">Täze sessiýa</string>
@@ -89,4 +18,57 @@
     <string name="settings_whatsnew_action_manage_servers">Serwerleri dolandyryň</string>
     <string name="settings_whatsnew_action_open_page">%1$s açyň</string>
     <string name="settings_whatsnew_page_servers">Serwerler</string>
+    <string name="settings_resonance_clipboard_empty">Çalyşyk buferiňiz boş</string>
+    <string name="settings_resonance_link_problem">Sazlamalar → Jübütleşdiriş bölüminden ýa-da opencode pair --remote buýrugyndan doly jübütleme baglanyşygyny giriziň.</string>
+    <string name="settings_resonance_title">Kompýuteriňiz bilen jübütleşdiriň</string>
+    <string name="settings_resonance_mode_label">OpenCode-yň işleýän ýeri</string>
+    <string name="settings_resonance_mode_desktop">Desktop</string>
+    <string name="settings_resonance_mode_cli">CLI</string>
+    <string name="settings_resonance_desktop_step_open">Kompýuteriňizde **OpenCode**-y açyň</string>
+    <string name="settings_resonance_desktop_step_settings">**Sazlamalar → Jübütleşdiriş** bölümine geçiň</string>
+    <string name="settings_resonance_desktop_step_pair">**Enjamy jübütleşdir** düwmesine basyň</string>
+    <string name="settings_resonance_cli_step_run">Terminalyňyzda işlediň</string>
+    <string name="settings_resonance_cli_step_scan">Çykaran QR koduny skanirläň</string>
+    <string name="settings_resonance_step">%1$d, %2$s</string>
+    <string name="settings_resonance_copy_command">%1$s göçüriň</string>
+    <string name="settings_resonance_scan_code">Kody skanirläň</string>
+    <string name="settings_resonance_add_manually">Serweri el bilen goşuň</string>
+    <string name="settings_resonance_scan_hint">Kompýuteriňizdäki koda gönükdiriň</string>
+    <string name="settings_resonance_paste_link">Baglanyşygy goý</string>
+    <string name="settings_resonance_no_camera_title">Kamera elýeterli däl</string>
+    <string name="settings_resonance_camera_off_title">Kamera rugsady öçürilen</string>
+    <string name="settings_resonance_camera_off_message">Jübütleşdiriş koduny skanirlemek üçin Sazlamalarda kamera rugsat beriň ýa-da baglanyşygy goýuň.</string>
+    <string name="settings_resonance_no_camera_message">Kompýuteriňizde `opencode pair --remote` buýrugynyň çykaran baglanyşygyny göçüriň, soňra şu ýere goýuň.</string>
+    <string name="settings_resonance_pairing">Jübütleşdirilýär…</string>
+    <string name="settings_resonance_connected">%1$s\nbilen birikdirildi</string>
+    <string name="settings_resonance_failure_title">Jübütleşip bolmady</string>
+    <string name="settings_resonance_copy_error_report">Ýalňyşlyk hasabatyny göçüriň</string>
+    <string name="settings_resonance_add_server">Serwer goşuň</string>
+    <string name="settings_resonance_link_header">Jübütleme baglanyşygy</string>
+    <string name="settings_resonance_link_hint">Desktop-da **Sazlamalar → Jübütleşdiriş** bölüminden göçüriň ýa-da `opencode pair --remote` işlediň.</string>
+    <string name="settings_resonance_name_header">Serweriň ady (islege görä)</string>
+    <string name="settings_resonance_name_label">Serweriň ady</string>
+    <string name="settings_resonance_paste">Goý</string>
+    <string name="settings_resonance_pasted">Goýuldy</string>
+    <string name="settings_resonance_connect">Birikdiriň</string>
+    <string name="settings_resonance_address_header">Serwer salgysy</string>
+    <string name="settings_resonance_password_header">Parol (islege görä)</string>
+    <string name="settings_resonance_hide_password">Paroly gizle</string>
+    <string name="settings_resonance_show_password">Paroly görkez</string>
+    <string name="settings_resonance_password_hint">Ony görmek üçin serweriň kompýuterinde `opencode service get password` buýrugyny işlediň.</string>
+    <string name="settings_resonance_address_problem">Dogry HTTP ýa-da HTTPS serwer salgysyny giriziň.</string>
+    <string name="settings_resonance_no_link_prompt">Jübütleme baglanyşygy ýokmy?</string>
+    <string name="settings_resonance_enter_address">Serwer salgysyny giriziň</string>
+    <string name="settings_resonance_have_link_prompt">Jübütleme baglanyşygy barmy?</string>
+    <string name="settings_resonance_use_link">Jübütleme baglanyşygyny ulanyň</string>
+    <string name="settings_resonance_username_header">Ulanyjy ady</string>
+    <string name="settings_resonance_headers_header">Sözbaşylar</string>
+    <string name="settings_resonance_header_name">Ady</string>
+    <string name="settings_resonance_header_name_description">%1$d sözbaşynyň ady</string>
+    <string name="settings_resonance_header_value">Bahasy</string>
+    <string name="settings_resonance_header_value_description">%1$d sözbaşynyň bahasy</string>
+    <string name="settings_resonance_header_remove_description">%1$d sözbaşyny aýyr</string>
+    <string name="settings_resonance_header_add">Sözbaşy goş</string>
+    <string name="settings_resonance_headers_detail">Cloudflare Access ýaly serweriň öňündäki proksi üçin her sorag bilen iberilýär.</string>
+    <string name="settings_resonance_pair">Jübütleşdir</string>
 </resources>

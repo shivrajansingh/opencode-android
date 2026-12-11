@@ -40,7 +40,6 @@
     <string name="server_run_error_rate_limit">Gränsen för antal anrop nådd</string>
     <string name="server_run_error_quota">Användningsgränsen nådd</string>
     <string name="server_run_error_auth">Leverantören nekade API-nyckeln</string>
-    <string name="server_run_error_context_overflow">Sessionen är för lång för den här modellen</string>
     <string name="server_run_error_invalid_request">Leverantören nekade begäran</string>
     <string name="server_run_error_overloaded">Modellen är överbelastad</string>
     <string name="server_run_error_internal">Ett problem uppstod hos leverantören</string>
@@ -50,6 +49,14 @@
     <string name="server_run_error_unavailable">Modellen är inte tillgänglig</string>
     <string name="server_run_error_unsupported_operation">Modellen kan inte göra det</string>
     <string name="server_run_error_tool_execution">Ett verktyg misslyckades och körningen stoppades</string>
+    <string name="server_run_error_free_limit">Du har använt dagens gratismeddelanden.</string>
+    <string name="server_run_error_free_limit_reset">Du har använt dagens gratismeddelanden. De återställs %1$s.</string>
+    <string name="server_run_error_go_limit">Du har nått din användningsgräns för OpenCode Go.</string>
+    <string name="server_run_error_go_limit_reset">Du har nått din användningsgräns för OpenCode Go. Den återställs %1$s.</string>
+    <string name="server_run_error_budget_limit">Arbetsytans budget har nåtts · betalmodeller pausade tills den återställs · gratismodeller fungerar fortfarande</string>
+    <string name="server_run_error_budget_limit_reset">Arbetsytans budget har nåtts · betalmodeller pausade till %1$s · gratismodeller fungerar fortfarande</string>
+    <string name="server_run_error_model_budget_limit">Modellbudgeten har nåtts · den här modellen är pausad tills den återställs</string>
+    <string name="server_run_error_model_budget_limit_reset">Modellbudgeten har nåtts · den här modellen är pausad till %1$s</string>
     <string name="server_run_error_other">Körningen stoppades med ett fel</string>
     <string name="server_run_retry_in_seconds">%1$s · försöker igen om %2$d s</string>
     <string name="server_run_retry_now">%1$s · försöker igen</string>
@@ -107,7 +114,6 @@
     <!-- LiveConnection.kt -->
     <string name="server_error_pairing_expired">Parkopplingskoden har gått ut eller har redan använts. Kör `opencode pair --remote` igen.</string>
     <string name="server_error_pairing_unsupported">Servern stöder inte parkopplingslänkar. Uppdatera OpenCode på datorn eller ange servern manuellt.</string>
-    <string name="server_error_notification_previews_need_https">Krypterade aviseringsförhandsvisningar kräver en HTTPS-anslutning till servern.</string>
 
     <!-- LiveEvents.kt, LiveTransport.kt, LiveFiles.kt, MediaReferenceFetch.kt, SharedEvents.kt -->
     <string name="server_error_invalid_url">Ange en giltig server-URL med HTTP eller HTTPS.</string>
@@ -115,6 +121,7 @@
     <string name="server_error_http_status">Servern returnerade HTTP %1$d.</string>
     <string name="server_error_event_stream_http">Händelseströmmen returnerade HTTP %1$d.</string>
     <string name="server_error_event_stream_oversized_frame">Händelseströmmen skickade en för stor ram.</string>
+    <string name="server_error_response_too_large">Serverns svar är för stort för den här enheten.</string>
     <string name="server_error_event_stream_ended">Händelseströmmen avslutades.</string>
     <string name="server_error_event_stream_server_failure">Händelseströmmen rapporterade ett serverfel.</string>
     <string name="server_tool_failed">Verktyget misslyckades</string>
@@ -123,7 +130,6 @@
     <!-- LiveFamily.kt, LiveSessions.kt, OpenCodeReadCache.kt -->
     <string name="server_error_load_projects_and_sessions">Kunde inte ladda projekt och sessioner</string>
     <string name="server_error_load_session_family">Kunde inte ladda sessionsfamiljen</string>
-    <string name="server_error_update_session">Kunde inte uppdatera sessionen</string>
     <string name="server_error_load_session_ancestry">Kunde inte ladda den aktiva sessionens överordnade sessioner</string>
 
     <!-- LiveRequests.kt: a question settled elsewhere -->

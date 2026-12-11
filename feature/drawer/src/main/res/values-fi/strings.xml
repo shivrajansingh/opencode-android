@@ -46,6 +46,12 @@
     <!-- Section headers, shortcut rows and list footer -->
     <string name="drawer_section_pinned">Kiinnitetyt</string>
     <string name="drawer_section_recents">Viimeaikaiset</string>
+    <string name="drawer_section_open">Avoimet</string>
+    <string name="drawer_section_today">Tänään</string>
+    <string name="drawer_section_older">Vanhemmat</string>
+    <string name="drawer_show_all">Näytä kaikki</string>
+    <string name="drawer_all_projects">Kaikki projektit</string>
+    <string name="drawer_new_session_in_project">Uusi istunto projektissa %1$s</string>
     <plurals name="drawer_catch_up_session_count">
         <item quantity="one">%1$d istunto</item>
         <item quantity="other">%1$d istuntoa</item>
@@ -81,6 +87,8 @@
 
     <!-- Drawer button -->
     <string name="drawer_button_open_sessions_description">Avaa istunnot</string>
+    <string name="drawer_button_hide_sidebar_description">Piilota sivuvalikko</string>
+    <string name="drawer_button_show_sidebar_description">Näytä sivuvalikko</string>
     <string name="drawer_button_attention_state">Istunnossa tarvitaan sinua</string>
     <string name="drawer_button_unread_state">Lukemattomia istuntoja</string>
 
@@ -129,8 +137,6 @@
     <string name="drawer_row_unsent_sending_state">Lähetetään</string>
 
     <!-- Errors -->
-    <string name="drawer_notifications_request_error">Luvan pyytäminen epäonnistui. Yritä uudelleen.</string>
-    <string name="drawer_notifications_open_settings_error">Asetusten avaaminen epäonnistui. Avaa Androidin asetukset ja valitse Ilmoitukset → OpenCode.</string>
     <string name="drawer_delete_session_error">Istunnon ”%1$s” poistaminen epäonnistui.</string>
     <plurals name="drawer_delete_sessions_error">
         <item quantity="one">%1$d istunnon poistaminen epäonnistui</item>
@@ -169,4 +175,9 @@
     <!-- Appearance settings transcript preview -->
     <string name="drawer_appearance_preview_user_text">Auta minua parantamaan istuntonäkymää. Näytä, mitä löydät, ja selitä muutokset.</string>
     <string name="drawer_appearance_preview_assistant_text">Löysin asetteluongelman tiedostosta `SessionView.swift`. Keskusteluloki ja viestikenttä jakavat käytettävissä olevan korkeuden, joten näppäimistö on hyvä rasitustesti.</string>
+    <string name="drawer_appearance_preview_changes_heading">Mitä muuttaisin</string>
+    <string name="drawer_appearance_preview_change_composer">Pidä viestikenttä näppäimistön yläpuolella.</string>
+    <string name="drawer_appearance_preview_change_scroll">Säilytä vierityskohta tekstin saapuessa.</string>
+    <string name="drawer_appearance_preview_change_tools">Tee **työkalujen etenemisestä** helposti silmäiltävää.</string>
+    <string name="drawer_notifications_change_error">Ilmoitusasetusten muuttaminen epäonnistui. Yritä uudelleen.</string>
 </resources>

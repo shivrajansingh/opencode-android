@@ -46,6 +46,12 @@
     <!-- Section headers, shortcut rows and list footer -->
     <string name="drawer_section_pinned">Angeheftet</string>
     <string name="drawer_section_recents">Zuletzt verwendet</string>
+    <string name="drawer_section_open">Offen</string>
+    <string name="drawer_section_today">Heute</string>
+    <string name="drawer_section_older">Älter</string>
+    <string name="drawer_show_all">Alle anzeigen</string>
+    <string name="drawer_all_projects">Alle Projekte</string>
+    <string name="drawer_new_session_in_project">Neue Sitzung in %1$s</string>
     <plurals name="drawer_catch_up_session_count">
         <item quantity="one">%1$d Sitzung</item>
         <item quantity="other">%1$d Sitzungen</item>
@@ -81,6 +87,8 @@
 
     <!-- Drawer button -->
     <string name="drawer_button_open_sessions_description">Sitzungen öffnen</string>
+    <string name="drawer_button_hide_sidebar_description">Seitenleiste ausblenden</string>
+    <string name="drawer_button_show_sidebar_description">Seitenleiste anzeigen</string>
     <string name="drawer_button_attention_state">Eine Sitzung benötigt deine Eingabe</string>
     <string name="drawer_button_unread_state">Ungelesene Sitzungen</string>
 
@@ -129,8 +137,6 @@
     <string name="drawer_row_unsent_sending_state">Wird gesendet</string>
 
     <!-- Errors -->
-    <string name="drawer_notifications_request_error">Berechtigung konnte nicht angefragt werden. Versuche es erneut.</string>
-    <string name="drawer_notifications_open_settings_error">Einstellungen konnten nicht geöffnet werden. Öffne die Android-Einstellungen und wähle Benachrichtigungen → OpenCode.</string>
     <string name="drawer_delete_session_error">„%1$s“ konnte nicht gelöscht werden</string>
     <plurals name="drawer_delete_sessions_error">
         <item quantity="one">%1$d Sitzung konnte nicht gelöscht werden</item>
@@ -169,4 +175,9 @@
     <!-- Appearance settings transcript preview -->
     <string name="drawer_appearance_preview_user_text">Hilf mir, die Sitzungsansicht zu verbessern. Zeig mir, was du findest, und erkläre die Änderungen.</string>
     <string name="drawer_appearance_preview_assistant_text">Ich habe das Layoutproblem in `SessionView.swift` gefunden. Transkript und Nachrichteneingabe teilen sich die verfügbare Höhe. Die Tastatur ist daher ein guter Belastungstest.</string>
+    <string name="drawer_appearance_preview_changes_heading">Was ich ändern würde</string>
+    <string name="drawer_appearance_preview_change_composer">Die Nachrichteneingabe über der Tastatur halten.</string>
+    <string name="drawer_appearance_preview_change_scroll">Die Scrollposition beibehalten, während Text eintrifft.</string>
+    <string name="drawer_appearance_preview_change_tools">Den **Tool-Fortschritt** übersichtlich gestalten.</string>
+    <string name="drawer_notifications_change_error">Benachrichtigungen konnten nicht geändert werden. Versuche es erneut.</string>
 </resources>

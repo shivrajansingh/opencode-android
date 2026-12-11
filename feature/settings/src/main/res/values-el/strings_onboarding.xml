@@ -1,54 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Onboarding: Welcome -->
-    <string name="settings_onboarding_get_started">Ξεκινήστε</string>
-    <string name="settings_onboarding_scan_pairing_code">Σάρωση κωδικού ζευγοποίησης</string>
-    <string name="settings_onboarding_other_ways_title">Άλλοι τρόποι σύνδεσης</string>
-    <string name="settings_onboarding_other_ways_terminal_header">Εκτελέστε το σε τερματικό</string>
-    <string name="settings_onboarding_other_ways_terminal_footer">Εμφανίζει έναν κωδικό για σάρωση ή έναν σύνδεσμο για επικόλληση και λειτουργεί από κάθε δίκτυο.</string>
-    <string name="settings_onboarding_other_ways_paste_link">Επικόλληση συνδέσμου ζευγοποίησης</string>
-    <string name="settings_onboarding_other_ways_enter_address">Εισαγωγή διεύθυνσης διακομιστή</string>
-    <string name="settings_onboarding_other_ways_install_header">Δεν έχετε ακόμη το OpenCode;</string>
-    <string name="settings_onboarding_other_ways_install">Άλλοι τρόποι εγκατάστασης</string>
-    <string name="settings_onboarding_command_copy_description">Αντιγραφή %1$s</string>
-
-    <!-- Onboarding: Welcome scene accessibility labels -->
-    <string name="settings_onboarding_scene_pairing_description">Ο κωδικός ζευγοποίησης του OpenCode σε φορητό υπολογιστή και η κάμερα ενός κινητού που τον σαρώνει</string>
-    <string name="settings_onboarding_scene_story_description">Κάποιος υπαγορεύει μια εργασία σε κινητό, το OpenCode την εκτελεί σε φορητό υπολογιστή και τραβά ένα στιγμιότυπο οθόνης, που επιστρέφει στο κινητό</string>
-
-    <!-- Onboarding: Welcome scene, mock website -->
-    <string name="settings_onboarding_site_docs">Τεκμηρίωση</string>
-    <string name="settings_onboarding_site_headline">Ο πράκτορας ανοιχτού κώδικα\nγια προγραμματισμό με ΤΝ.</string>
-    <string name="settings_onboarding_site_subhead">Claude, GPT &amp; Gemini — σε τερματικό, υπολογιστή ή κινητό.</string>
-    <string name="settings_onboarding_site_platforms">macOS &amp; Linux</string>
-    <string name="settings_onboarding_site_download_android">Λήψη για Android</string>
-    <string name="settings_onboarding_site_couch_ready">έτοιμο για τον καναπέ →</string>
-
-    <!-- Onboarding: Welcome scene, mock desktop app -->
-    <string name="settings_onboarding_desktop_new_session">Νέα συνεδρία</string>
-    <string name="settings_onboarding_tool_exploring">Εξερεύνηση</string>
-    <string name="settings_onboarding_tool_explored">Εξερευνήθηκε</string>
-    <string name="settings_onboarding_tool_explored_counts">1 ανάγνωση, 1 αναζήτηση</string>
-    <string name="settings_onboarding_tool_browser">Πρόγραμμα περιήγησης</string>
-    <string name="settings_onboarding_tool_edit">Επεξεργασία</string>
-    <string name="settings_onboarding_tool_screenshot">Στιγμιότυπο οθόνης</string>
-    <string name="settings_onboarding_tool_running_commands">Εκτέλεση εντολών</string>
-    <string name="settings_onboarding_desktop_composer_placeholder">Ρωτήστε οτιδήποτε, / για εντολές, @ για πλαίσιο…</string>
-    <string name="settings_onboarding_desktop_composer_follow_up_placeholder">Προσθέστε συνέχεια, / για εντολές, @ για πλαίσιο…</string>
-    <string name="settings_onboarding_desktop_back_to_app">Επιστροφή στην εφαρμογή</string>
-    <string name="settings_onboarding_desktop_pairing_title">Ζευγοποίηση</string>
-    <string name="settings_onboarding_desktop_pairing_subtitle">Συνδέστε άλλη συσκευή στον διακομιστή OpenCode αυτού του υπολογιστή.</string>
-    <string name="settings_onboarding_desktop_pair_device">Ζευγοποίηση συσκευής</string>
-    <string name="settings_onboarding_desktop_pair_device_message">Σαρώστε τον κωδικό με την εφαρμογή OpenCode σε άλλη συσκευή ή αντιγράψτε τον σύνδεσμο.</string>
-    <string name="settings_onboarding_desktop_copy_link">Αντιγραφή συνδέσμου</string>
-    <string name="settings_onboarding_desktop_pair_expires">Λήγει σε 4:52 · Νέος κωδικός</string>
-
-    <!-- Onboarding: Welcome scene, mock phone app -->
-    <string name="settings_onboarding_phone_new_session">Νέα συνεδρία</string>
-    <string name="settings_onboarding_phone_tool_explored_read_search">Εξερευνήθηκε · 1 ανάγνωση, 1 αναζήτηση</string>
-    <string name="settings_onboarding_phone_tool_explored_read">Εξερευνήθηκε · 1 ανάγνωση</string>
-    <string name="settings_onboarding_phone_message_placeholder">Μήνυμα</string>
-
     <!-- What’s New -->
     <string name="settings_whatsnew_developer_updates">Νέα από τον προγραμματιστή</string>
     <string name="settings_whatsnew_smaller_changes">Μικρότερες αλλαγές</string>
@@ -56,28 +7,6 @@
     <string name="settings_whatsnew_options_description">Επιλογές για το «Τι νέο υπάρχει»</string>
     <string name="settings_whatsnew_show_in_drawer">Εμφάνιση στο πλαϊνό μενού</string>
     <string name="settings_whatsnew_new_state">Νέο</string>
-
-    <!-- Onboarding: WelcomeCopy -->
-    <string name="settings_onboarding_headline">OpenCode\nπαντού.</string>
-    <string name="settings_onboarding_headline_spoken">OpenCode παντού.</string>
-    <string name="settings_onboarding_subhead">Ξεκινήστε εργασίες, απαντήστε σε ερωτήσεις και ελέγξτε αλλαγές μακριά από το γραφείο σας.</string>
-    <string name="settings_onboarding_instruction">Στον υπολογιστή σας, ανοίξτε το OpenCode και πηγαίνετε στις Ρυθμίσεις → Ζευγοποίηση.</string>
-
-    <!-- Onboarding: WelcomeStory, the mock conversation (the reply's backticks mark code) -->
-    <string name="settings_onboarding_story_prompt">Πρόσθεσε ένα κουμπί λήψης για Android και δείξε μου</string>
-    <string name="settings_onboarding_story_ship_it">Προχώρα</string>
-    <string name="settings_onboarding_story_reply">Έγινε: προστέθηκε το κουμπί «Λήψη για Android» στο `Hero.tsx` της αρχικής σελίδας.</string>
-    <string name="settings_onboarding_story_title">Λήψη για Android</string>
-
-    <!-- Onboarding: Welcome scene, mock desktop settings sidebar -->
-    <string name="settings_onboarding_desktop_nav_preferences">Προτιμήσεις</string>
-    <string name="settings_onboarding_desktop_nav_appearance">Εμφάνιση</string>
-    <string name="settings_onboarding_desktop_nav_notifications">Ειδοποιήσεις</string>
-    <string name="settings_onboarding_desktop_nav_shortcuts">Συντομεύσεις</string>
-    <string name="settings_onboarding_desktop_nav_projects">Έργα</string>
-    <string name="settings_onboarding_desktop_nav_worktrees">Χώροι εργασίας</string>
-    <string name="settings_onboarding_desktop_nav_providers">Παρόχοι</string>
-    <string name="settings_onboarding_desktop_nav_models">Μοντέλα</string>
 
     <!-- What’s New: WhatsNewActions -->
     <string name="settings_whatsnew_action_new_session">Νέα συνεδρία</string>
@@ -89,4 +18,57 @@
     <string name="settings_whatsnew_action_manage_servers">Διαχείριση διακομιστών</string>
     <string name="settings_whatsnew_action_open_page">Άνοιγμα %1$s</string>
     <string name="settings_whatsnew_page_servers">Διακομιστές</string>
+    <string name="settings_resonance_clipboard_empty">Το πρόχειρό σας είναι άδειο</string>
+    <string name="settings_resonance_link_problem">Εισαγάγετε έναν πλήρη σύνδεσμο ζευγοποίησης από Ρυθμίσεις → Ζευγοποίηση ή opencode pair --remote.</string>
+    <string name="settings_resonance_title">Ζευγοποίηση με τον υπολογιστή σας</string>
+    <string name="settings_resonance_mode_label">Πού εκτελείται το OpenCode</string>
+    <string name="settings_resonance_mode_desktop">Υπολογιστής</string>
+    <string name="settings_resonance_mode_cli">CLI</string>
+    <string name="settings_resonance_desktop_step_open">Ανοίξτε το **OpenCode** στον υπολογιστή σας</string>
+    <string name="settings_resonance_desktop_step_settings">Μεταβείτε στις **Ρυθμίσεις → Ζευγοποίηση**</string>
+    <string name="settings_resonance_desktop_step_pair">Κάντε κλικ στο **Ζευγοποίηση συσκευής**</string>
+    <string name="settings_resonance_cli_step_run">Εκτελέστε στο τερματικό σας</string>
+    <string name="settings_resonance_cli_step_scan">Σαρώστε τον κωδικό QR που εμφανίζεται</string>
+    <string name="settings_resonance_step">%1$d, %2$s</string>
+    <string name="settings_resonance_copy_command">Αντιγραφή %1$s</string>
+    <string name="settings_resonance_scan_code">Σάρωση κωδικού</string>
+    <string name="settings_resonance_add_manually">Χειροκίνητη προσθήκη διακομιστή</string>
+    <string name="settings_resonance_scan_hint">Στοχεύστε τον κωδικό στον υπολογιστή σας</string>
+    <string name="settings_resonance_paste_link">Επικόλληση συνδέσμου</string>
+    <string name="settings_resonance_no_camera_title">Δεν υπάρχει διαθέσιμη κάμερα</string>
+    <string name="settings_resonance_camera_off_title">Η πρόσβαση στην κάμερα είναι ανενεργή</string>
+    <string name="settings_resonance_camera_off_message">Επιτρέψτε την πρόσβαση στην κάμερα στις Ρυθμίσεις για να σαρώσετε έναν κωδικό ζευγοποίησης ή επικολλήστε τον σύνδεσμο.</string>
+    <string name="settings_resonance_no_camera_message">Αντιγράψτε τον σύνδεσμο που εμφανίζει το `opencode pair --remote` στον υπολογιστή σας και επικολλήστε τον εδώ.</string>
+    <string name="settings_resonance_pairing">Ζευγοποίηση…</string>
+    <string name="settings_resonance_connected">Έγινε σύνδεση με\n%1$s</string>
+    <string name="settings_resonance_failure_title">Αδυναμία ζευγοποίησης</string>
+    <string name="settings_resonance_copy_error_report">Αντιγραφή αναφοράς σφάλματος</string>
+    <string name="settings_resonance_add_server">Προσθήκη διακομιστή</string>
+    <string name="settings_resonance_link_header">Σύνδεσμος ζευγοποίησης</string>
+    <string name="settings_resonance_link_hint">Αντιγράψτε από **Ρυθμίσεις → Ζευγοποίηση** στο Desktop ή εκτελέστε `opencode pair --remote`.</string>
+    <string name="settings_resonance_name_header">Όνομα διακομιστή (προαιρετικό)</string>
+    <string name="settings_resonance_name_label">Όνομα διακομιστή</string>
+    <string name="settings_resonance_paste">Επικόλληση</string>
+    <string name="settings_resonance_pasted">Επικολλήθηκε</string>
+    <string name="settings_resonance_connect">Σύνδεση</string>
+    <string name="settings_resonance_address_header">Διεύθυνση διακομιστή</string>
+    <string name="settings_resonance_password_header">Κωδικός πρόσβασης (προαιρετικό)</string>
+    <string name="settings_resonance_hide_password">Απόκρυψη κωδικού πρόσβασης</string>
+    <string name="settings_resonance_show_password">Εμφάνιση κωδικού πρόσβασης</string>
+    <string name="settings_resonance_password_hint">Για να τον δείτε, εκτελέστε `opencode service get password` στον υπολογιστή του διακομιστή.</string>
+    <string name="settings_resonance_address_problem">Εισαγάγετε έγκυρη διεύθυνση διακομιστή HTTP ή HTTPS.</string>
+    <string name="settings_resonance_no_link_prompt">Δεν έχετε σύνδεσμο ζευγοποίησης;</string>
+    <string name="settings_resonance_enter_address">Εισαγωγή διεύθυνσης διακομιστή</string>
+    <string name="settings_resonance_have_link_prompt">Έχετε σύνδεσμο ζευγοποίησης;</string>
+    <string name="settings_resonance_use_link">Χρήση συνδέσμου ζευγοποίησης</string>
+    <string name="settings_resonance_username_header">Όνομα χρήστη</string>
+    <string name="settings_resonance_headers_header">Κεφαλίδες</string>
+    <string name="settings_resonance_header_name">Όνομα</string>
+    <string name="settings_resonance_header_name_description">Όνομα κεφαλίδας %1$d</string>
+    <string name="settings_resonance_header_value">Τιμή</string>
+    <string name="settings_resonance_header_value_description">Τιμή κεφαλίδας %1$d</string>
+    <string name="settings_resonance_header_remove_description">Αφαίρεση κεφαλίδας %1$d</string>
+    <string name="settings_resonance_header_add">Προσθήκη κεφαλίδας</string>
+    <string name="settings_resonance_headers_detail">Αποστέλλονται με κάθε αίτημα, για ενδιάμεσο διακομιστή όπως το Cloudflare Access.</string>
+    <string name="settings_resonance_pair">Ζευγοποίηση</string>
 </resources>

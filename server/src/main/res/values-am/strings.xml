@@ -40,7 +40,6 @@
     <string name="server_run_error_rate_limit">የጥያቄዎች ፍጥነት ገደብ ላይ ደርሷል</string>
     <string name="server_run_error_quota">የአጠቃቀም ገደብ ላይ ደርሷል</string>
     <string name="server_run_error_auth">አቅራቢው ቁልፉን አልተቀበለም</string>
-    <string name="server_run_error_context_overflow">ክፍለ ጊዜው ለዚህ ሞዴል በጣም ረጅም ነው</string>
     <string name="server_run_error_invalid_request">አቅራቢው ጥያቄውን አልተቀበለም</string>
     <string name="server_run_error_overloaded">በሞዴሉ ላይ ከፍተኛ ጫና አለ</string>
     <string name="server_run_error_internal">በአቅራቢው በኩል ችግር ተፈጥሯል</string>
@@ -50,6 +49,14 @@
     <string name="server_run_error_unavailable">ይህ ሞዴል አይገኝም</string>
     <string name="server_run_error_unsupported_operation">ይህ ሞዴል ያንን ማድረግ አይችልም</string>
     <string name="server_run_error_tool_execution">መሳሪያ ስላልተሳካ ሂደቱ ቆሟል</string>
+    <string name="server_run_error_free_limit">የዛሬን ነጻ መልእክቶች ተጠቅመው ጨርሰዋል።</string>
+    <string name="server_run_error_free_limit_reset">የዛሬን ነጻ መልእክቶች ተጠቅመው ጨርሰዋል። %1$s ላይ ዳግም ይጀምራሉ።</string>
+    <string name="server_run_error_go_limit">የOpenCode Go አጠቃቀም ገደብዎ ላይ ደርሰዋል።</string>
+    <string name="server_run_error_go_limit_reset">የOpenCode Go አጠቃቀም ገደብዎ ላይ ደርሰዋል። %1$s ላይ ዳግም ይጀምራል።</string>
+    <string name="server_run_error_budget_limit">የworkspace በጀት ላይ ደርሷል · የክፍያ ሞዴሎች ዳግም እስኪጀምር ድረስ ለአፍታ ቆመዋል · ነጻ ሞዴሎች አሁንም ይሰራሉ</string>
+    <string name="server_run_error_budget_limit_reset">የworkspace በጀት ላይ ደርሷል · የክፍያ ሞዴሎች እስከ %1$s ድረስ ለአፍታ ቆመዋል · ነጻ ሞዴሎች አሁንም ይሰራሉ</string>
+    <string name="server_run_error_model_budget_limit">የሞዴል በጀት ላይ ደርሷል · ይህ ሞዴል ዳግም እስኪጀምር ድረስ ለአፍታ ቆሟል</string>
+    <string name="server_run_error_model_budget_limit_reset">የሞዴል በጀት ላይ ደርሷል · ይህ ሞዴል እስከ %1$s ድረስ ለአፍታ ቆሟል</string>
     <string name="server_run_error_other">ሂደቱ በስህተት ቆሟል</string>
     <string name="server_run_retry_in_seconds">%1$s · ከ%2$d ሰከንድ በኋላ እንደገና ይሞክራል</string>
     <string name="server_run_retry_now">%1$s · እንደገና በመሞከር ላይ</string>
@@ -107,7 +114,6 @@
     <!-- LiveConnection.kt -->
     <string name="server_error_pairing_expired">ይህ የማጣመሪያ ኮድ ጊዜው አልፏል ወይም አስቀድሞ ጥቅም ላይ ውሏል። `opencode pair --remote` እንደገና አሂድ።</string>
     <string name="server_error_pairing_unsupported">ይህ አገልጋይ የማጣመሪያ አገናኞችን አይደግፍም። በኮምፒውተርህ ላይ OpenCodeን አዘምን ወይም አገልጋዩን በእጅ አስገባ።</string>
-    <string name="server_error_notification_previews_need_https">የተመሰጠሩ የማሳወቂያ ቅድመ እይታዎች የHTTPS አገልጋይ ግንኙነት ይፈልጋሉ።</string>
 
     <!-- LiveEvents.kt, LiveTransport.kt, LiveFiles.kt, MediaReferenceFetch.kt, SharedEvents.kt -->
     <string name="server_error_invalid_url">ትክክለኛ የHTTP ወይም HTTPS አገልጋይ URL አስገባ።</string>
@@ -115,6 +121,7 @@
     <string name="server_error_http_status">አገልጋዩ HTTP %1$d መልሷል።</string>
     <string name="server_error_event_stream_http">የክስተት ፍሰቱ HTTP %1$d መልሷል።</string>
     <string name="server_error_event_stream_oversized_frame">የክስተት ፍሰቱ ከመጠን በላይ ትልቅ የውሂብ ክፍል ልኳል።</string>
+    <string name="server_error_response_too_large">የአገልጋዩ ምላሽ ለዚህ መሣሪያ በጣም ትልቅ ነው።</string>
     <string name="server_error_event_stream_ended">የክስተት ፍሰቱ ተጠናቋል።</string>
     <string name="server_error_event_stream_server_failure">የክስተት ፍሰቱ የአገልጋይ ብልሽት እንዳለ አሳውቋል።</string>
     <string name="server_tool_failed">መሳሪያው አልተሳካም</string>
@@ -123,7 +130,6 @@
     <!-- LiveFamily.kt, LiveSessions.kt, OpenCodeReadCache.kt -->
     <string name="server_error_load_projects_and_sessions">ፕሮጀክቶችንና ክፍለ ጊዜዎችን መጫን አልተቻለም</string>
     <string name="server_error_load_session_family">ተዛማጅ ክፍለ ጊዜዎችን መጫን አልተቻለም</string>
-    <string name="server_error_update_session">ክፍለ ጊዜውን ማዘመን አልተቻለም</string>
     <string name="server_error_load_session_ancestry">የንቁውን ክፍለ ጊዜ መነሻ ክፍለ ጊዜዎች መጫን አልተቻለም</string>
 
     <!-- LiveRequests.kt: a question settled elsewhere -->

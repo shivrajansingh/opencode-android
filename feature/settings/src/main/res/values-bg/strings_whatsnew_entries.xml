@@ -27,7 +27,7 @@
     <string name="settings_whatsnew_entry_pair_from_anywhere_title">Сдвояване отвсякъде</string>
     <string name="settings_whatsnew_entry_pair_from_anywhere_summary">Изпълнете opencode pair --remote на компютъра си, за да се свържете от всяка мрежа, без обща Wi-Fi мрежа или Tailscale.</string>
     <string name="settings_whatsnew_entry_pair_from_anywhere_detail_1">Сканирайте показания код или поставете изведената връзка.</string>
-    <string name="settings_whatsnew_entry_pair_from_anywhere_example">Изпълнете opencode pair --remote, после добавете сървъра на телефона си</string>
+    <string name="settings_whatsnew_entry_pair_from_anywhere_example">Изпълнете opencode pair --remote, след това добавете сървъра на вашия %1$s</string>
 
     <!-- 2026-10-08-04-drawer-peek -->
     <string name="settings_whatsnew_entry_drawer_peek_title">Кога сесиите са били активни</string>
@@ -65,18 +65,11 @@
     <string name="settings_whatsnew_entry_math_and_diagrams_example">Поискайте блок-схема за изпращането на съобщение</string>
     <string name="settings_whatsnew_entry_math_and_diagrams_prompt">Начертай блок-схема за изпращането на съобщение</string>
 
-    <!-- 2026-10-09-04-always-notify -->
-    <string name="settings_whatsnew_entry_always_notify_title">Известие при приключване</string>
-    <string name="settings_whatsnew_entry_always_notify_summary">Получавайте известие с кратко обобщение, когато сесия, стартирана тук, приключи работа.</string>
-    <string name="settings_whatsnew_entry_always_notify_detail_1">Включете Винаги известявай в панела на сесията, за да получавате известия за всеки отговор, дори на заявки от компютъра.</string>
-    <string name="settings_whatsnew_entry_always_notify_detail_2">Докоснете известие, за да отворите съответната сесия.</string>
-    <string name="settings_whatsnew_entry_always_notify_example">Изпратете съобщение, после заключете телефона си</string>
-
     <!-- 2026-10-09-05-server-switcher -->
     <string name="settings_whatsnew_entry_server_switcher_title">Смяна на сървъри</string>
     <string name="settings_whatsnew_entry_server_switcher_summary">Текущият сървър е заглавието на страничното меню. Докоснете го, за да смените сървъра или да добавите нов.</string>
     <string name="settings_whatsnew_entry_server_switcher_detail_1">В Настройки връзката се показва като пулс, а до името на сървъра е времето за отиване и връщане на заявка.</string>
-    <string name="settings_whatsnew_entry_server_switcher_detail_2">Преименувайте сървър; името се използва само на този телефон.</string>
+    <string name="settings_whatsnew_entry_server_switcher_detail_2">Преименувайте сървър; името се използва само на този %1$s.</string>
     <string name="settings_whatsnew_entry_server_switcher_example">Отворете страничното меню, докоснете името на сървъра и добавете другия си компютър</string>
 
     <!-- 2026-10-10-01-share-opened-files -->
@@ -178,13 +171,6 @@
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_3">„Продължи в OpenCode“ отваря сесията със споделеното в полето за съобщение.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_4">Ако изпращането не успее, „Изпрати по-късно“ го изпраща при следващото отваряне на приложението.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_example">Споделете екранна снимка с OpenCode, напишете въпрос и докоснете „Изпрати“</string>
-
-    <!-- 2026-10-12-08-app-icon-badge -->
-    <string name="settings_whatsnew_entry_app_icon_badge_title">Значка върху иконата на приложението</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_summary">Иконата на приложението показва броя на непрочетените сесии и тези, които ви чакат — същия като в „Наваксване“.</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_detail_1">Заглушените сесии не се броят.</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_detail_2">Известията трябва да са включени.</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_example">Оставете сесия да чака отговор на въпрос и отидете на началния екран</string>
 
     <!-- 2026-10-12-09-drawer-keeps-keyboard -->
     <string name="settings_whatsnew_entry_drawer_keeps_keyboard_title">Клавиатурата се плъзга с менюто</string>
@@ -607,7 +593,7 @@
 
     <!-- 2026-10-23-04-voice-server-picker -->
     <string name="settings_whatsnew_entry_voice_server_picker_title">Изберете гласов сървър</string>
-    <string name="settings_whatsnew_entry_voice_server_picker_summary">В Настройки › Глас › Гласов доставчик изберете през кой запазен сървър да минават обажданията или използвайте своя OpenAI акаунт на този телефон.</string>
+    <string name="settings_whatsnew_entry_voice_server_picker_summary">В Настройки › Глас › Доставчик на глас изберете през кой запазен сървър да минават обажданията ви, или използвайте собствения си акаунт в OpenAI на този %1$s.</string>
 
     <!-- 2026-10-24-01-living-orb-floats -->
     <string name="settings_whatsnew_entry_living_orb_floats_title">Living Orb плава над всеки екран</string>
@@ -710,10 +696,6 @@
     <string name="settings_whatsnew_entry_first_pairing_ready_session_title">Готова първа сесия</string>
     <string name="settings_whatsnew_entry_first_pairing_ready_session_summary">Сдвояването с първия ви компютър вече отваря нова сесия в последния му проект с няколко въпроса, които да опитате. Едно докосване потвърждава връзката. При нова инсталация „Какво ново“ е отбелязано като прочетено.</string>
 
-    <!-- 2026-10-28-02-welcome-preview -->
-    <string name="settings_whatsnew_entry_welcome_preview_title">Преглед на началното представяне</string>
-    <string name="settings_whatsnew_entry_welcome_preview_summary">Новото представяне при първо стартиране показва как OpenCode работи на лаптоп, управляван от телефон, и след това ги сдвоява в една стъпка. Включете „Преглед на началното представяне“ в Настройки › Експериментален › Странично меню и докоснете „Показване на представянето“. Затварянето ви връща обратно.</string>
-
     <!-- 2026-10-29-01-composer-text-selection -->
     <string name="settings_whatsnew_entry_composer_text_selection_title">Избор на текст в редактора</string>
     <string name="settings_whatsnew_entry_composer_text_selection_summary">Плъзгането на маркерите за избор или лупата в чернова вече не скрива клавиатурата и не мести редактора на съобщения нагоре или надолу.</string>
@@ -730,17 +712,9 @@
     <string name="settings_whatsnew_entry_wisp_orb_title">Гласовата сфера вече е Wisp</string>
     <string name="settings_whatsnew_entry_wisp_orb_summary">Сферата на обаждането вече изглежда като Wisp: стъклена леща над светещи точки, които реагират на двата гласа, със състоянията на Wisp за свързване, слушане, работа, говорене и изчакване на вас. Това е единственият стил, затова старите стилове и настройките за сферата са премахнати.</string>
 
-    <!-- 2026-10-31-01-encrypted-notification-previews -->
-    <string name="settings_whatsnew_entry_encrypted_notification_previews_title">Шифровани прегледи на известията</string>
-    <string name="settings_whatsnew_entry_encrypted_notification_previews_summary">С обновения плъгин за известия и HTTPS връзка сървърът шифрова заглавието и съобщението за това устройство. Ако прегледът не може да се отвори, известието показва само „Нова активност“.</string>
-
     <!-- 2026-10-31-02-move-session-folder-gone -->
     <string name="settings_whatsnew_entry_move_session_folder_gone_title">Сесиите остават и без папката си</string>
     <string name="settings_whatsnew_entry_move_session_folder_gone_summary">Когато папката на сесия липсва, например след премахване на работно пространство, при неуспешно изпращане приложението предлага да я премести в папката на проекта и да изпрати отново.</string>
-
-    <!-- 2026-10-31-03-notification-plugin-setup -->
-    <string name="settings_whatsnew_entry_notification_plugin_setup_title">Настройване на известия с OpenCode</string>
-    <string name="settings_whatsnew_entry_notification_plugin_setup_summary">В Настройки → Известия докоснете „Настройване с OpenCode“, за да прегледате подкана за инсталиране на липсващия плъгин за известия.</string>
 
     <!-- 2026-11-01-01-call-card-takes-over -->
     <string name="settings_whatsnew_entry_call_card_takes_over_title">Картата на обаждането заема долната част</string>
@@ -868,14 +842,14 @@
     <string name="settings_whatsnew_entry_server_addresses_title">По-стабилни връзки със сървъри</string>
     <string name="settings_whatsnew_entry_server_addresses_summary">OpenCode пробва всички адреси на сървъра едновременно и използва първия, който отговори. Така връзката се възстановява, когато излезете от дома, без да изключвате и включвате VPN.</string>
     <string name="settings_whatsnew_entry_server_addresses_detail_1">Адрес, който е работил в домашната ви мрежа, вече не се пробва първи навсякъде другаде.</string>
-    <string name="settings_whatsnew_entry_server_addresses_detail_2">Кратко прекъсване, отключване на телефона или отваряне на бързите настройки вече не показва банер за миг. „Повторно свързване“ се появява след няколко секунди, а „Офлайн“ — след около 12 или след 4, ако телефонът няма мрежа.</string>
+    <string name="settings_whatsnew_entry_server_addresses_detail_2">Кратко прекъсване, отключване на вашия %1$s или издърпване на Бързи настройки вече не показва за кратко банер. „Повторно свързване“ се появява след няколко секунди, а „Офлайн“ – след около 12, или след 4, когато вашият %1$s няма мрежа.</string>
     <string name="settings_whatsnew_entry_server_addresses_example">При отворена сесия на сървър, сдвоен чрез Tailscale, изключете Wi-Fi и продължете да работите</string>
 
     <!-- 2026-11-07-01-server-voice -->
     <string name="settings_whatsnew_entry_server_voice_title">Обаждания с ключовете на сървъра</string>
-    <string name="settings_whatsnew_entry_server_voice_summary">Гласът през сървъра вече е включен за всички, без превключвател. Обажданията могат да използват ключовете на вашия OpenCode сървър, така че телефонът не се нуждае от собствен OpenAI ключ.</string>
-    <string name="settings_whatsnew_entry_server_voice_detail_1">При включен „Автоматичен избор“ обажданията използват текущия сървър, после OpenAI ключа на телефона, а след това друг запазен сървър, който е готов.</string>
-    <string name="settings_whatsnew_entry_server_voice_detail_2">Ако и телефонът, и сървърът имат OpenAI ключ, обажданията вече използват този на сървъра. За да продължите с ключа на телефона, отворете „Вашият OpenAI акаунт“ в „Гласов доставчик“ и докоснете „Използване за обаждания“.</string>
+    <string name="settings_whatsnew_entry_server_voice_summary">Глас през сървъра вече е включен за всички, без превключвател. Обажданията могат да използват ключовете на вашия OpenCode сървър, така че този %1$s няма нужда от собствен ключ за OpenAI.</string>
+    <string name="settings_whatsnew_entry_server_voice_detail_1">При включен „Автоматичен избор“ обажданията използват сървъра, на който сте, след това вашия ключ за OpenAI на този %1$s, а после друг запазен сървър, който е готов.</string>
+    <string name="settings_whatsnew_entry_server_voice_detail_2">Ако и този %1$s, и сървърът ви имат ключ за OpenAI, обажданията вече използват ключа на сървъра. За да продължите да използвате своя, отворете „Вашият акаунт в OpenAI“ в „Доставчик на глас“ и докоснете „Използване за обаждания“.</string>
     <string name="settings_whatsnew_entry_server_voice_detail_3">Gemini Live вече също е доставчик за сървъри с ключ за Gemini.</string>
     <string name="settings_whatsnew_entry_server_voice_detail_4">Ако обаждането не може да започне, ще видите причината и бутон за отстраняване на проблема.</string>
     <string name="settings_whatsnew_entry_server_voice_example">Отворете Настройки › Глас и докоснете „Гласов доставчик“</string>
@@ -935,4 +909,8 @@
     <!-- 2026-11-19-01-background-scripts -->
     <string name="settings_whatsnew_entry_background_scripts_title">Скриптове във фоновата работа</string>
     <string name="settings_whatsnew_entry_background_scripts_summary">Скриптовете, които агентът премества на заден план, се показват до субагентите и shell процесите. Субагентът остава в списъка, докато изображенията, видеоклиповете или скриптовете му се обработват. Можете да спрете скрипт или субагент от списъка.</string>
+
+    <!-- 2026-12-01-01-resonance-onboarding -->
+    <string name="settings_whatsnew_entry_resonance_onboarding_title">Нови екрани за сдвояване</string>
+    <string name="settings_whatsnew_entry_resonance_onboarding_summary">Настройването на нов телефон вече започва със „Сдвояване с вашия компютър“: стъпки за настолното приложение или CLI, а после сканирате кода, поставяте връзката или добавяте сървъра ръчно, върху поле, което реагира на пръста ви.</string>
 </resources>

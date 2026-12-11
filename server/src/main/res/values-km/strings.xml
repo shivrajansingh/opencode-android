@@ -34,7 +34,6 @@
     <string name="server_run_error_rate_limit">បានដល់ដែនកំណត់ប្រេកង់សំណើ</string>
     <string name="server_run_error_quota">បានដល់ដែនកំណត់ការប្រើប្រាស់</string>
     <string name="server_run_error_auth">អ្នកផ្តល់សេវាបានបដិសេធសោ API</string>
-    <string name="server_run_error_context_overflow">សម័យវែងពេកសម្រាប់ម៉ូដែលនេះ</string>
     <string name="server_run_error_invalid_request">អ្នកផ្តល់សេវាបានបដិសេធសំណើ</string>
     <string name="server_run_error_overloaded">ម៉ូដែលកំពុងផ្ទុកលើសទម្ងន់</string>
     <string name="server_run_error_internal">អ្នកផ្តល់សេវាមានបញ្ហា</string>
@@ -44,6 +43,14 @@
     <string name="server_run_error_unavailable">មិនមានម៉ូដែលនេះទេ</string>
     <string name="server_run_error_unsupported_operation">ម៉ូដែលនេះមិនអាចធ្វើបែបនោះបានទេ</string>
     <string name="server_run_error_tool_execution">ឧបករណ៍មួយបានបរាជ័យ ហើយការដំណើរការបានឈប់</string>
+    <string name="server_run_error_free_limit">អ្នកបានប្រើសារឥតគិតថ្លៃសម្រាប់ថ្ងៃនេះអស់ហើយ។</string>
+    <string name="server_run_error_free_limit_reset">អ្នកបានប្រើសារឥតគិតថ្លៃសម្រាប់ថ្ងៃនេះអស់ហើយ។ វានឹងកំណត់ឡើងវិញនៅ %1$s។</string>
+    <string name="server_run_error_go_limit">អ្នកបានដល់ដែនកំណត់ការប្រើប្រាស់ OpenCode Go របស់អ្នកហើយ។</string>
+    <string name="server_run_error_go_limit_reset">អ្នកបានដល់ដែនកំណត់ការប្រើប្រាស់ OpenCode Go របស់អ្នកហើយ។ វានឹងកំណត់ឡើងវិញនៅ %1$s។</string>
+    <string name="server_run_error_budget_limit">បានដល់ថវិកាកន្លែងធ្វើការ · ម៉ូដែលបង់ប្រាក់ត្រូវបានផ្អាករហូតដល់កំណត់ឡើងវិញ · ម៉ូដែលឥតគិតថ្លៃនៅតែដំណើរការ</string>
+    <string name="server_run_error_budget_limit_reset">បានដល់ថវិកាកន្លែងធ្វើការ · ម៉ូដែលបង់ប្រាក់ត្រូវបានផ្អាករហូតដល់ %1$s · ម៉ូដែលឥតគិតថ្លៃនៅតែដំណើរការ</string>
+    <string name="server_run_error_model_budget_limit">បានដល់ថវិកាម៉ូដែល · ម៉ូដែលនេះត្រូវបានផ្អាករហូតដល់កំណត់ឡើងវិញ</string>
+    <string name="server_run_error_model_budget_limit_reset">បានដល់ថវិកាម៉ូដែល · ម៉ូដែលនេះត្រូវបានផ្អាករហូតដល់ %1$s</string>
     <string name="server_run_error_other">ការដំណើរការបានឈប់ដោយសារកំហុស</string>
     <string name="server_run_retry_in_seconds">%1$s · នឹងព្យាយាមម្តងទៀតក្នុង %2$d វិនាទី</string>
     <string name="server_run_retry_now">%1$s · កំពុងព្យាយាមម្តងទៀត</string>
@@ -101,7 +108,6 @@
     <!-- LiveConnection.kt -->
     <string name="server_error_pairing_expired">កូដផ្គូផ្គងនេះផុតកំណត់ ឬបានប្រើរួចហើយ។ ដំណើរការ `opencode pair --remote` ម្តងទៀត។</string>
     <string name="server_error_pairing_unsupported">ម៉ាស៊ីនមេនេះមិនគាំទ្រតំណផ្គូផ្គងទេ។ ធ្វើបច្ចុប្បន្នភាព OpenCode លើកុំព្យូទ័ររបស់អ្នក ឬបញ្ចូលម៉ាស៊ីនមេដោយដៃ។</string>
-    <string name="server_error_notification_previews_need_https">ការមើលការជូនដំណឹងដែលបានអ៊ិនគ្រីបជាមុន ត្រូវការការតភ្ជាប់ម៉ាស៊ីនមេតាម HTTPS។</string>
 
     <!-- LiveEvents.kt, LiveTransport.kt, LiveFiles.kt, MediaReferenceFetch.kt, SharedEvents.kt -->
     <string name="server_error_invalid_url">បញ្ចូល URL ម៉ាស៊ីនមេ HTTP ឬ HTTPS ដែលត្រឹមត្រូវ។</string>
@@ -109,6 +115,7 @@
     <string name="server_error_http_status">ម៉ាស៊ីនមេបានឆ្លើយតប HTTP %1$d។</string>
     <string name="server_error_event_stream_http">ស្ទ្រីមព្រឹត្តិការណ៍បានឆ្លើយតប HTTP %1$d។</string>
     <string name="server_error_event_stream_oversized_frame">ស្ទ្រីមព្រឹត្តិការណ៍បានផ្ញើស៊ុមទិន្នន័យធំពេក។</string>
+    <string name="server_error_response_too_large">ការឆ្លើយតបរបស់ម៉ាស៊ីនមេធំពេកសម្រាប់ឧបករណ៍នេះ។</string>
     <string name="server_error_event_stream_ended">ស្ទ្រីមព្រឹត្តិការណ៍បានបញ្ចប់។</string>
     <string name="server_error_event_stream_server_failure">ស្ទ្រីមព្រឹត្តិការណ៍បានរាយការណ៍ពីការបរាជ័យម៉ាស៊ីនមេ។</string>
     <string name="server_tool_failed">ឧបករណ៍បានបរាជ័យ</string>
@@ -117,7 +124,6 @@
     <!-- LiveFamily.kt, LiveSessions.kt, OpenCodeReadCache.kt -->
     <string name="server_error_load_projects_and_sessions">មិនអាចផ្ទុកគម្រោង និងសម័យបាន</string>
     <string name="server_error_load_session_family">មិនអាចផ្ទុកក្រុមសម័យដែលពាក់ព័ន្ធបាន</string>
-    <string name="server_error_update_session">មិនអាចធ្វើបច្ចុប្បន្នភាពសម័យបាន</string>
     <string name="server_error_load_session_ancestry">មិនអាចផ្ទុកលំដាប់សម័យមេរបស់សម័យសកម្មបាន</string>
 
     <!-- LiveRequests.kt: a question settled elsewhere -->

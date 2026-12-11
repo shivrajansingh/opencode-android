@@ -40,9 +40,6 @@ object ComposerDoubleTap {
     /** A first tap that moves further than this (dp) isn't a tap. */
     const val TAP_SLOP_DP = 10f
 
-    /** An inline control's (autocomplete chip's) frame, grown this much (dp), takes the touch. */
-    const val CONTROL_SLOP_DP = 4f
-
     /** The second touch-down must come within this of the first tap's end. */
     const val SECOND_TAP_WINDOW_MS = 400L
 

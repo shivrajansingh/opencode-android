@@ -7,6 +7,8 @@ import androidx.compose.foundation.MutatePriority
 import androidx.compose.foundation.gestures.FlingBehavior
 import androidx.compose.foundation.gestures.animateScrollBy
 import androidx.compose.foundation.gestures.scrollBy
+import androidx.compose.foundation.lazy.LazyListItemInfo
+import androidx.compose.foundation.lazy.LazyListLayoutInfo
 import androidx.compose.foundation.lazy.LazyListState
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
@@ -18,6 +20,7 @@ import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.input.nestedscroll.NestedScrollConnection
 import androidx.compose.ui.input.nestedscroll.NestedScrollSource
 import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.CoroutineStart
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.channels.Channel
 import kotlinx.coroutines.flow.drop
@@ -43,18 +46,31 @@ internal class TranscriptListScroller(
     var holdsEarlierHistory by mutableStateOf(false)
         private set
 
+    /** True once the reader drags up away from the end until they return to it. */
+    private var userDetached by mutableStateOf(false)
+
     private var glide: Job? = null
 
     val isAtEnd: Boolean get() = !state.canScrollBackward
 
-    val isFollowing: Boolean get() = isAtEnd && !selectionHoldsEnd
+    val isFollowing: Boolean get() = isAtEnd && !selectionHoldsEnd && !userDetached && !state.isScrollInProgress && borrowed == null
 
     val isCoasting: Boolean get() = state.isScrollInProgress || glidingToEnd || borrowed != null
+
+    fun followEnd() {
+        userDetached = false
+        resizeHold?.cancel()
+        resizeHold = null
+        state.requestScrollToItem(0)
+    }
 
     fun scrollToEnd() {
         if (selection.isSelected) selection.clear()
         selectionHoldsEnd = false
+        userDetached = false
         cancelBorrowedDrag()
+        resizeHold?.cancel()
+        resizeHold = null
         glide?.cancel()
         glidingToEnd = true
         val job = scope.launch {
@@ -115,11 +131,15 @@ internal class TranscriptListScroller(
 
     private var resizeHold: Job? = null
 
-    private class Toggle(val key: Any, val top: Int, val height: Int, val atEnd: Boolean) {
+    /** [room] is how far the row may move up before what the reader pressed leaves the screen. */
+    private class Toggle(val key: Any, val top: Int, val height: Int, val atEnd: Boolean, val room: Int) {
         var target = height
     }
 
     private var toggle: Toggle? = null
+
+    /** Where the reader last put a finger down, from the top of the list. */
+    var pressY: Int? = null
 
     fun rowToggled(key: Any) {
         val row = state.layoutInfo.visibleItemsInfo.firstOrNull { it.key == key }
@@ -127,30 +147,35 @@ internal class TranscriptListScroller(
             toggle = null
             return
         }
-        val toggled = Toggle(key, rowTop(row.offset, row.size), row.size, isAtEnd)
+        val top = rowTop(row.offset, row.size)
+        val pressed = pressY
+        pressY = null
+        var room = top
+        if (pressed != null) room = pressed - state.layoutInfo.afterContentPadding
+        val toggled = Toggle(key, top, row.size, isAtEnd, maxOf(room, 0))
         toggle = toggled
         resizeHold?.cancel()
         if (!toggled.atEnd) hold { holdToggledRow(toggled) }
     }
 
-    fun rowResizing(key: Any, target: Int, nearEndDistance: Float) {
+    /** The toggled row has stopped moving: its later growth is the reply's, not the reader's. */
+    fun toggleEnded() {
+        toggle = null
+    }
+
+    fun rowResizing(key: Any, target: Int) {
         if (state.isScrollInProgress) return
-        val toggled = toggle
-        if (toggled != null && toggled.key == key) {
-            toggled.target = target
-            if (toggled.atEnd && target - toggled.height > maxOf(toggled.top, 0) && resizeHold?.isActive != true) {
-                hold { holdToggledRow(toggled) }
-            }
-            if (toggled.atEnd || resizeHold?.isActive == true) return
+        val toggled = toggle ?: return
+        if (toggled.key != key) return
+        toggled.target = target
+        if (toggled.atEnd && target - toggled.height > toggled.room && resizeHold?.isActive != true) {
+            hold { holdToggledRow(toggled) }
         }
-        val nearEnd = state.firstVisibleItemIndex == 0 && state.firstVisibleItemScrollOffset <= nearEndDistance
-        if (nearEnd && !selectionHoldsEnd) return
-        hold { holdTopRow(keys()) }
     }
 
     private fun hold(step: () -> Unit) {
         resizeHold?.cancel()
-        step()
+        if (!state.isScrollInProgress) step()
         resizeHold = scope.launch {
             val start = withFrameMillis { it }
             var sizes = visibleSizes()
@@ -158,6 +183,8 @@ internal class TranscriptListScroller(
             while (!state.isScrollInProgress) {
                 step()
                 val now = withFrameMillis { it }
+                // A reader's scroll may have started while the frame was awaited; don't count it.
+                if (state.isScrollInProgress) break
                 val next = visibleSizes()
                 still = if (next == sizes) still + 1 else 0
                 sizes = next
@@ -170,6 +197,7 @@ internal class TranscriptListScroller(
     private fun visibleSizes(): List<Int> = state.layoutInfo.visibleItemsInfo.map { it.size }
 
     private fun holdToggledRow(toggled: Toggle) {
+        if (state.isScrollInProgress) return
         val row = state.layoutInfo.visibleItemsInfo.firstOrNull { it.key == toggled.key } ?: return
         val index = keys().indexOf(toggled.key)
         if (index < 0) return
@@ -177,14 +205,13 @@ internal class TranscriptListScroller(
         var top = toggled.top
         if (toggled.atEnd) {
             // Decided from the target height: the current one is a frame old.
-            val room = maxOf(toggled.top, 0)
             val growth = toggled.target - toggled.height
-            if (growth <= room) {
+            if (growth <= toggled.room) {
                 state.requestScrollToItem(0)
                 return
             }
             val grown = (row.size - toggled.height).coerceIn(0, growth)
-            top = toggled.top - room * grown / growth
+            top = toggled.top - toggled.room * grown / growth
         }
         if (index + 1 < keys().size) {
             // Pinned by the row above: pinning its own bottom trails the growth by a frame.
@@ -200,31 +227,191 @@ internal class TranscriptListScroller(
 
     fun scrollToTop(): Boolean {
         cancelBorrowedDrag()
+        userDetached = true
         val last = state.layoutInfo.totalItemsCount - 1
         if (last < 0) return false
         scope.launch { state.animateScrollToItem(last) }
         return true
     }
 
-    private fun holdRowTop(key: Any, keys: List<Any>) {
-        val row = state.layoutInfo.visibleItemsInfo.firstOrNull { it.key == key } ?: return
-        // Looked up in this composition's rows: new rows shift every index.
-        val index = keys.indexOf(key)
-        if (index < 0) return
-        if (index + 1 < keys.size) {
-            state.requestScrollToItem(index + 1, -(row.offset + row.size))
-        } else {
-            state.requestScrollToItem(index, -row.offset)
+    private var anchorKey: Any? = null
+    private var anchorVisualTop = 0
+    private val previousOffsets = HashMap<Any, Int>()
+    private val previousHeights = HashMap<Any, Int>()
+    private var previousViewportHeight = 0
+    private var previousBeforePadding = 0
+    private var correcting = false
+
+    /**
+     * Keeps a browsing reader's viewport stationary when content streams, grows, or arrives at the
+     * bottom of the reversed list. Runs in [onGloballyPositioned] right after layout and before
+     * draw, doing nothing when visible rows haven't moved so off-screen streaming never touches the
+     * scroll state or resets the cache window.
+     */
+    fun onListPositioned(restoring: Boolean) {
+        val info = state.layoutInfo
+        val visible = info.visibleItemsInfo
+        val viewportHeight = info.viewportSize.height
+        if (visible.isEmpty() || viewportHeight <= 0) {
+            anchorKey = null
+            previousOffsets.clear()
+            previousHeights.clear()
+            previousViewportHeight = 0
+            previousBeforePadding = 0
+            return
+        }
+        val viewportSame = viewportHeight == previousViewportHeight && info.beforeContentPadding == previousBeforePadding
+        val browsing = !isAtEnd || userDetached || selectionHoldsEnd
+        val shouldHold = browsing && !glidingToEnd && !restoring && resizeHold?.isActive != true && toggle == null && viewportSame
+
+        if (shouldHold && !correcting) {
+            if (!state.isScrollInProgress) {
+                val savedKey = anchorKey
+                if (savedKey != null) {
+                    val currentAnchor = visible.firstOrNull { it.key == savedKey }
+                    if (currentAnchor != null) {
+                        val moved = visualTop(info, currentAnchor) - anchorVisualTop
+                        if (moved != 0) {
+                            // Negative moved means rows shifted up; scroll forward (by > 0) to put them back.
+                            scrollByPreDraw(info, visible, -moved)
+                            return
+                        }
+                    } else {
+                        // A large insertion pushed the saved anchor off the top in one layout; put it back.
+                        val index = keys().indexOf(savedKey)
+                        if (index >= 0) {
+                            val fromBottom = viewportHeight - info.beforeContentPadding - anchorVisualTop
+                            val targetIndex = if (index + 1 < info.totalItemsCount) index + 1 else index
+                            val targetOffset = if (index + 1 < info.totalItemsCount) -fromBottom else 0
+                            applyScrollToItemPreDraw(info, targetIndex, targetOffset)
+                            return
+                        }
+                    }
+                }
+            } else {
+                // While actively dragging or flinging, the reader's own scroll moves visualTop, so
+                // compare the span between the lowest still-visible item and the reading anchor:
+                // user travel cancels out, leaving only content growth/insertions below the anchor.
+                val anchor = anchorKey?.let { key -> visible.firstOrNull { it.key == key && key in previousOffsets && key in previousHeights } }
+                    ?: pickAnchor(info)?.takeIf { it.key in previousOffsets && it.key in previousHeights }
+                val deltaHeight = if (anchor != null) {
+                    val refBottom = visible.firstOrNull { it.index <= anchor.index && it.key in previousOffsets }
+                    if (refBottom != null) {
+                        val oldSpan = (previousOffsets[anchor.key]!! + previousHeights[anchor.key]!!) - previousOffsets[refBottom.key]!!
+                        val newSpan = (anchor.offset + anchor.size) - refBottom.offset
+                        newSpan - oldSpan
+                    } else {
+                        visibleHeightDelta(visible, anchor.index)
+                    }
+                } else {
+                    pickAnchor(info)?.let { visibleHeightDelta(visible, it.index) } ?: 0
+                }
+                if (deltaHeight != 0) {
+                    recordViewportAndMetrics(info)
+                    correcting = true
+                    try {
+                        // Adjusts synchronously without touching MutatorMutex, so the active drag/fling continues.
+                        state.dispatchRawDelta(deltaHeight.toFloat())
+                    } finally {
+                        correcting = false
+                    }
+                    recordAnchor(state.layoutInfo)
+                    return
+                }
+            }
+        }
+
+        recordAnchor(info)
+    }
+
+    private fun visibleHeightDelta(visible: List<LazyListItemInfo>, maxIndex: Int): Int {
+        var delta = 0
+        for (item in visible) {
+            if (item.index <= maxIndex) {
+                val old = previousHeights[item.key]
+                if (old != null && old != item.size) delta += item.size - old
+            }
+        }
+        return delta
+    }
+
+    private fun scrollByPreDraw(info: LazyListLayoutInfo, visible: List<LazyListItemInfo>, by: Int) {
+        var targetIndex = state.firstVisibleItemIndex
+        var targetOffset = state.firstVisibleItemScrollOffset + by
+        if (by > 0) {
+            for (item in visible) {
+                if (item.index < targetIndex) continue
+                if (item.index != targetIndex) break
+                if (targetOffset < item.size || targetIndex + 1 >= info.totalItemsCount) break
+                targetOffset -= item.size
+                targetIndex += 1
+            }
+        } else if (targetIndex == 0) {
+            targetOffset = targetOffset.coerceAtLeast(0)
+        }
+        if (targetIndex == state.firstVisibleItemIndex && targetOffset == state.firstVisibleItemScrollOffset) {
+            recordAnchor(info)
+            return
+        }
+        applyScrollToItemPreDraw(info, targetIndex, targetOffset)
+    }
+
+    private fun applyScrollToItemPreDraw(info: LazyListLayoutInfo, index: Int, offset: Int) {
+        recordViewportAndMetrics(info)
+        correcting = true
+        try {
+            // UNDISPATCHED forces remeasure synchronously before Android draws this frame.
+            scope.launch(start = CoroutineStart.UNDISPATCHED) {
+                state.scrollToItem(index, offset)
+            }
+        } finally {
+            correcting = false
+        }
+        recordAnchor(state.layoutInfo)
+    }
+
+    private fun recordViewportAndMetrics(info: LazyListLayoutInfo) {
+        previousViewportHeight = info.viewportSize.height
+        previousBeforePadding = info.beforeContentPadding
+        previousOffsets.clear()
+        previousHeights.clear()
+        for (item in info.visibleItemsInfo) {
+            previousOffsets[item.key] = item.offset
+            previousHeights[item.key] = item.size
         }
     }
 
-    fun holdTopRow(keys: List<Any>) {
-        val top = state.layoutInfo.visibleItemsInfo.lastOrNull() ?: return
-        holdRowTop(top.key, keys)
+    private fun recordAnchor(info: LazyListLayoutInfo) {
+        recordViewportAndMetrics(info)
+        val anchor = pickAnchor(info)
+        anchorKey = anchor?.key
+        anchorVisualTop = anchor?.let { visualTop(info, it) } ?: 0
     }
+
+    /**
+     * The topmost visible transcript row whose top starts on screen (below the header), or else the
+     * topmost visible row when one tall row fills the viewport. Matches iOS's reading anchor and
+     * lets a row straddling the top edge grow upward off-screen without pushing rows below it down.
+     */
+    private fun pickAnchor(info: LazyListLayoutInfo): LazyListItemInfo? {
+        val visibleTop = info.afterContentPadding
+        val visibleBottom = info.viewportSize.height - info.beforeContentPadding
+        val rows = info.visibleItemsInfo.filter { item ->
+            item.key != TranscriptItemID.History.key &&
+                visualTop(info, item) + item.size > visibleTop
+        }
+        return rows
+            .filter { visualTop(info, it) in visibleTop until visibleBottom }
+            .minByOrNull { visualTop(info, it) }
+            ?: rows.minByOrNull { visualTop(info, it) }
+    }
+
+    private fun visualTop(info: LazyListLayoutInfo, item: LazyListItemInfo): Int =
+        info.viewportSize.height - info.beforeContentPadding - item.offset - item.size
 
     fun showRowTop(index: Int): Job = scope.launch {
         holdsEarlierHistory = true
+        userDetached = true
         snapshotFlow { state.layoutInfo }.drop(1).first()
         if (state.layoutInfo.visibleItemsInfo.none { it.index == index }) {
             if (index >= state.layoutInfo.totalItemsCount) return@launch
@@ -255,7 +442,10 @@ internal class TranscriptListScroller(
     }
 
     fun scrollInProgressChanged(scrolling: Boolean) {
-        if (!scrolling && selection.isSelected && !selection.isDragging && !selection.menuWanted) selection.presentMenu()
+        if (!scrolling) {
+            if (isAtEnd) userDetached = false
+            if (selection.isSelected && !selection.isDragging && !selection.menuWanted) selection.presentMenu()
+        }
     }
 
     val nestedScrollConnection = object : NestedScrollConnection {
@@ -263,8 +453,18 @@ internal class TranscriptListScroller(
             if (source == NestedScrollSource.UserInput) {
                 selectionHoldsEnd = false
                 holdsEarlierHistory = false
+                pressY = null
                 glide?.cancel()
+                // A reader's scroll wins over any in-flight hold: stop re-pinning rows under their finger.
+                resizeHold?.cancel()
+                resizeHold = null
+                if (available.y > 0f) userDetached = true
             }
+            return Offset.Zero
+        }
+
+        override fun onPostScroll(consumed: Offset, available: Offset, source: NestedScrollSource): Offset {
+            if ((consumed.y < 0f || available.y < 0f) && isAtEnd) userDetached = false
             return Offset.Zero
         }
     }
@@ -288,6 +488,7 @@ internal class TranscriptListScroller(
         when (event) {
             is TranscriptBorrowedDrag.Event.Moved -> {
                 if (borrowedHeld) return
+                if (event.dy > 0f) userDetached = true
                 var run = borrowed
                 if (run == null) {
                     run = startBorrowedDrag()
@@ -312,6 +513,8 @@ internal class TranscriptListScroller(
             return null
         }
         glide?.cancel()
+        resizeHold?.cancel()
+        resizeHold = null
         selectionHoldsEnd = false
         holdsEarlierHistory = false
         val run = BorrowedDragRun()
@@ -330,6 +533,7 @@ internal class TranscriptListScroller(
                                 }
                             }
                         }
+                        if (isAtEnd) userDetached = false
                     }
                 }
                 finished = true

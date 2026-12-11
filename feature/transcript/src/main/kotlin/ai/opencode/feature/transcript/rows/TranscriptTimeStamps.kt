@@ -260,14 +260,28 @@ object TranscriptTimeStamps {
             setContext(context)
         }
 
+    /** The locale's hour cycle unless the device overrides it. */
+    private fun clockSkeleton(hour24: Boolean?): String = when (hour24) {
+        true -> "Hm"
+        false -> "hm"
+        null -> "jm"
+    }
+
+    /** When a usage limit comes back: the time alone when that is today, else “Jan 1, 12:00 AM”. */
+    fun reset(
+        at: Instant,
+        now: Instant,
+        zone: ZoneId = ZoneId.systemDefault(),
+        locale: Locale = appFormattingLocale(),
+        hour24: Boolean? = null,
+    ): String {
+        if (daysBetween(at, now, zone) == 0) return text(at, showsDay = false, now, zone, locale, hour24)
+        val format = format("MMMd" + clockSkeleton(hour24), zone, locale, DisplayContext.CAPITALIZATION_FOR_STANDALONE)
+        return format.format(Date.from(at))
+    }
+
     private fun uncachedText(time: Instant, showsDay: Boolean, now: Instant, zone: ZoneId, locale: Locale, hour24: Boolean?): String {
-        // The locale's hour cycle unless the device overrides it.
-        val skeleton = when (hour24) {
-            true -> "Hm"
-            false -> "hm"
-            null -> "jm"
-        }
-        val clockFormat = format(skeleton, zone, locale, DisplayContext.CAPITALIZATION_FOR_STANDALONE)
+        val clockFormat = format(clockSkeleton(hour24), zone, locale, DisplayContext.CAPITALIZATION_FOR_STANDALONE)
         // Writes the hour at its default digits (“8:24”, never “08:24”), where ICU's best pattern
         // for some locales pads it (de: “HH:mm”).
         (clockFormat as? SimpleDateFormat)?.let { it.applyPattern(it.toPattern().replace("HH", "H").replace("hh", "h")) }

@@ -1,5 +1,7 @@
 package ai.opencode.feature.drawer
 
+import ai.opencode.core.dependencies.Clock
+import ai.opencode.core.dependencies.TestClock
 import ai.opencode.core.testing.TestIsolationRule
 import ai.opencode.feature.drawer.HomeFeature.Action
 import ai.opencode.feature.drawer.HomeFeatureTestSupport.date
@@ -74,5 +76,27 @@ class HomeFeatureTestsUnread {
         }
         assertEquals(HomeFeature.State.Indicator.none, store.state.indicator(store.state.sessions[0]))
         store.finish()
+    }
+
+    @Test
+    fun openSessionReadsAgainWhenItsScreenBecomesVisible() = homeTest { h ->
+        val session = session("ses_open", "Open me", date(10), idle = 1_000, viewed = 1_000)
+        val state = h.state {
+            HomeFeature.State(server, snapshot(listOf(session))).copy(transcriptCache = mapOf(session.id to emptyList()))
+        }
+        val store = h.store(state) {
+            this[Clock] = TestClock()
+            this[OpenCodeClient] = OpenCodeClient.testValue.copy(viewSession = { _, _, _ -> throw OpenCodeClientError("Offline") })
+        }
+        store.exhaustive = false
+        store.send(Action.SessionTapped(session.id))
+        store.send(Action.detail(SessionFeature.Action.VisibilityChanged(false)))
+
+        store.send(Action.SnapshotRefreshed(snapshot(listOf(session.copy(updatedAt = date(20), idleMilliseconds = 2_000)))))
+        assertEquals(HomeFeature.State.Indicator.unread, store.state.indicator(store.state.sessions[0]))
+
+        store.send(Action.detail(SessionFeature.Action.VisibilityChanged(true)))
+        assertEquals(HomeFeature.State.Indicator.none, store.state.indicator(store.state.sessions[0]))
+        h.skipInFlightEffects()
     }
 }

@@ -52,7 +52,6 @@
     <string name="server_run_error_rate_limit">Досягнуто ліміту частоти запитів</string>
     <string name="server_run_error_quota">Досягнуто ліміту використання</string>
     <string name="server_run_error_auth">Провайдер відхилив ключ</string>
-    <string name="server_run_error_context_overflow">Сесія задовга для цієї моделі</string>
     <string name="server_run_error_invalid_request">Провайдер відхилив запит</string>
     <string name="server_run_error_overloaded">Модель перевантажена</string>
     <string name="server_run_error_internal">У провайдера виникла проблема</string>
@@ -62,6 +61,14 @@
     <string name="server_run_error_unavailable">Ця модель недоступна</string>
     <string name="server_run_error_unsupported_operation">Ця модель цього не підтримує</string>
     <string name="server_run_error_tool_execution">Помилка інструмента зупинила виконання</string>
+    <string name="server_run_error_free_limit">Ви використали сьогоднішні безкоштовні повідомлення.</string>
+    <string name="server_run_error_free_limit_reset">Ви використали сьогоднішні безкоштовні повідомлення. Вони оновляться о %1$s.</string>
+    <string name="server_run_error_go_limit">Ви досягли ліміту використання OpenCode Go.</string>
+    <string name="server_run_error_go_limit_reset">Ви досягли ліміту використання OpenCode Go. Він оновиться о %1$s.</string>
+    <string name="server_run_error_budget_limit">Бюджет робочого простору вичерпано · платні моделі на паузі до оновлення · безкоштовні моделі й далі працюють</string>
+    <string name="server_run_error_budget_limit_reset">Бюджет робочого простору вичерпано · платні моделі на паузі до %1$s · безкоштовні моделі й далі працюють</string>
+    <string name="server_run_error_model_budget_limit">Бюджет моделі вичерпано · ця модель на паузі до оновлення</string>
+    <string name="server_run_error_model_budget_limit_reset">Бюджет моделі вичерпано · ця модель на паузі до %1$s</string>
     <string name="server_run_error_other">Виконання зупинено через помилку</string>
     <string name="server_run_retry_in_seconds">%1$s · повторна спроба через %2$d с</string>
     <string name="server_run_retry_now">%1$s · повторна спроба</string>
@@ -119,7 +126,6 @@
     <!-- LiveConnection.kt -->
     <string name="server_error_pairing_expired">Цей код сполучення прострочений або вже використаний. Запустіть `opencode pair --remote` ще раз.</string>
     <string name="server_error_pairing_unsupported">Цей сервер не підтримує посилання для сполучення. Оновіть OpenCode на комп’ютері або додайте сервер вручну.</string>
-    <string name="server_error_notification_previews_need_https">Для зашифрованого попереднього перегляду сповіщень потрібне підключення до сервера через HTTPS.</string>
 
     <!-- LiveEvents.kt, LiveTransport.kt, LiveFiles.kt, MediaReferenceFetch.kt, SharedEvents.kt -->
     <string name="server_error_invalid_url">Введіть коректний URL сервера з HTTP або HTTPS.</string>
@@ -127,6 +133,7 @@
     <string name="server_error_http_status">Сервер повернув HTTP %1$d.</string>
     <string name="server_error_event_stream_http">Потік подій повернув HTTP %1$d.</string>
     <string name="server_error_event_stream_oversized_frame">Потік подій надіслав завеликий кадр.</string>
+    <string name="server_error_response_too_large">Відповідь сервера завелика для цього пристрою.</string>
     <string name="server_error_event_stream_ended">Потік подій завершився.</string>
     <string name="server_error_event_stream_server_failure">Потік подій повідомив про збій сервера.</string>
     <string name="server_tool_failed">Помилка інструмента</string>
@@ -135,7 +142,6 @@
     <!-- LiveFamily.kt, LiveSessions.kt, OpenCodeReadCache.kt -->
     <string name="server_error_load_projects_and_sessions">Не вдалося завантажити проєкти та сесії</string>
     <string name="server_error_load_session_family">Не вдалося завантажити групу пов’язаних сесій</string>
-    <string name="server_error_update_session">Не вдалося оновити сесію</string>
     <string name="server_error_load_session_ancestry">Не вдалося завантажити ланцюжок батьківських сесій активної сесії</string>
 
     <!-- LiveRequests.kt: a question settled elsewhere -->

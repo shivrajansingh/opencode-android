@@ -26,6 +26,8 @@ data class TranscriptUserMessage(
     /** Another session's agent or the parent agent sent it. */
     val source: OpenCodePromptSource? = null,
     val quotes: List<OpenCodeQuote> = emptyList(),
+    /** The objective a goal was set with, labelled Goal above its bubble. */
+    val isGoal: Boolean = false,
 ) {
     /**
      * The voice agent sent it on the user's behalf: a Voice message, with the prompt one long
@@ -68,6 +70,7 @@ data class TranscriptUserMessage(
     companion object {
         /** A user group made of exactly one prompt's text, images, and files. */
         fun from(entry: TranscriptEntry): TranscriptUserMessage? {
+            if (entry is TranscriptEntry.Single) return goal(entry.item)
             if (entry !is TranscriptEntry.UserGroup) return null
             val id = entry.userMessageID ?: return null
             var text = ""
@@ -101,6 +104,12 @@ data class TranscriptUserMessage(
                 source = input.input.source,
                 quotes = input.input.quotes,
             )
+        }
+
+        /** The objective a goal was set with, which reads as the user's own message. */
+        private fun goal(item: OpenCodeTranscriptItem): TranscriptUserMessage? {
+            val objective = (item as? OpenCodeTranscriptItem.Notice)?.goal ?: return null
+            return TranscriptUserMessage(item.id, objective, emptyList(), emptyList(), pending = null, isGoal = true)
         }
     }
 }

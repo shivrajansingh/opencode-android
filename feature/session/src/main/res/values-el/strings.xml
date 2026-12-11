@@ -8,6 +8,26 @@
     <string name="session_background_work_expanded_description">Αναπτυγμένο</string>
     <string name="session_background_work_open_subagent_label">Άνοιγμα συνεδρίας του υποπράκτορα</string>
     <string name="session_background_work_show_shell_label">Εμφάνιση εξόδου του κελύφους</string>
+    <!-- Goal capsule and panel -->
+    <string name="session_goal_show_label">Εμφάνιση στόχου</string>
+    <string name="session_goal_following">Παρακολούθηση στόχου</string>
+    <string name="session_goal_paused">Στόχος σε παύση</string>
+    <string name="session_goal_reached">Ο στόχος επιτεύχθηκε</string>
+    <string name="session_goal_pause">Παύση</string>
+    <string name="session_goal_resume">Συνέχιση</string>
+    <string name="session_goal_clear">Διαγραφή</string>
+    <string name="session_goal_command_failed">Αδυναμία ενημέρωσης του στόχου</string>
+    <string name="session_btw_show_label">Εμφάνιση παράπλευρων ερωτήσεων</string>
+    <string name="session_btw_summary">Παράπλευρες ερωτήσεις</string>
+    <string name="session_btw_summary_answering">Απαντά σε παράπλευρη ερώτηση</string>
+    <string name="session_btw_summary_unread">Νέα απάντηση σε παράπλευρη ερώτηση</string>
+    <string name="session_btw_summary_failed">Αδυναμία απάντησης σε παράπλευρη ερώτηση</string>
+    <string name="session_btw_show_answer">Εμφάνιση απάντησης</string>
+    <string name="session_btw_answering">Απαντά</string>
+    <string name="session_btw_failed">Αδυναμία απάντησης σε αυτή την ερώτηση</string>
+    <string name="session_btw_empty">Το μοντέλο απάντησε χωρίς κείμενο.</string>
+    <string name="session_btw_copy">Αντιγραφή απάντησης</string>
+    <string name="session_btw_forget">Αφαίρεση αυτής της ερώτησης</string>
     <!-- The session's images and videos, paged in the full-screen viewer -->
     <string name="session_visual_attached_image">Συνημμένη εικόνα</string>
     <string name="session_visual_tool_image">Εικόνα εργαλείου</string>
@@ -71,9 +91,6 @@
     <string name="session_sheet_cost">Κόστος</string>
     <string name="session_sheet_media">Πολυμέσα</string>
     <string name="session_sheet_media_value">Αρχεία και σύνδεσμοι</string>
-    <string name="session_always_notify">Ειδοποίηση πάντα</string>
-    <string name="session_always_notify_message_phone">Ειδοποίηση σε αυτό το κινητό όταν ολοκληρώνεται μια απάντηση, ακόμα κι αν το μήνυμα στάλθηκε από αλλού.</string>
-    <string name="session_always_notify_message_tablet">Ειδοποίηση σε αυτό το τάμπλετ όταν ολοκληρώνεται μια απάντηση, ακόμα κι αν το μήνυμα στάλθηκε από αλλού.</string>
     <string name="session_delete_session">Διαγραφή συνεδρίας</string>
     <string name="session_rename_placeholder">Τίτλος</string>
     <string name="session_auto_rename">Αυτόματη μετονομασία</string>
@@ -258,9 +275,6 @@
     <string name="session_sheet_fork_failed_title">Αδυναμία διακλάδωσης συνεδρίας</string>
     <string name="session_sheet_save_export_failed">Αδυναμία αποθήκευσης εξαγωγής</string>
     <string name="session_sheet_export_failed_title">Αδυναμία εξαγωγής συνεδρίας</string>
-    <string name="session_sheet_notifications_off_message">Ενεργοποιήστε πρώτα τις ειδοποιήσεις στις Ρυθμίσεις.</string>
-    <string name="session_sheet_always_notify_on_failed_title">Αδυναμία ενεργοποίησης της επιλογής «Ειδοποίηση πάντα»</string>
-    <string name="session_sheet_always_notify_off_failed_title">Αδυναμία απενεργοποίησης της επιλογής «Ειδοποίηση πάντα»</string>
 
     <!-- Attachments -->
     <string name="session_attachment_files_unsupported">Ο διακομιστής δεν υποστηρίζει αρχεία</string>

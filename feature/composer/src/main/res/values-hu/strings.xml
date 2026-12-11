@@ -163,6 +163,7 @@
     <string name="composer_autocomplete_skill">Képesség</string>
     <string name="composer_autocomplete_subagent">Alügynök</string>
     <string name="composer_autocomplete_command">Parancs</string>
+    <string name="composer_autocomplete_btw">Mellékkérdés feltevése</string>
     <string name="composer_autocomplete_no_matches">Nincs egyezés erre: „%1$s”</string>
     <string name="composer_autocomplete_skill_description">Képesség, %1$s</string>
     <string name="composer_autocomplete_subagent_description">Alügynök, %1$s</string>
@@ -187,8 +188,6 @@
     <!-- File attachments -->
     <string name="composer_file_uploading_description">Feltöltés, %1$s</string>
     <!-- Diff preview -->
-    <string name="composer_diff_added_description">Hozzáadva: %1$s</string>
-    <string name="composer_diff_removed_description">Eltávolítva: %1$s</string>
     <!-- Request dock -->
     <string name="composer_request_dismiss_failed">Nem sikerült elvetni a kérést</string>
     <string name="composer_request_answer_failed">Nem sikerült elküldeni a választ</string>

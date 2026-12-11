@@ -7,6 +7,8 @@
 
     <!-- Appearance › Themes -->
     <string name="settings_themes_title">থিম</string>
+    <string name="settings_themes_search_placeholder">থিম অনুসন্ধান করুন</string>
+    <string name="settings_themes_no_matches">মিলে যাওয়া কোনো থিম নেই</string>
     <string name="settings_themes_preview_description">ট্রান্সক্রিপ্টের পূর্বরূপ</string>
     <string name="settings_themes_preview_user_message">সেশনের পর্দা আরও ভালো করতে সাহায্য করুন। যা খুঁজে পান তা দেখান আর পরিবর্তনগুলো বুঝিয়ে দিন।</string>
     <string name="settings_themes_preview_reply">%1$s-এ লেআউটের সমস্যাটি পেয়েছি। ট্রান্সক্রিপ্ট আর কম্পোজার পর্দার উচ্চতা ভাগ করে নেয়, তাই কীবোর্ড খুলে চাপের মধ্যে লেআউট পরীক্ষা করা যায়।</string>
@@ -50,29 +52,41 @@
 
     <!-- Notifications -->
     <string name="settings_notifications_title">বিজ্ঞপ্তি</string>
-    <string name="settings_notifications_device_header">এই %1$s</string>
-    <string name="settings_notifications_device_footer">বিজ্ঞপ্তি একটি রিলের মাধ্যমে আসে, যা কিছুই সংরক্ষণ করে না। শুধু এই %1$s-এ শুরু করা সেশনের বিজ্ঞপ্তি এখানে আসে।</string>
-    <string name="settings_notifications_allow">বিজ্ঞপ্তির অনুমতি দিন</string>
+    <string name="settings_notifications_notify_about">বিজ্ঞপ্তির বিষয়</string>
+    <string name="settings_notifications_level_all">সবকিছু</string>
+    <string name="settings_notifications_level_attention">শুধু আমাকে প্রয়োজন হলে</string>
+    <string name="settings_notifications_off_footer">কোনো সেশন শেষ হলে, প্রশ্ন করলে বা অনুমতির প্রয়োজন হলে বিজ্ঞপ্তি পান।</string>
+    <string name="settings_notifications_blocked_footer">Android সেটিংসে OpenCode-এর জন্য বিজ্ঞপ্তি বন্ধ করা আছে।</string>
+    <string name="settings_notifications_unsupported_footer">এই সার্ভার বিজ্ঞপ্তি সমর্থন করে না। আপনার কম্পিউটারে OpenCode আপডেট করুন।</string>
     <string name="settings_notifications_open_android_settings">Android সেটিংস খুলুন</string>
-    <string name="settings_notifications_turn_on">বিজ্ঞপ্তি চালু করুন</string>
-    <string name="settings_notifications_server_header">সার্ভার</string>
-    <string name="settings_notifications_set_up_footer">একটি সেশন খুলবে, যেখানে OpenCode-কে প্লাগইন ইনস্টল করতে বলা হবে। বার্তাটি পাঠিয়ে আবার পরীক্ষা করুন।</string>
-    <string name="settings_notifications_plugin_needed_footer">সার্ভারে OpenCode notify প্লাগইন দরকার।</string>
-    <string name="settings_notifications_notify_plugin">Notify প্লাগইন</string>
-    <string name="settings_notifications_plugin_installed">ইনস্টল করা আছে</string>
-    <string name="settings_notifications_plugin_not_running">চলছে না</string>
-    <string name="settings_notifications_plugin_not_installed">ইনস্টল করা নেই</string>
-    <string name="settings_notifications_plugin_check_failed">অবস্থা পরীক্ষা করা যায়নি</string>
-    <string name="settings_notifications_set_up">OpenCode দিয়ে সেটআপ করুন</string>
-    <string name="settings_notifications_check_again">আবার পরীক্ষা করুন</string>
 
     <!-- Sessions -->
     <string name="settings_sessions_title">সেশন</string>
     <string name="settings_sessions_composer_header">কম্পোজার</string>
     <string name="settings_sessions_return_key_sends">রিটার্ন কী দিয়ে পাঠান</string>
+    <string name="settings_sessions_dictation">শ্রুতিলিখন</string>
+    <string name="settings_sessions_transcript_header">ট্রান্সক্রিপ্ট</string>
+    <string name="settings_sessions_verbosity">বিবরণের মাত্রা</string>
+    <string name="settings_sessions_verbosity_low">কম</string>
+    <string name="settings_sessions_verbosity_medium">মাঝারি</string>
+    <string name="settings_sessions_verbosity_high">বেশি</string>
+    <string name="settings_sessions_verbosity_low_summary">টুল কলগুলো এক লাইনে গুটিয়ে থাকে।</string>
+    <string name="settings_sessions_verbosity_medium_summary">প্রতিটি টুল কল আলাদা লাইনে দেখায়।</string>
+    <string name="settings_sessions_verbosity_high_summary">শেল কমান্ড, সম্পাদনা ও চিন্তাভাবনার বিবরণও দেখায়।</string>
+    <string name="settings_sessions_show_thinking">চিন্তা দেখান</string>
     <string name="settings_sessions_new_sessions_header">নতুন সেশন</string>
     <string name="settings_sessions_server_default">সার্ভারের ডিফল্ট</string>
     <string name="settings_sessions_default_agent">ডিফল্ট এজেন্ট</string>
+    <string name="settings_sessions_list_header">সেশন তালিকা</string>
+    <string name="settings_sessions_group_by">গোষ্ঠীবদ্ধ করুন</string>
+    <string name="settings_sessions_open_sessions">খোলা সেশন</string>
+    <string name="settings_sessions_open_sessions_footer">খোলা সেশন চালু থাকলে আপনি যে সেশনগুলো খোলেন, বন্ধ না করা পর্যন্ত সেগুলো তালিকার ওপরে থাকে।</string>
+    <string name="settings_sessions_servers_header">যেখান থেকে সেশন দেখাবেন</string>
+    <string name="settings_sessions_servers_footer">সেশন তালিকায় আপনার অন্যান্য সার্ভারের সেশনও দেখানো হয়। কোনোটি খুললে সেটির সার্ভারে সুইচ হয়।</string>
+    <plurals name="settings_sessions_servers_show_all">
+        <item quantity="one">সব %1$dটি সার্ভার দেখান</item>
+        <item quantity="other">সব %1$dটি সার্ভার দেখান</item>
+    </plurals>
 
     <!-- Shared values -->
     <string name="settings_value_on">চালু</string>
@@ -126,6 +140,7 @@
     <!-- Voice › API Key -->
     <string name="settings_voice_account_title">আপনার OpenAI অ্যাকাউন্ট</string>
     <string name="settings_voice_account_place">এই ফোনে</string>
+    <string name="settings_voice_account_place_tablet">এই ট্যাবলেটে</string>
     <string name="settings_voice_account_key_footer">কলে সার্ভারের বদলে আপনার OpenAI অ্যাকাউন্ট ব্যবহার হয়।</string>
     <string name="settings_voice_account_use_for_calls">কলে ব্যবহার করুন</string>
 

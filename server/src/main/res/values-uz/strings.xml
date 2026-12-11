@@ -40,7 +40,6 @@
     <string name="server_run_error_rate_limit">So‘rovlar chegarasiga yetildi</string>
     <string name="server_run_error_quota">Foydalanish chegarasiga yetildi</string>
     <string name="server_run_error_auth">Provayder API kalitini rad etdi</string>
-    <string name="server_run_error_context_overflow">Sessiya bu model uchun juda uzun</string>
     <string name="server_run_error_invalid_request">Provayder so‘rovni rad etdi</string>
     <string name="server_run_error_overloaded">Model haddan tashqari band</string>
     <string name="server_run_error_internal">Provayderda muammo yuz berdi</string>
@@ -50,6 +49,14 @@
     <string name="server_run_error_unavailable">Bu model mavjud emas</string>
     <string name="server_run_error_unsupported_operation">Bu model buni bajara olmaydi</string>
     <string name="server_run_error_tool_execution">Vosita xatosi tufayli ish to‘xtadi</string>
+    <string name="server_run_error_free_limit">Bugungi bepul xabarlarni ishlatib bo‘ldingiz.</string>
+    <string name="server_run_error_free_limit_reset">Bugungi bepul xabarlarni ishlatib bo‘ldingiz. Ular %1$s da yangilanadi.</string>
+    <string name="server_run_error_go_limit">OpenCode Go foydalanish chegarasiga yetdingiz.</string>
+    <string name="server_run_error_go_limit_reset">OpenCode Go foydalanish chegarasiga yetdingiz. %1$s da yangilanadi.</string>
+    <string name="server_run_error_budget_limit">Ish maydoni byudjetiga yetildi · pulli modellar byudjet yangilanguncha pauzada · bepul modellar hamon ishlaydi</string>
+    <string name="server_run_error_budget_limit_reset">Ish maydoni byudjetiga yetildi · pulli modellar %1$s gacha pauzada · bepul modellar hamon ishlaydi</string>
+    <string name="server_run_error_model_budget_limit">Model byudjetiga yetildi · bu model byudjet yangilanguncha pauzada</string>
+    <string name="server_run_error_model_budget_limit_reset">Model byudjetiga yetildi · bu model %1$s gacha pauzada</string>
     <string name="server_run_error_other">Xato tufayli ish to‘xtadi</string>
     <string name="server_run_retry_in_seconds">%1$s · %2$d soniyadan keyin qayta urinish</string>
     <string name="server_run_retry_now">%1$s · qayta urinish</string>
@@ -107,7 +114,6 @@
     <!-- LiveConnection.kt -->
     <string name="server_error_pairing_expired">Bu ulash kodining muddati tugagan yoki u allaqachon ishlatilgan. `opencode pair --remote` buyrug‘ini qayta ishga tushiring.</string>
     <string name="server_error_pairing_unsupported">Bu server ulash havolalarini qo‘llamaydi. Kompyuteringizdagi OpenCode ilovasini yangilang yoki serverni qo‘lda kiriting.</string>
-    <string name="server_error_notification_previews_need_https">Shifrlangan bildirishnomalarni oldindan ko‘rish uchun serverga HTTPS orqali ulanish kerak.</string>
 
     <!-- LiveEvents.kt, LiveTransport.kt, LiveFiles.kt, MediaReferenceFetch.kt, SharedEvents.kt -->
     <string name="server_error_invalid_url">Serverning yaroqli HTTP yoki HTTPS URL manzilini kiriting.</string>
@@ -115,6 +121,7 @@
     <string name="server_error_http_status">Server HTTP %1$d javobini qaytardi.</string>
     <string name="server_error_event_stream_http">Hodisalar oqimi HTTP %1$d javobini qaytardi.</string>
     <string name="server_error_event_stream_oversized_frame">Hodisalar oqimi juda katta kadr yubordi.</string>
+    <string name="server_error_response_too_large">Server javobi bu qurilma uchun juda katta.</string>
     <string name="server_error_event_stream_ended">Hodisalar oqimi tugadi.</string>
     <string name="server_error_event_stream_server_failure">Hodisalar oqimi serverdagi xato haqida xabar berdi.</string>
     <string name="server_tool_failed">Vosita ishi muvaffaqiyatsiz tugadi</string>
@@ -123,7 +130,6 @@
     <!-- LiveFamily.kt, LiveSessions.kt, OpenCodeReadCache.kt -->
     <string name="server_error_load_projects_and_sessions">Loyihalar va seanslarni yuklab bo‘lmadi</string>
     <string name="server_error_load_session_family">Sessiya guruhini yuklab bo‘lmadi</string>
-    <string name="server_error_update_session">Sessiyani yangilab bo‘lmadi</string>
     <string name="server_error_load_session_ancestry">Faol sessiyaning ajdod sessiyalarini yuklab bo‘lmadi</string>
 
     <!-- LiveRequests.kt: a question settled elsewhere -->

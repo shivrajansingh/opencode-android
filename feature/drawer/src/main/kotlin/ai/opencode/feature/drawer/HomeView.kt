@@ -1,10 +1,5 @@
 package ai.opencode.feature.drawer
 
-import androidx.compose.animation.core.tween
-import androidx.compose.animation.fadeIn
-import ai.opencode.feature.settings.onboarding.WelcomeView
-import ai.opencode.feature.settings.onboarding.WelcomeFeature
-import androidx.compose.ui.graphics.painter.Painter
 import ai.opencode.devtools.traces.TraceUploadsHost
 import ai.opencode.core.store.rememberScope
 import ai.opencode.core.dependencies.dependency
@@ -40,8 +35,6 @@ import ai.opencode.feature.drawer.style.DrawerMetrics
 import ai.opencode.feature.voice.FloatingCallWindow
 import ai.opencode.feature.voice.VoiceRoutePreferences
 import ai.opencode.feature.voice.VoiceStoreOf
-import androidx.compose.animation.AnimatedVisibility
-import androidx.compose.animation.fadeOut
 import androidx.compose.foundation.layout.WindowInsets
 import androidx.compose.foundation.layout.displayCutout
 import androidx.compose.foundation.layout.systemBars
@@ -60,6 +53,7 @@ import ai.opencode.core.store.Reduced
 import ai.opencode.core.store.Reducer
 import ai.opencode.core.store.Store
 import ai.opencode.feature.media.BrowserFeature
+import ai.opencode.feature.session.ComposerTunables
 import ai.opencode.feature.session.SessionBrowserPage
 import ai.opencode.feature.session.ServerConnectionNotice
 import ai.opencode.feature.session.SessionListContext
@@ -109,17 +103,16 @@ import kotlinx.coroutines.flow.drop
 import kotlinx.coroutines.flow.map
 
 /**
- * One server's Home. A window at least [SidebarMetrics.minimumWindowWidth] wide lists the sessions
- * in a sidebar beside the session; anything narrower slides the phone's drawer under it. Per-frame
- * drawer motion never recomposes this view: the container's plain objects own it, and only settled
- * open/shut reaches the reducer.
+ * One server's Home. A window at least [SidebarMetrics.minimumWindowWidth] wide and
+ * [SidebarMetrics.minimumWindowHeight] tall lists the sessions in a sidebar beside the session;
+ * anything smaller slides the phone's drawer under it. Per-frame drawer motion never recomposes
+ * this view: the container's plain objects own it, and only settled open/shut reaches the reducer.
  */
 @Composable
 fun HomeView(
     store: StoreOf<HomeFeature.State, HomeFeature.Action>,
     modifier: Modifier = Modifier,
     initiallyOpenDrawer: Boolean = false,
-    welcomeMark: Painter? = null,
 ) {
     val view = rememberHomeViewState(store, initiallyOpenDrawer)
     val reducedMotion = rememberReduceMotion()
@@ -129,30 +122,31 @@ fun HomeView(
 
     val settingsShown by store.observe { it.settings != null }
     val settingsAtRoot by store.observe { it.settings?.path?.isEmpty() ?: true }
-    SettingsPresentation(
-        isShown = settingsShown,
-        atRoot = settingsAtRoot,
-        // At the root Back closes Settings (`SettingsDelegate.Close`, which Home handles).
-        onClose = { store.send(HomeFeature.Action.SettingsScreen(PresentationAction.Presented(SettingsFeature.Action.BackTapped))) },
-        settings = { HomeSettings(store) },
-        modifier = modifier,
-    ) {
-        ai.opencode.feature.composer.OpenCodeSheetHost {
-            BoxWithConstraints(Modifier.fillMaxSize()) {
-                // An iPad-wide window lists the sessions in a sidebar beside the session; anything
-                // narrower slides the phone's drawer under it.
-                val usesSidebar = maxWidth >= SidebarMetrics.minimumWindowWidth
-                // Android: Material's modal drawer width (at most 360 dp, leaving 56 dp of the
-                // session beside it to tap shut).
-                val drawerWidth = if (usesSidebar) SidebarMetrics.width else min(maxWidth - 56.dp, 360.dp)
-                SideEffect { view.usesSidebar = usesSidebar }
-                if (hasDetail) HomeLayout(store, view, usesSidebar, drawerWidth, reducedMotion)
-                HomeSidebarEffects(store, view, usesSidebar)
+    BoxWithConstraints(modifier.fillMaxSize()) {
+        // A large window lists the sessions in a sidebar beside the session and floats
+        // Settings over them; anything smaller slides the phone's drawer under it.
+        val usesSidebar = maxWidth >= SidebarMetrics.minimumWindowWidth && maxHeight >= SidebarMetrics.minimumWindowHeight
+        // Android: Material's modal drawer width (at most 360 dp, leaving 56 dp of the
+        // session beside it to tap shut).
+        val drawerWidth = if (usesSidebar) SidebarMetrics.width else min(maxWidth - 56.dp, 360.dp)
+        SettingsPresentation(
+            isShown = settingsShown,
+            atRoot = settingsAtRoot,
+            // At the root Back closes Settings (`SettingsDelegate.Close`, which Home handles).
+            onClose = { store.send(HomeFeature.Action.SettingsScreen(PresentationAction.Presented(SettingsFeature.Action.BackTapped))) },
+            floating = usesSidebar,
+            settings = { HomeSettings(store) },
+        ) {
+            ai.opencode.feature.composer.OpenCodeSheetHost {
+                Box(Modifier.fillMaxSize()) {
+                    SideEffect { view.usesSidebar = usesSidebar }
+                    if (hasDetail) HomeLayout(store, view, usesSidebar, drawerWidth, reducedMotion)
+                    HomeSidebarEffects(store, view, usesSidebar)
+                }
             }
         }
     }
     HomeSettingsBack(store)
-    HomeWelcome(store, welcomeMark)
     HomeFloatingCallWindow(store)
     HomeLifecycle(store, view)
     // Hosted on Home, so deletes from the session's own menu confirm too.
@@ -250,11 +244,13 @@ private fun HomeLayout(
         isContentPushed = pushed,
         isSheetPresented = settingsShown || sheetPresented,
         content = {
-            HomeSessionStack(store, view, usesSidebar, onCatchUpOpen = {
-                controller.captureCardThen {
-                    if (store.state.catchUp != null) store.send(HomeFeature.Action.catchUpOpenTapped)
-                }
-            })
+            ai.opencode.feature.composer.OpenCodeSheetPane(ComposerTunables.horizontalMargin.dp, Modifier.fillMaxSize()) {
+                HomeSessionStack(store, view, usesSidebar, onCatchUpOpen = {
+                    controller.captureCardThen {
+                        if (store.state.catchUp != null) store.send(HomeFeature.Action.catchUpOpenTapped)
+                    }
+                })
+            }
         },
         // The drawer's panel; Home hosts the delete confirmation. The drawer's selection reaches
         // the rows' checks, which wave out from the held row.
@@ -281,7 +277,7 @@ private fun HomeLayout(
 
 /**
  * The floating call's window: a floating call stays put above everything while the card slides,
- * sessions change and Settings, Welcome or a sheet opens: the call belongs to the root session, and
+ * sessions change and Settings or a sheet opens: the call belongs to the root session, and
  * its orb has a window of its own. Only while the call doesn't show its card (`call.flatMap {
  * $0.phase.showsCard ? nil: $0 }`); a failed or dropped call hands over to its card, and the window
  * fades the orb.
@@ -485,7 +481,7 @@ internal fun serverConnectionAction(action: ServerConnectionNotice.Action, serve
 
 /**
  * The session header's drawer button: opens the drawer, or toggles the sidebar beside a wide
- * window.
+ * window, with no dot while the sidebar shows the sessions it would point to.
  */
 @Composable
 private fun HomeDrawerButton(
@@ -493,9 +489,12 @@ private fun HomeDrawerButton(
     view: HomeViewState,
     usesSidebar: Boolean,
 ) {
+    val isSidebarShown by store.observe { it.isSidebarShown }
+    val sidebarShown = if (usesSidebar) isSidebarShown else null
     val badge by store.observe { if (it.catchUp != null) null else it.drawerBadge(excluding = it.sessionDetail?.session?.id) }
     DrawerButton(
-        badge = badge,
+        badge = if (sidebarShown == true) null else badge,
+        sidebarShown = sidebarShown,
         onOpenSessions = {
             if (usesSidebar) {
                 store.send(HomeFeature.Action.Settings(HomeSettingsFeature.Action.SidebarToggled))
@@ -608,7 +607,12 @@ internal class CatchUpPreviewStores {
 private fun HomeSidebarEffects(store: StoreOf<HomeFeature.State, HomeFeature.Action>, view: HomeViewState, usesSidebar: Boolean) {
     val opensDrawerForPairing by store.observe { it.opensDrawerForPairing }
     LaunchedEffect(usesSidebar) {
-        if (usesSidebar) view.isSessionDrawerPresented = false
+        if (usesSidebar) {
+            view.isSessionDrawerPresented = false
+        } else if (view.search.isSearching) {
+            // The sidebar became the closed drawer, and search ends with the drawer.
+            view.endSearch()
+        }
         store.send(HomeFeature.Action.DrawerLabelAvailabilityChanged(!usesSidebar))
     }
     // A computer just paired: open its sessions as the drawer button does.
@@ -641,7 +645,7 @@ internal fun HomeLifecycle(store: StoreOf<HomeFeature.State, HomeFeature.Action>
         if (startedServerID[0] == serverID) return@LaunchedEffect
         startedServerID[0] = serverID
         store.send(HomeFeature.Action.Task)
-        store.send(HomeFeature.Action.NotificationSettingsRequested)
+        store.send(HomeFeature.Action.Notifications(HomeNotificationsFeature.Action.SettingsRequested))
     }
     val firstServer = remember { mutableStateOf<String?>(null) }
     LaunchedEffect(serverID) {
@@ -694,7 +698,7 @@ internal fun HomeLifecycle(store: StoreOf<HomeFeature.State, HomeFeature.Action>
                     if (!leftActive[0]) return@LifecycleEventObserver
                     leftActive[0] = false
                     currentStore.send(HomeFeature.Action.SceneBecameActive)
-                    currentStore.send(HomeFeature.Action.NotificationSettingsRequested)
+                    currentStore.send(HomeFeature.Action.Notifications(HomeNotificationsFeature.Action.SettingsRequested))
                 }
                 Lifecycle.Event.ON_PAUSE -> {
                     leftActive[0] = true
@@ -730,30 +734,6 @@ private fun HomeSettings(store: StoreOf<HomeFeature.State, HomeFeature.Action>) 
     }
     CompositionLocalProvider(LocalAppearanceTranscriptPreview provides AppearanceTranscriptPreviewRows) { SettingsView(settings) }
 }
-
-/**
- * Show Welcome: the first-run welcome, faded in over Settings and Home, never a cover, so pairing's
- * scanner and the server form still present over it from the root. Close (and Back) dismiss it.
- * [mark] is the app mark, from `:app`'s resources.
- */
-@Composable
-private fun HomeWelcome(store: StoreOf<HomeFeature.State, HomeFeature.Action>, mark: Painter?) {
-    val shown by store.observe { it.welcome != null }
-    val dismiss = { store.send(HomeFeature.Action.Welcome(PresentationAction.Dismiss)) }
-    val welcome = remember(store) {
-        var last: WelcomeFeature.State? = null
-        store.scope<HomeFeature.State, HomeFeature.Action, WelcomeFeature.State, WelcomeFeature.Action>(
-            state = { home -> home.welcome?.also { last = it } ?: last ?: WelcomeFeature.State(isPreview = true) },
-            action = { HomeFeature.Action.Welcome(PresentationAction.Presented(it)) },
-        )
-    }
-    AnimatedVisibility(shown, enter = fadeIn(tween(WELCOME_FADE_MS)), exit = fadeOut(tween(WELCOME_FADE_MS))) {
-        BackHandler(onBack = dismiss)
-        WelcomeView(welcome, progress = null, problem = null, mark = mark, onClose = dismiss)
-    }
-}
-
-private const val WELCOME_FADE_MS = 300
 
 /**
  * Back closes Settings at its root, not what waits beneath it. `:feature:settings`'

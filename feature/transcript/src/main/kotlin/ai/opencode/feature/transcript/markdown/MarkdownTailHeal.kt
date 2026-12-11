@@ -60,7 +60,8 @@ object MarkdownTailHeal {
         var first = lines.size - 1
         // A table row heals only its last cell.
         if (lastTrimmed.startsWith("|")) {
-            val bar = last.lastIndexOf('|')
+            var bar = last.lastIndexOf('|')
+            while (bar > 0 && last[bar - 1] == '\\') bar = last.lastIndexOf('|', bar - 1)
             if (bar < 0) return null
             return starts[first] + bar + 1
         }

@@ -102,6 +102,7 @@
 
     <!-- Message menus -->
     <string name="transcript_message_select">Välj</string>
+    <string name="transcript_goal_label">Mål</string>
     <string name="transcript_pending_send_now">Skicka nu</string>
     <string name="transcript_pending_move_to_queue">Flytta till kön</string>
     <string name="transcript_message_revert_to_here">Återställ meddelandet</string>
@@ -132,6 +133,12 @@
     <string name="transcript_tool_search">sök %1$s</string>
     <string name="transcript_tool_search_quoted">sök ”%1$s”</string>
     <string name="transcript_tool_group_updates">Uppdateringar</string>
+    <string name="transcript_thought">Tanke</string>
+    <string name="transcript_thinking">Tänker</string>
+    <plurals name="transcript_thought_count">
+        <item quantity="one">%1$d tanke</item>
+        <item quantity="other">%1$d tankar</item>
+    </plurals>
     <plurals name="transcript_tool_group_used">
         <item quantity="one">Använde %1$d verktyg</item>
         <item quantity="other">Använde %1$d verktyg</item>

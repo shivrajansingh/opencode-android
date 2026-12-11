@@ -7,6 +7,8 @@
 
     <!-- Appearance › Themes -->
     <string name="settings_themes_title">Temes</string>
+    <string name="settings_themes_search_placeholder">Cerca temes</string>
+    <string name="settings_themes_no_matches">No hi ha temes coincidents</string>
     <string name="settings_themes_preview_description">Vista prèvia de la transcripció</string>
     <string name="settings_themes_preview_user_message">Ajuda\'m a millorar la pantalla de la sessió. Mostra\'m què trobes i explica els canvis.</string>
     <string name="settings_themes_preview_reply">He trobat el problema de disposició a %1$s. La transcripció i el redactor comparteixen l\'alçada disponible, així que el teclat va bé per posar-los a prova.</string>
@@ -51,29 +53,42 @@
 
     <!-- Notifications -->
     <string name="settings_notifications_title">Notificacions</string>
-    <string name="settings_notifications_device_header">Aquest %1$s</string>
-    <string name="settings_notifications_device_footer">Les notificacions passen per un intermediari que no desa res. Només rep notificacions de les sessions iniciades en aquest %1$s.</string>
-    <string name="settings_notifications_allow">Permet les notificacions</string>
+    <string name="settings_notifications_notify_about">Notifica sobre</string>
+    <string name="settings_notifications_level_all">Tot</string>
+    <string name="settings_notifications_level_attention">Només quan em necessiti</string>
+    <string name="settings_notifications_off_footer">Rep una notificació quan una sessió acabi, faci una pregunta o necessiti permís.</string>
+    <string name="settings_notifications_blocked_footer">Les notificacions d\'OpenCode estan desactivades a la configuració d\'Android.</string>
+    <string name="settings_notifications_unsupported_footer">Aquest servidor no admet notificacions. Actualitza OpenCode al teu ordinador.</string>
     <string name="settings_notifications_open_android_settings">Obre la configuració d\'Android</string>
-    <string name="settings_notifications_turn_on">Activa les notificacions</string>
-    <string name="settings_notifications_server_header">Servidor</string>
-    <string name="settings_notifications_set_up_footer">Obre una sessió amb una petició perquè OpenCode instal·li el connector. Envia-la i torna-ho a comprovar.</string>
-    <string name="settings_notifications_plugin_needed_footer">El servidor necessita el connector notify d\'OpenCode.</string>
-    <string name="settings_notifications_notify_plugin">Connector notify</string>
-    <string name="settings_notifications_plugin_installed">Instal·lat</string>
-    <string name="settings_notifications_plugin_not_running">No està en execució</string>
-    <string name="settings_notifications_plugin_not_installed">No instal·lat</string>
-    <string name="settings_notifications_plugin_check_failed">No s\'ha pogut comprovar l\'estat</string>
-    <string name="settings_notifications_set_up">Configura amb OpenCode</string>
-    <string name="settings_notifications_check_again">Torna-ho a comprovar</string>
 
     <!-- Sessions -->
     <string name="settings_sessions_title">Sessions</string>
     <string name="settings_sessions_composer_header">Redactor</string>
     <string name="settings_sessions_return_key_sends">Envia amb la tecla de retorn</string>
+    <string name="settings_sessions_dictation">Dictat</string>
+    <string name="settings_sessions_transcript_header">Transcripció</string>
+    <string name="settings_sessions_verbosity">Nivell de detall</string>
+    <string name="settings_sessions_verbosity_low">Baix</string>
+    <string name="settings_sessions_verbosity_medium">Mitjà</string>
+    <string name="settings_sessions_verbosity_high">Alt</string>
+    <string name="settings_sessions_verbosity_low_summary">Les crides d\'eines s\'agrupen en una sola línia.</string>
+    <string name="settings_sessions_verbosity_medium_summary">Cada crida d\'eina té la seva pròpia línia.</string>
+    <string name="settings_sessions_verbosity_high_summary">Les ordres de shell, les edicions i els pensaments també mostren els detalls.</string>
+    <string name="settings_sessions_show_thinking">Mostra el pensament</string>
     <string name="settings_sessions_new_sessions_header">Noves sessions</string>
     <string name="settings_sessions_server_default">Per defecte del servidor</string>
     <string name="settings_sessions_default_agent">Agent per defecte</string>
+    <string name="settings_sessions_list_header">Llista de sessions</string>
+    <string name="settings_sessions_group_by">Agrupa per</string>
+    <string name="settings_sessions_open_sessions">Sessions obertes</string>
+    <string name="settings_sessions_open_sessions_footer">«Sessions obertes» manté les sessions que obres a dalt de la llista fins que les tanquis.</string>
+    <string name="settings_sessions_servers_header">Mostra les sessions de</string>
+    <string name="settings_sessions_servers_footer">La llista de sessions també mostra sessions dels teus altres servidors. Si n\'obres una, es canvia al seu servidor.</string>
+    <plurals name="settings_sessions_servers_show_all">
+        <item quantity="one">Mostra %1$d servidor</item>
+        <item quantity="many">Mostra tots els %1$d servidors</item>
+        <item quantity="other">Mostra tots els %1$d servidors</item>
+    </plurals>
 
     <!-- Shared values -->
     <string name="settings_value_on">Activat</string>
@@ -128,6 +143,7 @@
     <!-- Voice › API Key -->
     <string name="settings_voice_account_title">El teu compte d\'OpenAI</string>
     <string name="settings_voice_account_place">En aquest mòbil</string>
+    <string name="settings_voice_account_place_tablet">En aquesta tauleta</string>
     <string name="settings_voice_account_key_footer">Les trucades fan servir el teu compte d\'OpenAI en lloc d\'un servidor.</string>
     <string name="settings_voice_account_use_for_calls">Fes servir per a trucades</string>
 

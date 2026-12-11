@@ -46,6 +46,12 @@
     <!-- Section headers, shortcut rows and list footer -->
     <string name="drawer_section_pinned">Rögzített</string>
     <string name="drawer_section_recents">Legutóbbiak</string>
+    <string name="drawer_section_open">Nyitott</string>
+    <string name="drawer_section_today">Ma</string>
+    <string name="drawer_section_older">Régebbi</string>
+    <string name="drawer_show_all">Összes megjelenítése</string>
+    <string name="drawer_all_projects">Minden projekt</string>
+    <string name="drawer_new_session_in_project">Új munkamenet a projektben: %1$s</string>
     <plurals name="drawer_catch_up_session_count">
         <item quantity="one">%1$d munkamenet</item>
         <item quantity="other">%1$d munkamenet</item>
@@ -81,6 +87,8 @@
 
     <!-- Drawer button -->
     <string name="drawer_button_open_sessions_description">Munkamenetek megnyitása</string>
+    <string name="drawer_button_hide_sidebar_description">Oldalsáv elrejtése</string>
+    <string name="drawer_button_show_sidebar_description">Oldalsáv megjelenítése</string>
     <string name="drawer_button_attention_state">Egy munkamenet beavatkozást igényel</string>
     <string name="drawer_button_unread_state">Olvasatlan munkamenetek</string>
 
@@ -129,8 +137,6 @@
     <string name="drawer_row_unsent_sending_state">Küldés</string>
 
     <!-- Errors -->
-    <string name="drawer_notifications_request_error">Nem sikerült engedélyt kérni. Próbálja újra.</string>
-    <string name="drawer_notifications_open_settings_error">Nem sikerült megnyitni a beállításokat. Nyissa meg az Android beállításait, és válassza az Értesítések → OpenCode lehetőséget.</string>
     <string name="drawer_delete_session_error">Nem sikerült törölni: „%1$s”</string>
     <plurals name="drawer_delete_sessions_error">
         <item quantity="one">Nem sikerült törölni %1$d munkamenetet</item>
@@ -169,4 +175,9 @@
     <!-- Appearance settings transcript preview -->
     <string name="drawer_appearance_preview_user_text">Segítsen javítani a munkamenet képernyőjén. Mutassa meg, mit talál, és magyarázza el a változtatásokat.</string>
     <string name="drawer_appearance_preview_assistant_text">Megtaláltam az elrendezési hibát a `SessionView.swift` fájlban. Az átirat és az üzenetszerkesztő osztozik a rendelkezésre álló magasságon, így a billentyűzettel jól tesztelhető az elrendezés.</string>
+    <string name="drawer_appearance_preview_changes_heading">Amin változtatnék</string>
+    <string name="drawer_appearance_preview_change_composer">Az üzenetszerkesztő maradjon a billentyűzet fölött.</string>
+    <string name="drawer_appearance_preview_change_scroll">A görgetési pozíció maradjon meg a szöveg érkezésekor.</string>
+    <string name="drawer_appearance_preview_change_tools">Az **eszközök előrehaladása** legyen könnyen áttekinthető.</string>
+    <string name="drawer_notifications_change_error">Nem sikerült módosítani az értesítéseket. Próbálja újra.</string>
 </resources>

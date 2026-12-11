@@ -166,6 +166,7 @@
     <string name="composer_autocomplete_skill">Competenza</string>
     <string name="composer_autocomplete_subagent">Subagente</string>
     <string name="composer_autocomplete_command">Comando</string>
+    <string name="composer_autocomplete_btw">Fai una domanda a parte</string>
     <string name="composer_autocomplete_no_matches">Nessuna corrispondenza per “%1$s”</string>
     <string name="composer_autocomplete_skill_description">Competenza, %1$s</string>
     <string name="composer_autocomplete_subagent_description">Subagente, %1$s</string>
@@ -190,8 +191,6 @@
     <!-- File attachments -->
     <string name="composer_file_uploading_description">Caricamento, %1$s</string>
     <!-- Diff preview -->
-    <string name="composer_diff_added_description">Aggiunto: %1$s</string>
-    <string name="composer_diff_removed_description">Rimosso: %1$s</string>
     <!-- Request dock -->
     <string name="composer_request_dismiss_failed">Impossibile ignorare la richiesta</string>
     <string name="composer_request_answer_failed">Impossibile inviare la risposta</string>

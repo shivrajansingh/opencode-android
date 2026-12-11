@@ -1,54 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Onboarding: Welcome -->
-    <string name="settings_onboarding_get_started">Başla</string>
-    <string name="settings_onboarding_scan_pairing_code">Eşleştirme kodunu tara</string>
-    <string name="settings_onboarding_other_ways_title">Diğer bağlantı yolları</string>
-    <string name="settings_onboarding_other_ways_terminal_header">Terminalde bunu çalıştır</string>
-    <string name="settings_onboarding_other_ways_terminal_footer">Tarayabileceğiniz bir kod veya yapıştırabileceğiniz bir bağlantı gösterir ve her ağda çalışır.</string>
-    <string name="settings_onboarding_other_ways_paste_link">Eşleştirme bağlantısı yapıştır</string>
-    <string name="settings_onboarding_other_ways_enter_address">Sunucu URL\'si gir</string>
-    <string name="settings_onboarding_other_ways_install_header">Henüz OpenCode yok mu?</string>
-    <string name="settings_onboarding_other_ways_install">Diğer kurulum yolları</string>
-    <string name="settings_onboarding_command_copy_description">%1$s komutunu kopyala</string>
-
-    <!-- Onboarding: Welcome scene accessibility labels -->
-    <string name="settings_onboarding_scene_pairing_description">Dizüstü bilgisayarda OpenCode eşleştirme kodu ve kodu tarayan bir telefon kamerası</string>
-    <string name="settings_onboarding_scene_story_description">Bir kişi telefona sesle bir görev veriyor, OpenCode dizüstü bilgisayarda görevi yapıp ekran görüntüsü alıyor ve görüntü telefona geliyor</string>
-
-    <!-- Onboarding: Welcome scene, mock website -->
-    <string name="settings_onboarding_site_docs">Belgeler</string>
-    <string name="settings_onboarding_site_headline">Açık kaynaklı\nYZ kodlama ajanı.</string>
-    <string name="settings_onboarding_site_subhead">Claude, GPT ve Gemini — terminalde, masaüstünde veya telefonda.</string>
-    <string name="settings_onboarding_site_platforms">macOS ve Linux</string>
-    <string name="settings_onboarding_site_download_android">Android için indir</string>
-    <string name="settings_onboarding_site_couch_ready">koltukta da hazır →</string>
-
-    <!-- Onboarding: Welcome scene, mock desktop app -->
-    <string name="settings_onboarding_desktop_new_session">Yeni oturum</string>
-    <string name="settings_onboarding_tool_exploring">Keşfediliyor</string>
-    <string name="settings_onboarding_tool_explored">Keşif tamamlandı</string>
-    <string name="settings_onboarding_tool_explored_counts">1 okuma, 1 arama</string>
-    <string name="settings_onboarding_tool_browser">Tarayıcı</string>
-    <string name="settings_onboarding_tool_edit">Düzenle</string>
-    <string name="settings_onboarding_tool_screenshot">Ekran görüntüsü</string>
-    <string name="settings_onboarding_tool_running_commands">Komutlar çalıştırılıyor</string>
-    <string name="settings_onboarding_desktop_composer_placeholder">İstediğinizi sorun, komutlar için /, bağlam için @…</string>
-    <string name="settings_onboarding_desktop_composer_follow_up_placeholder">Devam mesajı ekleyin, komutlar için /, bağlam için @…</string>
-    <string name="settings_onboarding_desktop_back_to_app">Uygulamaya dön</string>
-    <string name="settings_onboarding_desktop_pairing_title">Eşleştirme</string>
-    <string name="settings_onboarding_desktop_pairing_subtitle">Başka bir cihazı bu bilgisayarın OpenCode sunucusuna bağlayın.</string>
-    <string name="settings_onboarding_desktop_pair_device">Cihaz eşleştir</string>
-    <string name="settings_onboarding_desktop_pair_device_message">Kodu başka bir cihazdaki OpenCode uygulamasıyla tarayın veya bağlantıyı kopyalayın.</string>
-    <string name="settings_onboarding_desktop_copy_link">Bağlantıyı kopyala</string>
-    <string name="settings_onboarding_desktop_pair_expires">4:52 sonra geçersiz · Yeni kod</string>
-
-    <!-- Onboarding: Welcome scene, mock phone app -->
-    <string name="settings_onboarding_phone_new_session">Yeni oturum</string>
-    <string name="settings_onboarding_phone_tool_explored_read_search">Keşif tamamlandı: 1 okuma, 1 arama</string>
-    <string name="settings_onboarding_phone_tool_explored_read">Keşif tamamlandı: 1 okuma</string>
-    <string name="settings_onboarding_phone_message_placeholder">Mesaj</string>
-
     <!-- What’s New -->
     <string name="settings_whatsnew_developer_updates">Geliştirici güncellemeleri</string>
     <string name="settings_whatsnew_smaller_changes">Küçük değişiklikler</string>
@@ -56,28 +7,6 @@
     <string name="settings_whatsnew_options_description">Yenilikler seçenekleri</string>
     <string name="settings_whatsnew_show_in_drawer">Yan panelde göster</string>
     <string name="settings_whatsnew_new_state">Yeni</string>
-
-    <!-- Onboarding: WelcomeCopy -->
-    <string name="settings_onboarding_headline">OpenCode\nher yerde.</string>
-    <string name="settings_onboarding_headline_spoken">OpenCode her yerde.</string>
-    <string name="settings_onboarding_subhead">Masanızdan uzaktayken görev başlatın, soruları yanıtlayın ve değişiklikleri inceleyin.</string>
-    <string name="settings_onboarding_instruction">Bilgisayarınızda OpenCode\'u açıp Ayarlar → Eşleştirme bölümüne gidin.</string>
-
-    <!-- Onboarding: WelcomeStory, the mock conversation (the reply's backticks mark code) -->
-    <string name="settings_onboarding_story_prompt">Android için indirme düğmesi ekle ve bana göster</string>
-    <string name="settings_onboarding_story_ship_it">Yayınla</string>
-    <string name="settings_onboarding_story_reply">Bitti: ana sayfadaki `Hero.tsx` dosyasına Android için indir düğmesi eklendi.</string>
-    <string name="settings_onboarding_story_title">Android için indir</string>
-
-    <!-- Onboarding: Welcome scene, mock desktop settings sidebar -->
-    <string name="settings_onboarding_desktop_nav_preferences">Tercihler</string>
-    <string name="settings_onboarding_desktop_nav_appearance">Görünüm</string>
-    <string name="settings_onboarding_desktop_nav_notifications">Bildirimler</string>
-    <string name="settings_onboarding_desktop_nav_shortcuts">Kısayollar</string>
-    <string name="settings_onboarding_desktop_nav_projects">Projeler</string>
-    <string name="settings_onboarding_desktop_nav_worktrees">Çalışma alanları</string>
-    <string name="settings_onboarding_desktop_nav_providers">Sağlayıcılar</string>
-    <string name="settings_onboarding_desktop_nav_models">Modeller</string>
 
     <!-- What’s New: WhatsNewActions -->
     <string name="settings_whatsnew_action_new_session">Yeni oturum</string>
@@ -89,4 +18,57 @@
     <string name="settings_whatsnew_action_manage_servers">Sunucuları yönet</string>
     <string name="settings_whatsnew_action_open_page">%1$s sayfasını aç</string>
     <string name="settings_whatsnew_page_servers">Sunucular</string>
+    <string name="settings_resonance_clipboard_empty">Panonuz boş</string>
+    <string name="settings_resonance_link_problem">Ayarlar → Eşleştirme bölümünden veya opencode pair --remote komutundan tam eşleştirme bağlantısını girin.</string>
+    <string name="settings_resonance_title">Bilgisayarınızla eşleştirin</string>
+    <string name="settings_resonance_mode_label">OpenCode\'un çalıştığı yer</string>
+    <string name="settings_resonance_mode_desktop">Masaüstü</string>
+    <string name="settings_resonance_mode_cli">CLI</string>
+    <string name="settings_resonance_desktop_step_open">Bilgisayarınızda **OpenCode**\'u açın</string>
+    <string name="settings_resonance_desktop_step_settings">**Ayarlar → Eşleştirme** bölümüne gidin</string>
+    <string name="settings_resonance_desktop_step_pair">**Cihaz eşleştir**\'e tıklayın</string>
+    <string name="settings_resonance_cli_step_run">Terminalinizde çalıştırın</string>
+    <string name="settings_resonance_cli_step_scan">Çıkan QR kodunu tarayın</string>
+    <string name="settings_resonance_step">%1$d, %2$s</string>
+    <string name="settings_resonance_copy_command">%1$s komutunu kopyala</string>
+    <string name="settings_resonance_scan_code">Kodu tara</string>
+    <string name="settings_resonance_add_manually">Sunucuyu elle ekle</string>
+    <string name="settings_resonance_scan_hint">Kamerayı bilgisayarınızdaki koda tutun</string>
+    <string name="settings_resonance_paste_link">Bağlantıyı yapıştır</string>
+    <string name="settings_resonance_no_camera_title">Kullanılabilir kamera yok</string>
+    <string name="settings_resonance_camera_off_title">Kamera erişimi kapalı</string>
+    <string name="settings_resonance_camera_off_message">Eşleştirme kodunu taramak için Ayarlar\'dan kamera erişimine izin verin veya bunun yerine bağlantıyı yapıştırın.</string>
+    <string name="settings_resonance_no_camera_message">Bilgisayarınızda `opencode pair --remote` komutunun oluşturduğu bağlantıyı kopyalayıp buraya yapıştırın.</string>
+    <string name="settings_resonance_pairing">Eşleştiriliyor…</string>
+    <string name="settings_resonance_connected">Bağlandı:\n%1$s</string>
+    <string name="settings_resonance_failure_title">Eşleştirilemedi</string>
+    <string name="settings_resonance_copy_error_report">Hata raporunu kopyala</string>
+    <string name="settings_resonance_add_server">Sunucu ekle</string>
+    <string name="settings_resonance_link_header">Eşleştirme bağlantısı</string>
+    <string name="settings_resonance_link_hint">Masaüstünde **Ayarlar → Eşleştirme** bölümünden kopyalayın veya `opencode pair --remote` komutunu çalıştırın.</string>
+    <string name="settings_resonance_name_header">Sunucu adı (isteğe bağlı)</string>
+    <string name="settings_resonance_name_label">Sunucu adı</string>
+    <string name="settings_resonance_paste">Yapıştır</string>
+    <string name="settings_resonance_pasted">Yapıştırıldı</string>
+    <string name="settings_resonance_connect">Bağlan</string>
+    <string name="settings_resonance_address_header">Sunucu URL\'si</string>
+    <string name="settings_resonance_password_header">Parola (isteğe bağlı)</string>
+    <string name="settings_resonance_hide_password">Parolayı gizle</string>
+    <string name="settings_resonance_show_password">Parolayı göster</string>
+    <string name="settings_resonance_password_hint">Görmek için sunucunun bilgisayarında `opencode service get password` komutunu çalıştırın.</string>
+    <string name="settings_resonance_address_problem">Geçerli bir HTTP veya HTTPS sunucu adresi girin.</string>
+    <string name="settings_resonance_no_link_prompt">Eşleştirme bağlantınız yok mu?</string>
+    <string name="settings_resonance_enter_address">Sunucu URL\'si gir</string>
+    <string name="settings_resonance_have_link_prompt">Eşleştirme bağlantınız var mı?</string>
+    <string name="settings_resonance_use_link">Eşleştirme bağlantısı kullan</string>
+    <string name="settings_resonance_username_header">Kullanıcı adı</string>
+    <string name="settings_resonance_headers_header">Başlıklar</string>
+    <string name="settings_resonance_header_name">Ad</string>
+    <string name="settings_resonance_header_name_description">%1$d. başlığın adı</string>
+    <string name="settings_resonance_header_value">Değer</string>
+    <string name="settings_resonance_header_value_description">%1$d. başlığın değeri</string>
+    <string name="settings_resonance_header_remove_description">%1$d. başlığı kaldır</string>
+    <string name="settings_resonance_header_add">Başlık ekle</string>
+    <string name="settings_resonance_headers_detail">Cloudflare Access gibi sunucunun önündeki bir proxy için her istekte gönderilir.</string>
+    <string name="settings_resonance_pair">Eşleştir</string>
 </resources>

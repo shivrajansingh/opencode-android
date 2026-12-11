@@ -4,6 +4,7 @@ import ai.opencode.core.strings.localized
 import ai.opencode.server.internal.UrlParts
 import ai.opencode.server.internal.percentEncodePath
 import ai.opencode.server.internal.percentEncodeQueryComponent
+import ai.opencode.server.model.MachinePath
 import ai.opencode.server.model.trimmedWhitespace
 import kotlinx.serialization.Serializable
 import okhttp3.HttpUrl
@@ -219,9 +220,9 @@ data class OpenCodeServer(
         }
 
     /**
-     * The request for an image a transcript references: an HTTP(S) URL as is, or a
-     * project file (`file://`, `sandbox:`, absolute under [directory], or relative)
-     * through this server's authenticated file reader.
+     * The request for an image a transcript references: an HTTP(S) URL as is, a machine path
+     * through the machine file reader, or a project file (`file://`, `sandbox:`, absolute under
+     * [directory], or relative) through this server's authenticated file reader.
      */
     fun imageRequest(source: String, directory: String?): Request? {
         val scheme = UrlParts.parse(source)?.scheme?.lowercase()
@@ -229,6 +230,7 @@ data class OpenCodeServer(
             val url = source.toHttpUrlOrNull() ?: return null
             return Request.Builder().url(url).build()
         }
+        if (!source.startsWith("sandbox:")) MachinePath.parse(source)?.let { return machineFileReadRequest(it) }
         if (directory == null) return null
         val path = when {
             source.startsWith("file://") -> (try { URI(source).path } catch (_: Exception) { null }) ?: source
@@ -250,6 +252,18 @@ data class OpenCodeServer(
      */
     fun fileReadRequest(location: String, relativePath: String): Request? {
         val url = endpoint("/api/fs/read/$relativePath", listOf("location[directory]" to location)) ?: return null
+        return authorize(Request.Builder().url(url)).build()
+    }
+
+    /** `GET /api/experimental/machine/file/read?path=<machine path>`, authenticated; honours `Range`. */
+    fun machineFileReadRequest(path: MachinePath): Request? {
+        val url = endpoint("/api/experimental/machine/file/read", listOf("path" to path.queryValue)) ?: return null
+        return authorize(Request.Builder().url(url)).build()
+    }
+
+    /** `GET /api/experimental/machine/file/list?path=<machine path>`, authenticated: `{data: [{path, type}]}` with full machine paths. */
+    fun machineFileListRequest(path: MachinePath): Request? {
+        val url = endpoint("/api/experimental/machine/file/list", listOf("path" to path.queryValue)) ?: return null
         return authorize(Request.Builder().url(url)).build()
     }
 

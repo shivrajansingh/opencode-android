@@ -7,16 +7,20 @@ import ai.opencode.core.dependencies.PasteboardClient
 import ai.opencode.core.dependencies.TestClock
 import ai.opencode.core.dependencies.UuidClient
 import ai.opencode.core.store.TestStore
+import ai.opencode.core.ui.OpenCodeAppTheme
 import ai.opencode.feature.session.SessionFeature.Action
 import ai.opencode.feature.session.SessionTestSupport.Harness
 import ai.opencode.feature.session.SessionTestSupport.LockIsolated
 import ai.opencode.feature.session.SessionTestSupport.append
+import ai.opencode.feature.session.SessionTestSupport.increment
 import ai.opencode.feature.session.SessionTestSupport.receive
 import ai.opencode.feature.session.SessionTestSupport.sessionTest
 import ai.opencode.feature.session.SessionTestSupport.testServer
+import ai.opencode.feature.session.agentactivity.SideQuestionMark
 import ai.opencode.server.OpenCodeClient
 import ai.opencode.server.OpenCodeClientError
 import ai.opencode.server.model.OpenCodeDelivery
+import ai.opencode.server.model.OpenCodeGoal
 import ai.opencode.server.model.OpenCodeJSONValue
 import ai.opencode.server.model.OpenCodeJob
 import ai.opencode.server.model.OpenCodeModelCatalog
@@ -28,6 +32,14 @@ import ai.opencode.server.model.OpenCodeShell
 import ai.opencode.server.model.OpenCodeShellOutputPage
 import ai.opencode.server.model.OpenCodeToolCall
 import ai.opencode.server.model.OpenCodeTranscriptItem
+import android.os.Looper
+import androidx.activity.ComponentActivity
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.widthIn
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.layout.onGloballyPositioned
+import androidx.compose.ui.platform.ComposeView
+import androidx.compose.ui.unit.dp
 import kotlinx.coroutines.awaitCancellation
 import kotlinx.coroutines.channels.Channel
 import kotlinx.coroutines.delay
@@ -37,6 +49,11 @@ import org.junit.Assert.assertNotNull
 import org.junit.Assert.assertNull
 import org.junit.Assert.assertTrue
 import org.junit.Test
+import org.junit.runner.RunWith
+import org.robolectric.Robolectric
+import org.robolectric.RobolectricTestRunner
+import org.robolectric.Shadows.shadowOf
+import org.robolectric.annotation.Config
 import java.time.Instant
 import kotlin.time.Duration.Companion.milliseconds
 import kotlin.time.Duration.Companion.seconds
@@ -977,6 +994,69 @@ class BackgroundWorkTests {
         }
     }
 
+    @Test fun goalEventsSetTheGoalAndItsButtonsSendTheGoalCommand() = sessionTest { h ->
+        val goal = OpenCodeGoal(objective = "Ship it", status = OpenCodeGoal.Status.Active)
+        val sent = LockIsolated(listOf<String>())
+        val store = h.store(h.state()) {
+            this[OpenCodeClient] = this[OpenCodeClient].copy(sendCommand = { _, sessionID, name, text, _, _ -> sent.update { it + "$sessionID /$name $text" } })
+        }
+        store.send(Action.GoalChanged(session.id, goal)) { it.copy(goal = goal) }
+        store.send(Action.GoalChanged("ses_elsewhere", null))
+        store.send(Action.GoalCommandTapped(GoalCommand.Pause)) { it.copy(isSendingGoalCommand = true) }
+        store.receive(Action.GoalCommandFinished(session.id, failed = false)) { it.copy(isSendingGoalCommand = false) }
+        assertEquals(listOf("${session.id} /goal pause"), sent.value)
+    }
+
+    /** A server that just restarted fails the goal read until its plugins load. */
+    @Test fun aGoalReadThatFailsRightAfterARestartIsTriedAgain() = sessionTest { h ->
+        val paused = OpenCodeGoal(objective = "Ship it", status = OpenCodeGoal.Status.Paused)
+        val tries = LockIsolated(0)
+        val store = h.store(reconnecting(h)) {
+            this[Clock] = ImmediateClock()
+            this[OpenCodeClient] = this[OpenCodeClient].copy(
+                runningShells = { _, _ -> emptyList() },
+                runningJobs = { _, _ -> emptyList() },
+                goal = { _, _, _ -> if (tries.increment() == 1) throw OpenCodeClientError("RPC is unavailable") else paused },
+            )
+        }
+        store.exhaustive = false
+
+        store.send(Action.EventStreamConnected(server))
+        store.receive(Action.GoalChanged(session.id, paused)) { it.copy(goal = paused) }
+        assertEquals(2, tries.value)
+        h.skipInFlightEffects()
+    }
+
+    @Test fun aFailedGoalCommandSaysSo() = sessionTest { h ->
+        val store = h.store(h.state()) {
+            this[UuidClient] = UuidClient.incrementing()
+            this[OpenCodeClient] = this[OpenCodeClient].copy(sendCommand = { _, _, _, _, _, _ -> throw OpenCodeClientError("Down") })
+        }
+        store.send(Action.GoalCommandTapped(GoalCommand.Clear)) { it.copy(isSendingGoalCommand = true) }
+        store.receive(Action.GoalCommandFinished(session.id, failed = true)) {
+            it.copy(
+                isSendingGoalCommand = false,
+                items = it.items + OpenCodeTranscriptItem.Info(id = "info-00000000-0000-0000-0000-000000000000", text = "Couldn’t update the goal"),
+            )
+        }
+    }
+
+    @Test fun aSideQuestionThatFailsCanBeAskedAgain() = sessionTest { h ->
+        val asked = SideQuestion(id = "q", question = "Why?", askedAt = 0.seconds)
+        val failed = asked.copy(isFailed = true, failure = "Down", isUnread = true)
+        val store = h.store(h.state().copy(sideQuestions = listOf(asked))) {
+            this[OpenCodeClient] = this[OpenCodeClient].copy(generate = { _, _, _ -> "The port." })
+        }
+        store.send(Action.SideQuestionFinished("q", answer = null, failure = "Down")) { it.copy(sideQuestions = listOf(failed)) }
+        assertEquals(SideQuestionMark.Shape.failed, store.state.sideQuestions.summary?.look?.shape)
+        store.send(Action.SideQuestionRetryTapped("q")) { it.copy(sideQuestions = listOf(failed.copy(isFailed = false, isUnread = false))) }
+        store.receive(Action.SideQuestionFinished("q", answer = "The port.", failure = null)) {
+            it.copy(sideQuestions = listOf(asked.copy(answer = "The port.", isUnread = true)))
+        }
+        store.send(Action.SideQuestionRead("q")) { it.copy(sideQuestions = listOf(asked.copy(answer = "The port."))) }
+        store.send(Action.SideQuestionForgetTapped("q")) { it.copy(sideQuestions = emptyList()) }
+    }
+
     @Test fun jobUpdatesDuringAListOutliveIt() = sessionTest { h ->
         val running = job("cm_1", OpenCodeJob.Kind.CodeMode)
         val store = h.store(h.state())
@@ -1086,4 +1166,36 @@ class BackgroundWorkTests {
     // endregion
 
     // endregion
+}
+
+@RunWith(RobolectricTestRunner::class)
+@Config(sdk = [35], qualifiers = "xxhdpi")
+class BackgroundWorkPanelViewTests {
+    /** A shell whose command's first line is very long lays out. */
+    @Test fun aShellWithAVeryLongCommandLaysOut() {
+        val controller = Robolectric.buildActivity(ComponentActivity::class.java).setup()
+        val view = ComposeView(controller.get())
+        controller.get().setContentView(view)
+        val shell = OpenCodeShell(id = "shell", command = "echo " + "x".repeat(300_000), sessionID = "session")
+        var panelWidth = -1
+        view.setContent {
+            OpenCodeAppTheme {
+                Box {
+                    BackgroundWorkPanel(
+                        agents = emptyList(),
+                        shells = listOf(shell),
+                        onOpenSubagent = {},
+                        onOpenShell = {},
+                        modifier = Modifier.widthIn(max = 360.dp).onGloballyPositioned { panelWidth = it.size.width },
+                    )
+                }
+            }
+        }
+        shadowOf(Looper.getMainLooper()).idle()
+        assertTrue(panelWidth > 0)
+        assertTrue(panelWidth <= (360 * view.resources.displayMetrics.density).toInt())
+        view.disposeComposition()
+        controller.pause().stop().destroy()
+        shadowOf(Looper.getMainLooper()).idle()
+    }
 }

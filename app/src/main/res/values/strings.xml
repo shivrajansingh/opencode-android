@@ -12,20 +12,9 @@
     <string name="app_servers_title">Servers</string>
     <string name="app_servers_back_description">Back to %1$s</string>
     <string name="app_server_fallback_name">server</string>
-    <string name="app_connection_intro_new">Keep your coding sessions moving from your %1$s.</string>
     <string name="app_connection_intro_returning">Pick up where you left off, or pair another computer.</string>
     <string name="app_connection_enter_manually">Enter a Server Manually</string>
     <string name="app_connection_scan_pairing_code">Scan Pairing Code</string>
-
-    <!-- Setup steps -->
-    <string name="app_setup_instructions">On your computer, open OpenCode and go to Settings → Pairing, or run opencode pair --remote in a terminal. Then scan the code with this %1$s.</string>
-    <string name="app_setup_install_title">Don’t have OpenCode yet?</string>
-    <string name="app_setup_other_ways_to_install">Other ways to install</string>
-    <string name="app_setup_terminal_title">Or run this in a terminal</string>
-    <string name="app_setup_terminal_detail">It works from any network.</string>
-    <string name="app_setup_paste_prompt">Or copy the link it prints, then</string>
-    <string name="app_setup_paste">Paste</string>
-    <string name="app_setup_copy_command_description">Copy %1$s</string>
 
     <!-- Saved servers -->
     <string name="app_servers_connecting_description">Connecting</string>
@@ -88,6 +77,12 @@
     <string name="app_error_title_pair">Couldn’t Pair</string>
     <string name="app_error_title_load_sessions">Couldn’t Load Sessions</string>
     <string name="app_error_title_connect">Couldn’t connect to %1$s</string>
+    <!-- Title of the onboarding's failure page when the computer didn't answer. %1$s is the computer's name. -->
+    <string name="app_resonance_title_connect">Couldn’t Connect to %1$s</string>
+    <!-- Stands in for the computer's name in “Couldn’t Connect to Server” when it has none. -->
+    <string name="app_resonance_server_fallback_name">Server</string>
+    <!-- Placeholder of the onboarding's server name field before anything is typed. -->
+    <string name="app_resonance_name_prompt">Name</string>
     <string name="app_error_announcement">%1$s. %2$s</string>
 
     <!-- App messages (AppFeature) -->

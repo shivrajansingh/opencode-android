@@ -193,4 +193,11 @@
     <string name="media_mermaid_type_radar">የራዳር ገበታ</string>
     <string name="media_mermaid_type_treemap">የዛፍ ካርታ</string>
     <string name="media_viewer_page_counter">%1$d / %2$d</string>
+    <string name="media_diff_added_description">ተጨማሪ፦ %1$s</string>
+    <string name="media_diff_removed_description">ተወግዷል፦ %1$s</string>
+
+    <!-- MCP App: a view an MCP server's tool draws under its call in the transcript. %1$s is the MCP server's name -->
+    <string name="media_mcp_app_title">የ%1$s መተግበሪያ</string>
+    <string name="media_mcp_app_loading">መተግበሪያውን በመጫን ላይ</string>
+    <string name="media_mcp_app_failed">የ%1$s መተግበሪያውን ማሳየት አልተቻለም</string>
 </resources>

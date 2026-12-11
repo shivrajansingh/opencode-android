@@ -6,15 +6,20 @@ import ai.opencode.feature.voice.VoiceSharedKeys
 import ai.opencode.feature.voice.hasActiveSessionDelegatorTurn
 import ai.opencode.feature.voice.VoiceFeature
 import ai.opencode.feature.voice.VoiceModelsCache
+import ai.opencode.feature.composer.ComposerAutocompleteAction
 import ai.opencode.feature.composer.PromptOutbox
 import ai.opencode.core.dependencies.DateClient
 import ai.opencode.core.dependencies.dependency
 import ai.opencode.core.store.Effect
+import ai.opencode.core.store.PresentationAction
 import ai.opencode.core.store.Reduced
+import ai.opencode.feature.settings.SettingsFeature
+import ai.opencode.feature.settings.serverdetails.ServerDetailsFeature
 import ai.opencode.feature.drawer.HomeFeature.Action
 import ai.opencode.feature.drawer.HomeFeature.State
 import ai.opencode.feature.session.SessionFeature
 import ai.opencode.feature.session.waitingSessionIDs
+import ai.opencode.feature.settings.ModelVisibilityFeature
 import ai.opencode.feature.voice.ServerVoiceSupport
 import ai.opencode.server.OpenCodeLiveContentEvent
 import ai.opencode.server.OpenCodeServerEvent
@@ -189,6 +194,16 @@ internal fun HomeFeature.reduceServerEvent(state: State, event: OpenCodeServerEv
             return Reduced(s, forwardToScreens(s, SessionFeature.Action.JobUpdated(event.job)) { it.session != null })
         }
 
+        is OpenCodeServerEvent.GoalChanged -> {
+            val snapshot = state.sessionSnapshots[event.sessionID]
+            val s = if (snapshot == null || snapshot.goal == event.goal) {
+                state
+            } else {
+                state.copy(sessionSnapshots = state.sessionSnapshots + (event.sessionID to snapshot.copy(goal = event.goal)))
+            }
+            return Reduced(s, forwardToSession(s, event.sessionID, SessionFeature.Action.GoalChanged(event.sessionID, event.goal)))
+        }
+
         is OpenCodeServerEvent.ExecutionStarted -> {
             val sessionID = event.sessionID
             var s = state
@@ -348,9 +363,38 @@ internal fun HomeFeature.reduceServerEvent(state: State, event: OpenCodeServerEv
             return Reduced(s)
         }
 
-        OpenCodeServerEvent.ModelsChanged -> return Reduced(state, forwardToScreens(state, SessionFeature.Action.ModelsChanged))
+        OpenCodeServerEvent.ModelsChanged -> return Reduced(
+            state,
+            Effect.merge(
+                forwardToScreens(state, SessionFeature.Action.ModelsChanged),
+                if (state.settings?.modelVisibility != null) {
+                    Effect.send(Action.SettingsScreen(PresentationAction.Presented(SettingsFeature.Action.ModelVisibility(ModelVisibilityFeature.Action.Task))))
+                } else {
+                    Effect.none()
+                },
+            ),
+        )
 
-        OpenCodeServerEvent.AgentsChanged -> return Reduced(state, forwardToScreens(state, SessionFeature.Action.AgentsChanged))
+        OpenCodeServerEvent.AgentsChanged -> return Reduced(
+            state,
+            Effect.merge(
+                forwardToScreens(state, SessionFeature.Action.AgentsChanged),
+                forwardToScreens(state, SessionFeature.Action.Autocomplete(ComposerAutocompleteAction.CatalogChanged)),
+            ),
+        )
+
+        OpenCodeServerEvent.SkillsChanged -> return Reduced(
+            state,
+            Effect.merge(
+                forwardToScreens(state, SessionFeature.Action.Autocomplete(ComposerAutocompleteAction.CatalogChanged)),
+                reloadServerDetails(state),
+            ),
+        )
+
+        OpenCodeServerEvent.CapabilitiesChanged -> return Reduced(state, reloadServerDetails(state))
+
+        OpenCodeServerEvent.CommandsChanged ->
+            return Reduced(state, forwardToScreens(state, SessionFeature.Action.Autocomplete(ComposerAutocompleteAction.CommandsChanged)))
     }
 }
 
@@ -380,6 +424,12 @@ internal fun HomeFeature.sessionMoved(state: State, sessionID: String, directory
                 (screen.voice?.target?.sessionID == sessionID && screen.voice?.target?.directory != directory)
         },
     )
+}
+
+private fun reloadServerDetails(state: State): Effect<Action> {
+    if (state.settings?.serverDetails == null) return Effect.none()
+    val reload = SettingsFeature.Action.ServerDetails(ServerDetailsFeature.Action.CapabilitiesChanged)
+    return Effect.send(Action.SettingsScreen(PresentationAction.Presented(reload)))
 }
 
 /** Replaces the project with its ID, or puts a new one first. */

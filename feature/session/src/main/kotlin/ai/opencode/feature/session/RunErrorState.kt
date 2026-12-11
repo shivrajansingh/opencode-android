@@ -1,6 +1,7 @@
 package ai.opencode.feature.session
 
 import ai.opencode.feature.composer.PendingPrompt
+import ai.opencode.feature.composer.PromptOutbox
 import ai.opencode.core.dependencies.UuidClient
 import ai.opencode.core.dependencies.dependency
 import ai.opencode.core.store.Effect
@@ -167,7 +168,11 @@ fun State.dropUndone(): State {
     var next = withUndoSnapshot(null)
     val boundary = next.session?.revertMessageID ?: return next
     val index = next.items.indexOfFirst { startsMessage(it, boundary) }
-    if (index >= 0) next = next.copy(items = next.items.subList(0, index)).syncShellToolStatuses()
+    if (index >= 0) {
+        val outbox = dependency(PromptOutbox)
+        for (id in SessionFeature.promptIDs(next.items.subList(index, next.items.size))) outbox.forgetAdmitted(id)
+        next = next.copy(items = next.items.subList(0, index)).syncShellToolStatuses()
+    }
     return next.setRevertMessageID(null)
 }
 

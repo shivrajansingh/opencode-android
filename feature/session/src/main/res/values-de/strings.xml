@@ -8,6 +8,26 @@
     <string name="session_background_work_expanded_description">Ausgeklappt</string>
     <string name="session_background_work_open_subagent_label">Sitzung des Unteragenten öffnen</string>
     <string name="session_background_work_show_shell_label">Ausgabe der Shell anzeigen</string>
+    <!-- Goal capsule and panel -->
+    <string name="session_goal_show_label">Ziel anzeigen</string>
+    <string name="session_goal_following">Ziel wird verfolgt</string>
+    <string name="session_goal_paused">Ziel pausiert</string>
+    <string name="session_goal_reached">Ziel erreicht</string>
+    <string name="session_goal_pause">Pausieren</string>
+    <string name="session_goal_resume">Fortsetzen</string>
+    <string name="session_goal_clear">Entfernen</string>
+    <string name="session_goal_command_failed">Ziel konnte nicht aktualisiert werden</string>
+    <string name="session_btw_show_label">Zwischenfragen anzeigen</string>
+    <string name="session_btw_summary">Zwischenfragen</string>
+    <string name="session_btw_summary_answering">Zwischenfrage wird beantwortet</string>
+    <string name="session_btw_summary_unread">Neue Antwort auf eine Zwischenfrage</string>
+    <string name="session_btw_summary_failed">Zwischenfrage konnte nicht beantwortet werden</string>
+    <string name="session_btw_show_answer">Antwort anzeigen</string>
+    <string name="session_btw_answering">Wird beantwortet</string>
+    <string name="session_btw_failed">Diese Frage konnte nicht beantwortet werden</string>
+    <string name="session_btw_empty">Das Modell hat ohne Text geantwortet.</string>
+    <string name="session_btw_copy">Antwort kopieren</string>
+    <string name="session_btw_forget">Diese Frage vergessen</string>
     <!-- The session's images and videos, paged in the full-screen viewer -->
     <string name="session_visual_attached_image">Angehängtes Bild</string>
     <string name="session_visual_tool_image">Tool-Bild</string>
@@ -71,9 +91,6 @@
     <string name="session_sheet_cost">Kosten</string>
     <string name="session_sheet_media">Medien</string>
     <string name="session_sheet_media_value">Dateien und Links</string>
-    <string name="session_always_notify">Immer benachrichtigen</string>
-    <string name="session_always_notify_message_phone">Dieses Handy bei jeder fertigen Antwort benachrichtigen, auch auf Nachrichten von anderen Geräten.</string>
-    <string name="session_always_notify_message_tablet">Dieses Tablet bei jeder fertigen Antwort benachrichtigen, auch auf Nachrichten von anderen Geräten.</string>
     <string name="session_delete_session">Sitzung löschen</string>
     <string name="session_rename_placeholder">Titel</string>
     <string name="session_auto_rename">Automatisch umbenennen</string>
@@ -258,9 +275,6 @@
     <string name="session_sheet_fork_failed_title">Sitzung konnte nicht abgezweigt werden</string>
     <string name="session_sheet_save_export_failed">Export konnte nicht gespeichert werden</string>
     <string name="session_sheet_export_failed_title">Sitzung konnte nicht exportiert werden</string>
-    <string name="session_sheet_notifications_off_message">Aktiviere zuerst Benachrichtigungen in den Einstellungen.</string>
-    <string name="session_sheet_always_notify_on_failed_title">„Immer benachrichtigen“ konnte nicht aktiviert werden</string>
-    <string name="session_sheet_always_notify_off_failed_title">„Immer benachrichtigen“ konnte nicht deaktiviert werden</string>
 
     <!-- Attachments -->
     <string name="session_attachment_files_unsupported">Server unterstützt keine Dateien</string>

@@ -54,6 +54,7 @@ internal fun SessionFeature.reduceDictation(state: State, action: Action): Reduc
         DictationFeature.Action.MicPressLocked,
         DictationFeature.Action.InsertTapped,
         DictationFeature.Action.StopRequested,
+        DictationFeature.Action.ErrorDismissed,
         DictationFeature.Action.SendTapped,
         DictationFeature.Action.QueueTapped,
         DictationFeature.Action.Ready,

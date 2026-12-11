@@ -1,54 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Onboarding: Welcome -->
-    <string name="settings_onboarding_get_started">Alusta</string>
-    <string name="settings_onboarding_scan_pairing_code">Skaneeri sidumiskood</string>
-    <string name="settings_onboarding_other_ways_title">Muud ühendusviisid</string>
-    <string name="settings_onboarding_other_ways_terminal_header">Käivita terminalis see käsk</string>
-    <string name="settings_onboarding_other_ways_terminal_footer">See näitab skaneeritavat koodi või kleebitavat linki ja töötab igas võrgus.</string>
-    <string name="settings_onboarding_other_ways_paste_link">Kleebi sidumislink</string>
-    <string name="settings_onboarding_other_ways_enter_address">Sisesta serveri aadress</string>
-    <string name="settings_onboarding_other_ways_install_header">Sul pole veel OpenCode’i?</string>
-    <string name="settings_onboarding_other_ways_install">Muud paigaldusviisid</string>
-    <string name="settings_onboarding_command_copy_description">Kopeeri %1$s</string>
-
-    <!-- Onboarding: Welcome scene accessibility labels -->
-    <string name="settings_onboarding_scene_pairing_description">OpenCode’i sidumiskood sülearvutis ja seda skaneeriv telefoni kaamera</string>
-    <string name="settings_onboarding_scene_story_description">Keegi dikteerib telefoni ülesande, OpenCode täidab selle sülearvutis ja teeb kuvatõmmise, mis saadetakse telefoni</string>
-
-    <!-- Onboarding: Welcome scene, mock website -->
-    <string name="settings_onboarding_site_docs">Juhendid</string>
-    <string name="settings_onboarding_site_headline">Avatud lähtekoodiga\nAI-programmeerimisagent.</string>
-    <string name="settings_onboarding_site_subhead">Claude, GPT ja Gemini — terminalis, arvutis või telefonis.</string>
-    <string name="settings_onboarding_site_platforms">macOS ja Linux</string>
-    <string name="settings_onboarding_site_download_android">Laadi alla Androidile</string>
-    <string name="settings_onboarding_site_couch_ready">valmis diivanil kasutamiseks →</string>
-
-    <!-- Onboarding: Welcome scene, mock desktop app -->
-    <string name="settings_onboarding_desktop_new_session">Uus seanss</string>
-    <string name="settings_onboarding_tool_exploring">Uurides</string>
-    <string name="settings_onboarding_tool_explored">Uuritud</string>
-    <string name="settings_onboarding_tool_explored_counts">1 lugemine, 1 otsing</string>
-    <string name="settings_onboarding_tool_browser">Brauser</string>
-    <string name="settings_onboarding_tool_edit">Muuda</string>
-    <string name="settings_onboarding_tool_screenshot">Kuvatõmmis</string>
-    <string name="settings_onboarding_tool_running_commands">Käskude käivitamine</string>
-    <string name="settings_onboarding_desktop_composer_placeholder">Küsi mida tahes, / käsud, @ kontekst…</string>
-    <string name="settings_onboarding_desktop_composer_follow_up_placeholder">Lisa täpsustus, / käsud, @ kontekst…</string>
-    <string name="settings_onboarding_desktop_back_to_app">Tagasi rakendusse</string>
-    <string name="settings_onboarding_desktop_pairing_title">Sidumine</string>
-    <string name="settings_onboarding_desktop_pairing_subtitle">Ühenda teine seade selle arvuti OpenCode’i serveriga.</string>
-    <string name="settings_onboarding_desktop_pair_device">Seo seade</string>
-    <string name="settings_onboarding_desktop_pair_device_message">Skaneeri kood teise seadme OpenCode’i rakendusega või kopeeri link.</string>
-    <string name="settings_onboarding_desktop_copy_link">Kopeeri link</string>
-    <string name="settings_onboarding_desktop_pair_expires">Aegub 4:52 pärast · Uus kood</string>
-
-    <!-- Onboarding: Welcome scene, mock phone app -->
-    <string name="settings_onboarding_phone_new_session">Uus seanss</string>
-    <string name="settings_onboarding_phone_tool_explored_read_search">Uuritud: 1 lugemine, 1 otsing</string>
-    <string name="settings_onboarding_phone_tool_explored_read">Uuritud: 1 lugemine</string>
-    <string name="settings_onboarding_phone_message_placeholder">Sõnum</string>
-
     <!-- What’s New -->
     <string name="settings_whatsnew_developer_updates">Arendaja uuendused</string>
     <string name="settings_whatsnew_smaller_changes">Väiksemad muudatused</string>
@@ -56,28 +7,6 @@
     <string name="settings_whatsnew_options_description">Jaotise „Mis on uut” valikud</string>
     <string name="settings_whatsnew_show_in_drawer">Näita külgpaneelil</string>
     <string name="settings_whatsnew_new_state">Uus</string>
-
-    <!-- Onboarding: WelcomeCopy -->
-    <string name="settings_onboarding_headline">OpenCode\nkõikjal.</string>
-    <string name="settings_onboarding_headline_spoken">OpenCode kõikjal.</string>
-    <string name="settings_onboarding_subhead">Alusta ülesandeid, vasta küsimustele ja vaata muudatused üle ka arvutist eemal.</string>
-    <string name="settings_onboarding_instruction">Ava arvutis OpenCode ja vali Seaded → Sidumine.</string>
-
-    <!-- Onboarding: WelcomeStory, the mock conversation (the reply's backticks mark code) -->
-    <string name="settings_onboarding_story_prompt">Lisa Androidi allalaadimisnupp ja näita mulle</string>
-    <string name="settings_onboarding_story_ship_it">Avalda</string>
-    <string name="settings_onboarding_story_reply">Valmis: lisasin avalehe faili `Hero.tsx` nupu „Laadi alla Androidile”.</string>
-    <string name="settings_onboarding_story_title">Laadi alla Androidile</string>
-
-    <!-- Onboarding: Welcome scene, mock desktop settings sidebar -->
-    <string name="settings_onboarding_desktop_nav_preferences">Eelistused</string>
-    <string name="settings_onboarding_desktop_nav_appearance">Välimus</string>
-    <string name="settings_onboarding_desktop_nav_notifications">Teavitused</string>
-    <string name="settings_onboarding_desktop_nav_shortcuts">Otseteed</string>
-    <string name="settings_onboarding_desktop_nav_projects">Projektid</string>
-    <string name="settings_onboarding_desktop_nav_worktrees">Tööruumid</string>
-    <string name="settings_onboarding_desktop_nav_providers">Pakkujad</string>
-    <string name="settings_onboarding_desktop_nav_models">Mudelid</string>
 
     <!-- What’s New: WhatsNewActions -->
     <string name="settings_whatsnew_action_new_session">Uus seanss</string>
@@ -89,4 +18,57 @@
     <string name="settings_whatsnew_action_manage_servers">Halda servereid</string>
     <string name="settings_whatsnew_action_open_page">Ava %1$s</string>
     <string name="settings_whatsnew_page_servers">Serverid</string>
+    <string name="settings_resonance_clipboard_empty">Lõikelaud on tühi</string>
+    <string name="settings_resonance_link_problem">Sisesta täielik sidumislink jaotisest Seaded → Sidumine või käsust opencode pair --remote.</string>
+    <string name="settings_resonance_title">Seo oma arvutiga</string>
+    <string name="settings_resonance_mode_label">Kus OpenCode töötab</string>
+    <string name="settings_resonance_mode_desktop">Töölauarakendus</string>
+    <string name="settings_resonance_mode_cli">CLI</string>
+    <string name="settings_resonance_desktop_step_open">Ava oma arvutis **OpenCode**</string>
+    <string name="settings_resonance_desktop_step_settings">Mine jaotisse **Seaded → Sidumine**</string>
+    <string name="settings_resonance_desktop_step_pair">Klõpsa **Seo seade**</string>
+    <string name="settings_resonance_cli_step_run">Käivita terminalis</string>
+    <string name="settings_resonance_cli_step_scan">Skaneeri kuvatud QR-kood</string>
+    <string name="settings_resonance_step">%1$d, %2$s</string>
+    <string name="settings_resonance_copy_command">Kopeeri %1$s</string>
+    <string name="settings_resonance_scan_code">Skaneeri kood</string>
+    <string name="settings_resonance_add_manually">Lisa server käsitsi</string>
+    <string name="settings_resonance_scan_hint">Suuna kaamera arvutis olevale koodile</string>
+    <string name="settings_resonance_paste_link">Kleebi link</string>
+    <string name="settings_resonance_no_camera_title">Kaamera pole saadaval</string>
+    <string name="settings_resonance_camera_off_title">Kaamera ligipääs on väljas</string>
+    <string name="settings_resonance_camera_off_message">Luba seadetes kaamera ligipääs, et skaneerida sidumiskoodi, või kleebi selle asemel link.</string>
+    <string name="settings_resonance_no_camera_message">Kopeeri link, mille `opencode pair --remote` sinu arvutis kuvab, ja kleebi see siia.</string>
+    <string name="settings_resonance_pairing">Sidumine…</string>
+    <string name="settings_resonance_connected">Ühendatud serveriga\n%1$s</string>
+    <string name="settings_resonance_failure_title">Sidumine ebaõnnestus</string>
+    <string name="settings_resonance_copy_error_report">Kopeeri veaaruanne</string>
+    <string name="settings_resonance_add_server">Lisa server</string>
+    <string name="settings_resonance_link_header">Sidumislink</string>
+    <string name="settings_resonance_link_hint">Kopeeri töölauarakendusest jaotisest **Seaded → Sidumine** või käivita `opencode pair --remote`.</string>
+    <string name="settings_resonance_name_header">Serveri nimi (valikuline)</string>
+    <string name="settings_resonance_name_label">Serveri nimi</string>
+    <string name="settings_resonance_paste">Kleebi</string>
+    <string name="settings_resonance_pasted">Kleebitud</string>
+    <string name="settings_resonance_connect">Ühenda</string>
+    <string name="settings_resonance_address_header">Serveri aadress</string>
+    <string name="settings_resonance_password_header">Parool (valikuline)</string>
+    <string name="settings_resonance_hide_password">Peida parool</string>
+    <string name="settings_resonance_show_password">Näita parooli</string>
+    <string name="settings_resonance_password_hint">Selle nägemiseks käivita serveri arvutis `opencode service get password`.</string>
+    <string name="settings_resonance_address_problem">Sisesta kehtiv HTTP- või HTTPS-serveri aadress.</string>
+    <string name="settings_resonance_no_link_prompt">Sidumislinki pole?</string>
+    <string name="settings_resonance_enter_address">Sisesta serveri aadress</string>
+    <string name="settings_resonance_have_link_prompt">Kas sul on sidumislink?</string>
+    <string name="settings_resonance_use_link">Kasuta sidumislinki</string>
+    <string name="settings_resonance_username_header">Kasutajanimi</string>
+    <string name="settings_resonance_headers_header">Päised</string>
+    <string name="settings_resonance_header_name">Nimi</string>
+    <string name="settings_resonance_header_name_description">Päise %1$d nimi</string>
+    <string name="settings_resonance_header_value">Väärtus</string>
+    <string name="settings_resonance_header_value_description">Päise %1$d väärtus</string>
+    <string name="settings_resonance_header_remove_description">Eemalda päis %1$d</string>
+    <string name="settings_resonance_header_add">Lisa päis</string>
+    <string name="settings_resonance_headers_detail">Saadetakse iga päringuga serveri ees olevale puhverserverile, näiteks Cloudflare Accessile.</string>
+    <string name="settings_resonance_pair">Seo</string>
 </resources>

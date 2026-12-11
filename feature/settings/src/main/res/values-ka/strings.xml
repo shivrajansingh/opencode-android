@@ -7,6 +7,8 @@
 
     <!-- Appearance › Themes -->
     <string name="settings_themes_title">თემები</string>
+    <string name="settings_themes_search_placeholder">თემების ძიება</string>
+    <string name="settings_themes_no_matches">შესაბამისი თემები არ არის</string>
     <string name="settings_themes_preview_description">ტრანსკრიპტის გადახედვა</string>
     <string name="settings_themes_preview_user_message">დამეხმარე სესიის ეკრანის გაუმჯობესებაში. მაჩვენე, რას იპოვი და ამიხსენი ცვლილებები.</string>
     <string name="settings_themes_preview_reply">განლაგების პრობლემა ვიპოვე აქ: %1$s. ტრანსკრიპტი და შეტყობინების რედაქტორი ხელმისაწვდომ სიმაღლეს ინაწილებენ, ამიტომ კლავიატურით ამის შემოწმება მოსახერხებელია.</string>
@@ -50,29 +52,41 @@
 
     <!-- Notifications -->
     <string name="settings_notifications_title">შეტყობინებები</string>
-    <string name="settings_notifications_device_header">ეს %1$s</string>
-    <string name="settings_notifications_device_footer">შეტყობინებები გადის შუამავალ სერვერზე, რომელიც არაფერს ინახავს. ამ მოწყობილობაზე (%1$s) მხოლოდ მასზე დაწყებული სესიების შეტყობინებები მოდის.</string>
-    <string name="settings_notifications_allow">შეტყობინებების დაშვება</string>
+    <string name="settings_notifications_notify_about">შემატყობინე</string>
+    <string name="settings_notifications_level_all">ყველაფერი</string>
+    <string name="settings_notifications_level_attention">მხოლოდ როცა ვჭირდები</string>
+    <string name="settings_notifications_off_footer">მიიღეთ შეტყობინება, როცა სესია დასრულდება, კითხვას დასვამს ან ნებართვა დასჭირდება.</string>
+    <string name="settings_notifications_blocked_footer">OpenCode-ის შეტყობინებები გამორთულია Android-ის პარამეტრებში.</string>
+    <string name="settings_notifications_unsupported_footer">ამ სერვერს შეტყობინებების მხარდაჭერა არ აქვს. განაახლეთ OpenCode თქვენს კომპიუტერზე.</string>
     <string name="settings_notifications_open_android_settings">Android პარამეტრების გახსნა</string>
-    <string name="settings_notifications_turn_on">შეტყობინებების ჩართვა</string>
-    <string name="settings_notifications_server_header">სერვერი</string>
-    <string name="settings_notifications_set_up_footer">ხსნის სესიას მოთხოვნით, რომ OpenCode-მა დანამატი დააყენოს. გაგზავნეთ მოთხოვნა, შემდეგ ხელახლა შეამოწმეთ.</string>
-    <string name="settings_notifications_plugin_needed_footer">სერვერს OpenCode-ის notify დანამატი სჭირდება.</string>
-    <string name="settings_notifications_notify_plugin">შეტყობინებების დანამატი</string>
-    <string name="settings_notifications_plugin_installed">დაყენებულია</string>
-    <string name="settings_notifications_plugin_not_running">არ მუშაობს</string>
-    <string name="settings_notifications_plugin_not_installed">არ არის დაყენებული</string>
-    <string name="settings_notifications_plugin_check_failed">სტატუსის შემოწმება ვერ მოხერხდა</string>
-    <string name="settings_notifications_set_up">გამართვა OpenCode-ით</string>
-    <string name="settings_notifications_check_again">ხელახლა შემოწმება</string>
 
     <!-- Sessions -->
     <string name="settings_sessions_title">სესიები</string>
     <string name="settings_sessions_composer_header">შეტყობინების რედაქტორი</string>
     <string name="settings_sessions_return_key_sends">Return კლავიშით გაგზავნა</string>
+    <string name="settings_sessions_dictation">კარნახი</string>
+    <string name="settings_sessions_transcript_header">ტრანსკრიპტი</string>
+    <string name="settings_sessions_verbosity">დეტალურობა</string>
+    <string name="settings_sessions_verbosity_low">დაბალი</string>
+    <string name="settings_sessions_verbosity_medium">საშუალო</string>
+    <string name="settings_sessions_verbosity_high">მაღალი</string>
+    <string name="settings_sessions_verbosity_low_summary">ხელსაწყოს გამოძახებები ერთ სტრიქონში იკეცება.</string>
+    <string name="settings_sessions_verbosity_medium_summary">ხელსაწყოს თითოეულ გამოძახებას თავისი სტრიქონი აქვს.</string>
+    <string name="settings_sessions_verbosity_high_summary">გარსის ბრძანებების, რედაქტირებისა და აზრების დეტალებიც ჩანს.</string>
+    <string name="settings_sessions_show_thinking">ფიქრის ჩვენება</string>
     <string name="settings_sessions_new_sessions_header">ახალი სესიები</string>
     <string name="settings_sessions_server_default">სერვერის ნაგულისხმევი</string>
     <string name="settings_sessions_default_agent">ნაგულისხმევი აგენტი</string>
+    <string name="settings_sessions_list_header">სესიების სია</string>
+    <string name="settings_sessions_group_by">დაჯგუფება</string>
+    <string name="settings_sessions_open_sessions">გახსნილი სესიები</string>
+    <string name="settings_sessions_open_sessions_footer">„გახსნილი სესიები“ თქვენ მიერ გახსნილ სესიებს სიის თავში ტოვებს, სანამ არ დახურავთ.</string>
+    <string name="settings_sessions_servers_header">სესიების ჩვენება სერვერებიდან</string>
+    <string name="settings_sessions_servers_footer">სესიების სიაში თქვენი სხვა სერვერების სესიებიც გამოჩნდება. რომელიმეს გახსნისას მის სერვერზე გადაერთვებით.</string>
+    <plurals name="settings_sessions_servers_show_all">
+        <item quantity="one">ყველა %1$d სერვერის ჩვენება</item>
+        <item quantity="other">ყველა %1$d სერვერის ჩვენება</item>
+    </plurals>
 
     <!-- Shared values -->
     <string name="settings_value_on">ჩართული</string>
@@ -126,6 +140,7 @@
     <!-- Voice › API Key -->
     <string name="settings_voice_account_title">თქვენი OpenAI ანგარიში</string>
     <string name="settings_voice_account_place">ამ ტელეფონზე</string>
+    <string name="settings_voice_account_place_tablet">ამ პლანშეტზე</string>
     <string name="settings_voice_account_key_footer">ზარები სერვერის ნაცვლად თქვენს OpenAI ანგარიშს იყენებს.</string>
     <string name="settings_voice_account_use_for_calls">ზარებისთვის გამოყენება</string>
 

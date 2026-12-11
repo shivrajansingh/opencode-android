@@ -102,6 +102,7 @@
 
     <!-- Message menus -->
     <string name="transcript_message_select">არჩევა</string>
+    <string name="transcript_goal_label">მიზანი</string>
     <string name="transcript_pending_send_now">ახლავე გაგზავნა</string>
     <string name="transcript_pending_move_to_queue">რიგში გადატანა</string>
     <string name="transcript_message_revert_to_here">წერილის დაბრუნება</string>
@@ -132,6 +133,12 @@
     <string name="transcript_tool_search">ძიება: %1$s</string>
     <string name="transcript_tool_search_quoted">ძიება: „%1$s“</string>
     <string name="transcript_tool_group_updates">განახლებები</string>
+    <string name="transcript_thought">აზრი</string>
+    <string name="transcript_thinking">ფიქრი</string>
+    <plurals name="transcript_thought_count">
+        <item quantity="one">%1$d აზრი</item>
+        <item quantity="other">%1$d აზრი</item>
+    </plurals>
     <plurals name="transcript_tool_group_used">
         <item quantity="one">გამოყენებულია %1$d ხელსაწყო</item>
         <item quantity="other">გამოყენებულია %1$d ხელსაწყო</item>

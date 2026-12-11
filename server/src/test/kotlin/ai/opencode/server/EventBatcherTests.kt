@@ -2,6 +2,9 @@ package ai.opencode.server
 
 import ai.opencode.core.dependencies.TestClock
 import ai.opencode.core.testing.TestIsolationRule
+import ai.opencode.server.OpenCodeLiveContentEvent.ReasoningDelta
+import ai.opencode.server.OpenCodeLiveContentEvent.ReasoningEnded
+import ai.opencode.server.OpenCodeLiveContentEvent.ReasoningStarted
 import ai.opencode.server.OpenCodeLiveContentEvent.TextDelta
 import ai.opencode.server.OpenCodeLiveContentEvent.TextEnded
 import ai.opencode.server.OpenCodeLiveContentEvent.TextStarted
@@ -75,6 +78,21 @@ class EventBatcherTests {
         s.batch("s", TextDelta("m", 0, " second"))
         // Home consumed the first batch before the detail existed; the queued one carries the prefix.
         assertEquals(TextDelta("m", 0, " second", "First second"), s.output.last())
+    }
+
+    @Test fun aStreamingThoughtCarriesItsPrefix() = runTest {
+        val s = Stream(backgroundScope)
+        s.batch("s", ReasoningStarted("m", 0), ReasoningDelta("m", 0, "First"))
+        s.batch("s", ReasoningDelta("m", 0, " second"), ReasoningEnded("m", 0, "First second"))
+        s.batch("s", ReasoningStarted("m", 1), ReasoningDelta("m", 1))
+        assertEquals(
+            listOf(
+                ReasoningStarted("m", 0), ReasoningDelta("m", 0, "First", "First"),
+                ReasoningDelta("m", 0, " second", "First second"), ReasoningEnded("m", 0, "First second"),
+                ReasoningStarted("m", 1), ReasoningDelta("m", 1),
+            ),
+            s.output,
+        )
     }
 
     @Test fun tooManyUnfinishedPartsIncludingDiscardedPrefixesEndsTheStream() = runTest {

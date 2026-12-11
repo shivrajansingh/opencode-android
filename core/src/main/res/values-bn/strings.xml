@@ -9,18 +9,23 @@
 
     <!-- Text field -->
     <string name="core_text_field_invalid_input_description">অবৈধ ইনপুট</string>
+    <!-- Session list grouping -->
+    <string name="core_session_list_grouping_none_title">কোনোটিই নয়</string>
+    <string name="core_session_list_grouping_date_title">তারিখ</string>
+    <string name="core_session_list_grouping_project_title">প্রকল্প</string>
     <!-- Experimental features -->
     <string name="core_experiment_agent_selection_title">এজেন্ট নির্বাচন</string>
     <string name="core_experiment_hide_models_title">অব্যবহৃত মডেল লুকান</string>
+    <string name="core_experiment_auto_accept_permissions_title">স্বয়ংক্রিয়ভাবে অনুমতি গ্রহণ করুন</string>
     <string name="core_experiment_background_call_intent_title">ব্যাকগ্রাউন্ড কল শর্টকাট</string>
     <string name="core_experiment_voice_session_delegator_title">OpenCode সেশন ডেলিগেটর</string>
     <string name="core_experiment_share_screen_with_agents_title">এজেন্টদের সাথে স্ক্রিন শেয়ার করুন</string>
     <string name="core_experiment_inbox_sidebar_title">ইনবক্স সাইডবার</string>
+    <string name="core_experiment_session_list_title">সেশন তালিকার বিকল্প</string>
     <string name="core_experiment_session_live_activity_title">সেশনের লাইভ আপডেট</string>
     <string name="core_experiment_sound_effects_title">শব্দ প্রভাব</string>
     <string name="core_experiment_server_address_links_title">সার্ভারের ঠিকানা অনুযায়ী লিঙ্ক খুলুন</string>
     <string name="core_experiment_in_app_browser_title">অ্যাপের ভেতরে ব্রাউজার</string>
-    <string name="core_experiment_welcome_preview_title">স্বাগত পর্দার পূর্বরূপ</string>
     <string name="core_experiment_since_you_left_title">আপনি চলে যাওয়ার পর</string>
     <string name="core_experiment_session_switcher_title">সেশন সুইচার</string>
     <string name="core_experiment_server_title_switch_title">শিরোনামই সুইচ</string>

@@ -100,6 +100,7 @@
 
     <!-- Message menus -->
     <string name="transcript_message_select">ជ្រើសរើស</string>
+    <string name="transcript_goal_label">គោលដៅ</string>
     <string name="transcript_pending_send_now">ផ្ញើឥឡូវនេះ</string>
     <string name="transcript_pending_move_to_queue">ផ្លាស់ទីទៅក្នុងជួរ</string>
     <string name="transcript_message_revert_to_here">ត្រឡប់សារ</string>
@@ -130,6 +131,11 @@
     <string name="transcript_tool_search">ស្វែងរក %1$s</string>
     <string name="transcript_tool_search_quoted">ស្វែងរក “%1$s”</string>
     <string name="transcript_tool_group_updates">បច្ចុប្បន្នភាព</string>
+    <string name="transcript_thought">គំនិត</string>
+    <string name="transcript_thinking">ការគិត</string>
+    <plurals name="transcript_thought_count">
+        <item quantity="other">គំនិត %1$d</item>
+    </plurals>
     <plurals name="transcript_tool_group_used">
         <item quantity="other">បានប្រើឧបករណ៍ %1$d</item>
     </plurals>

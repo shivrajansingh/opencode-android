@@ -34,7 +34,6 @@
     <string name="server_run_error_rate_limit">Had kadar dicapai</string>
     <string name="server_run_error_quota">Had penggunaan dicapai</string>
     <string name="server_run_error_auth">Penyedia menolak kuncinya</string>
-    <string name="server_run_error_context_overflow">Sesi terlalu panjang untuk model ini</string>
     <string name="server_run_error_invalid_request">Penyedia menolak permintaan</string>
     <string name="server_run_error_overloaded">Model terlebih beban</string>
     <string name="server_run_error_internal">Penyedia mengalami masalah</string>
@@ -44,6 +43,14 @@
     <string name="server_run_error_unavailable">Model ini tidak tersedia</string>
     <string name="server_run_error_unsupported_operation">Model ini tidak boleh melakukannya</string>
     <string name="server_run_error_tool_execution">Alat gagal dan proses terhenti</string>
+    <string name="server_run_error_free_limit">Anda telah menggunakan mesej percuma hari ini.</string>
+    <string name="server_run_error_free_limit_reset">Anda telah menggunakan mesej percuma hari ini. Ia ditetapkan semula pada %1$s.</string>
+    <string name="server_run_error_go_limit">Anda telah mencapai had penggunaan OpenCode Go anda.</string>
+    <string name="server_run_error_go_limit_reset">Anda telah mencapai had penggunaan OpenCode Go anda. Ia ditetapkan semula pada %1$s.</string>
+    <string name="server_run_error_budget_limit">Bajet ruang kerja dicapai · model berbayar dijeda sehingga ditetapkan semula · model percuma masih berfungsi</string>
+    <string name="server_run_error_budget_limit_reset">Bajet ruang kerja dicapai · model berbayar dijeda sehingga %1$s · model percuma masih berfungsi</string>
+    <string name="server_run_error_model_budget_limit">Bajet model dicapai · model ini dijeda sehingga ditetapkan semula</string>
+    <string name="server_run_error_model_budget_limit_reset">Bajet model dicapai · model ini dijeda sehingga %1$s</string>
     <string name="server_run_error_other">Proses terhenti akibat ralat</string>
     <string name="server_run_retry_in_seconds">%1$s · cuba semula dalam %2$d s</string>
     <string name="server_run_retry_now">%1$s · cuba semula</string>
@@ -101,7 +108,6 @@
     <!-- LiveConnection.kt -->
     <string name="server_error_pairing_expired">Kod pemasangan ini telah tamat tempoh atau sudah digunakan. Jalankan `opencode pair --remote` sekali lagi.</string>
     <string name="server_error_pairing_unsupported">Pelayan ini tidak menyokong pautan pemasangan. Kemas kini OpenCode pada komputer anda, atau masukkan pelayan secara manual.</string>
-    <string name="server_error_notification_previews_need_https">Pratonton notifikasi tersulit memerlukan sambungan pelayan HTTPS.</string>
 
     <!-- LiveEvents.kt, LiveTransport.kt, LiveFiles.kt, MediaReferenceFetch.kt, SharedEvents.kt -->
     <string name="server_error_invalid_url">Masukkan URL pelayan HTTP atau HTTPS yang sah.</string>
@@ -109,6 +115,7 @@
     <string name="server_error_http_status">Pelayan mengembalikan HTTP %1$d.</string>
     <string name="server_error_event_stream_http">Strim peristiwa mengembalikan HTTP %1$d.</string>
     <string name="server_error_event_stream_oversized_frame">Strim peristiwa menghantar bingkai yang terlalu besar.</string>
+    <string name="server_error_response_too_large">Respons pelayan terlalu besar untuk peranti ini.</string>
     <string name="server_error_event_stream_ended">Strim peristiwa telah tamat.</string>
     <string name="server_error_event_stream_server_failure">Strim peristiwa melaporkan kegagalan pelayan.</string>
     <string name="server_tool_failed">Alat gagal</string>
@@ -117,7 +124,6 @@
     <!-- LiveFamily.kt, LiveSessions.kt, OpenCodeReadCache.kt -->
     <string name="server_error_load_projects_and_sessions">Tidak dapat memuatkan projek dan sesi</string>
     <string name="server_error_load_session_family">Tidak dapat memuatkan kumpulan sesi berkaitan</string>
-    <string name="server_error_update_session">Tidak dapat mengemas kini sesi</string>
     <string name="server_error_load_session_ancestry">Tidak dapat memuatkan rantaian induk sesi aktif</string>
 
     <!-- LiveRequests.kt: a question settled elsewhere -->

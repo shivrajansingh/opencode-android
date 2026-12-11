@@ -49,7 +49,7 @@
     <string name="voice_call_history_options_description">History options</string>
     <string name="voice_call_history_delete_all">Delete All</string>
     <string name="voice_call_history_empty_title">No Voice Calls Yet</string>
-    <string name="voice_call_history_empty_message">Calls are saved on this phone so you can replay them.</string>
+    <string name="voice_call_history_empty_message">Calls are saved on this %1$s so you can replay them.</string>
     <string name="voice_call_history_delete_all_confirm_title">Delete all voice calls?</string>
 
     <!-- Call replay -->
@@ -100,6 +100,7 @@
     <string name="voice_provider_state_needs_update">Update OpenCode</string>
     <string name="voice_provider_state_offline">Offline</string>
     <string name="voice_provider_place_phone">This Phone</string>
+    <string name="voice_provider_place_tablet">This Tablet</string>
     <string name="voice_provider_brand_openai_account">Your OpenAI Account</string>
     <string name="voice_provider_name">%1$s on %2$s</string>
     <string name="voice_provider_subtitle">On %1$s</string>
@@ -114,6 +115,7 @@
 
     <!-- Call failure fixes and diagnosis -->
     <string name="voice_fix_set_up_on_phone">Set Up on This Phone</string>
+    <string name="voice_fix_set_up_on_tablet">Set Up on This Tablet</string>
     <string name="voice_fix_choose_provider">Choose Provider</string>
     <string name="voice_fix_update_opencode">Update OpenCode</string>
     <string name="voice_diagnosis_needs_update">%1$s needs a newer OpenCode for voice calls.</string>
@@ -124,8 +126,8 @@
     <string name="voice_diagnosis_your_server_unreachable">Couldn’t reach Your server.</string>
     <string name="voice_diagnosis_failed">%1$s couldn’t start the call.</string>
     <string name="voice_diagnosis_your_server_failed">Your server couldn’t start the call.</string>
-    <string name="voice_diagnosis_key_rejected">OpenAI didn’t accept the key on this phone.</string>
-    <string name="voice_diagnosis_missing_phone_key">Add your %1$s API key to call from this phone.</string>
+    <string name="voice_diagnosis_key_rejected">OpenAI didn’t accept the key on this %1$s.</string>
+    <string name="voice_diagnosis_missing_phone_key">Add your %1$s API key to call from this %2$s.</string>
 
     <!-- Call errors -->
     <string name="voice_error_microphone_denied">Allow microphone access in Settings to talk to your session.</string>

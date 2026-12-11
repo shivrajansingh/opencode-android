@@ -194,4 +194,11 @@
     <string name="media_mermaid_type_radar">Gràfic de radar</string>
     <string name="media_mermaid_type_treemap">Mapa d\'arbre</string>
     <string name="media_viewer_page_counter">%1$d / %2$d</string>
+    <string name="media_diff_added_description">Afegit: %1$s</string>
+    <string name="media_diff_removed_description">Eliminat: %1$s</string>
+
+    <!-- MCP App: a view an MCP server's tool draws under its call in the transcript. %1$s is the MCP server's name -->
+    <string name="media_mcp_app_title">Aplicació de %1$s</string>
+    <string name="media_mcp_app_loading">Carregant l\'aplicació</string>
+    <string name="media_mcp_app_failed">No s\'ha pogut mostrar l\'aplicació de %1$s</string>
 </resources>

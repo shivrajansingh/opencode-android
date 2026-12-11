@@ -1,5 +1,6 @@
 package ai.opencode.feature.drawer.catchup
 
+import ai.opencode.feature.media.TranscriptMetrics
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.unit.Dp
@@ -18,6 +19,8 @@ object CatchUpTunables {
     // Swipe
     /** Commit distance (× width). */
     const val commitFraction = 0.24f
+    /** Commit distance cap, so a wide card doesn't need a longer drag than a phone's. */
+    const val maxCommitDistance = 120f
     /** Projection deceleration (per millisecond, `UIScrollView.DecelerationRate.normal`-like). */
     const val decelerationRate = 0.994f
     /** Flick velocity (pt/s → dp/s). */
@@ -59,6 +62,10 @@ object CatchUpSwipeMath {
         return (initialVelocity / 1_000f) * rate / (1 - rate)
     }
 
+    /** How far a card in a container of [width] is dragged to commit. */
+    fun commitDistance(width: Float, commitFraction: Float = CatchUpTunables.commitFraction): Float =
+        min(max(width * commitFraction, 1f), CatchUpTunables.maxCommitDistance)
+
     /**
      * Decides whether a drag released at [translation] with [velocity] in a container of [width]
      * commits to `markRead` (right), `keepUnread` (left), or snaps back (`null`). All values in the
@@ -85,7 +92,7 @@ object CatchUpSwipeMath {
         // A flick back toward center cancels the commit.
         if (signedV <= -velocityThreshold) return null
 
-        val commitDistance = max(width * commitFraction, 1f)
+        val commitDistance = commitDistance(width, commitFraction)
         val projected = signedX + project(signedV, decelerationRate)
         val commitsByProjection = projected >= commitDistance
         val commitsByFlick = signedX >= 12 && signedV >= velocityThreshold
@@ -102,6 +109,12 @@ object CatchUpMetrics {
     val headerHeight: Dp = 52.dp
     val footerHeight: Dp = 74.dp
     val sideInset: Dp get() = CatchUpTunables.sideInset.dp
+
+    /** The card's widest: the transcript's readable column. */
+    val cardMaxWidth: Dp get() = TranscriptMetrics.readableColumnWidth
+
+    /** The card with its side insets; the header and footer line up with it. */
+    val stageMaxWidth: Dp get() = cardMaxWidth + sideInset * 2
 
     /** Concentric with the 28 pt composer capsule inset 12 pt from the card's edges (`28 + 12 = 40`). */
     val cornerRadius: Dp get() = CatchUpTunables.cornerRadius.dp

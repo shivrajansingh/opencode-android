@@ -86,6 +86,16 @@ class ServerDetailsTests {
         assertEquals(listOf("playwright:true"), calls.value)
     }
 
+    @Test fun serverChangeRereadsTheList() = runTest {
+        val reloaded = capabilities.copy(mcpServers = capabilities.mcpServers.map { it.copy(status = Status.Connected) })
+        val store = TestStore(State(server, capabilities = capabilities), ServerDetailsFeature(), this) {
+            this[OpenCodeClient] = OpenCodeClient.testValue.copy(serverCapabilities = { reloaded })
+        }
+        store.send(Action.CapabilitiesChanged) { it.copy(isLoading = true) }
+        store.receive(Action.Loaded(reloaded)) { it.copy(isLoading = false, capabilities = reloaded) }
+        store.finish()
+    }
+
     @Test fun failedMCPChangeSaysWhich() = runTest {
         val store = TestStore(State(server, capabilities = capabilities), ServerDetailsFeature(), this) {
             this[OpenCodeClient] = OpenCodeClient.testValue.copy(

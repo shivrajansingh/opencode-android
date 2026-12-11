@@ -2,6 +2,11 @@ package ai.opencode.server.model
 
 import ai.opencode.core.testing.TestIsolationRule
 import ai.opencode.server.OpenCodeServer
+import kotlinx.serialization.json.Json
+import kotlinx.serialization.json.boolean
+import kotlinx.serialization.json.jsonArray
+import kotlinx.serialization.json.jsonObject
+import kotlinx.serialization.json.jsonPrimitive
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNotNull
@@ -130,6 +135,90 @@ class AgentFileReferenceTests {
         assertEquals("C:/Users/kit/a.pdf", AgentFileReference.fromLink("""C:\Users\kit\a.pdf""")?.path)
         assertEquals("C:/Users/kit/a.pdf", AgentFileReference.fromLink("file:///C:/Users/kit/a.pdf")?.path)
         assertEquals("Dashboard.html", AgentFileReference.fromInlineCode("""C:\Users\kit\Desktop\bbb\Dashboard.html""")?.name)
+    }
+
+    @Test
+    fun machinePathsFollowTheServersRules() {
+        assertEquals(MachinePath("lnx", "/home/kmdr/out/video.mp4"), MachinePath.parse("lnx:/home/kmdr/out/video.mp4"))
+        assertEquals(MachinePath("mac", "~/a.png"), MachinePath.parse("mac:~/a.png"))
+        assertEquals(MachinePath("win", """C:\Users\x\a.png"""), MachinePath.parse("""win:C:\Users\x\a.png"""))
+        assertEquals(MachinePath("win-2", "C:/Users/x/a.png"), MachinePath.parse("win-2:C:/Users/x/a.png"))
+        assertEquals(MachinePath("wrk_a1", "~/a.png"), MachinePath.parse("wrk_a1:~/a.png"))
+        // A drive, `local`, a relative or rootless rest, a share, a URL, or a bad name isn't a machine path.
+        for (text in listOf(
+            """C:\Users\x\a.png""", "C:/a.png", "local:/tmp/a.png", "lnx:a.png", "lnx:~a.png", """win:\temp\a.log""",
+            """win:\\host\a.png""", """wrk_a1:C:\a.png""", "https://x.dev/a.png",
+            "lnx://host/a.png", "Lnx:/a.png", "1nx:/a.png", "lnx_1:/a.png", "/tmp/a.png", "a.png", "l:/a.png",
+            "a" + "b".repeat(63) + ":/a.png",
+        )) {
+            assertNull(text, MachinePath.parse(text))
+        }
+        assertNotNull(MachinePath.parse("a" + "b".repeat(62) + ":/a.png"))
+    }
+
+    @Test
+    fun machinePathsQueryDriveAndHomePathsWithForwardSlashes() {
+        assertEquals("win:C:/Users/x/a.png", MachinePath.parse("""win:C:\Users\x\a.png""")?.queryValue)
+        assertEquals("win:~/a.png", MachinePath.parse("""win:~\a.png""")?.queryValue)
+        assertEquals("lnx:/home/k/a b.mp4", MachinePath.parse("lnx:/home/k/a b.mp4")?.queryValue)
+    }
+
+    /** The shared cases from opencode's `packages/util/test/fixtures/machine-paths.json`, copied verbatim. */
+    @Test
+    fun machinePathsMatchTheSharedCases() {
+        val server = OpenCodeServer(url = "https://box.ts.net:4096", username = "opencode", password = "pw")
+        val table = Json.parseToJsonElement(requireNotNull(javaClass.getResource("/machine-paths.json")).readText())
+        for (case in table.jsonObject.getValue("cases").jsonArray.map { it.jsonObject }) {
+            val text = case.getValue("text").jsonPrimitive.content
+            val parsed = MachinePath.parse(text)
+            if (case["valid"]?.jsonPrimitive?.boolean == false) {
+                assertNull(text, parsed)
+                continue
+            }
+            assertEquals(text, MachinePath(case.getValue("machine").jsonPrimitive.content, case.getValue("path").jsonPrimitive.content), parsed)
+            val url = case.getValue("url").jsonPrimitive.content
+            assertEquals(text, url, server.machineFileReadRequest(requireNotNull(parsed))?.url?.queryParameter("path"))
+            assertEquals(text, url, server.machineFileListRequest(parsed)?.url?.queryParameter("path"))
+        }
+    }
+
+    @Test
+    fun machinePathsAreFilesWhereverTheSessionIs() {
+        val directory = "/Users/kit/code/app"
+        val video = MachinePath("lnx", "/home/kmdr/out/video.mp4")
+        assertEquals(
+            AgentFileReference.Target("lnx:/home/kmdr/out", "video.mp4", "lnx:/home/kmdr/out/video.mp4", video),
+            AgentFileReference("lnx:/home/kmdr/out/video.mp4").target(directory),
+        )
+        assertEquals(video, AgentFileReference("lnx:/home/kmdr/out/video.mp4").target(null)?.machinePath)
+        assertEquals("win:C:/", AgentFileReference("""win:C:\a.png""").target("""C:\Users\kit\app""")?.location)
+        assertEquals("win:C:/Users/x/a.png", AgentFileReference("""win:C:\Users\x\a.png""").target(directory)?.absolutePath)
+        assertEquals("mac:~", AgentFileReference("mac:~/a.png").target(directory)?.location)
+        assertEquals("lnx:/", AgentFileReference("lnx:/a.png").target(directory)?.location)
+        assertNull(AgentFileReference("mac:~").target(directory))
+        assertNull(AgentFileReference("lnx:/tmp/").target(directory))
+        // A Windows drive stays a local path.
+        assertNull(AgentFileReference("C:/Users/kit/a.png").target(directory)?.machinePath)
+
+        assertEquals("lnx:/home/kmdr/out/video.mp4", AgentFileReference.fromLink("lnx:/home/kmdr/out/video.mp4")?.path)
+        assertEquals("lnx:/tmp/a b.png", AgentFileReference.fromLink("lnx:/tmp/a%20b.png")?.path)
+        assertEquals("win:C:/Users/x/a.png", AgentFileReference.fromLink("""win:C:\Users\x\a.png""")?.path)
+        assertEquals(AgentFileReference("lnx:/repo/main.kt", 12), AgentFileReference.fromInlineCode("lnx:/repo/main.kt:12"))
+        assertEquals("a.png", AgentFileReference.fromInlineCode("""win:C:\Users\x\a.png""")?.name)
+        assertNull(AgentFileReference.fromLink("lnx://host/a.png"))
+    }
+
+    @Test
+    fun machineReadsAndListsUseTheMachineEndpoints() {
+        val server = OpenCodeServer(url = "https://box.ts.net:4096", username = "opencode", password = "pw")
+        val file = requireNotNull(MachinePath.parse("""win:C:\Users\x\my clip.mp4"""))
+        val read = requireNotNull(server.machineFileReadRequest(file))
+        assertEquals("https://box.ts.net:4096/api/experimental/machine/file/read?path=win:C:/Users/x/my%20clip.mp4", read.url.toString())
+        assertEquals(server.basicAuthorization, read.header("Authorization"))
+        val list = requireNotNull(server.machineFileListRequest(MachinePath("lnx", "/home/kmdr/out")))
+        assertEquals("https://box.ts.net:4096/api/experimental/machine/file/list?path=lnx:/home/kmdr/out", list.url.toString())
+        assertEquals(server.basicAuthorization, list.header("Authorization"))
+        assertEquals(read.url, server.imageRequest("""win:C:\Users\x\my clip.mp4""", directory = null)?.url)
     }
 
     @Test

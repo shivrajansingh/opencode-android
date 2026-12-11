@@ -40,7 +40,6 @@
     <string name="server_run_error_rate_limit">Достигнат е лимитът за заявки</string>
     <string name="server_run_error_quota">Достигнат е лимитът за използване</string>
     <string name="server_run_error_auth">Доставчикът отхвърли API ключа</string>
-    <string name="server_run_error_context_overflow">Сесията е твърде дълга за този модел</string>
     <string name="server_run_error_invalid_request">Доставчикът отхвърли заявката</string>
     <string name="server_run_error_overloaded">Моделът е претоварен</string>
     <string name="server_run_error_internal">Възникна проблем при доставчика</string>
@@ -50,6 +49,14 @@
     <string name="server_run_error_unavailable">Този модел не е наличен</string>
     <string name="server_run_error_unsupported_operation">Този модел не може да направи това</string>
     <string name="server_run_error_tool_execution">Грешка в инструмент спря изпълнението</string>
+    <string name="server_run_error_free_limit">Изчерпахте безплатните съобщения за днес.</string>
+    <string name="server_run_error_free_limit_reset">Изчерпахте безплатните съобщения за днес. Лимитът се нулира в %1$s.</string>
+    <string name="server_run_error_go_limit">Достигнахте лимита си за използване на OpenCode Go.</string>
+    <string name="server_run_error_go_limit_reset">Достигнахте лимита си за използване на OpenCode Go. Нулира се в %1$s.</string>
+    <string name="server_run_error_budget_limit">Бюджетът на работното пространство е достигнат · платените модели са на пауза до нулирането му · безплатните модели все още работят</string>
+    <string name="server_run_error_budget_limit_reset">Бюджетът на работното пространство е достигнат · платените модели са на пауза до %1$s · безплатните модели все още работят</string>
+    <string name="server_run_error_model_budget_limit">Бюджетът на модела е достигнат · този модел е на пауза до нулирането му</string>
+    <string name="server_run_error_model_budget_limit_reset">Бюджетът на модела е достигнат · този модел е на пауза до %1$s</string>
     <string name="server_run_error_other">Изпълнението спря с грешка</string>
     <string name="server_run_retry_in_seconds">%1$s · повторен опит след %2$d сек</string>
     <string name="server_run_retry_now">%1$s · повторен опит</string>
@@ -107,7 +114,6 @@
     <!-- LiveConnection.kt -->
     <string name="server_error_pairing_expired">Този код за сдвояване е изтекъл или вече е използван. Изпълнете `opencode pair --remote` отново.</string>
     <string name="server_error_pairing_unsupported">Този сървър не поддържа връзки за сдвояване. Актуализирайте OpenCode на компютъра си или въведете сървъра ръчно.</string>
-    <string name="server_error_notification_previews_need_https">Шифрованите прегледи на известия изискват HTTPS връзка със сървъра.</string>
 
     <!-- LiveEvents.kt, LiveTransport.kt, LiveFiles.kt, MediaReferenceFetch.kt, SharedEvents.kt -->
     <string name="server_error_invalid_url">Въведете валиден HTTP или HTTPS URL на сървъра.</string>
@@ -115,6 +121,7 @@
     <string name="server_error_http_status">Сървърът върна HTTP %1$d.</string>
     <string name="server_error_event_stream_http">Потокът от събития върна HTTP %1$d.</string>
     <string name="server_error_event_stream_oversized_frame">Потокът от събития изпрати твърде голям кадър.</string>
+    <string name="server_error_response_too_large">Отговорът от сървъра е твърде голям за това устройство.</string>
     <string name="server_error_event_stream_ended">Потокът от събития приключи.</string>
     <string name="server_error_event_stream_server_failure">Потокът от събития съобщи за грешка в сървъра.</string>
     <string name="server_tool_failed">Неуспешно изпълнение на инструмента</string>
@@ -123,7 +130,6 @@
     <!-- LiveFamily.kt, LiveSessions.kt, OpenCodeReadCache.kt -->
     <string name="server_error_load_projects_and_sessions">Неуспешно зареждане на проектите и сесиите</string>
     <string name="server_error_load_session_family">Неуспешно зареждане на свързаните сесии</string>
-    <string name="server_error_update_session">Неуспешно актуализиране на сесията</string>
     <string name="server_error_load_session_ancestry">Неуспешно зареждане на родителските сесии на активната сесия</string>
 
     <!-- LiveRequests.kt: a question settled elsewhere -->

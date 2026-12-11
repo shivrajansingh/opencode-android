@@ -49,7 +49,7 @@
     <string name="voice_call_history_options_description">Taryh sazlamalary</string>
     <string name="voice_call_history_delete_all">Hemmesini poz</string>
     <string name="voice_call_history_empty_title">Entek sesli jaň ýok</string>
-    <string name="voice_call_history_empty_message">Gaýtadan diňläp bilmegiňiz üçin jaňlar bu telefonda saklanýar.</string>
+    <string name="voice_call_history_empty_message">Gaýtadan diňläp bilmegiňiz üçin jaňlar bu %1$s enjamynda saklanýar.</string>
     <string name="voice_call_history_delete_all_confirm_title">Ähli sesli jaňlar pozulsynmy?</string>
 
     <!-- Call replay -->
@@ -100,6 +100,7 @@
     <string name="voice_provider_state_needs_update">OpenCode-y täzeläň</string>
     <string name="voice_provider_state_offline">Oflaýn</string>
     <string name="voice_provider_place_phone">Bu telefon</string>
+    <string name="voice_provider_place_tablet">Bu planşet</string>
     <string name="voice_provider_brand_openai_account">OpenAI hasabyňyz</string>
     <string name="voice_provider_name">%2$s-daky %1$s</string>
     <string name="voice_provider_subtitle">%1$s-da</string>
@@ -114,6 +115,7 @@
 
     <!-- Call failure fixes and diagnosis -->
     <string name="voice_fix_set_up_on_phone">Bu telefonda sazla</string>
+    <string name="voice_fix_set_up_on_tablet">Bu planşetde sazla</string>
     <string name="voice_fix_choose_provider">Üpjün edijini saýlaň</string>
     <string name="voice_fix_update_opencode">OpenCode-y täzeläň</string>
     <string name="voice_diagnosis_needs_update">%1$s üçin sesli jaňlara OpenCode-yň has täze wersiýasy gerek.</string>
@@ -124,8 +126,8 @@
     <string name="voice_diagnosis_your_server_unreachable">Serweriňiz bilen birigip bolmady.</string>
     <string name="voice_diagnosis_failed">%1$s jaňy başladyp bilmedi.</string>
     <string name="voice_diagnosis_your_server_failed">Serweriňiz jaňy başladyp bilmedi.</string>
-    <string name="voice_diagnosis_key_rejected">OpenAI bu telefondaky açary kabul etmedi.</string>
-    <string name="voice_diagnosis_missing_phone_key">Bu telefondan jaň etmek üçin %1$s API açaryňyzy goşuň.</string>
+    <string name="voice_diagnosis_key_rejected">OpenAI bu %1$s enjamyndaky açary kabul etmedi.</string>
+    <string name="voice_diagnosis_missing_phone_key">Bu %2$s arkaly jaň etmek üçin %1$s API açaryňyzy goşuň.</string>
 
     <!-- Call errors -->
     <string name="voice_error_microphone_denied">Sessiýaňyz bilen gürleşmek üçin Sazlamalarda mikrofony ulanmaga rugsat beriň.</string>

@@ -46,6 +46,12 @@
     <!-- Section headers, shortcut rows and list footer -->
     <string name="drawer_section_pinned">Fästa</string>
     <string name="drawer_section_recents">Senaste</string>
+    <string name="drawer_section_open">Öppna</string>
+    <string name="drawer_section_today">I dag</string>
+    <string name="drawer_section_older">Äldre</string>
+    <string name="drawer_show_all">Visa alla</string>
+    <string name="drawer_all_projects">Alla projekt</string>
+    <string name="drawer_new_session_in_project">Ny session i %1$s</string>
     <plurals name="drawer_catch_up_session_count">
         <item quantity="one">%1$d session</item>
         <item quantity="other">%1$d sessioner</item>
@@ -81,6 +87,8 @@
 
     <!-- Drawer button -->
     <string name="drawer_button_open_sessions_description">Öppna sessioner</string>
+    <string name="drawer_button_hide_sidebar_description">Dölj sidomenyn</string>
+    <string name="drawer_button_show_sidebar_description">Visa sidomenyn</string>
     <string name="drawer_button_attention_state">En session behöver ditt svar</string>
     <string name="drawer_button_unread_state">Olästa sessioner</string>
 
@@ -129,8 +137,6 @@
     <string name="drawer_row_unsent_sending_state">Skickar</string>
 
     <!-- Errors -->
-    <string name="drawer_notifications_request_error">Kunde inte begära behörighet. Försök igen.</string>
-    <string name="drawer_notifications_open_settings_error">Kunde inte öppna inställningarna. Öppna Android-inställningarna och välj Aviseringar → OpenCode.</string>
     <string name="drawer_delete_session_error">Kunde inte radera ”%1$s”</string>
     <plurals name="drawer_delete_sessions_error">
         <item quantity="one">Kunde inte radera %1$d session</item>
@@ -169,4 +175,9 @@
     <!-- Appearance settings transcript preview -->
     <string name="drawer_appearance_preview_user_text">Hjälp mig förbättra sessionsvyn. Visa vad du hittar och förklara ändringarna.</string>
     <string name="drawer_appearance_preview_assistant_text">Jag hittade layoutproblemet i `SessionView.swift`. Transkriptionen och meddelandefältet delar på den tillgängliga höjden, så tangentbordet är ett bra stresstest.</string>
+    <string name="drawer_appearance_preview_changes_heading">Vad jag skulle ändra</string>
+    <string name="drawer_appearance_preview_change_composer">Håll meddelandefältet ovanför tangentbordet.</string>
+    <string name="drawer_appearance_preview_change_scroll">Behåll rullningspositionen när text kommer in.</string>
+    <string name="drawer_appearance_preview_change_tools">Gör **verktygsförloppet** lätt att överblicka.</string>
+    <string name="drawer_notifications_change_error">Kunde inte ändra aviseringar. Försök igen.</string>
 </resources>

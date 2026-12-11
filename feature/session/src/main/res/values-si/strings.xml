@@ -8,6 +8,26 @@
     <string name="session_background_work_expanded_description">දිග හැර ඇත</string>
     <string name="session_background_work_open_subagent_label">උප නියෝජිතයාගේ සැසිය විවෘත කරන්න</string>
     <string name="session_background_work_show_shell_label">ෂෙල් ප්‍රතිදානය පෙන්වන්න</string>
+    <!-- Goal capsule and panel -->
+    <string name="session_goal_show_label">ඉලක්කය පෙන්වන්න</string>
+    <string name="session_goal_following">ඉලක්කය අනුගමනය කරමින්</string>
+    <string name="session_goal_paused">ඉලක්කය විරාම කර ඇත</string>
+    <string name="session_goal_reached">ඉලක්කයට ළඟා විය</string>
+    <string name="session_goal_pause">විරාම කරන්න</string>
+    <string name="session_goal_resume">නැවත අරඹන්න</string>
+    <string name="session_goal_clear">හිස් කරන්න</string>
+    <string name="session_goal_command_failed">ඉලක්කය යාවත්කාලීන කිරීමට නොහැකි විය</string>
+    <string name="session_btw_show_label">අතුරු ප්‍රශ්න පෙන්වන්න</string>
+    <string name="session_btw_summary">අතුරු ප්‍රශ්න</string>
+    <string name="session_btw_summary_answering">අතුරු ප්‍රශ්නයකට පිළිතුරු දෙමින්</string>
+    <string name="session_btw_summary_unread">අතුරු ප්‍රශ්නයකට නව පිළිතුරක්</string>
+    <string name="session_btw_summary_failed">අතුරු ප්‍රශ්නයකට පිළිතුරු දීමට නොහැකි විය</string>
+    <string name="session_btw_show_answer">පිළිතුර පෙන්වන්න</string>
+    <string name="session_btw_answering">පිළිතුරු දෙමින්</string>
+    <string name="session_btw_failed">එම ප්‍රශ්නයට පිළිතුරු දීමට නොහැකි විය</string>
+    <string name="session_btw_empty">ආකෘතිය කිසිදු පෙළක් නොමැතිව පිළිතුරු දුන්නේය.</string>
+    <string name="session_btw_copy">පිළිතුර පිටපත් කරන්න</string>
+    <string name="session_btw_forget">මෙම ප්‍රශ්නය අමතක කරන්න</string>
     <!-- The session's images and videos, paged in the full-screen viewer -->
     <string name="session_visual_attached_image">අමුණා ඇති රූපය</string>
     <string name="session_visual_tool_image">මෙවලම් රූපය</string>
@@ -71,9 +91,6 @@
     <string name="session_sheet_cost">වියදම</string>
     <string name="session_sheet_media">මාධ්‍ය</string>
     <string name="session_sheet_media_value">ගොනු සහ සබැඳි</string>
-    <string name="session_always_notify">සැමවිටම දැනුම් දෙන්න</string>
-    <string name="session_always_notify_message_phone">මෙතැනින් නොයැවූ පණිවිඩවලට ලැබෙන ප්‍රතිචාර ඇතුළුව, ප්‍රතිචාරයක් අවසන් වන සෑම විටම මේ දුරකථනයට දැනුම් දෙන්න.</string>
-    <string name="session_always_notify_message_tablet">මෙතැනින් නොයැවූ පණිවිඩවලට ලැබෙන ප්‍රතිචාර ඇතුළුව, ප්‍රතිචාරයක් අවසන් වන සෑම විටම මේ ටැබ්ලටයට දැනුම් දෙන්න.</string>
     <string name="session_delete_session">සැසිය මකන්න</string>
     <string name="session_rename_placeholder">මාතෘකාව</string>
     <string name="session_auto_rename">ස්වයංක්‍රීයව නැවත නම් කරන්න</string>
@@ -258,9 +275,6 @@
     <string name="session_sheet_fork_failed_title">සැසිය ෆෝක් කිරීමට නොහැකි විය</string>
     <string name="session_sheet_save_export_failed">අපනයනය සුරැකීමට නොහැකි විය</string>
     <string name="session_sheet_export_failed_title">සැසිය අපනයනය කිරීමට නොහැකි විය</string>
-    <string name="session_sheet_notifications_off_message">පළමුව සැකසීම් තුළ දැනුම්දීම් සක්‍රිය කරන්න.</string>
-    <string name="session_sheet_always_notify_on_failed_title">සැමවිටම දැනුම් දීම සක්‍රිය කිරීමට නොහැකි විය</string>
-    <string name="session_sheet_always_notify_off_failed_title">සැමවිටම දැනුම් දීම අක්‍රිය කිරීමට නොහැකි විය</string>
 
     <!-- Attachments -->
     <string name="session_attachment_files_unsupported">සේවාදායකය ගොනුවලට සහය නොදක්වයි</string>

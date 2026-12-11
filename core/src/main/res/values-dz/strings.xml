@@ -9,18 +9,23 @@
 
     <!-- Text field -->
     <string name="core_text_field_invalid_input_description">ཨིན་པུཊི་ནུས་མེད།</string>
+    <!-- Session list grouping -->
+    <string name="core_session_list_grouping_none_title">མེད།</string>
+    <string name="core_session_list_grouping_date_title">ཚེས་གྲངས།</string>
+    <string name="core_session_list_grouping_project_title">ལས་འགུལ།</string>
     <!-- Experimental features -->
     <string name="core_experiment_agent_selection_title">ལས་ཚབ་སེལ་འཐུ།</string>
     <string name="core_experiment_hide_models_title">ལག་ལེན་མེད་པའི་དཔེ་ཚད་སྦ་བཞག</string>
+    <string name="core_experiment_auto_accept_permissions_title">རང་བཞིན་ངོས་ལེན་གནང་བ་ཚུ།</string>
     <string name="core_experiment_background_call_intent_title">རྒྱབ་ཁའི་བོད་བརྡའི་མགྱོགས་ཐབས།</string>
     <string name="core_experiment_voice_session_delegator_title">OpenCode ལཱ་ཡུན་གྱི་ལཱ་འགན་སྤྲོད་མི།</string>
     <string name="core_experiment_share_screen_with_agents_title">ལས་ཚབ་ཚུ་ལུ་གསལ་གཞི་བགོ་བཤའ་རྐྱབས།</string>
     <string name="core_experiment_inbox_sidebar_title">འབྱོར་སྒྲོམ་གྱི་ཟུར་ཐོ།</string>
+    <string name="core_experiment_session_list_title">ལཱ་ཡུན་ཐོའི་གདམ་ཁ་ཚུ།</string>
     <string name="core_experiment_session_live_activity_title">ལཱ་ཡུན་གྱི་འཕྲལ་མགྱོགས་དུས་མཐུན་ཚུ།</string>
     <string name="core_experiment_sound_effects_title">སྒྲའི་ནུས་པ།</string>
     <string name="core_experiment_server_address_links_title">སར་བར་ཁ་བྱང་ལྟར་འབྲེལ་མཐུད་ཁ་ཕྱེ།</string>
     <string name="core_experiment_in_app_browser_title">གློག་རིམ་ནང་གི་བརའུ་ཟར།</string>
-    <string name="core_experiment_welcome_preview_title">བྱོན་པ་ལེགས་སོའི་སྔོན་ལྟ།</string>
     <string name="core_experiment_since_you_left_title">ཁྱོད་འཐོན་སོང་ཞིནམ་ལས།</string>
     <string name="core_experiment_session_switcher_title">ལཱ་ཡུན་སོར་མི།</string>
     <string name="core_experiment_server_title_switch_title">མགོ་མིང་ལས་སོར།</string>

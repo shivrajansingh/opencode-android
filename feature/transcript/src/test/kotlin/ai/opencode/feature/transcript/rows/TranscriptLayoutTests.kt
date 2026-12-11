@@ -13,6 +13,7 @@ import org.junit.Assert.assertNull
 import org.junit.Assert.assertTrue
 import org.junit.Test
 import kotlin.math.abs
+import kotlin.math.min
 import kotlin.math.roundToInt
 
 /*
@@ -66,7 +67,7 @@ class JustifiedImageRowsTests {
             val right = row.maxOf { it.right }
             val height = row[0].height
             assertTrue("a row shares one height", row.all { abs(it.height - height) < 0.01f })
-            assertTrue(abs(right - width) < 0.01f || height >= width * 0.9f - 0.01f)
+            assertTrue(abs(right - width) < 0.01f || height >= min(width * 0.9f, JustifiedImageRows.singleMaxHeight) - 0.01f)
         }
         assertEquals(rows.frames.maxOf { it.bottom }, rows.height, 0.01f)
     }

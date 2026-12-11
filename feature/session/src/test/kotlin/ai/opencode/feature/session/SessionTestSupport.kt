@@ -9,6 +9,7 @@ import ai.opencode.core.sharing.SharedStore
 import ai.opencode.core.sharing.shared
 import ai.opencode.core.store.Reducer
 import ai.opencode.core.store.TestStore
+import ai.opencode.feature.composer.ComposerAutocompleteAction
 import ai.opencode.feature.composer.modelpicker.ModelDisplayNames
 import ai.opencode.server.OpenCodeServer
 import ai.opencode.server.model.OpenCodeModel
@@ -175,4 +176,16 @@ internal object SessionTestSupport {
         timeout: Duration = 5.seconds,
         update: ((S) -> S)? = null,
     ) = receive({ case.isInstance(it) }, case.simpleName ?: "action", timeout, update)
+}
+
+/** The screen's opening read of the command list is out. */
+internal fun SessionFeature.State.readingCommands(): SessionFeature.State =
+    copy(autocomplete = autocomplete.copy(isLoadingCommands = true, loadingCommandsDirectoryKey = effectiveDirectory ?: ""))
+
+/** The opening read of the command list answers with none. */
+internal suspend fun TestStore<SessionFeature.State, SessionFeature.Action>.receiveNoCommands() {
+    val key = state.effectiveDirectory ?: ""
+    receive(SessionFeature.Action.Autocomplete(ComposerAutocompleteAction.CommandsLoaded(key, emptyList()))) {
+        it.copy(autocomplete = it.autocomplete.copy(isLoadingCommands = false, loadingCommandsDirectoryKey = null, loadedCommandsDirectoryKey = key))
+    }
 }

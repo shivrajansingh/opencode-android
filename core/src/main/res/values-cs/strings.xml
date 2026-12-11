@@ -9,18 +9,23 @@
 
     <!-- Text field -->
     <string name="core_text_field_invalid_input_description">Neplatný vstup</string>
+    <!-- Session list grouping -->
+    <string name="core_session_list_grouping_none_title">Žádné</string>
+    <string name="core_session_list_grouping_date_title">Datum</string>
+    <string name="core_session_list_grouping_project_title">Projekt</string>
     <!-- Experimental features -->
     <string name="core_experiment_agent_selection_title">Výběr agenta</string>
     <string name="core_experiment_hide_models_title">Skrýt nepoužívané modely</string>
+    <string name="core_experiment_auto_accept_permissions_title">Automaticky přijímat oprávnění</string>
     <string name="core_experiment_background_call_intent_title">Zkratka pro hovor na pozadí</string>
     <string name="core_experiment_voice_session_delegator_title">Delegátor relací OpenCode</string>
     <string name="core_experiment_share_screen_with_agents_title">Sdílet obrazovku s agenty</string>
     <string name="core_experiment_inbox_sidebar_title">Postranní panel doručených zpráv</string>
+    <string name="core_experiment_session_list_title">Možnosti seznamu relací</string>
     <string name="core_experiment_session_live_activity_title">Průběžné aktualizace relace</string>
     <string name="core_experiment_sound_effects_title">Zvukové efekty</string>
     <string name="core_experiment_server_address_links_title">Otevírat odkazy podle adresy serveru</string>
     <string name="core_experiment_in_app_browser_title">Prohlížeč v aplikaci</string>
-    <string name="core_experiment_welcome_preview_title">Náhled uvítání</string>
     <string name="core_experiment_since_you_left_title">Za vaší nepřítomnosti</string>
     <string name="core_experiment_session_switcher_title">Přepínač relací</string>
     <string name="core_experiment_server_title_switch_title">Název jako přepínač</string>

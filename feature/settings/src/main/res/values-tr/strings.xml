@@ -7,6 +7,8 @@
 
     <!-- Appearance › Themes -->
     <string name="settings_themes_title">Temalar</string>
+    <string name="settings_themes_search_placeholder">Tema ara</string>
+    <string name="settings_themes_no_matches">Eşleşen tema yok</string>
     <string name="settings_themes_preview_description">Konuşma dökümü önizlemesi</string>
     <string name="settings_themes_preview_user_message">Oturum ekranını iyileştirmeme yardım et. Bulduklarını göster ve değişiklikleri açıkla.</string>
     <string name="settings_themes_preview_reply">%1$s içinde düzen sorununu buldum. Konuşma dökümü ve mesaj yazma alanı mevcut yüksekliği paylaşıyor; bu yüzden klavye iyi bir zorlayıcı test sağlıyor.</string>
@@ -50,29 +52,41 @@
 
     <!-- Notifications -->
     <string name="settings_notifications_title">Bildirimler</string>
-    <string name="settings_notifications_device_header">Bu %1$s</string>
-    <string name="settings_notifications_device_footer">Bildirimler, hiçbir şey kaydetmeyen bir aracı sunucudan geçer. Bu %1$s yalnızca üzerinde başlatılan oturumlardan bildirim alır.</string>
-    <string name="settings_notifications_allow">Bildirimlere izin ver</string>
+    <string name="settings_notifications_notify_about">Bildirilecekler</string>
+    <string name="settings_notifications_level_all">Her şey</string>
+    <string name="settings_notifications_level_attention">Yalnızca beni beklediğinde</string>
+    <string name="settings_notifications_off_footer">Bir oturum tamamlandığında, soru sorduğunda veya izin gerektiğinde bildirim alın.</string>
+    <string name="settings_notifications_blocked_footer">Android ayarlarında OpenCode için bildirimler kapalı.</string>
+    <string name="settings_notifications_unsupported_footer">Bu sunucu bildirimleri desteklemiyor. Bilgisayarınızdaki OpenCode\'u güncelleyin.</string>
     <string name="settings_notifications_open_android_settings">Android ayarlarını aç</string>
-    <string name="settings_notifications_turn_on">Bildirimleri aç</string>
-    <string name="settings_notifications_server_header">Sunucu</string>
-    <string name="settings_notifications_set_up_footer">OpenCode\'dan eklentiyi yüklemesini isteyen bir oturum açar. İstemi gönderin, ardından tekrar kontrol edin.</string>
-    <string name="settings_notifications_plugin_needed_footer">Sunucuda OpenCode notify eklentisi gerekiyor.</string>
-    <string name="settings_notifications_notify_plugin">Bildirim eklentisi</string>
-    <string name="settings_notifications_plugin_installed">Yüklü</string>
-    <string name="settings_notifications_plugin_not_running">Çalışmıyor</string>
-    <string name="settings_notifications_plugin_not_installed">Yüklü değil</string>
-    <string name="settings_notifications_plugin_check_failed">Durum kontrol edilemedi</string>
-    <string name="settings_notifications_set_up">OpenCode ile kur</string>
-    <string name="settings_notifications_check_again">Tekrar kontrol et</string>
 
     <!-- Sessions -->
     <string name="settings_sessions_title">Oturumlar</string>
     <string name="settings_sessions_composer_header">Mesaj yazma alanı</string>
     <string name="settings_sessions_return_key_sends">Enter tuşuyla gönder</string>
+    <string name="settings_sessions_dictation">Dikte</string>
+    <string name="settings_sessions_transcript_header">Konuşma dökümü</string>
+    <string name="settings_sessions_verbosity">Ayrıntı düzeyi</string>
+    <string name="settings_sessions_verbosity_low">Düşük</string>
+    <string name="settings_sessions_verbosity_medium">Orta</string>
+    <string name="settings_sessions_verbosity_high">Yüksek</string>
+    <string name="settings_sessions_verbosity_low_summary">Araç çağrıları tek satırda toplanır.</string>
+    <string name="settings_sessions_verbosity_medium_summary">Her araç çağrısı kendi satırında görünür.</string>
+    <string name="settings_sessions_verbosity_high_summary">Kabuk komutları, düzenlemeler ve düşünceler de ayrıntılarıyla gösterilir.</string>
+    <string name="settings_sessions_show_thinking">Düşünmeyi göster</string>
     <string name="settings_sessions_new_sessions_header">Yeni oturumlar</string>
     <string name="settings_sessions_server_default">Sunucu varsayılanı</string>
     <string name="settings_sessions_default_agent">Varsayılan ajan</string>
+    <string name="settings_sessions_list_header">Oturum listesi</string>
+    <string name="settings_sessions_group_by">Gruplama</string>
+    <string name="settings_sessions_open_sessions">Açık oturumlar</string>
+    <string name="settings_sessions_open_sessions_footer">Açık oturumlar, açtığınız oturumları kapatana kadar listenin en üstünde tutar.</string>
+    <string name="settings_sessions_servers_header">Oturumları şuradan göster</string>
+    <string name="settings_sessions_servers_footer">Oturum listesi diğer sunucularınızdaki oturumları da gösterir. Birini açtığınızda o sunucuya geçilir.</string>
+    <plurals name="settings_sessions_servers_show_all">
+        <item quantity="one">%1$d sunucuyu göster</item>
+        <item quantity="other">%1$d sunucunun tümünü göster</item>
+    </plurals>
 
     <!-- Shared values -->
     <string name="settings_value_on">Açık</string>
@@ -126,6 +140,7 @@
     <!-- Voice › API Key -->
     <string name="settings_voice_account_title">OpenAI hesabınız</string>
     <string name="settings_voice_account_place">Bu telefonda</string>
+    <string name="settings_voice_account_place_tablet">Bu tablette</string>
     <string name="settings_voice_account_key_footer">Aramalar sunucu yerine OpenAI hesabınızı kullanır.</string>
     <string name="settings_voice_account_use_for_calls">Aramalar için kullan</string>
 

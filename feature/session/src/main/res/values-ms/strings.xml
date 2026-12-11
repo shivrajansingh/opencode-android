@@ -8,6 +8,26 @@
     <string name="session_background_work_expanded_description">Dikembangkan</string>
     <string name="session_background_work_open_subagent_label">Buka sesi subagen</string>
     <string name="session_background_work_show_shell_label">Tunjukkan keluaran shell</string>
+    <!-- Goal capsule and panel -->
+    <string name="session_goal_show_label">Tunjukkan matlamat</string>
+    <string name="session_goal_following">Mengikuti matlamat</string>
+    <string name="session_goal_paused">Matlamat dijeda</string>
+    <string name="session_goal_reached">Matlamat dicapai</string>
+    <string name="session_goal_pause">Jeda</string>
+    <string name="session_goal_resume">Sambung semula</string>
+    <string name="session_goal_clear">Kosongkan</string>
+    <string name="session_goal_command_failed">Tidak dapat mengemas kini matlamat</string>
+    <string name="session_btw_show_label">Tunjukkan soalan sampingan</string>
+    <string name="session_btw_summary">Soalan sampingan</string>
+    <string name="session_btw_summary_answering">Menjawab soalan sampingan</string>
+    <string name="session_btw_summary_unread">Jawapan baharu untuk soalan sampingan</string>
+    <string name="session_btw_summary_failed">Tidak dapat menjawab soalan sampingan</string>
+    <string name="session_btw_show_answer">Tunjukkan jawapan</string>
+    <string name="session_btw_answering">Menjawab</string>
+    <string name="session_btw_failed">Tidak dapat menjawab soalan itu</string>
+    <string name="session_btw_empty">Model membalas tanpa sebarang teks.</string>
+    <string name="session_btw_copy">Salin jawapan</string>
+    <string name="session_btw_forget">Lupakan soalan ini</string>
     <!-- The session's images and videos, paged in the full-screen viewer -->
     <string name="session_visual_attached_image">Imej dilampirkan</string>
     <string name="session_visual_tool_image">Imej alat</string>
@@ -71,9 +91,6 @@
     <string name="session_sheet_cost">Kos</string>
     <string name="session_sheet_media">Media</string>
     <string name="session_sheet_media_value">Fail dan pautan</string>
-    <string name="session_always_notify">Sentiasa maklumkan</string>
-    <string name="session_always_notify_message_phone">Maklumkan pada telefon ini setiap kali balasan selesai, walaupun mesej dihantar dari peranti lain.</string>
-    <string name="session_always_notify_message_tablet">Maklumkan pada tablet ini setiap kali balasan selesai, walaupun mesej dihantar dari peranti lain.</string>
     <string name="session_delete_session">Padam sesi</string>
     <string name="session_rename_placeholder">Tajuk</string>
     <string name="session_auto_rename">Tukar nama automatik</string>
@@ -250,9 +267,6 @@
     <string name="session_sheet_fork_failed_title">Tidak dapat mencabangkan sesi</string>
     <string name="session_sheet_save_export_failed">Tidak dapat menyimpan eksport</string>
     <string name="session_sheet_export_failed_title">Tidak dapat mengeksport sesi</string>
-    <string name="session_sheet_notifications_off_message">Hidupkan notifikasi dalam Tetapan dahulu.</string>
-    <string name="session_sheet_always_notify_on_failed_title">Tidak dapat menghidupkan Sentiasa maklumkan</string>
-    <string name="session_sheet_always_notify_off_failed_title">Tidak dapat mematikan Sentiasa maklumkan</string>
 
     <!-- Attachments -->
     <string name="session_attachment_files_unsupported">Pelayan tidak menyokong fail</string>

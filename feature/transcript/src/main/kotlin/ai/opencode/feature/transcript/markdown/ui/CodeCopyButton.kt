@@ -24,6 +24,9 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.drawBehind
+import androidx.compose.ui.geometry.Size
+import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.clearAndSetSemantics
@@ -36,11 +39,12 @@ import kotlinx.coroutines.delay
 /**
  * Android: a code block's Copy button, as the desktop app draws it (`markdown-copy-button` in
  * `packages/session-ui`: a 24 px ghost icon button in the block's top-right corner, always shown on
- * touch screens, a check for 2 s after copying). The 48 dp target fills the block's corner; the
- * square is filled with the block's colour so long lines pass under it cleanly.
+ * touch screens, a check for 2 s after copying). The 48 dp target fills the block's corner. Down to
+ * [firstLineBottom] (px below the code's top) it is filled with the block's colour, fading toward
+ * the code, so the line under it softens instead of being cut.
  */
 @Composable
-fun CodeCopyButton(code: String, onCopy: (String) -> Unit) {
+fun CodeCopyButton(code: String, firstLineBottom: () -> Float, onCopy: (String) -> Unit) {
     val colors = OpenCodeTheme.colors
     var copied by remember { mutableStateOf(false) }
     LaunchedEffect(copied) {
@@ -57,16 +61,23 @@ fun CodeCopyButton(code: String, onCopy: (String) -> Unit) {
     val pressed by interaction.collectIsPressedAsState()
     val label = if (copied) stringResource(CoreR.string.common_copied) else stringResource(R.string.transcript_code_copy_description)
     val shape = RoundedCornerShape(OpenCodeRadius.xs)
+    val fill = TranscriptBandStyle.fill(colors)
     var face = Modifier
         .padding(top = 6.dp, end = 6.dp)
         .size(24.dp)
-        .background(TranscriptBandStyle.fill(colors), shape)
     if (pressed) {
         face = face.background(colors.text.copy(alpha = 0.08f), shape)
     }
     Box(
         Modifier
             .size(OpenCodeMinTapTarget)
+            .drawBehind {
+                val height = (TranscriptBandStyle.verticalPadding.toPx() + firstLineBottom()).coerceAtMost(size.height)
+                drawRect(
+                    Brush.horizontalGradient(0f to fill.copy(alpha = 0f), 1f to fill, endX = 12.dp.toPx()),
+                    size = Size(size.width, height),
+                )
+            }
             .clickable(interactionSource = interaction, indication = null, role = Role.Button, onClick = copy)
             .clearAndSetSemantics {
                 contentDescription = label

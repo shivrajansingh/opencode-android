@@ -40,7 +40,6 @@
     <string name="server_run_error_rate_limit">अनुरोध दरको सीमा पुग्यो</string>
     <string name="server_run_error_quota">प्रयोग सीमा पुग्यो</string>
     <string name="server_run_error_auth">प्रदायकले आफ्नो कुञ्जी अस्वीकार गर्‍यो</string>
-    <string name="server_run_error_context_overflow">यो मोडेलका लागि सत्र धेरै लामो छ</string>
     <string name="server_run_error_invalid_request">प्रदायकले अनुरोध अस्वीकार गर्‍यो</string>
     <string name="server_run_error_overloaded">मोडेलमा अत्यधिक भार छ</string>
     <string name="server_run_error_internal">प्रदायकमा समस्या आयो</string>
@@ -50,6 +49,14 @@
     <string name="server_run_error_unavailable">यो मोडेल उपलब्ध छैन</string>
     <string name="server_run_error_unsupported_operation">यो मोडेलले त्यो गर्न सक्दैन</string>
     <string name="server_run_error_tool_execution">एउटा उपकरण असफल भएर काम रोकियो</string>
+    <string name="server_run_error_free_limit">तपाईंले आजका नि:शुल्क सन्देशहरू प्रयोग गरिसक्नुभयो।</string>
+    <string name="server_run_error_free_limit_reset">तपाईंले आजका नि:शुल्क सन्देशहरू प्रयोग गरिसक्नुभयो। यी %1$s मा रिसेट हुन्छन्।</string>
+    <string name="server_run_error_go_limit">तपाईंको OpenCode Go प्रयोग सीमा पुग्यो।</string>
+    <string name="server_run_error_go_limit_reset">तपाईंको OpenCode Go प्रयोग सीमा पुग्यो। यो %1$s मा रिसेट हुन्छ।</string>
+    <string name="server_run_error_budget_limit">कार्यस्थान बजेट पुग्यो · रिसेट नहुन्जेल सशुल्क मोडेलहरू रोकिएका छन् · नि:शुल्क मोडेलहरू अझै चल्छन्</string>
+    <string name="server_run_error_budget_limit_reset">कार्यस्थान बजेट पुग्यो · %1$s सम्म सशुल्क मोडेलहरू रोकिएका छन् · नि:शुल्क मोडेलहरू अझै चल्छन्</string>
+    <string name="server_run_error_model_budget_limit">मोडेल बजेट पुग्यो · रिसेट नहुन्जेल यो मोडेल रोकिएको छ</string>
+    <string name="server_run_error_model_budget_limit_reset">मोडेल बजेट पुग्यो · %1$s सम्म यो मोडेल रोकिएको छ</string>
     <string name="server_run_error_other">त्रुटिका कारण काम रोकियो</string>
     <string name="server_run_retry_in_seconds">%1$s · %2$d सेकेन्डमा पुन: प्रयास गर्दै</string>
     <string name="server_run_retry_now">%1$s · पुन: प्रयास गर्दै</string>
@@ -107,7 +114,6 @@
     <!-- LiveConnection.kt -->
     <string name="server_error_pairing_expired">यो जोडा बनाउने कोडको म्याद सकियो वा पहिले नै प्रयोग भयो। `opencode pair --remote` फेरि चलाउनुहोस्।</string>
     <string name="server_error_pairing_unsupported">यो सर्भरले जोडा बनाउने लिङ्कहरू समर्थन गर्दैन। कम्प्युटरमा OpenCode अपडेट गर्नुहोस् वा सर्भर आफैँ प्रविष्ट गर्नुहोस्।</string>
-    <string name="server_error_notification_previews_need_https">इन्क्रिप्ट गरिएका सूचनाका पूर्वावलोकनका लागि HTTPS सर्भर जडान चाहिन्छ।</string>
 
     <!-- LiveEvents.kt, LiveTransport.kt, LiveFiles.kt, MediaReferenceFetch.kt, SharedEvents.kt -->
     <string name="server_error_invalid_url">मान्य HTTP वा HTTPS सर्भर URL प्रविष्ट गर्नुहोस्।</string>
@@ -115,6 +121,7 @@
     <string name="server_error_http_status">सर्भरले HTTP %1$d फर्कायो।</string>
     <string name="server_error_event_stream_http">घटना स्ट्रिमले HTTP %1$d फर्कायो।</string>
     <string name="server_error_event_stream_oversized_frame">घटना स्ट्रिमले अत्यधिक ठूलो फ्रेम पठायो।</string>
+    <string name="server_error_response_too_large">सर्भरको प्रतिक्रिया यो उपकरणका लागि धेरै ठूलो छ।</string>
     <string name="server_error_event_stream_ended">घटना स्ट्रिम समाप्त भयो।</string>
     <string name="server_error_event_stream_server_failure">घटना स्ट्रिमले सर्भर असफल भएको जानकारी दियो।</string>
     <string name="server_tool_failed">उपकरण असफल भयो</string>
@@ -123,7 +130,6 @@
     <!-- LiveFamily.kt, LiveSessions.kt, OpenCodeReadCache.kt -->
     <string name="server_error_load_projects_and_sessions">परियोजनाहरू र सत्रहरू लोड गर्न सकिएन</string>
     <string name="server_error_load_session_family">सम्बन्धित सत्रहरूको समूह लोड गर्न सकिएन</string>
-    <string name="server_error_update_session">सत्र अपडेट गर्न सकिएन</string>
     <string name="server_error_load_session_ancestry">सक्रिय सत्रका पूर्ववर्ती सत्रहरू लोड गर्न सकिएन</string>
 
     <!-- LiveRequests.kt: a question settled elsewhere -->

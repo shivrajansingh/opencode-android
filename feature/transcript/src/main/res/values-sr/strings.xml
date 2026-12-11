@@ -104,6 +104,7 @@
 
     <!-- Message menus -->
     <string name="transcript_message_select">Изабери</string>
+    <string name="transcript_goal_label">Циљ</string>
     <string name="transcript_pending_send_now">Пошаљи сада</string>
     <string name="transcript_pending_move_to_queue">Премести у ред чекања</string>
     <string name="transcript_message_revert_to_here">Врати поруку</string>
@@ -134,6 +135,13 @@
     <string name="transcript_tool_search">претражи %1$s</string>
     <string name="transcript_tool_search_quoted">претражи „%1$s“</string>
     <string name="transcript_tool_group_updates">Ажурирања</string>
+    <string name="transcript_thought">Мисао</string>
+    <string name="transcript_thinking">Размишљање</string>
+    <plurals name="transcript_thought_count">
+        <item quantity="one">%1$d мисао</item>
+        <item quantity="few">%1$d мисли</item>
+        <item quantity="other">%1$d мисли</item>
+    </plurals>
     <plurals name="transcript_tool_group_used">
         <item quantity="one">Коришћен %1$d алат</item>
         <item quantity="few">Коришћена %1$d алата</item>

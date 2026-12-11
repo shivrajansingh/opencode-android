@@ -156,7 +156,7 @@ sealed interface OpenCodePromptSource {
 @Serializable
 sealed interface OpenCodeTranscriptItem {
     val id: String
-    val isInProgressText: Boolean get() = this is AssistantMarkdown && inProgress
+    val isInProgressText: Boolean get() = (this is AssistantMarkdown && inProgress) || (this is Reasoning && inProgress)
 
     /** [source] is set when an agent sent it. */
     @Serializable @SerialName("userText")
@@ -179,6 +179,10 @@ sealed interface OpenCodeTranscriptItem {
     @Serializable @SerialName("assistantMarkdown")
     data class AssistantMarkdown(override val id: String, val text: String, val inProgress: Boolean = false) : OpenCodeTranscriptItem
 
+    /** One thought's trimmed, non-empty text. Decoded only while Show Thinking is on. */
+    @Serializable @SerialName("reasoning")
+    data class Reasoning(override val id: String, val text: String, val inProgress: Boolean = false) : OpenCodeTranscriptItem
+
     @Serializable @SerialName("tool")
     data class Tool(override val id: String, val call: OpenCodeToolCall) : OpenCodeTranscriptItem
 
@@ -197,13 +201,14 @@ sealed interface OpenCodeTranscriptItem {
         val name: String? = null,
     ) : OpenCodeTranscriptItem
 
-    /** [kind] is set for a shell's or subagent's notice. */
+    /** [kind] is set for a shell's or subagent's notice; [goal] is the objective a goal was set with, which reads as the user's message. */
     @Serializable @SerialName("notice")
     data class Notice(
         override val id: String,
         val text: String,
         val isError: Boolean = false,
         val kind: TranscriptNoticeKind? = null,
+        val goal: String? = null,
     ) : OpenCodeTranscriptItem
 
     /** Kept so the item set matches. Nothing makes it. */
@@ -246,19 +251,3 @@ data class OpenCodeCompaction(
 }
 
 data class OpenCodeTranscriptPage(val items: List<OpenCodeTranscriptItem>, val next: String?)
-
-/** The server half of notifications (`packages/notify-plugin`). */
-enum class OpenCodeNotifyPluginStatus {
-    Active,
-    /** Listed but not running, e.g. still installing or failed to load. */
-    Inactive,
-    Missing;
-
-    companion object {
-        const val PLUGIN_ID = "opencode-notify-callback"
-        /** What `opencode.json` lists to install it: the npm package. */
-        const val PACKAGE_ENTRY = "opencode-mobile-notifications"
-        /** The private-repo entry earlier builds asked for; setup replaces it. */
-        const val LEGACY_PACKAGE_ENTRY = "github:anomalyco/opencode-ios#main::path:packages/notify-plugin"
-    }
-}

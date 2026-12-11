@@ -7,6 +7,8 @@
 
     <!-- Appearance › Themes -->
     <string name="settings_themes_title">Témák</string>
+    <string name="settings_themes_search_placeholder">Témák keresése</string>
+    <string name="settings_themes_no_matches">Nincs megfelelő téma</string>
     <string name="settings_themes_preview_description">Átirat előnézete</string>
     <string name="settings_themes_preview_user_message">Segíts javítani a munkamenet képernyőjén. Mutasd meg, mit találsz, és magyarázd el a módosításokat.</string>
     <string name="settings_themes_preview_reply">Megtaláltam az elrendezési hibát itt: %1$s. Az átirat és az üzenetszerkesztő osztozik a rendelkezésre álló magasságon, így a billentyűzettel jól tesztelhető a szűkös hely.</string>
@@ -50,29 +52,41 @@
 
     <!-- Notifications -->
     <string name="settings_notifications_title">Értesítések</string>
-    <string name="settings_notifications_device_header">Ez a %1$s</string>
-    <string name="settings_notifications_device_footer">Az értesítések egy közvetítőn keresztül érkeznek, amely semmit sem tárol. Csak az ezen az eszközön (%1$s) indított munkamenetek küldenek ide értesítést.</string>
-    <string name="settings_notifications_allow">Értesítések engedélyezése</string>
+    <string name="settings_notifications_notify_about">Értesítés ezekről</string>
+    <string name="settings_notifications_level_all">Mindenről</string>
+    <string name="settings_notifications_level_attention">Csak ha rám van szükség</string>
+    <string name="settings_notifications_off_footer">Értesítést kap, ha egy munkamenet befejeződik, kérdést tesz fel vagy engedélyt kér.</string>
+    <string name="settings_notifications_blocked_footer">Az OpenCode értesítései ki vannak kapcsolva az Android beállításaiban.</string>
+    <string name="settings_notifications_unsupported_footer">Ez a kiszolgáló nem támogatja az értesítéseket. Frissítse az OpenCode-ot a számítógépén.</string>
     <string name="settings_notifications_open_android_settings">Android-beállítások megnyitása</string>
-    <string name="settings_notifications_turn_on">Értesítések bekapcsolása</string>
-    <string name="settings_notifications_server_header">Kiszolgáló</string>
-    <string name="settings_notifications_set_up_footer">Megnyit egy munkamenetet, amelyben megkéri az OpenCode-ot a beépülő modul telepítésére. Küldje el az utasítást, majd ellenőrizze újra.</string>
-    <string name="settings_notifications_plugin_needed_footer">A kiszolgálóhoz szükséges az OpenCode notify beépülő modul.</string>
-    <string name="settings_notifications_notify_plugin">Notify beépülő modul</string>
-    <string name="settings_notifications_plugin_installed">Telepítve</string>
-    <string name="settings_notifications_plugin_not_running">Nem fut</string>
-    <string name="settings_notifications_plugin_not_installed">Nincs telepítve</string>
-    <string name="settings_notifications_plugin_check_failed">Nem sikerült ellenőrizni az állapotot</string>
-    <string name="settings_notifications_set_up">Beállítás az OpenCode-dal</string>
-    <string name="settings_notifications_check_again">Újraellenőrzés</string>
 
     <!-- Sessions -->
     <string name="settings_sessions_title">Munkamenetek</string>
     <string name="settings_sessions_composer_header">Üzenetszerkesztő</string>
     <string name="settings_sessions_return_key_sends">Küldés az Enter billentyűvel</string>
+    <string name="settings_sessions_dictation">Diktálás</string>
+    <string name="settings_sessions_transcript_header">Átirat</string>
+    <string name="settings_sessions_verbosity">Részletesség</string>
+    <string name="settings_sessions_verbosity_low">Alacsony</string>
+    <string name="settings_sessions_verbosity_medium">Közepes</string>
+    <string name="settings_sessions_verbosity_high">Magas</string>
+    <string name="settings_sessions_verbosity_low_summary">Az eszközhívások egy sorba csukódnak össze.</string>
+    <string name="settings_sessions_verbosity_medium_summary">Minden eszközhívás külön sort kap.</string>
+    <string name="settings_sessions_verbosity_high_summary">A shell parancsok, szerkesztések és gondolatok részletei is megjelennek.</string>
+    <string name="settings_sessions_show_thinking">Gondolkodás megjelenítése</string>
     <string name="settings_sessions_new_sessions_header">Új munkamenetek</string>
     <string name="settings_sessions_server_default">Kiszolgáló alapértelmezése</string>
     <string name="settings_sessions_default_agent">Alapértelmezett ügynök</string>
+    <string name="settings_sessions_list_header">Munkamenetlista</string>
+    <string name="settings_sessions_group_by">Csoportosítás</string>
+    <string name="settings_sessions_open_sessions">Nyitott munkamenetek</string>
+    <string name="settings_sessions_open_sessions_footer">A Nyitott munkamenetek a lista tetején tartja a megnyitott munkameneteket, amíg be nem zárja őket.</string>
+    <string name="settings_sessions_servers_header">Munkamenetek megjelenítése innen</string>
+    <string name="settings_sessions_servers_footer">A munkamenetlista a többi szerver munkameneteit is megjeleníti. Ha megnyit egyet, átvált a hozzá tartozó szerverre.</string>
+    <plurals name="settings_sessions_servers_show_all">
+        <item quantity="one">Összes szerver megjelenítése (%1$d)</item>
+        <item quantity="other">Összes szerver megjelenítése (%1$d)</item>
+    </plurals>
 
     <!-- Shared values -->
     <string name="settings_value_on">Bekapcsolva</string>
@@ -126,6 +140,7 @@
     <!-- Voice › API Key -->
     <string name="settings_voice_account_title">Az Ön OpenAI-fiókja</string>
     <string name="settings_voice_account_place">Ezen a telefonon</string>
+    <string name="settings_voice_account_place_tablet">Ezen a táblagépen</string>
     <string name="settings_voice_account_key_footer">A hívások kiszolgáló helyett az Ön OpenAI-fiókját használják.</string>
     <string name="settings_voice_account_use_for_calls">Használat hívásokhoz</string>
 

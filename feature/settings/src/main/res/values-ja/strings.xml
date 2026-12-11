@@ -7,6 +7,8 @@
 
     <!-- Appearance › Themes -->
     <string name="settings_themes_title">テーマ</string>
+    <string name="settings_themes_search_placeholder">テーマを検索</string>
+    <string name="settings_themes_no_matches">一致するテーマがありません</string>
     <string name="settings_themes_preview_description">会話履歴のプレビュー</string>
     <string name="settings_themes_preview_user_message">セッション画面を改善したいです。気づいた点を教えて、変更内容を説明してください。</string>
     <string name="settings_themes_preview_reply">%1$sにレイアウトの問題が見つかりました。会話履歴と入力欄が表示領域の高さを分け合うので、キーボードを表示すると動作を確認しやすくなります。</string>
@@ -49,29 +51,40 @@
 
     <!-- Notifications -->
     <string name="settings_notifications_title">通知</string>
-    <string name="settings_notifications_device_header">この%1$s</string>
-    <string name="settings_notifications_device_footer">通知はデータを保存しない中継サーバーを経由します。この%1$sで開始したセッションの通知だけが届きます。</string>
-    <string name="settings_notifications_allow">通知を許可</string>
+    <string name="settings_notifications_notify_about">通知する内容</string>
+    <string name="settings_notifications_level_all">すべて</string>
+    <string name="settings_notifications_level_attention">対応が必要なときのみ</string>
+    <string name="settings_notifications_off_footer">セッションが完了したときや、質問・許可が必要なときに通知を受け取ります。</string>
+    <string name="settings_notifications_blocked_footer">Androidの設定でOpenCodeの通知がオフになっています。</string>
+    <string name="settings_notifications_unsupported_footer">このサーバーは通知に対応していません。コンピューターのOpenCodeを更新してください。</string>
     <string name="settings_notifications_open_android_settings">Androidの設定を開く</string>
-    <string name="settings_notifications_turn_on">通知をオンにする</string>
-    <string name="settings_notifications_server_header">サーバー</string>
-    <string name="settings_notifications_set_up_footer">OpenCodeにプラグインのインストールを依頼するセッションを開きます。メッセージを送信してから、もう一度確認してください。</string>
-    <string name="settings_notifications_plugin_needed_footer">サーバーにOpenCodeのnotifyプラグインが必要です。</string>
-    <string name="settings_notifications_notify_plugin">notifyプラグイン</string>
-    <string name="settings_notifications_plugin_installed">インストール済み</string>
-    <string name="settings_notifications_plugin_not_running">停止中</string>
-    <string name="settings_notifications_plugin_not_installed">未インストール</string>
-    <string name="settings_notifications_plugin_check_failed">状態を確認できませんでした</string>
-    <string name="settings_notifications_set_up">OpenCodeで設定</string>
-    <string name="settings_notifications_check_again">もう一度確認</string>
 
     <!-- Sessions -->
     <string name="settings_sessions_title">セッション</string>
     <string name="settings_sessions_composer_header">入力欄</string>
     <string name="settings_sessions_return_key_sends">改行キーで送信</string>
+    <string name="settings_sessions_dictation">音声入力</string>
+    <string name="settings_sessions_transcript_header">会話履歴</string>
+    <string name="settings_sessions_verbosity">詳細度</string>
+    <string name="settings_sessions_verbosity_low">低</string>
+    <string name="settings_sessions_verbosity_medium">中</string>
+    <string name="settings_sessions_verbosity_high">高</string>
+    <string name="settings_sessions_verbosity_low_summary">ツール呼び出しを1行にまとめます。</string>
+    <string name="settings_sessions_verbosity_medium_summary">ツール呼び出しを1行ずつ表示します。</string>
+    <string name="settings_sessions_verbosity_high_summary">シェルコマンド、編集、思考の詳細も表示します。</string>
+    <string name="settings_sessions_show_thinking">思考を表示</string>
     <string name="settings_sessions_new_sessions_header">新しいセッション</string>
     <string name="settings_sessions_server_default">サーバーのデフォルト</string>
     <string name="settings_sessions_default_agent">デフォルトのエージェント</string>
+    <string name="settings_sessions_list_header">セッション一覧</string>
+    <string name="settings_sessions_group_by">グループ化</string>
+    <string name="settings_sessions_open_sessions">開いているセッション</string>
+    <string name="settings_sessions_open_sessions_footer">「開いているセッション」は、開いたセッションを閉じるまで一覧の上部に表示し続けます。</string>
+    <string name="settings_sessions_servers_header">セッションの表示元</string>
+    <string name="settings_sessions_servers_footer">他のサーバーのセッションもセッション一覧に表示されます。開くとそのサーバーに切り替わります。</string>
+    <plurals name="settings_sessions_servers_show_all">
+        <item quantity="other">%1$d台のサーバーをすべて表示</item>
+    </plurals>
 
     <!-- Shared values -->
     <string name="settings_value_on">オン</string>
@@ -124,6 +137,7 @@
     <!-- Voice › API Key -->
     <string name="settings_voice_account_title">自分のOpenAIアカウント</string>
     <string name="settings_voice_account_place">このスマホ上</string>
+    <string name="settings_voice_account_place_tablet">このタブレット上</string>
     <string name="settings_voice_account_key_footer">サーバーの代わりに自分のOpenAIアカウントで通話します。</string>
     <string name="settings_voice_account_use_for_calls">通話に使用</string>
 

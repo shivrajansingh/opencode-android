@@ -1,54 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Onboarding: Welcome -->
-    <string name="settings_onboarding_get_started">འགོ་བཙུགས།</string>
-    <string name="settings_onboarding_scan_pairing_code">ཆ་སྒྲིག་གསང་གྲངས་པར་བཤུས།</string>
-    <string name="settings_onboarding_other_ways_title">མཐུད་ཐབས་གཞན་ཚུ།</string>
-    <string name="settings_onboarding_other_ways_terminal_header">འདི་ཊར་མི་ནཱལ་ནང་གཡོག་བཀོལ།</string>
-    <string name="settings_onboarding_other_ways_terminal_footer">པར་བཤུས་འབད་ནིའི་གསང་གྲངས་ཡང་ན་སྦྱར་ནིའི་འབྲེལ་མཐུད་སྟོནམ་ཨིན། ཡོངས་འབྲེལ་གང་རུང་ལས་ལཱ་འབདཝ་ཨིན།</string>
-    <string name="settings_onboarding_other_ways_paste_link">ཆ་སྒྲིག་འབྲེལ་མཐུད་སྦྱར།</string>
-    <string name="settings_onboarding_other_ways_enter_address">སར་བར་ཁ་བྱང་བཙུགས།</string>
-    <string name="settings_onboarding_other_ways_install_header">ད་ལྟོ་ OpenCode མེད་ག?</string>
-    <string name="settings_onboarding_other_ways_install">གཞི་བཙུགས་ཐབས་གཞན་ཚུ།</string>
-    <string name="settings_onboarding_command_copy_description">%1$s འདྲ་བཤུས།</string>
-
-    <!-- Onboarding: Welcome scene accessibility labels -->
-    <string name="settings_onboarding_scene_pairing_description">ལེཔ་ཊོཔ་གུ་ OpenCode གི་ཆ་སྒྲིག་གསང་གྲངས་སྟོན་ཏེ་ འགྲུལ་འཕྲིན་གྱི་པར་ཆས་ཀྱིས་པར་བཤུས་འབད་དོ།</string>
-    <string name="settings_onboarding_scene_story_description">མི་གཅིག་གིས་འགྲུལ་འཕྲིན་ནང་ཁ་ལས་ལཱ་གཅིག་སླབ་ད་ OpenCode གིས་ལེཔ་ཊོཔ་གུ་ལཱ་འབད་དེ་གསལ་གཞིའི་པར་བཏབ་ཨིནམ་དང་ པར་དེ་འགྲུལ་འཕྲིན་ནང་ལོག་འོངམ་ཨིན།</string>
-
-    <!-- Onboarding: Welcome scene, mock website -->
-    <string name="settings_onboarding_site_docs">ཡིག་ཆ།</string>
-    <string name="settings_onboarding_site_headline">འབྱུང་ཁུངས་ཁ་ཕྱེ་བའི་\nའཕྲུལ་རིག་ཨང་རྟགས་ལས་ཚབ།</string>
-    <string name="settings_onboarding_site_subhead">Claude, GPT དང་ Gemini — ཊར་མི་ནཱལ་ ཌེསཀ་ཊོཔ་ ཡང་ན་འགྲུལ་འཕྲིན།</string>
-    <string name="settings_onboarding_site_platforms">macOS དང་ Linux</string>
-    <string name="settings_onboarding_site_download_android">Android གི་དོན་ལུ་ཕབ་ལེན་འབད།</string>
-    <string name="settings_onboarding_site_couch_ready">སོ་ཕ་གུ་ལས་ཡང་བཏུབ་ →</string>
-
-    <!-- Onboarding: Welcome scene, mock desktop app -->
-    <string name="settings_onboarding_desktop_new_session">ལཱ་ཡུན་གསརཔ།</string>
-    <string name="settings_onboarding_tool_exploring">འཚོལ་ཞིབ་འབད་དོ།</string>
-    <string name="settings_onboarding_tool_explored">འཚོལ་ཞིབ་འབད་ཡོདཔ།</string>
-    <string name="settings_onboarding_tool_explored_counts">ལྷག་ནི་ 1 འཚོལ་ཞིབ་ 1</string>
-    <string name="settings_onboarding_tool_browser">བརའུ་ཟར་</string>
-    <string name="settings_onboarding_tool_edit">ཞུན༌དག</string>
-    <string name="settings_onboarding_tool_screenshot">གསལ་གཞིའི་པར།</string>
-    <string name="settings_onboarding_tool_running_commands">བརྡ་བཀོད་ཚུ་གཡོག་བཀོལ་དོ།</string>
-    <string name="settings_onboarding_desktop_composer_placeholder">ག་ཅི་འབད་རུང་འདྲི། བརྡ་བཀོད་ཚུའི་དོན་ལུ་ / སྐབས་དོན་གྱི་དོན་ལུ་ @…</string>
-    <string name="settings_onboarding_desktop_composer_follow_up_placeholder">འཕྲོ་མཐུད་ཁ་སྐོང་འབད། བརྡ་བཀོད་ཚུའི་དོན་ལུ་ / སྐབས་དོན་གྱི་དོན་ལུ་ @…</string>
-    <string name="settings_onboarding_desktop_back_to_app">གློག་རིམ་ལུ་ལོག།</string>
-    <string name="settings_onboarding_desktop_pairing_title">ཆ་སྒྲིག་འབད་དོ།</string>
-    <string name="settings_onboarding_desktop_pairing_subtitle">འཕྲུལ་ཆས་འདི་གི་ OpenCode སར་བར་ལུ་ཐབས་འཕྲུལ་གཞན་ཅིག་མཐུད།</string>
-    <string name="settings_onboarding_desktop_pair_device">ཐབས་འཕྲུལ་ཆ་སྒྲིག་འབད།</string>
-    <string name="settings_onboarding_desktop_pair_device_message">ཐབས་འཕྲུལ་གཞན་ཅིག་གི་ OpenCode གློག་རིམ་གྱིས་གསང་གྲངས་པར་བཤུས་འབད་ ཡང་ན་འབྲེལ་མཐུད་འདྲ་བཤུས་འབད།</string>
-    <string name="settings_onboarding_desktop_copy_link">འབྲེལ་མཐུད་འདྲ་བཤུས།</string>
-    <string name="settings_onboarding_desktop_pair_expires">4:52 ནང་དུས་ཡོལ་འགྱོཝ་ཨིན་ · གསང་གྲངས་གསརཔ།</string>
-
-    <!-- Onboarding: Welcome scene, mock phone app -->
-    <string name="settings_onboarding_phone_new_session">ལཱ་ཡུན་གསརཔ།</string>
-    <string name="settings_onboarding_phone_tool_explored_read_search">འཚོལ་ཞིབ་འབད་ཡོདཔ་ ལྷག་ནི་ 1 འཚོལ་ཞིབ་ 1</string>
-    <string name="settings_onboarding_phone_tool_explored_read">འཚོལ་ཞིབ་འབད་ཡོདཔ་ ལྷག་ནི་ 1</string>
-    <string name="settings_onboarding_phone_message_placeholder">འཕྲིན་དོན།</string>
-
     <!-- What’s New -->
     <string name="settings_whatsnew_developer_updates">བཟོ་མིའི་དུས་མཐུན་ཚུ།</string>
     <string name="settings_whatsnew_smaller_changes">བསྒྱུར་བཅོས་ཆུང་ཀུ་ཚུ།</string>
@@ -56,28 +7,6 @@
     <string name="settings_whatsnew_options_description">གསརཔ་ག་ཅི་ཡོད་ཀྱི་གདམ་ཁ་ཚུ།</string>
     <string name="settings_whatsnew_show_in_drawer">ཟུར་ཐོ་ནང་སྟོན།</string>
     <string name="settings_whatsnew_new_state">གསརཔ།</string>
-
-    <!-- Onboarding: WelcomeCopy -->
-    <string name="settings_onboarding_headline">OpenCode\nས་གནས་ག་ཏེ་ལུ་ཡང་།</string>
-    <string name="settings_onboarding_headline_spoken">OpenCode ས་གནས་ག་ཏེ་ལུ་ཡང་།</string>
-    <string name="settings_onboarding_subhead">ལཱ་ཁྲི་ལས་ཐག་རིང་སར་ཡང་ ལཱ་འགོ་བཙུགས་ དྲི་བའི་ལན་བརྐྱབ་ བསྒྱུར་བཅོས་ཚུ་བསྐྱར་ཞིབ་འབད།</string>
-    <string name="settings_onboarding_instruction">ཁྱོད་ཀྱི་གློག་རིག་གུ་ OpenCode ཁ་ཕྱེ་སྟེ་ སྒྲིག་སྟངས་ཚུ་ → ཆ་སྒྲིག་ནང་འགྱོ།</string>
-
-    <!-- Onboarding: WelcomeStory, the mock conversation (the reply's backticks mark code) -->
-    <string name="settings_onboarding_story_prompt">Android ཕབ་ལེན་འབད་ནིའི་ཨེབ་རྟ་ཁ་སྐོང་འབད་དེ་སྟོན།</string>
-    <string name="settings_onboarding_story_ship_it">འགྲེམ་སྤེལ་འབད།</string>
-    <string name="settings_onboarding_story_reply">འབད་ཚར། ཁྱིམ་ཤོག་གི་ `Hero.tsx` ནང་ Android གི་དོན་ལུ་ཕབ་ལེན་འབད་ནིའི་ཨེབ་རྟ་ཁ་སྐོང་བརྐྱབ་ཡོད།</string>
-    <string name="settings_onboarding_story_title">Android གི་དོན་ལུ་ཕབ་ལེན་འབད།</string>
-
-    <!-- Onboarding: Welcome scene, mock desktop settings sidebar -->
-    <string name="settings_onboarding_desktop_nav_preferences">དགའ་གདམ་ཚུ།</string>
-    <string name="settings_onboarding_desktop_nav_appearance">བཟོ་དབྱིབས</string>
-    <string name="settings_onboarding_desktop_nav_notifications">བརྡ་བསྐུལ་ཚུ།</string>
-    <string name="settings_onboarding_desktop_nav_shortcuts">མགྱོགས་ཐབས།</string>
-    <string name="settings_onboarding_desktop_nav_projects">ལས་གཞི་ཚུ།</string>
-    <string name="settings_onboarding_desktop_nav_worktrees">ལཱ་གི་ས་སྒོ་ཚུ།</string>
-    <string name="settings_onboarding_desktop_nav_providers">བྱིན་མི་ཚུ།</string>
-    <string name="settings_onboarding_desktop_nav_models">དཔེ་ཚད།</string>
 
     <!-- What’s New: WhatsNewActions -->
     <string name="settings_whatsnew_action_new_session">ལཱ་ཡུན་གསརཔ།</string>
@@ -89,4 +18,57 @@
     <string name="settings_whatsnew_action_manage_servers">སར་བར་ཚུ་འཛིན་སྐྱོང་འཐབ།</string>
     <string name="settings_whatsnew_action_open_page">%1$s ཁ་ཕྱེ།</string>
     <string name="settings_whatsnew_page_servers">སར་བར་ཚུ།</string>
+    <string name="settings_resonance_clipboard_empty">ཁྱོད་ཀྱི་འཛིན་པང་སྟོངམ་འདུག</string>
+    <string name="settings_resonance_link_problem">སྒྲིག་སྟངས་ → ཆ་སྒྲིག ཡང་ན་ opencode pair --remote ལས་ ཆ་སྒྲིག་འབྲེལ་མཐུད་ཆ་ཚང་ཅིག་བཙུགས།</string>
+    <string name="settings_resonance_title">ཁྱོད་ཀྱི་གློག་རིག་དང་ཆ་སྒྲིག་འབད།</string>
+    <string name="settings_resonance_mode_label">OpenCode གཡོག་བཀོལ་ས།</string>
+    <string name="settings_resonance_mode_desktop">ཌེཀསི་ཊོཔ།</string>
+    <string name="settings_resonance_mode_cli">CLI</string>
+    <string name="settings_resonance_desktop_step_open">ཁྱོད་ཀྱི་གློག་རིག་ནང་ **OpenCode** ཁ་ཕྱེ།</string>
+    <string name="settings_resonance_desktop_step_settings">**སྒྲིག་སྟངས་ → ཆ་སྒྲིག** ལུ་འགྱོ།</string>
+    <string name="settings_resonance_desktop_step_pair">**ཐབས་འཕྲུལ་ཆ་སྒྲིག་འབད** ལུ་ཨེབ།</string>
+    <string name="settings_resonance_cli_step_run">ཁྱོད་ཀྱི་ཊར་མི་ནཱལ་ནང་གཡོག་བཀོལ།</string>
+    <string name="settings_resonance_cli_step_scan">དེ་གིས་བཏོན་མི་ QR གསང་གྲངས་འདི་པར་བཤུས་འབད།</string>
+    <string name="settings_resonance_step">%1$d, %2$s</string>
+    <string name="settings_resonance_copy_command">%1$s འདྲ་བཤུས།</string>
+    <string name="settings_resonance_scan_code">གསང་གྲངས་པར་བཤུས།</string>
+    <string name="settings_resonance_add_manually">སར་བར་ལག་ཐོག་ལས་ཁ་སྐོང་འབད།</string>
+    <string name="settings_resonance_scan_hint">ཁྱོད་ཀྱི་གློག་རིག་གུའི་གསང་གྲངས་ལུ་གཏད།</string>
+    <string name="settings_resonance_paste_link">འབྲེལ་མཐུད་སྦྱར།</string>
+    <string name="settings_resonance_no_camera_title">པར་ཆས་འཐོབ་མི་ཚུགས།</string>
+    <string name="settings_resonance_camera_off_title">པར་ཆས་འཛུལ་སྤྱོད་ཁ་བསྡམས་ཡོད།</string>
+    <string name="settings_resonance_camera_off_message">ཆ་སྒྲིག་གསང་གྲངས་པར་བཤུས་འབད་ནིའི་དོན་ལུ་ སྒྲིག་སྟངས་ནང་པར་ཆས་འཛུལ་སྤྱོད་གནང་བ་བྱིན། ཡང་ན་འབྲེལ་མཐུད་འདི་སྦྱར།</string>
+    <string name="settings_resonance_no_camera_message">ཁྱོད་ཀྱི་གློག་རིག་ནང་ `opencode pair --remote` གིས་བཏོན་མི་འབྲེལ་མཐུད་འདི་འདྲ་བཤུས་རྐྱབས་ཏེ་ ནཱ་ལུ་སྦྱར།</string>
+    <string name="settings_resonance_pairing">ཆ་སྒྲིག་འབད་དོ…</string>
+    <string name="settings_resonance_connected">%1$s ལུ་\nམཐུད་ཡོདཔ།</string>
+    <string name="settings_resonance_failure_title">ཆ་སྒྲིག་འབད་མ་ཚུགས།</string>
+    <string name="settings_resonance_copy_error_report">འཛོལ་བའི་སྙན་ཞུ་འདྲ་བཤུས།</string>
+    <string name="settings_resonance_add_server">སར་བར་ཁ་སྐོང་འབད།</string>
+    <string name="settings_resonance_link_header">ཆ་སྒྲིག་འབྲེལ་མཐུད།</string>
+    <string name="settings_resonance_link_hint">ཌེཀསི་ཊོཔ་གུའི་ **སྒྲིག་སྟངས་ → ཆ་སྒྲིག** ལས་འདྲ་བཤུས་རྐྱབས། ཡང་ན་ `opencode pair --remote` གཡོག་བཀོལ།</string>
+    <string name="settings_resonance_name_header">སར་བར་གྱི་མིང་ (གདམ་ཁ་ཅན།)</string>
+    <string name="settings_resonance_name_label">སར་བར་གྱི་མིང་།</string>
+    <string name="settings_resonance_paste">སྦྱར།</string>
+    <string name="settings_resonance_pasted">སྦྱར་ཡོདཔ།</string>
+    <string name="settings_resonance_connect">མཐུད།</string>
+    <string name="settings_resonance_address_header">སར་བར་ཁ་བྱང་།</string>
+    <string name="settings_resonance_password_header">ཆོག་ཡིག་</string>
+    <string name="settings_resonance_hide_password">ཆོག་ཡིག་སྦ་བཞག</string>
+    <string name="settings_resonance_show_password">ཆོག་ཡིག་སྟོན།</string>
+    <string name="settings_resonance_password_hint">འདི་བལྟ་ནིའི་དོན་ལུ་ སར་བར་གྱི་གློག་རིག་གུ་ `opencode service get password` གཡོག་བཀོལ།</string>
+    <string name="settings_resonance_address_problem">ནུས་ཅན་གྱི་ HTTP ཡང་ན་ HTTPS སར་བར་ཁ་བྱང་བཙུགས།</string>
+    <string name="settings_resonance_no_link_prompt">ཆ་སྒྲིག་འབྲེལ་མཐུད་མེད་ག?</string>
+    <string name="settings_resonance_enter_address">སར་བར་ཁ་བྱང་བཙུགས།</string>
+    <string name="settings_resonance_have_link_prompt">ཆ་སྒྲིག་འབྲེལ་མཐུད་ཡོད་ག?</string>
+    <string name="settings_resonance_use_link">ཆ་སྒྲིག་འབྲེལ་མཐུད་ལག་ལེན་འཐབ།</string>
+    <string name="settings_resonance_username_header">ལག་ལེན་པའི་མིང་།</string>
+    <string name="settings_resonance_headers_header">མགོ་ཡིག་ཚུ།</string>
+    <string name="settings_resonance_header_name">མིང་།</string>
+    <string name="settings_resonance_header_name_description">མགོ་ཡིག་ %1$d གི་མིང་།</string>
+    <string name="settings_resonance_header_value">བེ་ལུ།</string>
+    <string name="settings_resonance_header_value_description">མགོ་ཡིག་ %1$d གི་བེ་ལུ།</string>
+    <string name="settings_resonance_header_remove_description">མགོ་ཡིག་ %1$d རྩ་བསྐྲད་གཏང་།</string>
+    <string name="settings_resonance_header_add">མགོ་ཡིག་ཁ་སྐོང་འབད།</string>
+    <string name="settings_resonance_headers_detail">སར་བར་གྱི་གདོང་ཁར་ཡོད་པའི་ Cloudflare Access བཟུམ་གྱི་པོརོག་སི་ལུ་ ཞུ་བ་རེ་རེ་དང་གཅིག་ཁར་གཏངམ་ཨིན།</string>
+    <string name="settings_resonance_pair">ཆ་སྒྲིག</string>
 </resources>

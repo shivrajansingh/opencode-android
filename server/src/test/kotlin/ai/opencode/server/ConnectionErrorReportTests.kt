@@ -60,7 +60,7 @@ class ConnectionErrorReportTests {
             assertNotNull(failure)
             val detail = failure!!.connectionFailures.first()
             assertEquals("https://${fixture.host}:443", detail.endpoint)
-            assertEquals("URLError -1001 timedOut", detail.errorLabel)
+            assertEquals("SocketTimeoutException", detail.errorLabel)
             assertEquals(TransportFailure.TimedOut, failure.transport)
             assertEquals(1, fixture.requests.size)
             assertFalse(detail.logSummary.contains(fixture.host))
@@ -118,7 +118,7 @@ class ConnectionErrorReportTests {
             val detail = ConnectionFailureDetail("https://studio.test.ts.net".toHttpUrl(), UnknownHostException("fixture"), addresses = addresses)
             assertFalse(detail.hasTailnetDNSMismatch)
             assertEquals("https://studio.test.ts.net:443", detail.endpoint)
-            assertEquals("URLError -1003 cannotFindHost", detail.errorLabel)
+            assertEquals("UnknownHostException", detail.errorLabel)
         }
     }
 
@@ -128,7 +128,7 @@ class ConnectionErrorReportTests {
         // The failing URL rides along in the exception's message, as `NSURLErrorFailingURLErrorKey` does.
         val error = SocketTimeoutException("timeout")
         val detail = ConnectionFailureDetail(url, error, addresses = listOf("34.117.59.81"))
-        assertEquals("URLError -1001 timedOut", detail.errorLabel)
+        assertEquals("SocketTimeoutException", detail.errorLabel)
         assertEquals("https://studio.test.ts.net:4096", detail.endpoint)
         assertTrue(detail.text.contains("34.117.59.81"))
         assertTrue(detail.text.contains("Use Tailscale DNS settings"))

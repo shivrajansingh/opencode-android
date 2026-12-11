@@ -49,7 +49,7 @@
     <string name="voice_call_history_options_description">ისტორიის პარამეტრები</string>
     <string name="voice_call_history_delete_all">ყველას წაშლა</string>
     <string name="voice_call_history_empty_title">ხმოვანი ზარები ჯერ არ არის</string>
-    <string name="voice_call_history_empty_message">ზარები ამ ტელეფონზე ინახება, რომ ხელახლა მოუსმინოთ.</string>
+    <string name="voice_call_history_empty_message">ეს %1$s ინახავს ზარებს, რომ ხელახლა მოუსმინოთ.</string>
     <string name="voice_call_history_delete_all_confirm_title">წაიშალოს ყველა ხმოვანი ზარი?</string>
 
     <!-- Call replay -->
@@ -100,6 +100,7 @@
     <string name="voice_provider_state_needs_update">განაახლეთ OpenCode</string>
     <string name="voice_provider_state_offline">ქსელგარეშე</string>
     <string name="voice_provider_place_phone">ეს ტელეფონი</string>
+    <string name="voice_provider_place_tablet">ეს პლანშეტი</string>
     <string name="voice_provider_brand_openai_account">თქვენი OpenAI ანგარიში</string>
     <string name="voice_provider_name">%1$s %2$s-ზე</string>
     <string name="voice_provider_subtitle">%1$s-ზე</string>
@@ -114,6 +115,7 @@
 
     <!-- Call failure fixes and diagnosis -->
     <string name="voice_fix_set_up_on_phone">ამ ტელეფონზე გამართვა</string>
+    <string name="voice_fix_set_up_on_tablet">ამ პლანშეტზე გამართვა</string>
     <string name="voice_fix_choose_provider">აირჩიეთ პროვაიდერი</string>
     <string name="voice_fix_update_opencode">განაახლეთ OpenCode</string>
     <string name="voice_diagnosis_needs_update">%1$s-ს ხმოვანი ზარებისთვის OpenCode-ის ახალი ვერსია სჭირდება.</string>
@@ -124,8 +126,8 @@
     <string name="voice_diagnosis_your_server_unreachable">თქვენს სერვერთან დაკავშირება ვერ მოხერხდა.</string>
     <string name="voice_diagnosis_failed">%1$s-მა ზარი ვერ დაიწყო.</string>
     <string name="voice_diagnosis_your_server_failed">თქვენმა სერვერმა ზარი ვერ დაიწყო.</string>
-    <string name="voice_diagnosis_key_rejected">OpenAI-მ ამ ტელეფონზე არსებული გასაღები არ მიიღო.</string>
-    <string name="voice_diagnosis_missing_phone_key">ამ ტელეფონიდან დასარეკად დაამატეთ თქვენი %1$s-ის API გასაღები.</string>
+    <string name="voice_diagnosis_key_rejected">OpenAI-მ არ მიიღო გასაღები, რომელსაც ეს %1$s იყენებს.</string>
+    <string name="voice_diagnosis_missing_phone_key">დაამატეთ %1$s-ის API გასაღები, რომ ეს %2$s ზარებისთვის გამოიყენოთ.</string>
 
     <!-- Call errors -->
     <string name="voice_error_microphone_denied">სესიასთან სასაუბროდ პარამეტრებში მიკროფონზე წვდომა დაუშვით.</string>

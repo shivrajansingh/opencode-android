@@ -34,7 +34,6 @@
     <string name="server_run_error_rate_limit">已达到请求频率上限</string>
     <string name="server_run_error_quota">使用额度已用完</string>
     <string name="server_run_error_auth">提供商拒绝了 API 密钥</string>
-    <string name="server_run_error_context_overflow">会话过长，超出此模型的限制</string>
     <string name="server_run_error_invalid_request">提供商拒绝了请求</string>
     <string name="server_run_error_overloaded">模型负载过高</string>
     <string name="server_run_error_internal">提供商出现问题</string>
@@ -44,6 +43,14 @@
     <string name="server_run_error_unavailable">此模型不可用</string>
     <string name="server_run_error_unsupported_operation">此模型不支持此操作</string>
     <string name="server_run_error_tool_execution">工具执行失败，运行已停止</string>
+    <string name="server_run_error_free_limit">今天的免费消息已用完。</string>
+    <string name="server_run_error_free_limit_reset">今天的免费消息已用完，将于 %1$s 重置。</string>
+    <string name="server_run_error_go_limit">你的 OpenCode Go 用量已达上限。</string>
+    <string name="server_run_error_go_limit_reset">你的 OpenCode Go 用量已达上限，将于 %1$s 重置。</string>
+    <string name="server_run_error_budget_limit">已达工作区预算上限 · 付费模型已暂停，重置后恢复 · 免费模型仍可使用</string>
+    <string name="server_run_error_budget_limit_reset">已达工作区预算上限 · 付费模型已暂停至 %1$s · 免费模型仍可使用</string>
+    <string name="server_run_error_model_budget_limit">已达模型预算上限 · 此模型已暂停，重置后恢复</string>
+    <string name="server_run_error_model_budget_limit_reset">已达模型预算上限 · 此模型已暂停至 %1$s</string>
     <string name="server_run_error_other">运行因错误而停止</string>
     <string name="server_run_retry_in_seconds">%1$s · %2$d 秒后重试</string>
     <string name="server_run_retry_now">%1$s · 重试中</string>
@@ -101,7 +108,6 @@
     <!-- LiveConnection.kt -->
     <string name="server_error_pairing_expired">此配对码已过期或已使用。请重新运行 `opencode pair --remote`。</string>
     <string name="server_error_pairing_unsupported">此服务器不支持配对链接。请更新电脑上的 OpenCode，或手动输入服务器信息。</string>
-    <string name="server_error_notification_previews_need_https">加密通知预览需要通过 HTTPS 连接服务器。</string>
 
     <!-- LiveEvents.kt, LiveTransport.kt, LiveFiles.kt, MediaReferenceFetch.kt, SharedEvents.kt -->
     <string name="server_error_invalid_url">请输入有效的 HTTP 或 HTTPS 服务器 URL。</string>
@@ -109,6 +115,7 @@
     <string name="server_error_http_status">服务器返回了 HTTP %1$d。</string>
     <string name="server_error_event_stream_http">事件流返回了 HTTP %1$d。</string>
     <string name="server_error_event_stream_oversized_frame">事件流发送的帧过大。</string>
+    <string name="server_error_response_too_large">服务器响应过大，此设备无法处理。</string>
     <string name="server_error_event_stream_ended">事件流已结束。</string>
     <string name="server_error_event_stream_server_failure">事件流报告了服务器故障。</string>
     <string name="server_tool_failed">工具执行失败</string>
@@ -117,7 +124,6 @@
     <!-- LiveFamily.kt, LiveSessions.kt, OpenCodeReadCache.kt -->
     <string name="server_error_load_projects_and_sessions">无法加载项目和会话</string>
     <string name="server_error_load_session_family">无法加载关联会话</string>
-    <string name="server_error_update_session">无法更新会话</string>
     <string name="server_error_load_session_ancestry">无法加载活跃会话的上级会话</string>
 
     <!-- LiveRequests.kt: a question settled elsewhere -->

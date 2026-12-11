@@ -49,7 +49,7 @@
     <string name="voice_call_history_options_description">የታሪክ አማራጮች</string>
     <string name="voice_call_history_delete_all">ሁሉንም ሰርዝ</string>
     <string name="voice_call_history_empty_title">ገና የድምፅ ጥሪዎች የሉም</string>
-    <string name="voice_call_history_empty_message">ጥሪዎችን እንደገና ለማዳመጥ እንዲችሉ በዚህ ስልክ ላይ ይቀመጣሉ።</string>
+    <string name="voice_call_history_empty_message">እንደገና እንዲያጫውቷቸው ጥሪዎች በዚህ %1$s ላይ ይቀመጣሉ።</string>
     <string name="voice_call_history_delete_all_confirm_title">ሁሉም የድምፅ ጥሪዎች ይሰረዙ?</string>
 
     <!-- Call replay -->
@@ -100,6 +100,7 @@
     <string name="voice_provider_state_needs_update">OpenCodeን አዘምን</string>
     <string name="voice_provider_state_offline">ከመስመር ውጭ</string>
     <string name="voice_provider_place_phone">ይህ ስልክ</string>
+    <string name="voice_provider_place_tablet">ይህ ታብሌት</string>
     <string name="voice_provider_brand_openai_account">የእርስዎ OpenAI መለያ</string>
     <string name="voice_provider_name">%1$s በ%2$s ላይ</string>
     <string name="voice_provider_subtitle">በ%1$s ላይ</string>
@@ -114,6 +115,7 @@
 
     <!-- Call failure fixes and diagnosis -->
     <string name="voice_fix_set_up_on_phone">በዚህ ስልክ ላይ አዋቅር</string>
+    <string name="voice_fix_set_up_on_tablet">በዚህ ታብሌት ላይ አዋቅር</string>
     <string name="voice_fix_choose_provider">አቅራቢ ምረጥ</string>
     <string name="voice_fix_update_opencode">OpenCodeን አዘምን</string>
     <string name="voice_diagnosis_needs_update">%1$s ለድምፅ ጥሪዎች አዲስ የOpenCode ስሪት ያስፈልገዋል።</string>
@@ -124,8 +126,8 @@
     <string name="voice_diagnosis_your_server_unreachable">የእርስዎን አገልጋይ ማግኘት አልተቻለም።</string>
     <string name="voice_diagnosis_failed">%1$s ጥሪውን መጀመር አልቻለም።</string>
     <string name="voice_diagnosis_your_server_failed">የእርስዎ አገልጋይ ጥሪውን መጀመር አልቻለም።</string>
-    <string name="voice_diagnosis_key_rejected">OpenAI በዚህ ስልክ ላይ ያለውን ቁልፍ አልተቀበለም።</string>
-    <string name="voice_diagnosis_missing_phone_key">ከዚህ ስልክ ለመደወል የእርስዎን %1$s API ቁልፍ ያክሉ።</string>
+    <string name="voice_diagnosis_key_rejected">OpenAI በዚህ %1$s ላይ ያለውን ቁልፍ አልተቀበለም።</string>
+    <string name="voice_diagnosis_missing_phone_key">ከዚህ %2$s ለመደወል የ%1$s API ቁልፍዎን ያክሉ።</string>
 
     <!-- Call errors -->
     <string name="voice_error_microphone_denied">ከክፍለ ጊዜዎ ጋር ለመነጋገር በቅንብሮች ውስጥ የማይክሮፎን ፈቃድ ይስጡ።</string>

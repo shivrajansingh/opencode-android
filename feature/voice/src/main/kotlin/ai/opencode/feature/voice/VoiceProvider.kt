@@ -7,6 +7,7 @@ import ai.opencode.core.dependencies.dependency
 import ai.opencode.core.log.AppLog
 import ai.opencode.core.sharing.shared
 import ai.opencode.core.strings.localized
+import ai.opencode.core.ui.ThisDevice
 import ai.opencode.server.OpenCodeServer
 import ai.opencode.server.friendlyName
 import android.content.ActivityNotFoundException
@@ -171,7 +172,7 @@ data class VoiceProviderOption(
     val placeName: String
         get() = when (place) {
             is Place.Server -> place.server.friendlyName
-            Place.Phone -> localized(R.string.voice_provider_place_phone)
+            Place.Phone -> if (ThisDevice.isTablet) localized(R.string.voice_provider_place_tablet) else localized(R.string.voice_provider_place_phone)
         }
 
     val title: String
@@ -338,7 +339,7 @@ enum class VoiceCallFix {
 
     val title: String
         get() = when (this) {
-            setUpOnIPhone -> localized(R.string.voice_fix_set_up_on_phone)
+            setUpOnIPhone -> if (ThisDevice.isTablet) localized(R.string.voice_fix_set_up_on_tablet) else localized(R.string.voice_fix_set_up_on_phone)
             chooseProvider -> localized(R.string.voice_fix_choose_provider)
             updateOpenCode -> localized(R.string.voice_fix_update_opencode)
             openSettings -> localized(CoreR.string.common_open_settings)
@@ -415,7 +416,7 @@ data class VoiceCallDiagnosis(
                 return VoiceCallDiagnosis(sentence, VoiceCallFix.chooseProvider, place)
             }
             if (message == RealtimePreflightError.RejectedAPIKey.message) {
-                return VoiceCallDiagnosis(localized(R.string.voice_diagnosis_key_rejected), VoiceCallFix.setUpOnIPhone, null)
+                return VoiceCallDiagnosis(localized(R.string.voice_diagnosis_key_rejected, ThisDevice.name), VoiceCallFix.setUpOnIPhone, null)
             }
             val engine = route.engine
             if (engine != null && message == VoiceRoute.Reason.MissingPhoneKey(engine).message) {
@@ -424,7 +425,7 @@ data class VoiceCallDiagnosis(
             return VoiceCallDiagnosis(voiceFailureDisplayText(message), VoiceCallFix.setUpOnIPhone, null)
         }
 
-        private fun missingKey(engine: VoiceEngine): String = localized(R.string.voice_diagnosis_missing_phone_key, engine.provider.displayName)
+        private fun missingKey(engine: VoiceEngine): String = localized(R.string.voice_diagnosis_missing_phone_key, engine.provider.displayName, ThisDevice.name)
     }
 }
 

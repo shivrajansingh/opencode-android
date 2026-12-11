@@ -192,4 +192,11 @@
     <string name="media_mermaid_type_radar">Grafik radar</string>
     <string name="media_mermaid_type_treemap">Peta pohon</string>
     <string name="media_viewer_page_counter">%1$d / %2$d</string>
+    <string name="media_diff_added_description">Ditambahkan: %1$s</string>
+    <string name="media_diff_removed_description">Dihapus: %1$s</string>
+
+    <!-- MCP App: a view an MCP server's tool draws under its call in the transcript. %1$s is the MCP server's name -->
+    <string name="media_mcp_app_title">Aplikasi %1$s</string>
+    <string name="media_mcp_app_loading">Memuat aplikasi</string>
+    <string name="media_mcp_app_failed">Gagal menampilkan aplikasi %1$s</string>
 </resources>

@@ -104,6 +104,7 @@
 
     <!-- Message menus -->
     <string name="transcript_message_select">Selectează</string>
+    <string name="transcript_goal_label">Obiectiv</string>
     <string name="transcript_pending_send_now">Trimite acum</string>
     <string name="transcript_pending_move_to_queue">Mută în coadă</string>
     <string name="transcript_message_revert_to_here">Revino la mesaj</string>
@@ -134,6 +135,13 @@
     <string name="transcript_tool_search">caută %1$s</string>
     <string name="transcript_tool_search_quoted">caută „%1$s”</string>
     <string name="transcript_tool_group_updates">Actualizări</string>
+    <string name="transcript_thought">Gând</string>
+    <string name="transcript_thinking">Se gândește</string>
+    <plurals name="transcript_thought_count">
+        <item quantity="one">%1$d gând</item>
+        <item quantity="few">%1$d gânduri</item>
+        <item quantity="other">%1$d de gânduri</item>
+    </plurals>
     <plurals name="transcript_tool_group_used">
         <item quantity="one">S-a folosit %1$d instrument</item>
         <item quantity="few">S-au folosit %1$d instrumente</item>

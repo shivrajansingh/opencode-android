@@ -9,18 +9,23 @@
 
     <!-- Text field -->
     <string name="core_text_field_invalid_input_description">Hyrje e pavlefshme</string>
+    <!-- Session list grouping -->
+    <string name="core_session_list_grouping_none_title">Asnjë</string>
+    <string name="core_session_list_grouping_date_title">Data</string>
+    <string name="core_session_list_grouping_project_title">Projekti</string>
     <!-- Experimental features -->
     <string name="core_experiment_agent_selection_title">Përzgjedhja e agjentit</string>
     <string name="core_experiment_hide_models_title">Fshih modelet e papërdorura</string>
+    <string name="core_experiment_auto_accept_permissions_title">Prano automatikisht lejet</string>
     <string name="core_experiment_background_call_intent_title">Shkurtore për thirrje në sfond</string>
     <string name="core_experiment_voice_session_delegator_title">Deleguesi i sesioneve OpenCode</string>
     <string name="core_experiment_share_screen_with_agents_title">Ndaj ekranin me agjentët</string>
     <string name="core_experiment_inbox_sidebar_title">Paneli anësor i mesazheve</string>
+    <string name="core_experiment_session_list_title">Opsionet e listës së sesioneve</string>
     <string name="core_experiment_session_live_activity_title">Përditësime të sesionit në kohë reale</string>
     <string name="core_experiment_sound_effects_title">Efektet zanore</string>
     <string name="core_experiment_server_address_links_title">Hap lidhjet sipas adresës së serverit</string>
     <string name="core_experiment_in_app_browser_title">Shfletuesi brenda aplikacionit</string>
-    <string name="core_experiment_welcome_preview_title">Pamja paraprake e mirëseardhjes</string>
     <string name="core_experiment_since_you_left_title">Që kur u largove</string>
     <string name="core_experiment_session_switcher_title">Ndërruesi i sesioneve</string>
     <string name="core_experiment_server_title_switch_title">Titulli shërben si çelës</string>

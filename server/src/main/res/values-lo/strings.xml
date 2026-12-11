@@ -34,7 +34,6 @@
     <string name="server_run_error_rate_limit">ຮອດຂີດຈຳກັດຄວາມຖີ່ການຮ້ອງຂໍແລ້ວ</string>
     <string name="server_run_error_quota">ຮອດຂີດຈຳກັດການໃຊ້ງານແລ້ວ</string>
     <string name="server_run_error_auth">ຜູ້ໃຫ້ບໍລິການປະຕິເສດລະຫັດ API</string>
-    <string name="server_run_error_context_overflow">ເຊດຊັນຍາວເກີນໄປສຳລັບຕົວແບບນີ້</string>
     <string name="server_run_error_invalid_request">ຜູ້ໃຫ້ບໍລິການປະຕິເສດຄຳຮ້ອງຂໍ</string>
     <string name="server_run_error_overloaded">ຕົວແບບມີພາລະເກີນກຳລັງ</string>
     <string name="server_run_error_internal">ຜູ້ໃຫ້ບໍລິການມີບັນຫາ</string>
@@ -44,6 +43,14 @@
     <string name="server_run_error_unavailable">ຕົວແບບນີ້ບໍ່ພ້ອມໃຊ້ງານ</string>
     <string name="server_run_error_unsupported_operation">ຕົວແບບນີ້ເຮັດສິ່ງນັ້ນບໍ່ໄດ້</string>
     <string name="server_run_error_tool_execution">ເຄື່ອງມືລົ້ມເຫລວ ແລະການເຮັດວຽກຢຸດລົງ</string>
+    <string name="server_run_error_free_limit">ເຈົ້າໃຊ້ຂໍ້ຄວາມຟຣີຂອງມື້ນີ້ໝົດແລ້ວ.</string>
+    <string name="server_run_error_free_limit_reset">ເຈົ້າໃຊ້ຂໍ້ຄວາມຟຣີຂອງມື້ນີ້ໝົດແລ້ວ. ຈະຣີເຊັດຕອນ %1$s.</string>
+    <string name="server_run_error_go_limit">ຮອດຂີດຈຳກັດການໃຊ້ງານ OpenCode Go ຂອງເຈົ້າແລ້ວ.</string>
+    <string name="server_run_error_go_limit_reset">ຮອດຂີດຈຳກັດການໃຊ້ງານ OpenCode Go ຂອງເຈົ້າແລ້ວ. ຈະຣີເຊັດຕອນ %1$s.</string>
+    <string name="server_run_error_budget_limit">ຮອດງົບປະມານພື້ນທີ່ເຮັດວຽກແລ້ວ · ຕົວແບບເສຍເງິນຢຸດຊົ່ວຄາວຈົນກວ່າຈະຣີເຊັດ · ຕົວແບບຟຣີຍັງໃຊ້ໄດ້</string>
+    <string name="server_run_error_budget_limit_reset">ຮອດງົບປະມານພື້ນທີ່ເຮັດວຽກແລ້ວ · ຕົວແບບເສຍເງິນຢຸດຊົ່ວຄາວຈົນຮອດ %1$s · ຕົວແບບຟຣີຍັງໃຊ້ໄດ້</string>
+    <string name="server_run_error_model_budget_limit">ຮອດງົບປະມານຕົວແບບແລ້ວ · ຕົວແບບນີ້ຢຸດຊົ່ວຄາວຈົນກວ່າຈະຣີເຊັດ</string>
+    <string name="server_run_error_model_budget_limit_reset">ຮອດງົບປະມານຕົວແບບແລ້ວ · ຕົວແບບນີ້ຢຸດຊົ່ວຄາວຈົນຮອດ %1$s</string>
     <string name="server_run_error_other">ການເຮັດວຽກຢຸດລົງຍ້ອນຂໍ້ຜິດພາດ</string>
     <string name="server_run_retry_in_seconds">%1$s · ຈະລອງໃໝ່ໃນ %2$d ວິນາທີ</string>
     <string name="server_run_retry_now">%1$s · ກຳລັງລອງໃໝ່</string>
@@ -101,7 +108,6 @@
     <!-- LiveConnection.kt -->
     <string name="server_error_pairing_expired">ລະຫັດຈັບຄູ່ນີ້ໝົດອາຍຸ ຫຼືຖືກໃຊ້ແລ້ວ. ແລ່ນ `opencode pair --remote` ອີກຄັ້ງ.</string>
     <string name="server_error_pairing_unsupported">ເຊີບເວີນີ້ບໍ່ຮອງຮັບລິ້ງຈັບຄູ່. ອັບເດດ OpenCode ໃນຄອມພິວເຕີ ຫຼືປ້ອນເຊີບເວີເອງ.</string>
-    <string name="server_error_notification_previews_need_https">ຕົວຢ່າງການແຈ້ງເຕືອນທີ່ເຂົ້າລະຫັດຕ້ອງເຊື່ອມຕໍ່ເຊີບເວີຜ່ານ HTTPS.</string>
 
     <!-- LiveEvents.kt, LiveTransport.kt, LiveFiles.kt, MediaReferenceFetch.kt, SharedEvents.kt -->
     <string name="server_error_invalid_url">ປ້ອນ URL ເຊີບເວີ HTTP ຫຼື HTTPS ທີ່ຖືກຕ້ອງ.</string>
@@ -109,6 +115,7 @@
     <string name="server_error_http_status">ເຊີບເວີສົ່ງຄືນ HTTP %1$d.</string>
     <string name="server_error_event_stream_http">ສາຍຂໍ້ມູນເຫດການສົ່ງຄືນ HTTP %1$d.</string>
     <string name="server_error_event_stream_oversized_frame">ສາຍຂໍ້ມູນເຫດການສົ່ງເຟຣມທີ່ໃຫຍ່ເກີນໄປ.</string>
+    <string name="server_error_response_too_large">ການຕອບສະໜອງຂອງເຊີບເວີໃຫຍ່ເກີນໄປສຳລັບອຸປະກອນນີ້.</string>
     <string name="server_error_event_stream_ended">ສາຍຂໍ້ມູນເຫດການສິ້ນສຸດແລ້ວ.</string>
     <string name="server_error_event_stream_server_failure">ສາຍຂໍ້ມູນເຫດການລາຍງານວ່າເຊີບເວີລົ້ມເຫລວ.</string>
     <string name="server_tool_failed">ເຄື່ອງມືລົ້ມເຫລວ</string>
@@ -117,7 +124,6 @@
     <!-- LiveFamily.kt, LiveSessions.kt, OpenCodeReadCache.kt -->
     <string name="server_error_load_projects_and_sessions">ໂຫຼດໂຄງການ ແລະເຊດຊັນບໍ່ໄດ້</string>
     <string name="server_error_load_session_family">ໂຫຼດກຸ່ມເຊດຊັນທີ່ກ່ຽວຂ້ອງບໍ່ໄດ້</string>
-    <string name="server_error_update_session">ອັບເດດເຊດຊັນບໍ່ໄດ້</string>
     <string name="server_error_load_session_ancestry">ໂຫຼດລຳດັບເຊດຊັນຕົ້ນທາງຂອງເຊດຊັນທີ່ໃຊ້ຢູ່ບໍ່ໄດ້</string>
 
     <!-- LiveRequests.kt: a question settled elsewhere -->

@@ -49,7 +49,7 @@
     <string name="voice_call_history_options_description">Možnosti historie</string>
     <string name="voice_call_history_delete_all">Odstranit vše</string>
     <string name="voice_call_history_empty_title">Zatím žádné hlasové hovory</string>
-    <string name="voice_call_history_empty_message">Hovory se ukládají v tomto telefonu, abyste si je mohli znovu přehrát.</string>
+    <string name="voice_call_history_empty_message">Hovory se ukládají na tento %1$s, abyste si je mohli znovu přehrát.</string>
     <string name="voice_call_history_delete_all_confirm_title">Odstranit všechny hlasové hovory?</string>
 
     <!-- Call replay -->
@@ -104,6 +104,7 @@
     <string name="voice_provider_state_needs_update">Aktualizovat OpenCode</string>
     <string name="voice_provider_state_offline">Bez připojení</string>
     <string name="voice_provider_place_phone">Tento telefon</string>
+    <string name="voice_provider_place_tablet">Tento tablet</string>
     <string name="voice_provider_brand_openai_account">Váš účet OpenAI</string>
     <string name="voice_provider_name">%1$s na %2$s</string>
     <string name="voice_provider_subtitle">Na %1$s</string>
@@ -118,6 +119,7 @@
 
     <!-- Call failure fixes and diagnosis -->
     <string name="voice_fix_set_up_on_phone">Nastavit na tomto telefonu</string>
+    <string name="voice_fix_set_up_on_tablet">Nastavit na tomto tabletu</string>
     <string name="voice_fix_choose_provider">Vybrat poskytovatele</string>
     <string name="voice_fix_update_opencode">Aktualizovat OpenCode</string>
     <string name="voice_diagnosis_needs_update">%1$s potřebuje pro hlasové hovory novější verzi OpenCode.</string>
@@ -128,8 +130,8 @@
     <string name="voice_diagnosis_your_server_unreachable">Nepodařilo se připojit k vašemu serveru.</string>
     <string name="voice_diagnosis_failed">%1$s nemohl zahájit hovor.</string>
     <string name="voice_diagnosis_your_server_failed">Váš server nemohl zahájit hovor.</string>
-    <string name="voice_diagnosis_key_rejected">OpenAI nepřijalo klíč na tomto telefonu.</string>
-    <string name="voice_diagnosis_missing_phone_key">Pro volání z tohoto telefonu přidejte svůj API klíč %1$s.</string>
+    <string name="voice_diagnosis_key_rejected">OpenAI nepřijalo klíč pro tento %1$s.</string>
+    <string name="voice_diagnosis_missing_phone_key">Přidejte svůj API klíč %1$s, abyste mohli volat přes tento %2$s.</string>
 
     <!-- Call errors -->
     <string name="voice_error_microphone_denied">Chcete-li mluvit se svou relací, povolte v nastavení přístup k mikrofonu.</string>

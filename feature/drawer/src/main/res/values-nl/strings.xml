@@ -46,6 +46,12 @@
     <!-- Section headers, shortcut rows and list footer -->
     <string name="drawer_section_pinned">Vastgezet</string>
     <string name="drawer_section_recents">Recent</string>
+    <string name="drawer_section_open">Open</string>
+    <string name="drawer_section_today">Vandaag</string>
+    <string name="drawer_section_older">Ouder</string>
+    <string name="drawer_show_all">Toon alles</string>
+    <string name="drawer_all_projects">Alle projecten</string>
+    <string name="drawer_new_session_in_project">Nieuwe sessie in %1$s</string>
     <plurals name="drawer_catch_up_session_count">
         <item quantity="one">%1$d sessie</item>
         <item quantity="other">%1$d sessies</item>
@@ -81,6 +87,8 @@
 
     <!-- Drawer button -->
     <string name="drawer_button_open_sessions_description">Sessies openen</string>
+    <string name="drawer_button_hide_sidebar_description">Zijbalk verbergen</string>
+    <string name="drawer_button_show_sidebar_description">Zijbalk tonen</string>
     <string name="drawer_button_attention_state">Een sessie heeft je invoer nodig</string>
     <string name="drawer_button_unread_state">Ongelezen sessies</string>
 
@@ -129,8 +137,6 @@
     <string name="drawer_row_unsent_sending_state">Verzenden</string>
 
     <!-- Errors -->
-    <string name="drawer_notifications_request_error">Toestemming vragen mislukt. Probeer het opnieuw.</string>
-    <string name="drawer_notifications_open_settings_error">Instellingen openen mislukt. Open de Android-instellingen en kies Meldingen → OpenCode.</string>
     <string name="drawer_delete_session_error">“%1$s” verwijderen mislukt</string>
     <plurals name="drawer_delete_sessions_error">
         <item quantity="one">%1$d sessie verwijderen mislukt</item>
@@ -169,4 +175,9 @@
     <!-- Appearance settings transcript preview -->
     <string name="drawer_appearance_preview_user_text">Help me het sessiescherm te verbeteren. Laat zien wat je vindt en leg de wijzigingen uit.</string>
     <string name="drawer_appearance_preview_assistant_text">Ik heb het indelingsprobleem gevonden in `SessionView.swift`. De transcriptie en berichtinvoer delen de beschikbare hoogte, dus het toetsenbord is een goede stresstest.</string>
+    <string name="drawer_appearance_preview_changes_heading">Wat ik zou veranderen</string>
+    <string name="drawer_appearance_preview_change_composer">Houd de berichtinvoer boven het toetsenbord.</string>
+    <string name="drawer_appearance_preview_change_scroll">Behoud de scrollpositie terwijl tekst binnenkomt.</string>
+    <string name="drawer_appearance_preview_change_tools">Maak de **voortgang van hulpmiddelen** overzichtelijk.</string>
+    <string name="drawer_notifications_change_error">Meldingen wijzigen mislukt. Probeer het opnieuw.</string>
 </resources>

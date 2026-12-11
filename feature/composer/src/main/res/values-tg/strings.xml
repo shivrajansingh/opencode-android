@@ -163,6 +163,7 @@
     <string name="composer_autocomplete_skill">Маҳорат</string>
     <string name="composer_autocomplete_subagent">Зер-агент</string>
     <string name="composer_autocomplete_command">Фармон</string>
+    <string name="composer_autocomplete_btw">Саволи алоҳида диҳед</string>
     <string name="composer_autocomplete_no_matches">Барои «%1$s» мувофиқат нест</string>
     <string name="composer_autocomplete_skill_description">Маҳорат, %1$s</string>
     <string name="composer_autocomplete_subagent_description">Зер-агент, %1$s</string>
@@ -187,8 +188,6 @@
     <!-- File attachments -->
     <string name="composer_file_uploading_description">Бор карда мешавад, %1$s</string>
     <!-- Diff preview -->
-    <string name="composer_diff_added_description">Илова карда шуд: %1$s</string>
-    <string name="composer_diff_removed_description">Хориҷ карда шуд: %1$s</string>
     <!-- Request dock -->
     <string name="composer_request_dismiss_failed">Рад кардани дархост нашуд</string>
     <string name="composer_request_answer_failed">Фиристодани ҷавоб нашуд</string>

@@ -34,7 +34,6 @@
     <string name="server_run_error_rate_limit">レート制限に達しました</string>
     <string name="server_run_error_quota">使用制限に達しました</string>
     <string name="server_run_error_auth">プロバイダーがAPIキーを拒否しました</string>
-    <string name="server_run_error_context_overflow">このモデルにはセッションが長すぎます</string>
     <string name="server_run_error_invalid_request">プロバイダーがリクエストを拒否しました</string>
     <string name="server_run_error_overloaded">モデルが混み合っています</string>
     <string name="server_run_error_internal">プロバイダーで問題が発生しました</string>
@@ -44,6 +43,14 @@
     <string name="server_run_error_unavailable">このモデルは利用できません</string>
     <string name="server_run_error_unsupported_operation">このモデルはこの操作に対応していません</string>
     <string name="server_run_error_tool_execution">ツールの失敗により実行が停止しました</string>
+    <string name="server_run_error_free_limit">今日の無料メッセージを使い切りました。</string>
+    <string name="server_run_error_free_limit_reset">今日の無料メッセージを使い切りました。%1$sにリセットされます。</string>
+    <string name="server_run_error_go_limit">OpenCode Goの使用制限に達しました。</string>
+    <string name="server_run_error_go_limit_reset">OpenCode Goの使用制限に達しました。%1$sにリセットされます。</string>
+    <string name="server_run_error_budget_limit">ワークスペースの予算に達しました · 有料モデルはリセットまで一時停止中 · 無料モデルは引き続き使えます</string>
+    <string name="server_run_error_budget_limit_reset">ワークスペースの予算に達しました · 有料モデルは%1$sまで一時停止中 · 無料モデルは引き続き使えます</string>
+    <string name="server_run_error_model_budget_limit">モデルの予算に達しました · このモデルはリセットまで一時停止中</string>
+    <string name="server_run_error_model_budget_limit_reset">モデルの予算に達しました · このモデルは%1$sまで一時停止中</string>
     <string name="server_run_error_other">エラーにより実行が停止しました</string>
     <string name="server_run_retry_in_seconds">%1$s · %2$d秒後に再試行</string>
     <string name="server_run_retry_now">%1$s · 再試行中</string>
@@ -101,7 +108,6 @@
     <!-- LiveConnection.kt -->
     <string name="server_error_pairing_expired">このペアリングコードは期限切れか、使用済みです。`opencode pair --remote`をもう一度実行してください。</string>
     <string name="server_error_pairing_unsupported">このサーバーはペアリングリンクに対応していません。パソコンのOpenCodeを更新するか、サーバーを手動で入力してください。</string>
-    <string name="server_error_notification_previews_need_https">暗号化された通知プレビューには、サーバーへのHTTPS接続が必要です。</string>
 
     <!-- LiveEvents.kt, LiveTransport.kt, LiveFiles.kt, MediaReferenceFetch.kt, SharedEvents.kt -->
     <string name="server_error_invalid_url">有効なHTTPまたはHTTPSのサーバーURLを入力してください。</string>
@@ -109,6 +115,7 @@
     <string name="server_error_http_status">サーバーがHTTP %1$dを返しました。</string>
     <string name="server_error_event_stream_http">イベントストリームがHTTP %1$dを返しました。</string>
     <string name="server_error_event_stream_oversized_frame">イベントストリームが大きすぎるフレームを送信しました。</string>
+    <string name="server_error_response_too_large">サーバーからの応答がこのデバイスには大きすぎます。</string>
     <string name="server_error_event_stream_ended">イベントストリームが終了しました。</string>
     <string name="server_error_event_stream_server_failure">イベントストリームがサーバーの障害を報告しました。</string>
     <string name="server_tool_failed">ツールが失敗しました</string>
@@ -117,7 +124,6 @@
     <!-- LiveFamily.kt, LiveSessions.kt, OpenCodeReadCache.kt -->
     <string name="server_error_load_projects_and_sessions">プロジェクトとセッションを読み込めませんでした</string>
     <string name="server_error_load_session_family">セッションの親子関係を読み込めませんでした</string>
-    <string name="server_error_update_session">セッションを更新できませんでした</string>
     <string name="server_error_load_session_ancestry">アクティブなセッションの上位セッションを読み込めませんでした</string>
 
     <!-- LiveRequests.kt: a question settled elsewhere -->

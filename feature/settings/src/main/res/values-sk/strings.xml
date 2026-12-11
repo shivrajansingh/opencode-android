@@ -7,6 +7,8 @@
 
     <!-- Appearance › Themes -->
     <string name="settings_themes_title">Témy</string>
+    <string name="settings_themes_search_placeholder">Hľadať témy</string>
+    <string name="settings_themes_no_matches">Žiadne zodpovedajúce témy</string>
     <string name="settings_themes_preview_description">Náhľad prepisu</string>
     <string name="settings_themes_preview_user_message">Pomôž mi vylepšiť obrazovku relácie. Ukáž mi, čo nájdeš, a vysvetli zmeny.</string>
     <string name="settings_themes_preview_reply">Našiel som problém s rozložením v %1$s. Prepis a editor správ sa delia o dostupnú výšku, takže klávesnica je dobrým záťažovým testom.</string>
@@ -52,29 +54,43 @@
 
     <!-- Notifications -->
     <string name="settings_notifications_title">Upozornenia</string>
-    <string name="settings_notifications_device_header">Zariadenie %1$s</string>
-    <string name="settings_notifications_device_footer">Upozornenia prechádzajú cez sprostredkujúci server, ktorý nič neukladá. Na toto zariadenie (%1$s) prídu len upozornenia z relácií spustených na ňom.</string>
-    <string name="settings_notifications_allow">Povoliť upozornenia</string>
+    <string name="settings_notifications_notify_about">Upozorňovať na</string>
+    <string name="settings_notifications_level_all">Všetko</string>
+    <string name="settings_notifications_level_attention">Len keď ma potrebuje</string>
+    <string name="settings_notifications_off_footer">Dostávajte upozornenia, keď sa relácia dokončí, položí otázku alebo bude potrebovať povolenie.</string>
+    <string name="settings_notifications_blocked_footer">Upozornenia pre OpenCode sú v nastaveniach Androidu vypnuté.</string>
+    <string name="settings_notifications_unsupported_footer">Tento server nepodporuje upozornenia. Aktualizujte OpenCode na svojom počítači.</string>
     <string name="settings_notifications_open_android_settings">Otvoriť nastavenia Androidu</string>
-    <string name="settings_notifications_turn_on">Zapnúť upozornenia</string>
-    <string name="settings_notifications_server_header">Server</string>
-    <string name="settings_notifications_set_up_footer">Otvorí reláciu so žiadosťou, aby OpenCode nainštaloval zásuvný modul. Odošlite ju a potom stav znova skontrolujte.</string>
-    <string name="settings_notifications_plugin_needed_footer">Server potrebuje zásuvný modul OpenCode notify.</string>
-    <string name="settings_notifications_notify_plugin">Zásuvný modul notify</string>
-    <string name="settings_notifications_plugin_installed">Nainštalovaný</string>
-    <string name="settings_notifications_plugin_not_running">Nie je spustený</string>
-    <string name="settings_notifications_plugin_not_installed">Nenainštalovaný</string>
-    <string name="settings_notifications_plugin_check_failed">Nepodarilo sa overiť stav</string>
-    <string name="settings_notifications_set_up">Nastaviť cez OpenCode</string>
-    <string name="settings_notifications_check_again">Skontrolovať znova</string>
 
     <!-- Sessions -->
     <string name="settings_sessions_title">Relácie</string>
     <string name="settings_sessions_composer_header">Editor správ</string>
     <string name="settings_sessions_return_key_sends">Odosielať klávesom Enter</string>
+    <string name="settings_sessions_dictation">Diktovanie</string>
+    <string name="settings_sessions_transcript_header">Prepis</string>
+    <string name="settings_sessions_verbosity">Podrobnosť</string>
+    <string name="settings_sessions_verbosity_low">Nízka</string>
+    <string name="settings_sessions_verbosity_medium">Stredná</string>
+    <string name="settings_sessions_verbosity_high">Vysoká</string>
+    <string name="settings_sessions_verbosity_low_summary">Volania nástrojov sa zbalia do jedného riadka.</string>
+    <string name="settings_sessions_verbosity_medium_summary">Každé volanie nástroja má vlastný riadok.</string>
+    <string name="settings_sessions_verbosity_high_summary">Príkazy shellu, úpravy a myšlienky zobrazujú aj podrobnosti.</string>
+    <string name="settings_sessions_show_thinking">Zobraziť premýšľanie</string>
     <string name="settings_sessions_new_sessions_header">Nové relácie</string>
     <string name="settings_sessions_server_default">Predvolené zo servera</string>
     <string name="settings_sessions_default_agent">Predvolený agent</string>
+    <string name="settings_sessions_list_header">Zoznam relácií</string>
+    <string name="settings_sessions_group_by">Zoskupiť podľa</string>
+    <string name="settings_sessions_open_sessions">Otvorené relácie</string>
+    <string name="settings_sessions_open_sessions_footer">Možnosť Otvorené relácie udržiava relácie, ktoré otvoríte, na začiatku zoznamu, kým ich nezavriete.</string>
+    <string name="settings_sessions_servers_header">Zobraziť relácie z</string>
+    <string name="settings_sessions_servers_footer">Zoznam relácií zobrazuje aj relácie z vašich ostatných serverov. Keď niektorú otvoríte, prepnete sa na jej server.</string>
+    <plurals name="settings_sessions_servers_show_all">
+        <item quantity="one">Zobraziť %1$d server</item>
+        <item quantity="few">Zobraziť všetky %1$d servery</item>
+        <item quantity="many">Zobraziť všetkých %1$d serverov</item>
+        <item quantity="other">Zobraziť všetkých %1$d serverov</item>
+    </plurals>
 
     <!-- Shared values -->
     <string name="settings_value_on">Zapnuté</string>
@@ -130,6 +146,7 @@
     <!-- Voice › API Key -->
     <string name="settings_voice_account_title">Váš účet OpenAI</string>
     <string name="settings_voice_account_place">Na tomto telefóne</string>
+    <string name="settings_voice_account_place_tablet">Na tomto tablete</string>
     <string name="settings_voice_account_key_footer">Hovory používajú váš účet OpenAI namiesto servera.</string>
     <string name="settings_voice_account_use_for_calls">Použiť na hovory</string>
 

@@ -38,6 +38,11 @@ fun TranscriptMessageRow(
     /** Its place in a run of user messages ([UserMessageRun]). */
     run: UserMessageRun,
     revealArrival: Double?,
+    /**
+     * Whether the row overlaps the next message of its run itself. The list passes false and applies
+     * [userRunJoin] outside its rows' clips (`animateContentSize`, the arrival), which would cut it off.
+     */
+    drawsRunJoin: Boolean = true,
     modifier: Modifier = Modifier,
 ) {
     val context = LocalTranscriptRowContext.current
@@ -54,7 +59,7 @@ fun TranscriptMessageRow(
     var bottom = insets?.bottom ?: TranscriptMetrics.turnHalf
     val half = TranscriptMetrics.turnHalf
     if (run.joinsAbove) top = half
-    if (run.joinsBelow) bottom = UserMessageRun.spacing - half
+    if (run.joinsBelow) bottom = if (drawsRunJoin) UserMessageRun.spacing - half else 0.dp
 
     TopAnchoredRow(modifier) {
         // A negative bottom half (a run's join) overlaps the next row.
@@ -125,6 +130,10 @@ private fun fold(disclosure: TranscriptDisclosureState, entry: TranscriptEntry?,
         disclosure.toggle(TranscriptDisclosureState.Kind.UserMessages, messageID, entryID, crossFades = true)
     }
 }
+
+/** A run's join drawn outside the row: the upper message's row reports less height and reaches into the next one. */
+internal fun Modifier.userRunJoin(run: UserMessageRun?): Modifier =
+    if (run?.joinsBelow == true) negativeBottom(UserMessageRun.spacing - TranscriptMetrics.turnHalf) else this
 
 /** Bottom padding that may be negative: the row reports that much less height. */
 private fun Modifier.negativeBottom(bottom: androidx.compose.ui.unit.Dp): Modifier =

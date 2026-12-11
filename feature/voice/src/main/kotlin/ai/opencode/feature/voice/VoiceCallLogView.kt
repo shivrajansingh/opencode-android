@@ -186,7 +186,7 @@ fun VoiceCallLogList(
                 symbol = SFSymbol.Waveform,
                 title = stringResource(R.string.voice_call_history_empty_title),
                 modifier = Modifier.fillMaxSize().padding(padding),
-                description = stringResource(R.string.voice_call_history_empty_message),
+                description = stringResource(R.string.voice_call_history_empty_message, ai.opencode.core.ui.ThisDevice.name),
             )
         } else {
             val historyList = rememberLazyListState()

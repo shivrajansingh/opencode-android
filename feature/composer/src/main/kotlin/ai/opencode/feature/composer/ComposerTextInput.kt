@@ -769,7 +769,7 @@ fun ComposerTextInput(
         }
     }
 
-    val styling = autocompleteBridge?.let { rememberAutocompleteTextStyling(it, state.text.toString(), textStyle) }
+    val styling = autocompleteBridge?.let { rememberAutocompleteTextStyling(it, state.text.toString()) }
 
     // Under the open drawer no edit reaches the composer.
     val holdTransformation = remember {
@@ -1010,22 +1010,6 @@ fun ComposerTextInput(
         controller.lastTap = ComposerTextTap(textPoint, began, ended, text)
     }
 
-    /** iOS: taps on inline controls (autocomplete chips, frames grown by 4 dp) don't count. */
-    fun isOnInlineControl(down: Offset): Boolean {
-        val bridge = currentBridge ?: return false
-        val styling = bridge.styling ?: return false
-        val layout = bridge.textLayout ?: return false
-        if (!bridge.isEnabled || layout.layoutInput.text.text != styling.visualText) return false
-        val textPoint = Offset(down.x, down.y + scroll.value - currentInsetPx)
-        val slop = ComposerDoubleTap.CONTROL_SLOP_DP * density.density
-        for (run in styling.chips) {
-            if (run.chip == null) continue
-            val rect = bridge.chipRectPx(run, layout, density) ?: continue
-            if (rect.inflate(slop).contains(textPoint)) return true
-        }
-        return false
-    }
-
     // iOS `sendTransition.input`: the capsule's swipe asks the field whether a touch is
     // the text's, even one that starts just outside it, where a selection's handle hangs.
     val swipeInput = remember { ComposerFieldSwipeInput() }
@@ -1143,9 +1127,9 @@ fun ComposerTextInput(
                     controller.swipeTextOwnership = if (startsOnSelection) true else null
                     controller.isSwipeYieldedToText = startsOnSelection
                     val decisionPx = BackSwipeRules.decisionDistance.toPx()
-                    // iOS `ComposerTapObserver`: a lone finger's quick tap on the text, off any
-                    // inline control, may be a double tap's first half ([ComposerDoubleTap]).
-                    var isTap = currentEvent.changes.size == 1 && down.type == PointerType.Touch && !isOnInlineControl(down.position)
+                    // iOS `ComposerTapObserver`: a lone finger's quick tap on the text may be
+                    // a double tap's first half ([ComposerDoubleTap]).
+                    var isTap = currentEvent.changes.size == 1 && down.type == PointerType.Touch
                     val tapSlopPx = ComposerDoubleTap.TAP_SLOP_DP.dp.toPx()
                     while (true) {
                         val event = awaitPointerEvent(PointerEventPass.Initial)
@@ -1254,8 +1238,7 @@ fun ComposerTextInput(
                     }
                 }
                 .contentReceiver(receiveContent)
-                .semantics { contentDescription = accessibilityLabel }
-                .then(autocompleteBridge?.let { Modifier.autocompleteTextAnchor(it) } ?: Modifier),
+                .semantics { contentDescription = accessibilityLabel },
             inputTransformation = inputTransformation,
             outputTransformation = autocompleteBridge?.takeIf { styling != null }?.outputTransformation,
             textStyle = textStyle.copy(color = OpenCodeTheme.colors.text),
@@ -1284,15 +1267,7 @@ fun ComposerTextInput(
                 // layout result is the field's input; the rest is bookkeeping for other readers.
                 Snapshot.withoutReadObservation {
                     controller.layout = result
-                    autocompleteBridge?.textLayout = result
-                    if (result != null) autocompleteBridge?.updateLineBreaks(result)
                     controller.layoutTick += 1
-                }
-            },
-            decorator = { innerTextField ->
-                Box {
-                    innerTextField()
-                    if (autocompleteBridge != null) AutocompleteInlineChips(autocompleteBridge)
                 }
             },
         ) }

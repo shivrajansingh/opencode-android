@@ -8,6 +8,26 @@
     <string name="session_background_work_expanded_description">རྒྱ་བསྐྱེད་ཡོདཔ།</string>
     <string name="session_background_work_open_subagent_label">ཡན་ལག་ལས་ཚབ་ཀྱི་ལཱ་ཡུན་ཁ་ཕྱེ།</string>
     <string name="session_background_work_show_shell_label">ཤལ་གྱི་གྲུབ་འབྲས་སྟོན།</string>
+    <!-- Goal capsule and panel -->
+    <string name="session_goal_show_label">དམིགས་ཡུལ་སྟོན།</string>
+    <string name="session_goal_following">དམིགས་ཡུལ་རྗེས་འབྲང་འབད་དོ།</string>
+    <string name="session_goal_paused">དམིགས་ཡུལ་ཐེངས་ཅིག་བཀག་ཡོདཔ།</string>
+    <string name="session_goal_reached">དམིགས་ཡུལ་ལུ་ལྷོད་ཡོདཔ།</string>
+    <string name="session_goal_pause">ཐེངས་ཅིག་བཀག</string>
+    <string name="session_goal_resume">མུ་མཐུད།</string>
+    <string name="session_goal_clear">བསལ།</string>
+    <string name="session_goal_command_failed">དམིགས་ཡུལ་དུས་མཐུན་བཟོ་མ་ཚུགས།</string>
+    <string name="session_btw_show_label">ཟུར་ཁའི་དྲི་བ་ཚུ་སྟོན།</string>
+    <string name="session_btw_summary">ཟུར་ཁའི་དྲི་བ་ཚུ།</string>
+    <string name="session_btw_summary_answering">ཟུར་ཁའི་དྲི་བ་ཅིག་ལུ་ལན་རྐྱབ་དོ།</string>
+    <string name="session_btw_summary_unread">ཟུར་ཁའི་དྲི་བ་ཅིག་གི་ལན་གསརཔ།</string>
+    <string name="session_btw_summary_failed">ཟུར་ཁའི་དྲི་བ་ཅིག་ལུ་ལན་རྐྱབ་མ་ཚུགས།</string>
+    <string name="session_btw_show_answer">ལན་སྟོན།</string>
+    <string name="session_btw_answering">ལན་རྐྱབ་དོ།</string>
+    <string name="session_btw_failed">དྲི་བ་དེ་ལུ་ལན་རྐྱབ་མ་ཚུགས།</string>
+    <string name="session_btw_empty">དཔེ་ཚད་ཀྱིས་ཡིག་གུ་ག་ནི་ཡང་མེད་པར་ལན་རྐྱབ་ནུག།</string>
+    <string name="session_btw_copy">ལན་འདྲ་བཤུས།</string>
+    <string name="session_btw_forget">དྲི་བ་འདི་བརྗེད་གཏང་།</string>
     <!-- The session's images and videos, paged in the full-screen viewer -->
     <string name="session_visual_attached_image">མཉམ་སྦྲགས་པར།</string>
     <string name="session_visual_tool_image">ལག་ཆའི་པར།</string>
@@ -71,9 +91,6 @@
     <string name="session_sheet_cost">ཟད་འགྲོ།</string>
     <string name="session_sheet_media">བརྡ་བརྒྱུད།</string>
     <string name="session_sheet_media_value">ཡིག་སྣོད་དང་འབྲེལ་མཐུད་ཚུ།</string>
-    <string name="session_always_notify">ཨ་རྟག་ར་བརྡ་བསྐུལ་འབད།</string>
-    <string name="session_always_notify_message_phone">ནཱ་ལས་མ་བཏང་མི་ཚུ་ཨིན་རུང་ ལན་འདེབས་རེ་མཇུག་བསྡུཝ་ད་ འགྲུལ་འཕྲིན་འདི་ལུ་བརྡ་བསྐུལ་འབད།</string>
-    <string name="session_always_notify_message_tablet">ནཱ་ལས་མ་བཏང་མི་ཚུ་ཨིན་རུང་ ལན་འདེབས་རེ་མཇུག་བསྡུཝ་ད་ ཊེབ་ལེཊ་འདི་ལུ་བརྡ་བསྐུལ་འབད།</string>
     <string name="session_delete_session">ལཱ་ཡུན་བཏོན་གཏང་།</string>
     <string name="session_rename_placeholder">མགོ་མིང་།</string>
     <string name="session_auto_rename">རང་བཞིན་གྱིས་མིང་བསྒྱུར།</string>
@@ -250,9 +267,6 @@
     <string name="session_sheet_fork_failed_title">ལཱ་ཡུན་ཕོརཀ་འབད་མ་ཚུགས།</string>
     <string name="session_sheet_save_export_failed">ཕྱིར་འདྲེན་འབད་མི་སྲུང་སྐྱོབས་འབད་མ་ཚུགས།</string>
     <string name="session_sheet_export_failed_title">ལཱ་ཡུན་ཕྱིར་འདྲེན་འབད་མ་ཚུགས།</string>
-    <string name="session_sheet_notifications_off_message">ཧེ་མ་སྒྲིག་སྟངས་ཚུ་ནང་བརྡ་བསྐུལ་ཚུ་ཨཱོན་འབད།</string>
-    <string name="session_sheet_always_notify_on_failed_title">ཨ་རྟག་ར་བརྡ་བསྐུལ་འབད་ནི་ཨཱོན་འབད་མ་ཚུགས།</string>
-    <string name="session_sheet_always_notify_off_failed_title">ཨ་རྟག་ར་བརྡ་བསྐུལ་འབད་ནི་ཨོཕ་འབད་མ་ཚུགས།</string>
 
     <!-- Attachments -->
     <string name="session_attachment_files_unsupported">སར་བར་གྱིས་ཡིག་སྣོད་ཚུ་ལུ་རྒྱབ་སྐྱོར་མི་འབད།</string>

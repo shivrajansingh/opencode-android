@@ -21,6 +21,7 @@ import androidx.annotation.OptIn
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
+import androidx.compose.ui.unit.IntSize
 import androidx.core.content.FileProvider
 import androidx.core.graphics.createBitmap
 import androidx.media3.common.PlaybackException
@@ -474,13 +475,13 @@ class AgentPdfDocument private constructor(
 
     val pageCount: Int get() = pageAspects.size
 
-    /** Page [index] [width] pixels wide, white behind it, or null once closed. */
+    /** Page [index] at most [width] pixels wide, white behind it, or null once closed. */
     suspend fun render(index: Int, width: Int): Bitmap? = withContext(Dispatchers.IO) {
         mutex.withLock {
             if (closed || width <= 0) return@withLock null
             renderer.openPage(index).use { page ->
-                val height = maxOf(1, (width / pageAspects[index]).toInt())
-                val bitmap = createBitmap(width, height)
+                val size = bitmapSize(width, pageAspects[index])
+                val bitmap = createBitmap(size.width, size.height)
                 bitmap.eraseColor(android.graphics.Color.WHITE)
                 page.render(bitmap, null, null, PdfRenderer.Page.RENDER_MODE_FOR_DISPLAY)
                 bitmap
@@ -525,6 +526,19 @@ class AgentPdfDocument private constructor(
                     throw error
                 }
             }.getOrNull()
+
+        /** A page's bitmap [width] pixels wide, shrunk so it's never taller than [MAX_PAGE_SIDE]. */
+        internal fun bitmapSize(width: Int, aspect: Float): IntSize {
+            var bitmapWidth = width
+            var bitmapHeight = (width / aspect).toInt()
+            if (bitmapHeight > MAX_PAGE_SIDE) {
+                bitmapHeight = MAX_PAGE_SIDE
+                bitmapWidth = (MAX_PAGE_SIDE * aspect).toInt()
+            }
+            return IntSize(maxOf(1, bitmapWidth), maxOf(1, bitmapHeight))
+        }
+
+        private const val MAX_PAGE_SIDE = 4096
     }
 }
 

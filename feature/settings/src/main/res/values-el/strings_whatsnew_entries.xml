@@ -27,7 +27,7 @@
     <string name="settings_whatsnew_entry_pair_from_anywhere_title">Ζευγοποίηση από παντού</string>
     <string name="settings_whatsnew_entry_pair_from_anywhere_summary">Εκτελέστε opencode pair --remote στον υπολογιστή σας για σύνδεση από κάθε δίκτυο, χωρίς κοινό Wi-Fi ή Tailscale.</string>
     <string name="settings_whatsnew_entry_pair_from_anywhere_detail_1">Σαρώστε τον κωδικό που εμφανίζεται ή επικολλήστε τον σύνδεσμο που δίνει.</string>
-    <string name="settings_whatsnew_entry_pair_from_anywhere_example">Εκτελέστε opencode pair --remote και προσθέστε τον διακομιστή στο κινητό σας</string>
+    <string name="settings_whatsnew_entry_pair_from_anywhere_example">Εκτελέστε opencode pair --remote και μετά προσθέστε τον διακομιστή στο %1$s σας</string>
 
     <!-- 2026-10-08-04-drawer-peek -->
     <string name="settings_whatsnew_entry_drawer_peek_title">Τελευταία δραστηριότητα συνεδριών</string>
@@ -65,18 +65,11 @@
     <string name="settings_whatsnew_entry_math_and_diagrams_example">Ζητήστε ένα διάγραμμα ροής για το πώς στέλνεται ένα μήνυμα</string>
     <string name="settings_whatsnew_entry_math_and_diagrams_prompt">Σχεδίασε ένα διάγραμμα ροής για το πώς στέλνεται ένα μήνυμα</string>
 
-    <!-- 2026-10-09-04-always-notify -->
-    <string name="settings_whatsnew_entry_always_notify_title">Ειδοποίηση όταν τελειώσει</string>
-    <string name="settings_whatsnew_entry_always_notify_summary">Λάβετε ειδοποίηση όταν ολοκληρωθεί μια συνεδρία που ξεκινήσατε εδώ, με σύντομη σύνοψη του τι έγινε.</string>
-    <string name="settings_whatsnew_entry_always_notify_detail_1">Ενεργοποιήστε την επιλογή «Πάντα ειδοποίηση» στο πλαίσιο της συνεδρίας για ειδοποιήσεις για κάθε απάντηση, ακόμη κι αν ξεκίνησε στον υπολογιστή σας.</string>
-    <string name="settings_whatsnew_entry_always_notify_detail_2">Πατήστε μια ειδοποίηση για να ανοίξετε τη συνεδρία της.</string>
-    <string name="settings_whatsnew_entry_always_notify_example">Στείλτε ένα μήνυμα και κλειδώστε το κινητό σας</string>
-
     <!-- 2026-10-09-05-server-switcher -->
     <string name="settings_whatsnew_entry_server_switcher_title">Εναλλαγή διακομιστών</string>
     <string name="settings_whatsnew_entry_server_switcher_summary">Ο τρέχων διακομιστής εμφανίζεται ως τίτλος στο πλαϊνό μενού. Πατήστε τον για αλλαγή διακομιστή ή προσθήκη νέου.</string>
     <string name="settings_whatsnew_entry_server_switcher_detail_1">Οι Ρυθμίσεις δείχνουν τη σύνδεση ως ζωντανό παλμό, με τον χρόνο απόκρισης δίπλα στο όνομα του διακομιστή.</string>
-    <string name="settings_whatsnew_entry_server_switcher_detail_2">Μετονομάστε έναν διακομιστή. Το όνομα ισχύει μόνο σε αυτό το κινητό.</string>
+    <string name="settings_whatsnew_entry_server_switcher_detail_2">Μετονομάστε έναν διακομιστή· το όνομα χρησιμοποιείται μόνο σε αυτό το %1$s.</string>
     <string name="settings_whatsnew_entry_server_switcher_example">Ανοίξτε το πλαϊνό μενού, πατήστε το όνομα του διακομιστή και προσθέστε τον άλλο υπολογιστή σας</string>
 
     <!-- 2026-10-10-01-share-opened-files -->
@@ -178,13 +171,6 @@
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_3">Η «Συνέχεια στο OpenCode» ανοίγει τη συνεδρία με όσα κοινοποιήσατε στο πεδίο μηνύματος.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_4">Αν η αποστολή αποτύχει, η «Αποστολή αργότερα» το στέλνει την επόμενη φορά που θα ανοίξετε την εφαρμογή.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_example">Κοινοποιήστε ένα στιγμιότυπο οθόνης στο OpenCode, γράψτε μια ερώτηση και πατήστε «Αποστολή»</string>
-
-    <!-- 2026-10-12-08-app-icon-badge -->
-    <string name="settings_whatsnew_entry_app_icon_badge_title">Σήμα στο εικονίδιο εφαρμογής</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_summary">Το εικονίδιο της εφαρμογής δείχνει πόσες συνεδρίες είναι αδιάβαστες ή σας περιμένουν, όπως και η «Ενημέρωση».</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_detail_1">Οι συνεδρίες σε σίγαση δεν μετρούν.</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_detail_2">Χρειάζεται να είναι ενεργές οι ειδοποιήσεις.</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_example">Αφήστε μια συνεδρία να περιμένει απάντηση σε ερώτηση και πηγαίνετε στην αρχική οθόνη</string>
 
     <!-- 2026-10-12-09-drawer-keeps-keyboard -->
     <string name="settings_whatsnew_entry_drawer_keeps_keyboard_title">Το πληκτρολόγιο ακολουθεί το πλαϊνό μενού</string>
@@ -607,7 +593,7 @@
 
     <!-- 2026-10-23-04-voice-server-picker -->
     <string name="settings_whatsnew_entry_voice_server_picker_title">Επιλογή διακομιστή φωνής</string>
-    <string name="settings_whatsnew_entry_voice_server_picker_summary">Στις Ρυθμίσεις › Φωνή › Πάροχος φωνής, επιλέξτε από ποιον αποθηκευμένο διακομιστή θα περνούν οι κλήσεις σας ή τον δικό σας λογαριασμό OpenAI σε αυτό το κινητό.</string>
+    <string name="settings_whatsnew_entry_voice_server_picker_summary">Στις Ρυθμίσεις › Φωνή › Πάροχος φωνής, επιλέξτε ποιον αποθηκευμένο διακομιστή χρησιμοποιούν οι κλήσεις σας ή τον δικό σας λογαριασμό OpenAI σε αυτό το %1$s.</string>
 
     <!-- 2026-10-24-01-living-orb-floats -->
     <string name="settings_whatsnew_entry_living_orb_floats_title">Η ζωντανή σφαίρα αιωρείται παντού</string>
@@ -710,10 +696,6 @@
     <string name="settings_whatsnew_entry_first_pairing_ready_session_title">Η πρώτη συνεδρία είναι έτοιμη</string>
     <string name="settings_whatsnew_entry_first_pairing_ready_session_summary">Η ζευγοποίηση του πρώτου σας υπολογιστή ανοίγει πλέον μια νέα συνεδρία στο πιο πρόσφατο έργο του, με μερικές ερωτήσεις για δοκιμή. Ένα πάτημα επιβεβαιώνει τη σύνδεση. Σε νέα εγκατάσταση, το Τι νέο υπάρχει είναι ήδη σημειωμένο ως διαβασμένο.</string>
 
-    <!-- 2026-10-28-02-welcome-preview -->
-    <string name="settings_whatsnew_entry_welcome_preview_title">Προεπισκόπηση υποδοχής</string>
-    <string name="settings_whatsnew_entry_welcome_preview_summary">Η νέα οθόνη υποδοχής δείχνει το OpenCode να δουλεύει σε φορητό υπολογιστή με καθοδήγηση από κινητό και μετά κάνει ζευγοποίηση σε ένα βήμα. Ενεργοποιήστε την Προεπισκόπηση υποδοχής στις Ρυθμίσεις › Πειραματικό › Πλαϊνό μενού και πατήστε Εμφάνιση υποδοχής για να τη δείτε. Κλείνοντάς την, επιστρέφετε εκεί που ήσασταν.</string>
-
     <!-- 2026-10-29-01-composer-text-selection -->
     <string name="settings_whatsnew_entry_composer_text_selection_title">Επιλογή κειμένου στη σύνταξη</string>
     <string name="settings_whatsnew_entry_composer_text_selection_summary">Όταν σύρετε τις λαβές επιλογής ή τον μεγεθυντικό φακό σε ένα πρόχειρο, το πληκτρολόγιο δεν κλείνει πια και το πεδίο σύνταξης δεν μετακινείται πάνω ή κάτω.</string>
@@ -730,17 +712,9 @@
     <string name="settings_whatsnew_entry_wisp_orb_title">Η φωνητική σφαίρα είναι πλέον Wisp</string>
     <string name="settings_whatsnew_entry_wisp_orb_summary">Η σφαίρα κλήσης έχει πλέον την εμφάνιση του Wisp: έναν γυάλινο φακό πάνω από φωτεινές κουκκίδες που ανάβουν και με τις δύο φωνές. Οι εκφράσεις του Wisp δείχνουν πότε συνδέεται, ακούει, εργάζεται, μιλά ή σας περιμένει. Είναι το μόνο στιλ σφαίρας, οπότε τα παλιά στιλ και οι ρυθμίσεις Σφαίρας αφαιρέθηκαν.</string>
 
-    <!-- 2026-10-31-01-encrypted-notification-previews -->
-    <string name="settings_whatsnew_entry_encrypted_notification_previews_title">Κρυπτογραφημένες προεπισκοπήσεις ειδοποιήσεων</string>
-    <string name="settings_whatsnew_entry_encrypted_notification_previews_summary">Με ενημερωμένη την προσθήκη ειδοποιήσεων και σύνδεση HTTPS, ο διακομιστής κρυπτογραφεί τον τίτλο και το μήνυμα για αυτή τη συσκευή. Αν δεν μπορεί να ανοίξει η προεπισκόπηση, η ειδοποίηση γράφει απλώς «Νέα δραστηριότητα».</string>
-
     <!-- 2026-10-31-02-move-session-folder-gone -->
     <string name="settings_whatsnew_entry_move_session_folder_gone_title">Συνεδρίες και χωρίς τον φάκελό τους</string>
     <string name="settings_whatsnew_entry_move_session_folder_gone_summary">Αν ο φάκελος μιας συνεδρίας δεν υπάρχει πια, όπως όταν διαγραφεί ένας χώρος εργασίας, μια αποτυχημένη αποστολή προτείνει τη μεταφορά της στον φάκελο του έργου της και ξαναστέλνει το μήνυμα.</string>
-
-    <!-- 2026-10-31-03-notification-plugin-setup -->
-    <string name="settings_whatsnew_entry_notification_plugin_setup_title">Ρύθμιση ειδοποιήσεων με το OpenCode</string>
-    <string name="settings_whatsnew_entry_notification_plugin_setup_summary">Στις Ρυθμίσεις → Ειδοποιήσεις, πατήστε Ρύθμιση με το OpenCode για να ελέγξετε μια προτροπή που εγκαθιστά την προσθήκη ειδοποιήσεων που λείπει.</string>
 
     <!-- 2026-11-01-01-call-card-takes-over -->
     <string name="settings_whatsnew_entry_call_card_takes_over_title">Η κάρτα κλήσης γεμίζει το κάτω μέρος</string>
@@ -868,14 +842,14 @@
     <string name="settings_whatsnew_entry_server_addresses_title">Πιο σταθερές συνδέσεις διακομιστή</string>
     <string name="settings_whatsnew_entry_server_addresses_summary">Το OpenCode δοκιμάζει ταυτόχρονα όλες τις διευθύνσεις ενός διακομιστή και χρησιμοποιεί όποια απαντήσει πρώτη. Έτσι επανασυνδέεται όταν φεύγετε από το σπίτι, χωρίς να κλείνετε και να ανοίγετε το VPN.</string>
     <string name="settings_whatsnew_entry_server_addresses_detail_1">Μια διεύθυνση που λειτουργούσε στο οικιακό σας δίκτυο δεν δοκιμάζεται πια πρώτη σε όλα τα άλλα δίκτυα.</string>
-    <string name="settings_whatsnew_entry_server_addresses_detail_2">Μια σύντομη διακοπή, το ξεκλείδωμα του κινητού ή το άνοιγμα των γρήγορων ρυθμίσεων δεν εμφανίζουν πια στιγμιαία ειδοποίηση. Η «Επανασύνδεση» εμφανίζεται μετά από λίγα δευτερόλεπτα και το «Εκτός σύνδεσης» μετά από περίπου 12, ή 4 αν το κινητό δεν έχει δίκτυο.</string>
+    <string name="settings_whatsnew_entry_server_addresses_detail_2">Δεν εμφανίζεται πλέον στιγμιαία μπάνερ σε μια σύντομη διακοπή, όταν ξεκλειδώνετε το %1$s σας ή κατεβάζετε τις Γρήγορες ρυθμίσεις. Το «Επανασύνδεση» εμφανίζεται μετά από λίγα δευτερόλεπτα και το «Εκτός σύνδεσης» μετά από περίπου 12, ή 4 όταν το %1$s σας δεν έχει δίκτυο.</string>
     <string name="settings_whatsnew_entry_server_addresses_example">Με ανοιχτή συνεδρία σε διακομιστή ζευγοποιημένο μέσω Tailscale, κλείστε το Wi-Fi και συνεχίστε την εργασία σας</string>
 
     <!-- 2026-11-07-01-server-voice -->
     <string name="settings_whatsnew_entry_server_voice_title">Κλήσεις με τα κλειδιά του διακομιστή</string>
-    <string name="settings_whatsnew_entry_server_voice_summary">Η φωνή μέσω διακομιστή είναι πλέον ενεργή για όλους, χωρίς διακόπτη. Οι κλήσεις μπορούν να χρησιμοποιούν τα κλειδιά του διακομιστή OpenCode, χωρίς ξεχωριστό κλειδί OpenAI στο κινητό.</string>
-    <string name="settings_whatsnew_entry_server_voice_detail_1">Με ενεργή την αυτόματη επιλογή, οι κλήσεις χρησιμοποιούν πρώτα τον τρέχοντα διακομιστή, μετά το κλειδί OpenAI στο κινητό και έπειτα άλλον αποθηκευμένο διακομιστή που είναι έτοιμος.</string>
-    <string name="settings_whatsnew_entry_server_voice_detail_2">Αν το κινητό και ο διακομιστής έχουν κλειδί OpenAI, οι κλήσεις χρησιμοποιούν πλέον του διακομιστή. Για να συνεχίσετε με του κινητού, ανοίξτε το «Ο λογαριασμός σας OpenAI» στον «Πάροχο φωνής» και πατήστε «Χρήση για κλήσεις».</string>
+    <string name="settings_whatsnew_entry_server_voice_summary">Η φωνή διακομιστή είναι πλέον ενεργή για όλους, χωρίς διακόπτη. Οι κλήσεις μπορούν να χρησιμοποιούν τα κλειδιά του διακομιστή σας OpenCode, οπότε αυτό το %1$s δεν χρειάζεται δικό του κλειδί OpenAI.</string>
+    <string name="settings_whatsnew_entry_server_voice_detail_1">Με ενεργή την «Αυτόματη επιλογή», οι κλήσεις χρησιμοποιούν τον διακομιστή στον οποίο βρίσκεστε, μετά το δικό σας κλειδί OpenAI σε αυτό το %1$s και έπειτα έναν άλλον αποθηκευμένο διακομιστή που είναι έτοιμος.</string>
+    <string name="settings_whatsnew_entry_server_voice_detail_2">Αν τόσο αυτό το %1$s όσο και ο διακομιστής σας έχουν κλειδί OpenAI, οι κλήσεις χρησιμοποιούν πλέον το κλειδί του διακομιστή. Για να συνεχίσετε να χρησιμοποιείτε το δικό σας, ανοίξτε το «Ο λογαριασμός σας OpenAI» στο «Πάροχος φωνής» και πατήστε «Χρήση για κλήσεις».</string>
     <string name="settings_whatsnew_entry_server_voice_detail_3">Το Gemini Live είναι πλέον διαθέσιμο ως πάροχος σε διακομιστές με κλειδί για Gemini.</string>
     <string name="settings_whatsnew_entry_server_voice_detail_4">Αν μια κλήση δεν μπορεί να ξεκινήσει, εμφανίζεται η αιτία και το κουμπί που λύνει το πρόβλημα.</string>
     <string name="settings_whatsnew_entry_server_voice_example">Ανοίξτε Ρυθμίσεις › Φωνή και πατήστε «Πάροχος φωνής»</string>
@@ -935,4 +909,8 @@
     <!-- 2026-11-19-01-background-scripts -->
     <string name="settings_whatsnew_entry_background_scripts_title">Σενάρια στο παρασκήνιο</string>
     <string name="settings_whatsnew_entry_background_scripts_summary">Τα σενάρια που μεταφέρει ο πράκτορας στο παρασκήνιο εμφανίζονται δίπλα στους υποπράκτορες και τα κελύφη. Ένας υποπράκτορας παραμένει στη λίστα όσο εκτελούνται ακόμη εργασίες εικόνας, βίντεο ή σενάριά του. Μπορείτε να διακόψετε σενάρια ή υποπράκτορες από τη λίστα.</string>
+
+    <!-- 2026-12-01-01-resonance-onboarding -->
+    <string name="settings_whatsnew_entry_resonance_onboarding_title">Νέες οθόνες ζευγοποίησης</string>
+    <string name="settings_whatsnew_entry_resonance_onboarding_summary">Η ρύθμιση ενός νέου κινητού ξεκινά τώρα με τη «Ζευγοποίηση με τον υπολογιστή σας»: βήματα για την εφαρμογή υπολογιστή ή το CLI, μετά σάρωση κωδικού, επικόλληση συνδέσμου ή χειροκίνητη προσθήκη διακομιστή, πάνω σε ένα πεδίο που ανταποκρίνεται στο δάχτυλό σας.</string>
 </resources>

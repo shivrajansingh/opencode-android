@@ -49,7 +49,7 @@
     <string name="voice_call_history_options_description">Tùy chọn lịch sử</string>
     <string name="voice_call_history_delete_all">Xóa tất cả</string>
     <string name="voice_call_history_empty_title">Chưa có cuộc gọi thoại</string>
-    <string name="voice_call_history_empty_message">Cuộc gọi được lưu trên điện thoại này để bạn có thể nghe lại.</string>
+    <string name="voice_call_history_empty_message">Cuộc gọi được lưu trên %1$s này để bạn có thể phát lại.</string>
     <string name="voice_call_history_delete_all_confirm_title">Xóa tất cả cuộc gọi thoại?</string>
 
     <!-- Call replay -->
@@ -98,6 +98,7 @@
     <string name="voice_provider_state_needs_update">Cập nhật OpenCode</string>
     <string name="voice_provider_state_offline">Ngoại tuyến</string>
     <string name="voice_provider_place_phone">Điện thoại này</string>
+    <string name="voice_provider_place_tablet">Máy tính bảng này</string>
     <string name="voice_provider_brand_openai_account">Tài khoản OpenAI của bạn</string>
     <string name="voice_provider_name">%1$s trên %2$s</string>
     <string name="voice_provider_subtitle">Trên %1$s</string>
@@ -112,6 +113,7 @@
 
     <!-- Call failure fixes and diagnosis -->
     <string name="voice_fix_set_up_on_phone">Thiết lập trên điện thoại này</string>
+    <string name="voice_fix_set_up_on_tablet">Thiết lập trên máy tính bảng này</string>
     <string name="voice_fix_choose_provider">Chọn nhà cung cấp</string>
     <string name="voice_fix_update_opencode">Cập nhật OpenCode</string>
     <string name="voice_diagnosis_needs_update">%1$s cần OpenCode mới hơn để gọi thoại.</string>
@@ -122,8 +124,8 @@
     <string name="voice_diagnosis_your_server_unreachable">Không thể kết nối với máy chủ của bạn.</string>
     <string name="voice_diagnosis_failed">%1$s không thể bắt đầu cuộc gọi.</string>
     <string name="voice_diagnosis_your_server_failed">Máy chủ của bạn không thể bắt đầu cuộc gọi.</string>
-    <string name="voice_diagnosis_key_rejected">OpenAI không chấp nhận khóa trên điện thoại này.</string>
-    <string name="voice_diagnosis_missing_phone_key">Thêm khóa API %1$s của bạn để gọi từ điện thoại này.</string>
+    <string name="voice_diagnosis_key_rejected">OpenAI không chấp nhận khóa trên %1$s này.</string>
+    <string name="voice_diagnosis_missing_phone_key">Thêm khóa API %1$s của bạn để gọi từ %2$s này.</string>
 
     <!-- Call errors -->
     <string name="voice_error_microphone_denied">Cho phép truy cập micrô trong Cài đặt để trò chuyện với phiên của bạn.</string>

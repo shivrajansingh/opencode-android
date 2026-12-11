@@ -3,9 +3,6 @@
     <string name="system_new_session">Նոր նիստ</string>
     <string name="system_start_call">Սկսել զանգ</string>
     <string name="system_open_session">Բացել նիստը</string>
-    <string name="widget_start_call_description">Սկսում է ձայնային զանգ ձեր ընտրած կամ վերջին դիտած նիստում։</string>
-    <string name="widget_open_session_description">Բացում է ձեր ընտրած նիստը։</string>
-    <string name="widget_new_session_description">Բացում է նոր OpenCode նիստ։</string>
 
     <!-- Shared across screens -->
     <string name="system_selected_description">Ընտրված է</string>
@@ -82,6 +79,68 @@
     <string name="system_channel_session_runs">Նիստերի գործարկումներ</string>
     <string name="system_channel_session_updates">Նիստերի թարմացումներ</string>
     <string name="system_channel_shared_items">Կիսված տարրեր</string>
+    <string name="system_channel_push_attention">Սպասում է ձեզ</string>
+    <string name="system_channel_push_finished">Ավարտվել է</string>
+    <string name="system_channel_push_failed">Չհաջողվեց</string>
+
+    <!-- Push notifications -->
+    <plurals name="system_push_permission_shell">
+        <item quantity="one">Ցանկանում է գործարկել %1$d հրաման</item>
+        <item quantity="other">Ցանկանում է գործարկել %1$d հրաման</item>
+    </plurals>
+    <plurals name="system_push_permission_edit">
+        <item quantity="one">Ցանկանում է խմբագրել %1$d ֆայլ</item>
+        <item quantity="other">Ցանկանում է խմբագրել %1$d ֆայլ</item>
+    </plurals>
+    <plurals name="system_push_permission_read">
+        <item quantity="one">Ցանկանում է կարդալ %1$d ֆայլ</item>
+        <item quantity="other">Ցանկանում է կարդալ %1$d ֆայլ</item>
+    </plurals>
+    <string name="system_push_permission_webfetch">Ցանկանում է առբերել էջ</string>
+    <string name="system_push_permission_websearch">Ցանկանում է որոնել համացանցում</string>
+    <string name="system_push_permission_external_directory">Ցանկանում է օգտագործել նախագծից դուրս թղթապանակ</string>
+    <string name="system_push_permission_other">Ցանկանում է օգտագործել %1$s</string>
+    <!-- %1$s is one of the "Wants to…" lines, %2$s the first command, path or address. -->
+    <string name="system_push_permission_collapsed">%1$s՝ %2$s</string>
+    <plurals name="system_push_more">
+        <item quantity="one">Եվս %1$d</item>
+        <item quantity="other">Եվս %1$d</item>
+    </plurals>
+    <string name="system_push_question_position">Հարց %1$d՝ %2$d-ից</string>
+    <plurals name="system_push_question_options">
+        <item quantity="one">%1$d տարբերակ</item>
+        <item quantity="other">%1$d տարբերակ</item>
+    </plurals>
+    <plurals name="system_push_question_more_options">
+        <item quantity="one">Եվս %1$d տարբերակ</item>
+        <item quantity="other">Եվս %1$d տարբերակ</item>
+    </plurals>
+    <plurals name="system_push_background">
+        <item quantity="one">%1$d ֆոնային առաջադրանք դեռ աշխատում է</item>
+        <item quantity="other">%1$d ֆոնային առաջադրանք դեռ աշխատում է</item>
+    </plurals>
+    <string name="system_push_finished">Ավարտվել է</string>
+    <string name="system_push_failed">Չհաջողվեց</string>
+    <string name="system_push_failed_rate_limit">Սահմանաչափը սպառվել է</string>
+    <plurals name="system_push_failed_rate_limit_seconds">
+        <item quantity="one">Սահմանաչափը սպառվել է։ Կրկին փորձեք %1$d վայրկյանից։</item>
+        <item quantity="other">Սահմանաչափը սպառվել է։ Կրկին փորձեք %1$d վայրկյանից։</item>
+    </plurals>
+    <plurals name="system_push_failed_rate_limit_minutes">
+        <item quantity="one">Սահմանաչափը սպառվել է։ Կրկին փորձեք %1$d րոպեից։</item>
+        <item quantity="other">Սահմանաչափը սպառվել է։ Կրկին փորձեք %1$d րոպեից։</item>
+    </plurals>
+    <string name="system_push_failed_auth">Մատակարարը չընդունեց մուտքը</string>
+    <string name="system_push_public_permission">Պահանջում է թույլտվություն</string>
+    <string name="system_push_public_question">Հարց ունի</string>
+    <string name="system_push_action_allow">Թույլատրել</string>
+    <string name="system_push_action_always_allow">Թույլատրել միշտ</string>
+    <string name="system_push_action_deny">Մերժել</string>
+    <string name="system_push_action_reply">Պատասխանել</string>
+    <string name="system_push_action_open">Բացել</string>
+    <string name="system_push_hint_answer">Գրեք ձեր պատասխանը</string>
+    <string name="system_push_hint_reply">Պատասխանել OpenCode-ին</string>
+    <string name="system_push_send_failed">Չհաջողվեց ուղարկել։ Հպեք՝ նիստը բացելու համար։</string>
 
     <!-- Share sheet: notifications -->
     <string name="system_share_continue_notification_body">Հպեք՝ OpenCode-ում շարունակելու համար</string>
@@ -135,5 +194,4 @@
     <string name="system_share_recents_header">Վերջինները</string>
 
     <!-- Widget configuration -->
-    <string name="system_widget_choose_session_title">Ընտրեք նիստ</string>
 </resources>

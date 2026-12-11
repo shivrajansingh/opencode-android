@@ -8,6 +8,7 @@ import ai.opencode.core.diagnostics.LabMarks
 import ai.opencode.core.log.AppLog
 import android.media.AudioManager
 import android.content.Context
+import android.os.VibrationAttributes
 import android.os.VibrationEffect
 import android.os.VibrationEffect.Composition
 import android.os.Vibrator
@@ -52,16 +53,40 @@ sealed interface HapticFeedback {
     data class Notification(val kind: Kind) : HapticFeedback
 }
 
+/**
+ * A finger on the onboarding's Resonance field, felt as a texture rather than a control
+ * (`FieldHaptics.kt`). `strength` (0 … 1) is how lit the field is under the finger.
+ */
+sealed interface FieldHapticEvent {
+    /** The field is on screen. */
+    data object Prepare : FieldHapticEvent
+
+    /** The finger landed. */
+    data class TouchDown(val strength: Double) : FieldHapticEvent
+
+    /** It moved: [speed] in dp/s. */
+    data class Drag(val speed: Double, val strength: Double) : FieldHapticEvent
+
+    /** It crossed a wave's crest. */
+    data class Crossed(val strength: Double) : FieldHapticEvent
+
+    /** It lifted. */
+    data class Lift(val moved: Boolean) : FieldHapticEvent
+}
+
 /** Port of `HapticsClient` (`@Dependency(\.haptics)`). Voice call cues live in `:feature:voice`. */
 class HapticsClient(
     val play: (Haptic) -> Unit = {},
     /** A touch that may end in this haptic began. */
     val prepare: (Haptic) -> Unit = {},
+    /** The Resonance field under a finger. */
+    val field: (FieldHapticEvent) -> Unit = {},
 ) {
     companion object Key : DependencyKey<HapticsClient> {
         override val liveValue: HapticsClient by lazy {
             val live = LiveHaptics(dependency(AppContext))
-            HapticsClient(play = live::play, prepare = {})
+            val field = LiveFieldHaptics(live::playGrain)
+            HapticsClient(play = live::play, prepare = {}, field = field::play)
         }
         override val testValue: HapticsClient = HapticsClient()
     }
@@ -112,6 +137,26 @@ internal class LiveHaptics(context: Context) {
         val active = isActive()
         val audio = runCatching { AudioSessionHaptics.current(context) }.getOrNull() ?: return
         LabMarks.mark(AudioSessionHaptics.traceLine(kind, appActive = active, callActive = AudioSessionHaptics.isCallActive(), audio = audio))
+    }
+
+    private val touch = VibrationAttributes.createForUsage(VibrationAttributes.USAGE_TOUCH)
+    private val grainEffects = arrayOfNulls<VibrationEffect>(FieldGrain.Kind.entries.size * FieldGrain.LEVELS)
+
+    /** One field grain: a single primitive on touch attributes, or nothing without primitive support. */
+    fun playGrain(kind: FieldGrain.Kind, level: Int) {
+        if (!primitives || !isActive() || !systemHapticsEnabled() || !vibrator.hasVibrator()) return
+        val index = kind.ordinal * FieldGrain.LEVELS + level.coerceIn(0, FieldGrain.LEVELS - 1)
+        var effect = grainEffects[index]
+        if (effect == null) {
+            val primitive = when (kind) {
+                FieldGrain.Kind.low -> Composition.PRIMITIVE_LOW_TICK
+                FieldGrain.Kind.fine -> Composition.PRIMITIVE_TICK
+            }
+            effect = VibrationEffect.startComposition().addPrimitive(primitive, FieldGrain.scale(level)).compose()
+            grainEffects[index] = effect
+        }
+        runCatching { vibrator.vibrate(effect, touch) }
+            .onFailure { AppLog.app.error { "Field haptic failed: ${it::class.java.simpleName}" } }
     }
 
     private fun isActive(): Boolean =

@@ -271,7 +271,7 @@ private fun ExternalDocumentView(reference: AgentFileReference, noAppOpens: Bool
 @Composable
 private fun AgentPdfView(document: AgentPdfDocument, modifier: Modifier) {
     BoxWithConstraints(modifier.fillMaxSize().background(OpenCodeTheme.colors.groupedCanvas)) {
-        val widthPx = with(LocalDensity.current) { (maxWidth - TranscriptMetrics.standard * 2).roundToPx() }
+        val widthPx = with(LocalDensity.current) { minOf(maxWidth - TranscriptMetrics.standard * 2, TranscriptMetrics.readableColumnWidth).roundToPx() }
         LazyColumn(
             Modifier.fillMaxSize(),
             contentPadding = PaddingValues(
@@ -281,6 +281,7 @@ private fun AgentPdfView(document: AgentPdfDocument, modifier: Modifier) {
                 bottom = TranscriptMetrics.standard + WindowInsets.navigationBars.asPaddingValues().calculateBottomPadding(),
             ),
             verticalArrangement = Arrangement.spacedBy(TranscriptMetrics.standard),
+            horizontalAlignment = Alignment.CenterHorizontally,
         ) {
             items(count = document.pageCount, key = { it }) { index ->
                 val bitmap by produceState<android.graphics.Bitmap?>(null, document, index, widthPx) {
@@ -289,6 +290,7 @@ private fun AgentPdfView(document: AgentPdfDocument, modifier: Modifier) {
                 val pageDescription = stringResource(R.string.media_file_pdf_page_description, index + 1, document.pageCount)
                 Box(
                     Modifier
+                        .widthIn(max = TranscriptMetrics.readableColumnWidth)
                         .fillMaxWidth()
                         .aspectRatio(document.pageAspects[index].coerceAtLeast(0.05f))
                         .background(Color.White)

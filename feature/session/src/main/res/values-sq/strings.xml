@@ -8,6 +8,26 @@
     <string name="session_background_work_expanded_description">E zgjeruar</string>
     <string name="session_background_work_open_subagent_label">Hap sesionin e nënagjentit</string>
     <string name="session_background_work_show_shell_label">Trego daljen e guaskës</string>
+    <!-- Goal capsule and panel -->
+    <string name="session_goal_show_label">Trego objektivin</string>
+    <string name="session_goal_following">Duke ndjekur objektivin</string>
+    <string name="session_goal_paused">Objektivi në pauzë</string>
+    <string name="session_goal_reached">Objektivi u arrit</string>
+    <string name="session_goal_pause">Ndalo përkohësisht</string>
+    <string name="session_goal_resume">Vazhdo</string>
+    <string name="session_goal_clear">Pastro</string>
+    <string name="session_goal_command_failed">Nuk u përditësua dot objektivi</string>
+    <string name="session_btw_show_label">Trego pyetjet anësore</string>
+    <string name="session_btw_summary">Pyetje anësore</string>
+    <string name="session_btw_summary_answering">Duke iu përgjigjur një pyetjeje anësore</string>
+    <string name="session_btw_summary_unread">Përgjigje e re për një pyetje anësore</string>
+    <string name="session_btw_summary_failed">Nuk iu përgjigj dot një pyetjeje anësore</string>
+    <string name="session_btw_show_answer">Trego përgjigjen</string>
+    <string name="session_btw_answering">Duke u përgjigjur</string>
+    <string name="session_btw_failed">Nuk iu përgjigj dot asaj pyetjeje</string>
+    <string name="session_btw_empty">Modeli u përgjigj pa asnjë tekst.</string>
+    <string name="session_btw_copy">Kopjo përgjigjen</string>
+    <string name="session_btw_forget">Harroje këtë pyetje</string>
     <!-- The session's images and videos, paged in the full-screen viewer -->
     <string name="session_visual_attached_image">Imazh i bashkëngjitur</string>
     <string name="session_visual_tool_image">Imazhi i mjetit</string>
@@ -71,9 +91,6 @@
     <string name="session_sheet_cost">Kostoja</string>
     <string name="session_sheet_media">Media</string>
     <string name="session_sheet_media_value">Skedarët dhe lidhjet</string>
-    <string name="session_always_notify">Njofto gjithmonë</string>
-    <string name="session_always_notify_message_phone">Njofto këtë telefon sa herë përfundon një përgjigje, edhe për mesazhet që nuk i dërgove nga këtu.</string>
-    <string name="session_always_notify_message_tablet">Njofto këtë tablet sa herë përfundon një përgjigje, edhe për mesazhet që nuk i dërgove nga këtu.</string>
     <string name="session_delete_session">Fshi sesionin</string>
     <string name="session_rename_placeholder">Titulli</string>
     <string name="session_auto_rename">Riemërto automatikisht</string>
@@ -258,9 +275,6 @@
     <string name="session_sheet_fork_failed_title">Sesioni nuk u degëzua dot</string>
     <string name="session_sheet_save_export_failed">Eksporti nuk u ruajt dot</string>
     <string name="session_sheet_export_failed_title">Sesioni nuk u eksportua dot</string>
-    <string name="session_sheet_notifications_off_message">Aktivizo fillimisht njoftimet te cilësimet.</string>
-    <string name="session_sheet_always_notify_on_failed_title">Nuk u aktivizua dot “Njofto gjithmonë”</string>
-    <string name="session_sheet_always_notify_off_failed_title">Nuk u çaktivizua dot “Njofto gjithmonë”</string>
 
     <!-- Attachments -->
     <string name="session_attachment_files_unsupported">Serveri nuk mbështet skedarë</string>

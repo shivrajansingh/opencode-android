@@ -27,7 +27,7 @@
     <string name="settings_whatsnew_entry_pair_from_anywhere_title">Para hvaðan sem er</string>
     <string name="settings_whatsnew_entry_pair_from_anywhere_summary">Keyrðu opencode pair --remote á tölvunni til að tengjast úr hvaða neti sem er, án sameiginlegs Wi-Fi eða Tailscale.</string>
     <string name="settings_whatsnew_entry_pair_from_anywhere_detail_1">Skannaðu kóðann sem birtist eða límdu tengilinn sem skipunin skilar.</string>
-    <string name="settings_whatsnew_entry_pair_from_anywhere_example">Keyrðu opencode pair --remote og bættu svo netþjóninum við í símanum</string>
+    <string name="settings_whatsnew_entry_pair_from_anywhere_example">Keyrðu opencode pair --remote og bættu svo við netþjóninum hér svo þessi %1$s tengist</string>
 
     <!-- 2026-10-08-04-drawer-peek -->
     <string name="settings_whatsnew_entry_drawer_peek_title">Hvenær setur voru virkar</string>
@@ -65,18 +65,11 @@
     <string name="settings_whatsnew_entry_math_and_diagrams_example">Biddu um flæðirit sem sýnir hvernig skilaboð eru send</string>
     <string name="settings_whatsnew_entry_math_and_diagrams_prompt">Teiknaðu flæðirit sem sýnir hvernig skilaboð eru send</string>
 
-    <!-- 2026-10-09-04-always-notify -->
-    <string name="settings_whatsnew_entry_always_notify_title">Láta vita þegar verki lýkur</string>
-    <string name="settings_whatsnew_entry_always_notify_summary">Fáðu tilkynningu þegar seta sem þú hófst hér lýkur vinnu, ásamt stuttri samantekt á því sem var gert.</string>
-    <string name="settings_whatsnew_entry_always_notify_detail_1">Kveiktu á Tilkynna alltaf í valmynd setunnar til að fá tilkynningu um hvert svar, líka þegar vinna hefst í tölvunni.</string>
-    <string name="settings_whatsnew_entry_always_notify_detail_2">Pikkaðu á tilkynningu til að opna setuna.</string>
-    <string name="settings_whatsnew_entry_always_notify_example">Sendu skilaboð og læstu svo símanum</string>
-
     <!-- 2026-10-09-05-server-switcher -->
     <string name="settings_whatsnew_entry_server_switcher_title">Skipta um netþjón</string>
     <string name="settings_whatsnew_entry_server_switcher_summary">Netþjónninn sem þú ert tengdur við er titill hliðarvalmyndarinnar. Pikkaðu á hann til að skipta um netþjón eða bæta við nýjum.</string>
     <string name="settings_whatsnew_entry_server_switcher_detail_1">Stillingar sýna tenginguna sem lifandi púls og svartímann við hliðina á nafni netþjónsins.</string>
-    <string name="settings_whatsnew_entry_server_switcher_detail_2">Endurnefndu netþjón. Nafnið er aðeins notað í þessum síma.</string>
+    <string name="settings_whatsnew_entry_server_switcher_detail_2">Endurnefndu netþjón; aðeins þessi %1$s notar nafnið.</string>
     <string name="settings_whatsnew_entry_server_switcher_example">Opnaðu hliðarvalmyndina, pikkaðu á nafn netþjónsins og bættu hinni tölvunni þinni við</string>
 
     <!-- 2026-10-10-01-share-opened-files -->
@@ -178,13 +171,6 @@
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_3">Halda áfram í OpenCode opnar setuna með því sem þú deildir í skilaboðareitnum.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_4">Ef sending tekst ekki sendir Senda síðar það næst þegar þú opnar forritið.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_example">Deildu skjámynd í OpenCode, skrifaðu spurningu og pikkaðu á Senda</string>
-
-    <!-- 2026-10-12-08-app-icon-badge -->
-    <string name="settings_whatsnew_entry_app_icon_badge_title">Tölumerki á táknmynd forritsins</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_summary">Táknmynd forritsins sýnir fjölda ólesinna seta eða seta sem bíða eftir þér, sömu tölu og Fara yfir nýtt.</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_detail_1">Þaggaðar setur telja ekki með.</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_detail_2">Kveikt þarf að vera á tilkynningum.</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_example">Láttu setu bíða eftir svari við spurningu og farðu svo á heimaskjáinn</string>
 
     <!-- 2026-10-12-09-drawer-keeps-keyboard -->
     <string name="settings_whatsnew_entry_drawer_keeps_keyboard_title">Lyklaborðið fylgir hliðarvalmyndinni</string>
@@ -607,7 +593,7 @@
 
     <!-- 2026-10-23-04-voice-server-picker -->
     <string name="settings_whatsnew_entry_voice_server_picker_title">Veldu raddnetþjón</string>
-    <string name="settings_whatsnew_entry_voice_server_picker_summary">Í Stillingar › Rödd › Raddveita velurðu hvaða vistaða netþjón símtölin fara um, eða þinn eigin OpenAI-reikning í þessum síma.</string>
+    <string name="settings_whatsnew_entry_voice_server_picker_summary">Í Stillingar › Rödd › Raddþjónustuveita geturðu valið hvaða vistaða netþjón símtölin þín fara í gegnum, eða þinn eigin OpenAI-reikning sem þessi %1$s er með.</string>
 
     <!-- 2026-10-24-01-living-orb-floats -->
     <string name="settings_whatsnew_entry_living_orb_floats_title">Lifandi kúla svífur alls staðar</string>
@@ -710,10 +696,6 @@
     <string name="settings_whatsnew_entry_first_pairing_ready_session_title">Fyrsta setan tilbúin</string>
     <string name="settings_whatsnew_entry_first_pairing_ready_session_summary">Þegar þú parar fyrstu tölvuna opnast nú ný seta í síðast notaða verkefninu, með nokkrum spurningum til að prófa. Eitt pikk staðfestir tenginguna. Við nýja uppsetningu er Hvað er nýtt líka merkt sem lesið.</string>
 
-    <!-- 2026-10-28-02-welcome-preview -->
-    <string name="settings_whatsnew_entry_welcome_preview_title">Forskoðun kynningar</string>
-    <string name="settings_whatsnew_entry_welcome_preview_summary">Ný kynning við fyrstu notkun sýnir OpenCode að vinna á fartölvu undir stjórn síma og parar svo í einu skrefi. Kveiktu á Forskoðun kynningar í Stillingar › Tilraunakennt › Hliðarvalmynd og pikkaðu á Sýna kynningu til að sjá hana. Þegar þú lokar henni ferðu til baka.</string>
-
     <!-- 2026-10-29-01-composer-text-selection -->
     <string name="settings_whatsnew_entry_composer_text_selection_title">Velja texta í innsláttarreit</string>
     <string name="settings_whatsnew_entry_composer_text_selection_summary">Þegar þú dregur valhandföng eða stækkunargler í drögum felst lyklaborðið ekki lengur og innsláttarreiturinn færist ekki upp eða niður.</string>
@@ -730,17 +712,9 @@
     <string name="settings_whatsnew_entry_wisp_orb_title">Raddkúlan er nú Wisp</string>
     <string name="settings_whatsnew_entry_wisp_orb_summary">Símtalskúlan hefur nú útlit Wisp: glerlinsu yfir glóandi punktum sem báðar raddir lýsa upp, með svipbrigðum Wisp við tengingu, hlustun, vinnu, tal og bið eftir þér. Þetta er eini kúlustíllinn, svo eldri stílar og kúlustillingar eru horfin.</string>
 
-    <!-- 2026-10-31-01-encrypted-notification-previews -->
-    <string name="settings_whatsnew_entry_encrypted_notification_previews_title">Dulkóðuð forskoðun tilkynninga</string>
-    <string name="settings_whatsnew_entry_encrypted_notification_previews_summary">Með uppfærðu tilkynningaviðbótinni og HTTPS-tengingu dulkóðar netþjónninn titil og skilaboð fyrir þetta tæki. Ef ekki er hægt að opna forskoðunina stendur aðeins „Ný virkni“ í tilkynningunni.</string>
-
     <!-- 2026-10-31-02-move-session-folder-gone -->
     <string name="settings_whatsnew_entry_move_session_folder_gone_title">Setur lifa möppurnar af</string>
     <string name="settings_whatsnew_entry_move_session_folder_gone_summary">Ef mappa setu er horfin, til dæmis eftir að vinnusvæði er eytt, býðst þér við misheppnaða sendingu að færa setuna í verkefnismöppuna og senda aftur.</string>
-
-    <!-- 2026-10-31-03-notification-plugin-setup -->
-    <string name="settings_whatsnew_entry_notification_plugin_setup_title">Setja upp tilkynningar með OpenCode</string>
-    <string name="settings_whatsnew_entry_notification_plugin_setup_summary">Í Stillingar → Tilkynningar skaltu pikka á Setja upp með OpenCode til að yfirfara kvaðningu sem setur upp tilkynningaviðbótina sem vantar.</string>
 
     <!-- 2026-11-01-01-call-card-takes-over -->
     <string name="settings_whatsnew_entry_call_card_takes_over_title">Símtalsspjaldið tekur neðri hlutann</string>
@@ -868,14 +842,14 @@
     <string name="settings_whatsnew_entry_server_addresses_title">Stöðugri tengingar við netþjóna</string>
     <string name="settings_whatsnew_entry_server_addresses_summary">OpenCode prófar öll heimilisföng netþjóns í einu og notar það sem svarar fyrst. Þannig tengist það aftur þegar þú ferð að heiman án þess að þú þurfir að slökkva og kveikja á VPN.</string>
     <string name="settings_whatsnew_entry_server_addresses_detail_1">Heimilisfang sem virkaði á heimanetinu er ekki lengur prófað fyrst alls staðar annars staðar.</string>
-    <string name="settings_whatsnew_entry_server_addresses_detail_2">Stutt tengslit, aflæsing símans eða opnun flýtistillinga láta ekki lengur borða blikka. „Tengist aftur“ birtist eftir nokkrar sekúndur og „Ótengdur“ eftir um 12, eða 4 ef síminn er án nets.</string>
+    <string name="settings_whatsnew_entry_server_addresses_detail_2">Borði blikkar ekki lengur við stutt rof, þegar þessi %1$s fer úr lás eða þegar flýtistillingar eru dregnar niður. Tengist aftur birtist eftir nokkrar sekúndur og Ótengdur eftir um 12, eða 4 þegar þessi %1$s er án nets.</string>
     <string name="settings_whatsnew_entry_server_addresses_example">Hafðu setu opna á netþjóni sem er paraður með Tailscale, slökktu á Wi-Fi og haltu áfram að vinna</string>
 
     <!-- 2026-11-07-01-server-voice -->
     <string name="settings_whatsnew_entry_server_voice_title">Símtöl með lyklum netþjónsins</string>
-    <string name="settings_whatsnew_entry_server_voice_summary">Rödd um netþjón er nú virk hjá öllum, án rofa. Símtöl geta notað lykla OpenCode-netþjónsins, svo þessi sími þarf ekki eigin OpenAI-lykil.</string>
-    <string name="settings_whatsnew_entry_server_voice_detail_1">Þegar Velja sjálfvirkt er virkt nota símtöl fyrst núverandi netþjón, síðan OpenAI-lykilinn á þessum síma og loks annan vistaðan netþjón sem er tilbúinn.</string>
-    <string name="settings_whatsnew_entry_server_voice_detail_2">Ef bæði síminn og netþjónninn eru með OpenAI-lykil nota símtöl nú lykil netþjónsins. Til að nota áfram þinn lykil skaltu opna OpenAI-reikningurinn þinn undir Raddþjónustuveita og pikka á Nota í símtölum.</string>
+    <string name="settings_whatsnew_entry_server_voice_summary">Rödd á netþjóni er nú virk fyrir alla, án rofa. Símtöl geta notað lykla OpenCode-netþjónsins þíns, svo þessi %1$s þarf ekki eigin OpenAI-lykil.</string>
+    <string name="settings_whatsnew_entry_server_voice_detail_1">Þegar kveikt er á Velja sjálfkrafa nota símtöl netþjóninn sem þú ert á, síðan OpenAI-lykilinn þinn sem þessi %1$s er með og loks annan vistaðan netþjón sem er tilbúinn.</string>
+    <string name="settings_whatsnew_entry_server_voice_detail_2">Ef bæði þessi %1$s og netþjónninn þinn eru með OpenAI-lykil nota símtöl núna lykil netþjónsins. Til að halda áfram að nota þinn skaltu opna OpenAI-reikninginn þinn í Raddþjónustuveitu og pikka á Nota fyrir símtöl.</string>
     <string name="settings_whatsnew_entry_server_voice_detail_3">Gemini Live er nú líka í boði sem þjónustuveita á netþjónum með lykil fyrir Gemini.</string>
     <string name="settings_whatsnew_entry_server_voice_detail_4">Ef símtal getur ekki hafist birtist ástæðan ásamt hnappi til að leysa vandann.</string>
     <string name="settings_whatsnew_entry_server_voice_example">Opnaðu Stillingar › Rödd og pikkaðu á Raddþjónustuveita</string>
@@ -935,4 +909,8 @@
     <!-- 2026-11-19-01-background-scripts -->
     <string name="settings_whatsnew_entry_background_scripts_title">Skriftur í bakgrunnsvinnu</string>
     <string name="settings_whatsnew_entry_background_scripts_summary">Skriftur sem fulltrúinn færir í bakgrunninn birtast við hlið undirfulltrúa og skelja. Undirfulltrúi helst á listanum meðan myndir, myndbönd eða skriftur hans eru enn í vinnslu. Þú getur stöðvað hvort um sig af listanum.</string>
+
+    <!-- 2026-12-01-01-resonance-onboarding -->
+    <string name="settings_whatsnew_entry_resonance_onboarding_title">Nýir pörunarskjáir</string>
+    <string name="settings_whatsnew_entry_resonance_onboarding_summary">Uppsetning á nýjum síma hefst nú á „Para við tölvuna þína“: skref fyrir tölvuforritið eða CLI, síðan skannar þú kóðann, límir tengilinn eða bætir við netþjóni handvirkt, yfir fleti sem bregst við fingrinum.</string>
 </resources>

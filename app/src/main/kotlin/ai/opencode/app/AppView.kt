@@ -5,7 +5,6 @@ import ai.opencode.core.ui.OpenCodeErrorText
 import ai.opencode.core.ui.OpenCodeShape
 import ai.opencode.core.ui.OpenCodeSheetHandle
 import ai.opencode.core.ui.OpenCodeSurfaces
-import androidx.compose.ui.unit.sp
 import ai.opencode.core.ui.OpenCodeRadius
 import androidx.compose.foundation.BorderStroke
 import ai.opencode.core.dependencies.dependency
@@ -39,20 +38,18 @@ import ai.opencode.feature.drawer.HomeFeature
 import ai.opencode.feature.drawer.HomeView
 import ai.opencode.feature.drawer.notices.AccessibilityAnnouncer
 import ai.opencode.feature.media.MediaView
-import ai.opencode.feature.settings.onboarding.WelcomeFeature
-import ai.opencode.feature.settings.onboarding.WelcomeView
 import ai.opencode.feature.settings.servers.PairingScannerView
 import ai.opencode.feature.system.clienttools.ClientToolsFeature
 import ai.opencode.feature.transcript.TranscriptMediaProviders
 import ai.opencode.server.OpenCodeServer
 import ai.opencode.server.clienttools.ClientTool
 import ai.opencode.server.friendlyName
-import androidx.compose.animation.Crossfade
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
@@ -67,6 +64,7 @@ import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.safeDrawingPadding
 import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.statusBarsPadding
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.rememberScrollState
@@ -82,7 +80,6 @@ import androidx.compose.material3.Button
 import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.ExperimentalMaterial3Api
-import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.ModalBottomSheet
 import ai.opencode.core.ui.OpenCodeTextField
@@ -93,13 +90,12 @@ import androidx.compose.material3.TextButton
 import androidx.compose.material3.rememberModalBottomSheetState
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.SideEffect
 import androidx.compose.runtime.collectAsState
-import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberUpdatedState
 import androidx.compose.runtime.saveable.rememberSaveable
-import androidx.compose.runtime.setValue
 import androidx.compose.runtime.snapshotFlow
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -112,21 +108,16 @@ import androidx.compose.ui.platform.LocalSoftwareKeyboardController
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.LiveRegionMode
-import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.clearAndSetSemantics
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.semantics.liveRegion
 import androidx.compose.ui.semantics.role
 import androidx.compose.ui.semantics.semantics
-import androidx.compose.ui.semantics.stateDescription
 import androidx.compose.ui.text.AnnotatedString
-import androidx.compose.ui.text.LinkAnnotation
 import androidx.compose.ui.text.SpanStyle
 import androidx.compose.ui.text.TextRange
-import androidx.compose.ui.text.TextLinkStyles
 import androidx.compose.ui.text.buildAnnotatedString
-import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.input.ImeAction
 import androidx.compose.ui.text.input.KeyboardCapitalization
@@ -135,15 +126,23 @@ import androidx.compose.ui.text.input.PasswordVisualTransformation
 import androidx.compose.ui.text.input.TextFieldValue
 import androidx.compose.ui.text.input.VisualTransformation
 import androidx.compose.ui.text.style.TextAlign
-import androidx.compose.ui.text.style.TextDecoration
 import androidx.compose.ui.text.style.TextOverflow
-import androidx.compose.ui.text.withLink
 import androidx.compose.ui.text.withStyle
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.window.Dialog
 import androidx.compose.ui.window.DialogProperties
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.first
+import androidx.compose.animation.AnimatedVisibility
+import androidx.compose.animation.fadeIn
+import androidx.compose.animation.fadeOut
+import ai.opencode.core.motion.MotionPhase
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.input.pointer.pointerInput
+import ai.opencode.feature.settings.onboarding.ResonanceView
+import ai.opencode.feature.settings.onboarding.ResonanceFeature
+import ai.opencode.feature.settings.onboarding.ResonanceManualEntry
 
 /** The phone's client tools: links and audio always, the screen while its experiment is on. */
 private fun clientTools(shareScreen: Boolean): Set<ClientTool> {
@@ -167,9 +166,8 @@ fun AppView(store: StoreOf<AppFeature.State, AppFeature.Action>) {
     val hasHome by store.observe { it.home != null }
     val isEditingServer by store.observe { it.isEditingServer }
     val isScanning by store.observe { it.isScanningPairingCode }
-    val hasSavedServers by store.observe { it.savedServers.value.isNotEmpty() }
-    val welcomePreview by remember { shared(ExperimentalFeature.welcomePreview.key).flow }.collectAsState()
-    val showsWelcome = !hasSavedServers && ExperimentalFeature.welcomePreview.isActive(welcomePreview)
+    val showsResonance by store.observe { it.showsResonance }
+    val reduceMotion = rememberReduceMotion()
     val shareScreenWithAgents by remember { shared(ExperimentalFeature.shareScreenWithAgents.key).flow }.collectAsState()
     val clientTools = clientTools(shareScreenWithAgents)
     LaunchedEffect(store, clientTools) {
@@ -184,30 +182,38 @@ fun AppView(store: StoreOf<AppFeature.State, AppFeature.Action>) {
                     state = { it.home ?: HomeFeature.State.placeholder(OpenCodeServer(url = "", username = "", password = "")) },
                     action = AppFeature.Action::Home,
                 )
-                // The app's one media root: the fullscreen viewer covers the whole Home.
-                MediaView { HomeView(home, welcomeMark = painterResource(R.drawable.opencode_app_mark)) }
-            } else if (showsWelcome) {
-                val welcome = store.rememberScope<AppFeature.State, AppFeature.Action, WelcomeFeature.State, WelcomeFeature.Action>(
-                    state = { it.welcome },
-                    action = AppFeature.Action::Welcome,
-                )
-                val progress by store.observe { it.connectionProgressLabel }
-                val problem by store.observe { it.errorMessage }
-                WelcomeView(welcome, progress, problem, mark = painterResource(R.drawable.opencode_app_mark))
-            } else {
+                // Composed as soon as it loads, under the onboarding's Pairing and Connected beats,
+                // so the onboarding fades off a Home that is already drawn.
+                val covered = if (showsResonance) Modifier.clearAndSetSemantics {} else Modifier
+                Box(covered) {
+                    // The app's one media root: the fullscreen viewer covers the whole Home.
+                    MediaView { HomeView(home) }
+                }
+            } else if (!showsResonance) {
                 ConnectionView(store)
             }
-            // Over Home too: the drawer adds and edits servers without leaving it.
+            // The first run's onboarding, over the app while its first pairing lands: one view
+            // from Scan to Connected, so the field never restarts.
+            AnimatedVisibility(
+                visible = showsResonance,
+                enter = fadeIn(MotionRole.Surface.animation(reduceMotion = reduceMotion)),
+                exit = fadeOut(MotionRole.Surface.animation(MotionPhase.Exit, reduceMotion = reduceMotion)),
+            ) {
+                ResonanceOverlay(store, isLeaving = !showsResonance)
+            }
+            // Over Home too: the drawer adds and edits servers without leaving it. The onboarding
+            // opens the full form too, when an address it was given fails.
             if (isEditingServer) ServerFormSheet(store)
-            if (isScanning) PairingScannerPresenter(store)
-            AppAlerts(store)
+            // The onboarding draws its own scanner, pairing prompt and pairing errors.
+            if (isScanning && !showsResonance) PairingScannerPresenter(store)
+            AppAlerts(store, showsResonance)
         }
         }
     }
 }
 
 @Composable
-private fun AppAlerts(store: StoreOf<AppFeature.State, AppFeature.Action>) {
+private fun AppAlerts(store: StoreOf<AppFeature.State, AppFeature.Action>, showsResonance: Boolean) {
     val shareError by store.observe { it.shareError }
     val notificationError by store.observe { it.notificationError }
     val systemActionError by store.observe { it.systemActionError }
@@ -216,6 +222,7 @@ private fun AppAlerts(store: StoreOf<AppFeature.State, AppFeature.Action>) {
     shareError?.let { ErrorAlert(stringResource(R.string.app_alert_share_failed_title), it) { store.send(AppFeature.Action.ShareErrorDismissed) } }
     notificationError?.let { ErrorAlert(stringResource(R.string.app_alert_open_session_failed_title), it) { store.send(AppFeature.Action.NotificationErrorDismissed) } }
     systemActionError?.let { ErrorAlert(stringResource(R.string.app_alert_open_session_failed_title), it) { store.send(AppFeature.Action.SystemActionErrorDismissed) } }
+    if (showsResonance) return
     pairingError?.let { ErrorAlert(stringResource(R.string.app_alert_pairing_failed_title), it) { store.send(AppFeature.Action.PairingErrorDismissed) } }
     pendingPairing?.let { pending ->
         OpenCodeAlertDialog(
@@ -224,6 +231,51 @@ private fun AppAlerts(store: StoreOf<AppFeature.State, AppFeature.Action>) {
             text = { Text(pending.message) },
             confirmButton = { TextButton(onClick = { store.send(AppFeature.Action.PairingConfirmed(pending.id)) }) { Text(stringResource(R.string.app_pairing_confirm)) } },
             dismissButton = { TextButton(onClick = { store.send(AppFeature.Action.PairingCancelled(pending.id)) }) { Text(stringResource(CoreR.string.common_cancel)) } },
+        )
+    }
+}
+
+/** The onboarding over the app, driving the real pairing flow. */
+@Composable
+private fun ResonanceOverlay(store: StoreOf<AppFeature.State, AppFeature.Action>, isLeaving: Boolean) {
+    val current by store.observe { it.resonanceScreen }
+    var shown by remember { mutableStateOf(current) }
+    SideEffect { if (!isLeaving) shown = current }
+    // Fading out, it keeps the page it left on.
+    val screen = if (isLeaving) shown else current
+    val entry by store.observe {
+        ResonanceManualEntry(it.serverURL, it.serverName, it.username, it.password, it.headers, it.headerProblem)
+    }
+    val edited = { store.send(AppFeature.Action.Resonance(ResonanceFeature.Action.ManualLinkEdited)) }
+    // Its own touches only: the Home loading under it stays out of reach.
+    Box(Modifier.fillMaxSize().pointerInput(Unit) { awaitPointerEventScope { while (true) awaitPointerEvent() } }) {
+        ResonanceView(
+            screen = screen,
+            entry = entry,
+            onLinkChange = {
+                store.send(AppFeature.Action.ServerURLChanged(it))
+                edited()
+            },
+            onNameChange = { store.send(AppFeature.Action.ServerNameChanged(it)) },
+            onUsernameChange = {
+                store.send(AppFeature.Action.UsernameChanged(it))
+                edited()
+            },
+            onPasswordChange = {
+                store.send(AppFeature.Action.PasswordChanged(it))
+                edited()
+            },
+            onHeadersChange = {
+                store.send(AppFeature.Action.HeadersChanged(it))
+                edited()
+            },
+            send = { store.send(AppFeature.Action.Resonance(it)) },
+            onDeepLinkCancel = { store.send(AppFeature.Action.PairingCancelled(it)) },
+            onDeepLinkPair = { store.send(AppFeature.Action.PairingConfirmed(it)) },
+            onCopy = { store.send(AppFeature.Action.CopyTextTapped(it)) },
+            onCopyErrorReport = { store.send(AppFeature.Action.CopyErrorReportTapped) },
+            onPasteLink = { store.send(AppFeature.Action.PastePairingCodeTapped) },
+            modifier = Modifier.fillMaxSize(),
         )
     }
 }
@@ -251,9 +303,11 @@ private fun ConnectionView(store: StoreOf<AppFeature.State, AppFeature.Action>) 
     val returnServer by store.observe { it.returnServer }
     val progress by store.observe { it.connectionProgressLabel }
     val accessibilitySize = isAccessibilitySize()
-    Column(Modifier.fillMaxSize().safeDrawingPadding()) {
-        if (savedServers.isNotEmpty()) {
-            // The "Servers" bar: shown once there are servers, with Back to the one just left.
+    BoxWithConstraints(Modifier.fillMaxSize().safeDrawingPadding()) {
+        // Tablets centre the content and buttons as one group.
+        val roomy = maxWidth >= 600.dp && maxHeight >= 480.dp
+        Column(Modifier.fillMaxSize()) {
+            // The "Servers" bar, with Back to the one just left.
             Box(Modifier.fillMaxWidth().heightIn(min = 56.dp), contentAlignment = Alignment.Center) {
                 Text(stringResource(R.string.app_servers_title), style = OpenCodeTextStyles.headline, modifier = Modifier.semantics { heading() })
                 if (returnServer != null && progress == null) {
@@ -266,42 +320,43 @@ private fun ConnectionView(store: StoreOf<AppFeature.State, AppFeature.Action>) 
                     )
                 }
             }
-        }
-        Column(
-            Modifier.weight(1f).fillMaxWidth().verticalScroll(rememberScrollState()),
-            horizontalAlignment = Alignment.CenterHorizontally,
-        ) {
-            Column(
-                Modifier.widthIn(max = COLUMN_WIDTH).fillMaxWidth().padding(24.dp),
-                verticalArrangement = Arrangement.spacedBy(28.dp),
-            ) {
+            Column(Modifier.weight(1f).fillMaxWidth(), verticalArrangement = if (roomy) Arrangement.Center else Arrangement.Top) {
                 Column(
-                    verticalArrangement = Arrangement.spacedBy(14.dp),
-                    modifier = Modifier.padding(top = if (savedServers.isEmpty()) 24.dp else 0.dp),
+                    Modifier.weight(1f, fill = !roomy).fillMaxWidth().verticalScroll(rememberScrollState()),
+                    horizontalAlignment = Alignment.CenterHorizontally,
                 ) {
-                    Image(
-                        painter = painterResource(R.drawable.opencode_wordmark),
-                        contentDescription = "OpenCode",
-                        modifier = Modifier.size(width = 200.dp, height = 36.dp),
-                        alignment = Alignment.CenterStart,
-                    )
-                    Text(
-                        if (savedServers.isEmpty()) stringResource(R.string.app_connection_intro_new, ThisDevice.casualName)
-                        else stringResource(R.string.app_connection_intro_returning),
-                        style = OpenCodeTextStyles.body,
-                        color = OpenCodeTheme.colors.secondaryText,
-                    )
+                    val intro: @Composable () -> Unit = {
+                        Column(verticalArrangement = Arrangement.spacedBy(14.dp)) {
+                            Image(
+                                painter = painterResource(R.drawable.opencode_wordmark),
+                                contentDescription = "OpenCode",
+                                modifier = Modifier.size(width = 200.dp, height = 36.dp),
+                                alignment = Alignment.CenterStart,
+                            )
+                            Text(
+                                stringResource(R.string.app_connection_intro_returning),
+                                style = OpenCodeTextStyles.body,
+                                color = OpenCodeTheme.colors.secondaryText,
+                            )
+                        }
+                        // New nodes for each attempt, so a repeated failure is announced again.
+                        errorMessage?.let { androidx.compose.runtime.key(errorAttempt) { ConnectionErrorCard(store, it, announces = true) } }
+                    }
+                    Column(
+                        Modifier.widthIn(max = COLUMN_WIDTH).fillMaxWidth().padding(24.dp),
+                        verticalArrangement = Arrangement.spacedBy(28.dp),
+                    ) {
+                        intro()
+                        SavedServerList(store, savedServers)
+                        if (accessibilitySize) PairingActionsButtons(store)
+                    }
                 }
-                // New nodes for each attempt, so a repeated failure is announced again.
-                errorMessage?.let { androidx.compose.runtime.key(errorAttempt) { ConnectionErrorCard(store, it, announces = true) } }
-                if (savedServers.isEmpty()) SetupSteps(store) else SavedServerList(store, savedServers)
-                if (accessibilitySize) PairingActionsButtons(store)
-            }
-        }
-        if (!accessibilitySize) {
-            Box(Modifier.fillMaxWidth(), contentAlignment = Alignment.Center) {
-                Box(Modifier.widthIn(max = COLUMN_WIDTH).padding(horizontal = 24.dp).padding(top = 12.dp, bottom = 16.dp)) {
-                    PairingActionsButtons(store)
+                if (!accessibilitySize) {
+                    Box(Modifier.fillMaxWidth(), contentAlignment = Alignment.Center) {
+                        Box(Modifier.widthIn(max = COLUMN_WIDTH).padding(horizontal = 24.dp).padding(top = 12.dp, bottom = 16.dp)) {
+                            PairingActionsButtons(store)
+                        }
+                    }
                 }
             }
         }
@@ -374,144 +429,6 @@ private fun PairingActionButton(
  * full-width buttons, the screen's two main actions, medium read as softer than the copy above.
  */
 private val PairingActionLabel get() = OpenCodeTextStyles.callout.copy(fontWeight = FontWeight.SemiBold)
-
-/** What a new user needs on their computer before the scan can work. */
-@Composable
-private fun SetupSteps(store: StoreOf<AppFeature.State, AppFeature.Action>) {
-    val linkColor = OpenCodeTheme.colors.secondaryText
-    val otherWaysToInstall = stringResource(R.string.app_setup_other_ways_to_install)
-    Column {
-        Text(
-            stringResource(R.string.app_setup_instructions, ThisDevice.casualName),
-            style = OpenCodeTextStyles.body,
-            modifier = Modifier.padding(vertical = 16.dp),
-        )
-        HorizontalDivider()
-        SetupSection(stringResource(R.string.app_setup_install_title)) {
-            CopyCommand("curl -fsSL https://opencode.ai/v2/install | bash") { store.send(AppFeature.Action.CopyTextTapped(it)) }
-            Text(
-                buildAnnotatedString {
-                    withLink(LinkAnnotation.Url("https://opencode.ai/download", TextLinkStyles(SpanStyle(textDecoration = TextDecoration.Underline)))) {
-                        append(otherWaysToInstall)
-                    }
-                },
-                style = OpenCodeTextStyles.footnote,
-                color = linkColor,
-                modifier = Modifier.heightIn(min = 48.dp).padding(vertical = 14.dp),
-            )
-        }
-        HorizontalDivider()
-        SetupSection(stringResource(R.string.app_setup_terminal_title)) {
-            CopyCommand("opencode pair --remote") { store.send(AppFeature.Action.CopyTextTapped(it)) }
-            Text(stringResource(R.string.app_setup_terminal_detail), style = OpenCodeTextStyles.footnote, color = OpenCodeTheme.colors.secondaryText)
-            PasteRow(store)
-        }
-    }
-}
-
-@Composable
-private fun SetupSection(title: String, detail: @Composable () -> Unit) {
-    Column(
-        Modifier.fillMaxWidth().padding(vertical = 16.dp),
-        verticalArrangement = Arrangement.spacedBy(8.dp),
-    ) {
-        Text(title, style = OpenCodeTextStyles.headline, modifier = Modifier.semantics { heading() })
-        detail()
-    }
-}
-
-/** Paste for a copied pairing link; a failed paste says why in place of the prompt. */
-@Composable
-private fun PasteRow(store: StoreOf<AppFeature.State, AppFeature.Action>) {
-    val pasteError by store.observe { it.pasteError }
-    val progress by store.observe { it.connectionProgressLabel }
-    val prompt: @Composable (Modifier) -> Unit = { modifier ->
-        Text(
-            pasteError ?: stringResource(R.string.app_setup_paste_prompt),
-            style = OpenCodeTextStyles.footnote,
-            color = if (pasteError != null) OpenCodeTheme.colors.warning else OpenCodeTheme.colors.secondaryText,
-            // Paste's failure replaces the prompt and is read out; the prompt itself isn't.
-            modifier = modifier.semantics { if (pasteError != null) liveRegion = LiveRegionMode.Polite },
-        )
-    }
-    val button: @Composable () -> Unit = {
-        OpenCodeSecondaryButton(onClick = { store.send(AppFeature.Action.PastePairingCodeTapped) }, enabled = progress == null) {
-            OpenCodeIcon(SFSymbol.DocOnClipboard, contentDescription = null)
-            Spacer(Modifier.width(8.dp))
-            Text(stringResource(R.string.app_setup_paste), maxLines = 1)
-        }
-    }
-    if (isAccessibilitySize()) {
-        Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
-            prompt(Modifier)
-            button()
-        }
-    } else {
-        Row(horizontalArrangement = Arrangement.spacedBy(10.dp), verticalAlignment = Alignment.CenterVertically) {
-            prompt(Modifier.weight(1f, fill = false))
-            button()
-        }
-    }
-}
-
-/** A terminal command shown in the setup steps; tapping copies it. */
-@Composable
-private fun CopyCommand(command: String, onCopy: (String) -> Unit) {
-    var copied by remember { mutableStateOf(false) }
-    val reduceMotion = rememberReduceMotion()
-    val copyDescription = stringResource(R.string.app_setup_copy_command_description, command)
-    val copiedState = stringResource(CoreR.string.common_copied)
-    LaunchedEffect(copied) {
-        if (!copied) return@LaunchedEffect
-        // The Copied checkmark's dwell.
-        delay(1_500)
-        copied = false
-    }
-    Surface(
-        onClick = {
-            onCopy(command)
-            copied = true
-        },
-        // The desktop's shell block: a clearly filled box, hairline border.
-        shape = RoundedCornerShape(OpenCodeRadius.fill),
-        color = OpenCodeSurfaces.commandFill,
-        // Explicit: the fill matches `surfaceVariant`, whose content colour is the secondary text.
-        contentColor = OpenCodeTheme.colors.text,
-        border = OpenCodeSurfaces.border,
-        // The label stands in for the visible command (cleared below), read once as a button.
-        modifier = Modifier.heightIn(min = 48.dp).semantics {
-            contentDescription = copyDescription
-            stateDescription = if (copied) copiedState else ""
-            role = Role.Button
-        },
-    ) {
-        Row(
-            Modifier.padding(horizontal = 10.dp, vertical = 12.dp),
-            horizontalArrangement = Arrangement.spacedBy(8.dp),
-            verticalAlignment = Alignment.CenterVertically,
-        ) {
-            Text(
-                command,
-                modifier = Modifier.weight(1f, fill = false).clearAndSetSemantics {},
-                // The desktop's mono; no contextual alternates, so a command to retype is drawn as typed.
-                style = OpenCodeTextStyles.footnote.copy(
-                    fontFamily = OpenCodeFonts.monospace,
-                    lineHeight = 20.sp,
-                    fontFeatureSettings = "calt 0",
-                ),
-            )
-            // The copied checkmark swaps in and back on the swap role (a cross-fade under reduce motion).
-            Crossfade(copied, animationSpec = MotionRole.Swap.animation(reduceMotion = reduceMotion), label = "copy-command") { isCopied ->
-                OpenCodeIcon(
-                    if (isCopied) SFSymbol.Checkmark else SFSymbol.SquareOnSquare,
-                    contentDescription = null,
-                    tint = OpenCodeTheme.colors.secondaryText,
-                    size = 16.dp,
-                )
-            }
-        }
-    }
-}
 
 @Composable
 private fun SavedServerList(store: StoreOf<AppFeature.State, AppFeature.Action>, servers: List<OpenCodeServer>) {
@@ -684,10 +601,8 @@ private fun ConnectionErrorCard(store: StoreOf<AppFeature.State, AppFeature.Acti
                 OpenCodePrimaryButton(onClick = { store.send(AppFeature.Action.LocalNetworkSettingsTapped) }) { Text(stringResource(CoreR.string.common_open_settings)) }
             }
             OpenCodeSecondaryButton(onClick = {
-                store.state.errorReport(BuildConfig.VERSION_NAME, BuildConfig.VERSION_CODE.toString(), java.time.Instant.now())?.let {
-                    store.send(AppFeature.Action.CopyTextTapped(it))
-                    didCopy = true
-                }
+                store.send(AppFeature.Action.CopyErrorReportTapped)
+                didCopy = true
             }) {
                 OpenCodeIcon(if (didCopy) SFSymbol.Checkmark else SFSymbol.SquareOnSquare, contentDescription = null)
                 Spacer(Modifier.width(8.dp))
@@ -720,6 +635,7 @@ private fun ServerFormSheet(store: StoreOf<AppFeature.State, AppFeature.Action>)
     val titleFocus = rememberAccessibilityFocusRequest(Unit.takeIf { hasOpened })
     ModalBottomSheet(
         onDismissRequest = { store.send(AppFeature.Action.CancelEditingTapped) },
+        modifier = Modifier.statusBarsPadding(),
         sheetState = sheetState,
         dragHandle = { OpenCodeSheetHandle() },
         shape = OpenCodeShape.sheetTop,

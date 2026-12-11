@@ -104,6 +104,7 @@
 
     <!-- Message menus -->
     <string name="transcript_message_select">Selecciona</string>
+    <string name="transcript_goal_label">Objectiu</string>
     <string name="transcript_pending_send_now">Envia ara</string>
     <string name="transcript_pending_move_to_queue">Mou a la cua</string>
     <string name="transcript_message_revert_to_here">Reverteix el missatge</string>
@@ -134,6 +135,13 @@
     <string name="transcript_tool_search">cerca %1$s</string>
     <string name="transcript_tool_search_quoted">cerca “%1$s”</string>
     <string name="transcript_tool_group_updates">Actualitzacions</string>
+    <string name="transcript_thought">Pensament</string>
+    <string name="transcript_thinking">Pensant</string>
+    <plurals name="transcript_thought_count">
+        <item quantity="one">%1$d pensament</item>
+        <item quantity="many">%1$d de pensaments</item>
+        <item quantity="other">%1$d pensaments</item>
+    </plurals>
     <plurals name="transcript_tool_group_used">
         <item quantity="one">S\'ha fet servir %1$d eina</item>
         <item quantity="many">S\'han fet servir %1$d eines</item>

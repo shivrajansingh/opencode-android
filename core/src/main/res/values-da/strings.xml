@@ -9,18 +9,23 @@
 
     <!-- Text field -->
     <string name="core_text_field_invalid_input_description">Ugyldigt input</string>
+    <!-- Session list grouping -->
+    <string name="core_session_list_grouping_none_title">Ingen</string>
+    <string name="core_session_list_grouping_date_title">Dato</string>
+    <string name="core_session_list_grouping_project_title">Projekt</string>
     <!-- Experimental features -->
     <string name="core_experiment_agent_selection_title">Valg af agent</string>
     <string name="core_experiment_hide_models_title">Skjul ubrugte modeller</string>
+    <string name="core_experiment_auto_accept_permissions_title">Accepter tilladelser automatisk</string>
     <string name="core_experiment_background_call_intent_title">Genvej til baggrundsopkald</string>
     <string name="core_experiment_voice_session_delegator_title">Delegering af OpenCode-sessioner</string>
     <string name="core_experiment_share_screen_with_agents_title">Del skærm med agenter</string>
     <string name="core_experiment_inbox_sidebar_title">Sidepanel med indbakke</string>
+    <string name="core_experiment_session_list_title">Muligheder for sessionslisten</string>
     <string name="core_experiment_session_live_activity_title">Liveopdateringer fra sessioner</string>
     <string name="core_experiment_sound_effects_title">Lydeffekter</string>
     <string name="core_experiment_server_address_links_title">Åbn links ud fra serveradresse</string>
     <string name="core_experiment_in_app_browser_title">Browser i appen</string>
-    <string name="core_experiment_welcome_preview_title">Forhåndsvisning af velkomst</string>
     <string name="core_experiment_since_you_left_title">Siden sidst</string>
     <string name="core_experiment_session_switcher_title">Sessionsskifter</string>
     <string name="core_experiment_server_title_switch_title">Skift via titlen</string>

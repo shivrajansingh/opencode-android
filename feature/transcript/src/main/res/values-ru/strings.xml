@@ -106,6 +106,7 @@
 
     <!-- Message menus -->
     <string name="transcript_message_select">Выбрать</string>
+    <string name="transcript_goal_label">Цель</string>
     <string name="transcript_pending_send_now">Отправить сейчас</string>
     <string name="transcript_pending_move_to_queue">Переместить в очередь</string>
     <string name="transcript_message_revert_to_here">Сбросить до этого момента</string>
@@ -136,6 +137,14 @@
     <string name="transcript_tool_search">поиск %1$s</string>
     <string name="transcript_tool_search_quoted">поиск «%1$s»</string>
     <string name="transcript_tool_group_updates">Обновления</string>
+    <string name="transcript_thought">Мысль</string>
+    <string name="transcript_thinking">Размышление</string>
+    <plurals name="transcript_thought_count">
+        <item quantity="one">%1$d мысль</item>
+        <item quantity="few">%1$d мысли</item>
+        <item quantity="many">%1$d мыслей</item>
+        <item quantity="other">%1$d мысли</item>
+    </plurals>
     <plurals name="transcript_tool_group_used">
         <item quantity="one">Использован %1$d инструмент</item>
         <item quantity="few">Использовано %1$d инструмента</item>

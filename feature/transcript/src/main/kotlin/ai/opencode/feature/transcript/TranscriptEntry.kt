@@ -69,7 +69,7 @@ sealed interface TranscriptEntry {
             is ReplyEnd -> emptyList()
         }
 
-    private val toolCalls: List<OpenCodeToolCall>
+    val toolCalls: List<OpenCodeToolCall>
         get() = when (this) {
             is Single -> listOfNotNull((item as? OpenCodeTranscriptItem.Tool)?.call)
             is ToolGroup -> tools.mapNotNull { (it as? OpenCodeTranscriptItem.Tool)?.call }
@@ -146,6 +146,7 @@ sealed interface TranscriptEntry {
                     // A time sits close over the message it dates.
                     is OpenCodeTranscriptItem.Info if item.id.startsWith(TranscriptTimeStamps.PREFIX) ->
                         RowInsets(section, TranscriptMetrics.compact)
+                    is OpenCodeTranscriptItem.Notice if item.goal != null -> RowInsets(turn, turn)
                     else -> RowInsets(flow, flow)
                 }
                 is ToolGroup -> RowInsets(flow, flow)
@@ -248,7 +249,14 @@ sealed interface TranscriptEntry {
                         flush()
                         entries += Single(item)
                     }
-                    is OpenCodeTranscriptItem.Tool, is OpenCodeTranscriptItem.Notice -> append(item, Run.Tools)
+                    is OpenCodeTranscriptItem.Notice if item.goal != null -> {
+                        endReply()
+                        turnHasRunError = false
+                        flush()
+                        entries += Single(item)
+                    }
+                    is OpenCodeTranscriptItem.Tool, is OpenCodeTranscriptItem.Notice, is OpenCodeTranscriptItem.Reasoning ->
+                        append(item, Run.Tools)
                     is OpenCodeTranscriptItem.UserText, is OpenCodeTranscriptItem.UserImages, is OpenCodeTranscriptItem.UserFiles -> {
                         endReply()
                         turnHasRunError = false
@@ -295,7 +303,9 @@ sealed interface TranscriptEntry {
             fun kind(item: OpenCodeTranscriptItem): String = when {
                 item is OpenCodeTranscriptItem.Tool && isPendingQuestion(item) ->
                     if (isRunningOrStreaming(item.call)) "passes" else "breaks"
-                item is OpenCodeTranscriptItem.Tool || item is OpenCodeTranscriptItem.Notice -> "run:tools"
+                item is OpenCodeTranscriptItem.Notice && item.goal != null -> "breaks"
+                item is OpenCodeTranscriptItem.Tool || item is OpenCodeTranscriptItem.Notice ||
+                    item is OpenCodeTranscriptItem.Reasoning -> "run:tools"
                 item is OpenCodeTranscriptItem.UserText || item is OpenCodeTranscriptItem.UserImages ||
                     item is OpenCodeTranscriptItem.UserFiles -> "run:user:${promptID(item) ?: item.id}"
                 item is OpenCodeTranscriptItem.SendFailure || item is OpenCodeTranscriptItem.RunRetry -> "passes"

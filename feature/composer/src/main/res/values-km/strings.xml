@@ -160,6 +160,7 @@
     <string name="composer_autocomplete_skill">ជំនាញ</string>
     <string name="composer_autocomplete_subagent">ភ្នាក់ងាររង</string>
     <string name="composer_autocomplete_command">ពាក្យបញ្ជា</string>
+    <string name="composer_autocomplete_btw">សួរសំណួរដោយឡែក</string>
     <string name="composer_autocomplete_no_matches">គ្មានលទ្ធផលសម្រាប់ “%1$s”</string>
     <string name="composer_autocomplete_skill_description">ជំនាញ, %1$s</string>
     <string name="composer_autocomplete_subagent_description">ភ្នាក់ងាររង, %1$s</string>
@@ -184,8 +185,6 @@
     <!-- File attachments -->
     <string name="composer_file_uploading_description">កំពុងផ្ទុកឡើង, %1$s</string>
     <!-- Diff preview -->
-    <string name="composer_diff_added_description">បានបន្ថែម៖ %1$s</string>
-    <string name="composer_diff_removed_description">បានដកចេញ៖ %1$s</string>
     <!-- Request dock -->
     <string name="composer_request_dismiss_failed">មិនអាចច្រានចោលសំណើបាន</string>
     <string name="composer_request_answer_failed">មិនអាចផ្ញើចម្លើយបាន</string>

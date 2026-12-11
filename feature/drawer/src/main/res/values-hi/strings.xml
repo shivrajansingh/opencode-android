@@ -46,6 +46,12 @@
     <!-- Section headers, shortcut rows and list footer -->
     <string name="drawer_section_pinned">पिन किए गए</string>
     <string name="drawer_section_recents">हाल के</string>
+    <string name="drawer_section_open">खुले</string>
+    <string name="drawer_section_today">आज</string>
+    <string name="drawer_section_older">पुराने</string>
+    <string name="drawer_show_all">सभी दिखाएँ</string>
+    <string name="drawer_all_projects">सभी प्रोजेक्ट</string>
+    <string name="drawer_new_session_in_project">%1$s में नया सेशन</string>
     <plurals name="drawer_catch_up_session_count">
         <item quantity="one">%1$d सेशन</item>
         <item quantity="other">%1$d सेशन</item>
@@ -81,6 +87,8 @@
 
     <!-- Drawer button -->
     <string name="drawer_button_open_sessions_description">सेशन खोलें</string>
+    <string name="drawer_button_hide_sidebar_description">साइडबार छिपाएँ</string>
+    <string name="drawer_button_show_sidebar_description">साइडबार दिखाएँ</string>
     <string name="drawer_button_attention_state">एक सेशन में आपका इनपुट चाहिए</string>
     <string name="drawer_button_unread_state">न पढ़े गए सेशन</string>
 
@@ -129,8 +137,6 @@
     <string name="drawer_row_unsent_sending_state">भेजा जा रहा है</string>
 
     <!-- Errors -->
-    <string name="drawer_notifications_request_error">अनुमति नहीं माँगी जा सकी। फिर से कोशिश करें।</string>
-    <string name="drawer_notifications_open_settings_error">सेटिंग्स नहीं खुल सकीं। Android सेटिंग्स खोलें और सूचनाएँ → OpenCode चुनें।</string>
     <string name="drawer_delete_session_error">“%1$s” हटाया नहीं जा सका</string>
     <plurals name="drawer_delete_sessions_error">
         <item quantity="one">%1$d सेशन हटाया नहीं जा सका</item>
@@ -169,4 +175,9 @@
     <!-- Appearance settings transcript preview -->
     <string name="drawer_appearance_preview_user_text">सेशन स्क्रीन बेहतर बनाने में मेरी मदद करें। जो मिले, वह दिखाएँ और बदलाव समझाएँ।</string>
     <string name="drawer_appearance_preview_assistant_text">मुझे `SessionView.swift` में लेआउट की समस्या मिली। बातचीत का टेक्स्ट और संदेश लेखन क्षेत्र उपलब्ध ऊँचाई बाँटते हैं, इसलिए कीबोर्ड से लेआउट की सीमाएँ अच्छी तरह जाँची जा सकती हैं।</string>
+    <string name="drawer_appearance_preview_changes_heading">मैं क्या बदलूँगा</string>
+    <string name="drawer_appearance_preview_change_composer">संदेश लेखन को कीबोर्ड के ऊपर रखें।</string>
+    <string name="drawer_appearance_preview_change_scroll">टेक्स्ट आते समय स्क्रॉल की स्थिति बनाए रखें।</string>
+    <string name="drawer_appearance_preview_change_tools">**टूल की प्रगति** को एक नज़र में समझना आसान बनाएँ।</string>
+    <string name="drawer_notifications_change_error">सूचनाएँ नहीं बदली जा सकीं। फिर से कोशिश करें।</string>
 </resources>

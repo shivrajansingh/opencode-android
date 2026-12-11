@@ -40,7 +40,6 @@
     <string name="server_run_error_rate_limit">Mark fyri umbønum er nátt</string>
     <string name="server_run_error_quota">Nýtslumark er nátt</string>
     <string name="server_run_error_auth">Veitarin góðtók ikki lykilin</string>
-    <string name="server_run_error_context_overflow">Setan er ov long til hetta modellið</string>
     <string name="server_run_error_invalid_request">Veitarin noktaði umbønini</string>
     <string name="server_run_error_overloaded">Modellið er ovbyrjað</string>
     <string name="server_run_error_internal">Trupulleiki hjá veitaranum</string>
@@ -50,6 +49,14 @@
     <string name="server_run_error_unavailable">Hetta modellið er ikki tøkt</string>
     <string name="server_run_error_unsupported_operation">Hetta modellið kann ikki gera tað</string>
     <string name="server_run_error_tool_execution">Eitt tól miseydnaðist, og koyringin steðgaði</string>
+    <string name="server_run_error_free_limit">Tú hevur brúkt dagsins ókeypis boð.</string>
+    <string name="server_run_error_free_limit_reset">Tú hevur brúkt dagsins ókeypis boð. Tey nullstillast kl. %1$s.</string>
+    <string name="server_run_error_go_limit">Tú hevur nátt títt nýtslumark fyri OpenCode Go.</string>
+    <string name="server_run_error_go_limit_reset">Tú hevur nátt títt nýtslumark fyri OpenCode Go. Tað nullstillast kl. %1$s.</string>
+    <string name="server_run_error_budget_limit">Fíggjarætlanin hjá workspace er nátt · gjaldsmodell eru steðgað fyribils, til hon nullstillast · ókeypis modell virka enn</string>
+    <string name="server_run_error_budget_limit_reset">Fíggjarætlanin hjá workspace er nátt · gjaldsmodell eru steðgað fyribils til %1$s · ókeypis modell virka enn</string>
+    <string name="server_run_error_model_budget_limit">Fíggjarætlanin fyri modellið er nátt · hetta modellið er steðgað fyribils, til hon nullstillast</string>
+    <string name="server_run_error_model_budget_limit_reset">Fíggjarætlanin fyri modellið er nátt · hetta modellið er steðgað fyribils til %1$s</string>
     <string name="server_run_error_other">Koyringin steðgaði við einum feili</string>
     <string name="server_run_retry_in_seconds">%1$s · royna aftur um %2$d s</string>
     <string name="server_run_retry_now">%1$s · royna aftur</string>
@@ -107,7 +114,6 @@
     <!-- LiveConnection.kt -->
     <string name="server_error_pairing_expired">Henda paringarkodan er útgingin ella longu brúkt. Koyr `opencode pair --remote` aftur.</string>
     <string name="server_error_pairing_unsupported">Hesin ambætarin stuðlar ikki paringarleinkjum. Dagfør OpenCode á telduni, ella skriva ambætaran inn manuelt.</string>
-    <string name="server_error_notification_previews_need_https">Bronglaðar forskoðanir av fráboðanum krevja HTTPS-samband við ambætaran.</string>
 
     <!-- LiveEvents.kt, LiveTransport.kt, LiveFiles.kt, MediaReferenceFetch.kt, SharedEvents.kt -->
     <string name="server_error_invalid_url">Skriva eina gilda HTTP- ella HTTPS-URL til ambætaran.</string>
@@ -115,6 +121,7 @@
     <string name="server_error_http_status">Ambætarin svaraði við HTTP %1$d.</string>
     <string name="server_error_event_stream_http">Hendingastreymurin svaraði við HTTP %1$d.</string>
     <string name="server_error_event_stream_oversized_frame">Hendingastreymurin sendi ein ov stóran ramma.</string>
+    <string name="server_error_response_too_large">Svarið frá ambætaranum er ov stórt til hetta tólið.</string>
     <string name="server_error_event_stream_ended">Hendingastreymurin endaði.</string>
     <string name="server_error_event_stream_server_failure">Hendingastreymurin boðaði frá ambætarafeili.</string>
     <string name="server_tool_failed">Tólið mistókst</string>
@@ -123,7 +130,6 @@
     <!-- LiveFamily.kt, LiveSessions.kt, OpenCodeReadCache.kt -->
     <string name="server_error_load_projects_and_sessions">Kundi ikki lesa verkætlanir og setur inn</string>
     <string name="server_error_load_session_family">Kundi ikki lesa setufamiljuna inn</string>
-    <string name="server_error_update_session">Kundi ikki dagføra setuna</string>
     <string name="server_error_load_session_ancestry">Kundi ikki lesa yvirskipaðu seturnar hjá virknu setuni inn</string>
 
     <!-- LiveRequests.kt: a question settled elsewhere -->

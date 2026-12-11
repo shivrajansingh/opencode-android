@@ -46,23 +46,25 @@ sealed interface OpenCodeJSONValue {
     /** One-line JSON for structured tool arguments (sorted keys, unescaped slashes). */
     val compactText: String get() = toJsonText(this, pretty = false, indent = "")
 
-    fun needsBounding(stringLimit: Int, collectionLimit: Int): Boolean = when (this) {
+    /** [keeping] names a key whose value stays whole, at any depth. */
+    fun needsBounding(stringLimit: Int, collectionLimit: Int, keeping: String? = null): Boolean = when (this) {
         Null, is Bool, is Number -> false
         is Str -> utf8Length(value) > stringLimit && value.characterPrefixEnd(stringLimit) != null
-        is Array -> values.size > collectionLimit || values.any { it.needsBounding(stringLimit, collectionLimit) }
-        is Object -> values.size > collectionLimit || values.values.any { it.needsBounding(stringLimit, collectionLimit) }
+        is Array -> values.size > collectionLimit || values.any { it.needsBounding(stringLimit, collectionLimit, keeping) }
+        is Object -> values.size > collectionLimit || values.any { it.key != keeping && it.value.needsBounding(stringLimit, collectionLimit, keeping) }
     }
 
-    fun bounded(stringLimit: Int = 20_000, collectionLimit: Int = 100): OpenCodeJSONValue {
-        if (!needsBounding(stringLimit, collectionLimit)) return this
-        fun bound(value: OpenCodeJSONValue) = value.bounded(stringLimit, collectionLimit)
+    fun bounded(stringLimit: Int = 20_000, collectionLimit: Int = 100, keeping: String? = null): OpenCodeJSONValue {
+        if (!needsBounding(stringLimit, collectionLimit, keeping)) return this
+        fun bound(entry: Map.Entry<String, OpenCodeJSONValue>) =
+            if (entry.key == keeping) entry.value else entry.value.bounded(stringLimit, collectionLimit, keeping)
         return when (this) {
             is Str -> Str(value.bounded(stringLimit))
-            is Array -> Array(values.take(collectionLimit).map(::bound))
+            is Array -> Array(values.take(collectionLimit).map { it.bounded(stringLimit, collectionLimit, keeping) })
             is Object ->
-                if (values.size <= collectionLimit) Object(values.mapValues { bound(it.value) })
+                if (values.size <= collectionLimit) Object(values.mapValues(::bound))
                 // Keep a deterministic subset: the first keys in sorted order.
-                else Object(values.entries.sortedBy { it.key }.take(collectionLimit).associate { it.key to bound(it.value) })
+                else Object(values.entries.sortedBy { it.key }.take(collectionLimit).associate { it.key to bound(it) })
             else -> this
         }
     }

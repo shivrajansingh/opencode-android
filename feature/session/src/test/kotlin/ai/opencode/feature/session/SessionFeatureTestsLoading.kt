@@ -439,6 +439,7 @@ class SessionFeatureTestsLoading {
         store.receive(Action.FirstContentFrameRendered) {
             it.copy(hasRenderedFirstContentFrame = true, familyRead = CoalescedRead(isInFlight = true))
                 .withRequestLoadAttempt(RequestDockFeature.State.LoadAttempt.Initial)
+                .readingCommands()
         }
         // Merged effects answer in launch order (family, shells, models).
         store.receive(
@@ -448,6 +449,7 @@ class SessionFeatureTestsLoading {
         }
         store.receive(Action.ShellsResponse(sessionID = session.id, result = Result.success(emptyList())))
         store.receive(Action.JobsResponse(sessionID = session.id, jobs = emptyList()))
+        store.receiveNoCommands()
         store.receive(Action.PendingInputsRequested(sessionID = session.id))
         assertTrue(store.state.isLoadingEarlier)
         assertTrue(store.state.isTranscriptLoading)
@@ -854,6 +856,7 @@ class SessionFeatureTestsLoading {
         store.receive(Action.FirstContentFrameRendered) {
             it.copy(hasRenderedFirstContentFrame = true, isLoadingModels = true, familyRead = CoalescedRead(isInFlight = true))
                 .withRequestLoadAttempt(RequestDockFeature.State.LoadAttempt.Initial)
+                .readingCommands()
         }
         // Merged effects answer in launch order (family, shells, models).
         store.receive(
@@ -863,6 +866,7 @@ class SessionFeatureTestsLoading {
         }
         store.receive(Action.ShellsResponse(sessionID = session.id, result = Result.success(emptyList())))
         store.receive(Action.JobsResponse(sessionID = session.id, jobs = emptyList()))
+        store.receiveNoCommands()
         store.receive(Action.ModelsResponse(Result.success(catalog))) {
             it.copy(isLoadingModels = false, models = listOf(model))
         }
@@ -940,6 +944,7 @@ class SessionFeatureTestsLoading {
         store.receive(Action.FirstContentFrameRendered) {
             it.copy(hasRenderedFirstContentFrame = true, familyRead = CoalescedRead(isInFlight = true))
                 .withRequestLoadAttempt(RequestDockFeature.State.LoadAttempt.Initial)
+                .readingCommands()
         }
         // Merged effects answer in launch order (family, shells, models).
         store.receive(
@@ -949,6 +954,7 @@ class SessionFeatureTestsLoading {
         }
         store.receive(Action.ShellsResponse(sessionID = session.id, result = Result.success(emptyList())))
         store.receive(Action.JobsResponse(sessionID = session.id, jobs = emptyList()))
+        store.receiveNoCommands()
         store.receive(Action.PendingInputsRequested(sessionID = session.id))
         assertFalse(store.state.isTranscriptLoading)
         assertFalse(store.state.showsEmptyState)

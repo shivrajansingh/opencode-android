@@ -9,6 +9,7 @@ import ai.opencode.feature.system.share.ShareSuggestion
 import ai.opencode.core.ui.SFSymbol
 import android.content.Context
 import android.content.Intent
+import android.os.PersistableBundle
 import androidx.core.content.pm.ShortcutInfoCompat
 import androidx.core.content.pm.ShortcutManagerCompat
 import androidx.core.graphics.drawable.IconCompat
@@ -60,16 +61,18 @@ data class SystemQuickAction(
         serverKey?.let { intent.putExtra("server", it) }
         sessionID?.let { intent.putExtra("session", it) }
         val label = title.ifEmpty { context.getString(R.string.system_quick_action_session_fallback) }
+        val icon = if (kind == Kind.OpenSession) ShareSuggestion.monogram(context, title) else IconCompat.createWithResource(context, symbol.drawable)
         return ShortcutInfoCompat.Builder(context, shortcutID)
             .setShortLabel(label)
             .setLongLabel(subtitle?.takeIf { it.isNotEmpty() }?.let { context.getString(R.string.system_quick_action_long_label, label, it) } ?: label)
-            .setIcon(IconCompat.createWithResource(context, symbol.drawable))
+            .setIcon(icon)
             .setIntent(intent)
             .setRank(rank)
             .apply {
                 if (kind == Kind.OpenSession) {
                     setCategories(setOf(ShareSuggestion.CATEGORY))
                     setLongLived(true)
+                    setExtras(PersistableBundle().apply { putBoolean(EXTRA_MONOGRAM, true) })
                 }
             }
             .build()
@@ -81,6 +84,8 @@ data class SystemQuickAction(
         const val STATIC_COUNT = 1
         /** Quick actions' dynamic shortcut IDs. The session entries also serve Direct Share. */
         const val SHORTCUT_PREFIX = "qa:"
+        /** Marks a session published with its monogram; an icon can't be read back to compare. */
+        private const val EXTRA_MONOGRAM = "monogram"
 
         /** The dynamic items for the server on screen. */
         fun items(server: SessionDirectory.Server?, voiceAvailable: Boolean): List<SystemQuickAction> {
@@ -113,7 +118,8 @@ data class SystemQuickAction(
             // The platform numbers dynamic ranks from zero, separately from manifest shortcuts.
             val wanted = items.mapIndexed { index, item -> item.shortcut(context, index) }
             val same = existing.size == wanted.size && existing.sortedBy { it.rank }.zip(wanted).all { (a, b) ->
-                a.id == b.id && a.shortLabel == b.shortLabel && a.longLabel == b.longLabel && a.rank == b.rank && a.categories == b.categories
+                a.id == b.id && a.shortLabel == b.shortLabel && a.longLabel == b.longLabel && a.rank == b.rank && a.categories == b.categories &&
+                    a.extras?.getBoolean(EXTRA_MONOGRAM) == b.extras?.getBoolean(EXTRA_MONOGRAM)
             }
             if (same) return
             val stale = existing.map { it.id }.filter { id -> wanted.none { it.id == id } }

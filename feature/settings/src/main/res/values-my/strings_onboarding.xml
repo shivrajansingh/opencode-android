@@ -1,54 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Onboarding: Welcome -->
-    <string name="settings_onboarding_get_started">စတင်ပါ</string>
-    <string name="settings_onboarding_scan_pairing_code">တွဲချိတ်ကုဒ်ကို စကင်ဖတ်ပါ</string>
-    <string name="settings_onboarding_other_ways_title">အခြား ချိတ်ဆက်နည်းများ</string>
-    <string name="settings_onboarding_other_ways_terminal_header">Terminal တွင် ဤအမိန့်ကို သုံးပါ</string>
-    <string name="settings_onboarding_other_ways_terminal_footer">စကင်ဖတ်ရန် ကုဒ် သို့မဟုတ် ကူးထည့်ရန် လင့်ခ်ကို ပြပေးပြီး မည်သည့်ကွန်ရက်မှမဆို ချိတ်ဆက်နိုင်သည်။</string>
-    <string name="settings_onboarding_other_ways_paste_link">တွဲချိတ်လင့်ခ်ကို ကူးထည့်ပါ</string>
-    <string name="settings_onboarding_other_ways_enter_address">ဆာဗာလိပ်စာ ရိုက်ထည့်ပါ</string>
-    <string name="settings_onboarding_other_ways_install_header">OpenCode မရှိသေးဘူးလား</string>
-    <string name="settings_onboarding_other_ways_install">အခြား ထည့်သွင်းနည်းများ</string>
-    <string name="settings_onboarding_command_copy_description">%1$s ကို ကူးယူပါ</string>
-
-    <!-- Onboarding: Welcome scene accessibility labels -->
-    <string name="settings_onboarding_scene_pairing_description">လက်ပ်တော့ပေါ်ရှိ OpenCode တွဲချိတ်ကုဒ်ကို ဖုန်းကင်မရာဖြင့် စကင်ဖတ်နေသည်</string>
-    <string name="settings_onboarding_scene_story_description">ဖုန်းတွင် လုပ်ဆောင်စရာတစ်ခုကို အသံဖြင့် ပြောခိုင်းပြီး OpenCode က လက်ပ်တော့တွင် လုပ်ဆောင်ကာ ဖန်သားပြင်ပုံရိုက်၍ ဖုန်းသို့ ပြန်ပို့ပေးသည်</string>
-
-    <!-- Onboarding: Welcome scene, mock website -->
-    <string name="settings_onboarding_site_docs">လမ်းညွှန်</string>
-    <string name="settings_onboarding_site_headline">ရင်းမြစ်ကုဒ်ဖွင့်ထားသော\nAI ကုဒ်ရေး အေးဂျင့်။</string>
-    <string name="settings_onboarding_site_subhead">Claude, GPT နှင့် Gemini — terminal၊ ကွန်ပျူတာ သို့မဟုတ် ဖုန်းတွင်။</string>
-    <string name="settings_onboarding_site_platforms">macOS နှင့် Linux</string>
-    <string name="settings_onboarding_site_download_android">Android အတွက် ဒေါင်းလုဒ်လုပ်ပါ</string>
-    <string name="settings_onboarding_site_couch_ready">ဆိုဖာပေါ်ကနေ သုံးနိုင်ပြီ →</string>
-
-    <!-- Onboarding: Welcome scene, mock desktop app -->
-    <string name="settings_onboarding_desktop_new_session">စက်ရှင်အသစ်</string>
-    <string name="settings_onboarding_tool_exploring">စူးစမ်းလေ့လာခြင်း။</string>
-    <string name="settings_onboarding_tool_explored">စူးစမ်းလေ့လာခဲ့သည်။</string>
-    <string name="settings_onboarding_tool_explored_counts">ဖတ်မှု 1 ခု၊ ရှာဖွေမှု 1 ခု</string>
-    <string name="settings_onboarding_tool_browser">ဘရောက်ဇာ</string>
-    <string name="settings_onboarding_tool_edit">တည်းဖြတ်ပါ။</string>
-    <string name="settings_onboarding_tool_screenshot">ဖန်သားပြင်ပုံ</string>
-    <string name="settings_onboarding_tool_running_commands">အမိန့်များ လုပ်ဆောင်နေသည်</string>
-    <string name="settings_onboarding_desktop_composer_placeholder">ဘာမဆို မေးပါ၊ အမိန့်များအတွက် /၊ ဆက်စပ်အကြောင်းအရာအတွက် @…</string>
-    <string name="settings_onboarding_desktop_composer_follow_up_placeholder">ဆက်ပြောပါ၊ အမိန့်များအတွက် /၊ ဆက်စပ်အကြောင်းအရာအတွက် @…</string>
-    <string name="settings_onboarding_desktop_back_to_app">အက်ပ်သို့ ပြန်သွားပါ</string>
-    <string name="settings_onboarding_desktop_pairing_title">တွဲချိတ်နေသည်</string>
-    <string name="settings_onboarding_desktop_pairing_subtitle">အခြားစက်တစ်ခုကို ဤစက်၏ OpenCode ဆာဗာနှင့် ချိတ်ဆက်ပါ။</string>
-    <string name="settings_onboarding_desktop_pair_device">စက်တစ်ခုကို တွဲချိတ်ပါ</string>
-    <string name="settings_onboarding_desktop_pair_device_message">အခြားစက်ရှိ OpenCode အက်ပ်ဖြင့် ကုဒ်ကို စကင်ဖတ်ပါ သို့မဟုတ် လင့်ခ်ကို ကူးယူပါ။</string>
-    <string name="settings_onboarding_desktop_copy_link">လင့်ခ်ကို ကူးယူပါ။</string>
-    <string name="settings_onboarding_desktop_pair_expires">4:52 အကြာတွင် သက်တမ်းကုန်မည် · ကုဒ်အသစ်</string>
-
-    <!-- Onboarding: Welcome scene, mock phone app -->
-    <string name="settings_onboarding_phone_new_session">စက်ရှင်အသစ်</string>
-    <string name="settings_onboarding_phone_tool_explored_read_search">စူးစမ်းလေ့လာခဲ့သည်။ ဖတ်မှု 1 ခု၊ ရှာဖွေမှု 1 ခု</string>
-    <string name="settings_onboarding_phone_tool_explored_read">စူးစမ်းလေ့လာခဲ့သည်။ ဖတ်မှု 1 ခု</string>
-    <string name="settings_onboarding_phone_message_placeholder">မက်ဆေ့ဂျ်</string>
-
     <!-- What’s New -->
     <string name="settings_whatsnew_developer_updates">ဆော့ဖ်ဝဲရေးသားသူ အပ်ဒိတ်များ</string>
     <string name="settings_whatsnew_smaller_changes">အသေးစား ပြောင်းလဲမှုများ</string>
@@ -56,28 +7,6 @@
     <string name="settings_whatsnew_options_description">ဘာတွေ အသစ်ပါလဲ ရွေးချယ်စရာများ</string>
     <string name="settings_whatsnew_show_in_drawer">ဘေးအကန့်တွင် ပြပါ</string>
     <string name="settings_whatsnew_new_state">အသစ်</string>
-
-    <!-- Onboarding: WelcomeCopy -->
-    <string name="settings_onboarding_headline">OpenCode\nနေရာမရွေး။</string>
-    <string name="settings_onboarding_headline_spoken">OpenCode နေရာမရွေး။</string>
-    <string name="settings_onboarding_subhead">စားပွဲမှာ မရှိချိန်လည်း လုပ်ဆောင်စရာများ စတင်ပါ၊ မေးခွန်းများ ဖြေပါ၊ အပြောင်းအလဲများ ပြန်လည်သုံးသပ်ပါ။</string>
-    <string name="settings_onboarding_instruction">ကွန်ပျူတာတွင် OpenCode ကိုဖွင့်ပြီး ဆက်တင်များ → တွဲချိတ်နေသည် သို့ သွားပါ။</string>
-
-    <!-- Onboarding: WelcomeStory, the mock conversation (the reply's backticks mark code) -->
-    <string name="settings_onboarding_story_prompt">Android ဒေါင်းလုဒ်ခလုတ်တစ်ခု ထည့်ပြီး ပြပေးပါ</string>
-    <string name="settings_onboarding_story_ship_it">ဖြန့်ချိလိုက်ပါ</string>
-    <string name="settings_onboarding_story_reply">ပြီးပါပြီ။ ပင်မစာမျက်နှာရှိ `Hero.tsx` တွင် Android အတွက် ဒေါင်းလုဒ်လုပ်ပါ ခလုတ်ကို ထည့်ပြီးပါပြီ။</string>
-    <string name="settings_onboarding_story_title">Android အတွက် ဒေါင်းလုဒ်လုပ်ပါ</string>
-
-    <!-- Onboarding: Welcome scene, mock desktop settings sidebar -->
-    <string name="settings_onboarding_desktop_nav_preferences">နှစ်သက်ရာများ</string>
-    <string name="settings_onboarding_desktop_nav_appearance">အသွင်အပြင်</string>
-    <string name="settings_onboarding_desktop_nav_notifications">အကြောင်းကြားချက်များ</string>
-    <string name="settings_onboarding_desktop_nav_shortcuts">ဖြတ်လမ်းများ</string>
-    <string name="settings_onboarding_desktop_nav_projects">ပရောဂျက်များ</string>
-    <string name="settings_onboarding_desktop_nav_worktrees">အလုပ်နေရာများ</string>
-    <string name="settings_onboarding_desktop_nav_providers">ဝန်ဆောင်မှုပေးသူများ</string>
-    <string name="settings_onboarding_desktop_nav_models">မော်ဒယ်များ</string>
 
     <!-- What’s New: WhatsNewActions -->
     <string name="settings_whatsnew_action_new_session">စက်ရှင်အသစ်</string>
@@ -89,4 +18,57 @@
     <string name="settings_whatsnew_action_manage_servers">ဆာဗာများကို စီမံပါ</string>
     <string name="settings_whatsnew_action_open_page">%1$s ကို ဖွင့်ပါ</string>
     <string name="settings_whatsnew_page_servers">ဆာဗာများ</string>
+    <string name="settings_resonance_clipboard_empty">သင့်ကလစ်ဘုတ်တွင် ဘာမှမရှိပါ</string>
+    <string name="settings_resonance_link_problem">ဆက်တင်များ → တွဲချိတ်ခြင်း သို့မဟုတ် opencode pair --remote မှ Pairing လင့်ခ် အပြည့်အစုံကို ရိုက်ထည့်ပါ။</string>
+    <string name="settings_resonance_title">သင့်ကွန်ပျူတာနှင့် တွဲချိတ်ပါ</string>
+    <string name="settings_resonance_mode_label">OpenCode လုပ်ဆောင်သည့်နေရာ</string>
+    <string name="settings_resonance_mode_desktop">ဒက်စ်တော့</string>
+    <string name="settings_resonance_mode_cli">CLI</string>
+    <string name="settings_resonance_desktop_step_open">သင့်ကွန်ပျူတာတွင် **OpenCode** ကို ဖွင့်ပါ</string>
+    <string name="settings_resonance_desktop_step_settings">**ဆက်တင်များ → တွဲချိတ်ခြင်း** သို့ သွားပါ</string>
+    <string name="settings_resonance_desktop_step_pair">**စက်ကို တွဲချိတ်ပါ** ကို နှိပ်ပါ</string>
+    <string name="settings_resonance_cli_step_run">သင့် terminal တွင် လုပ်ဆောင်ပါ</string>
+    <string name="settings_resonance_cli_step_scan">ပြသလာသည့် QR ကုဒ်ကို စကင်ဖတ်ပါ</string>
+    <string name="settings_resonance_step">%1$d၊ %2$s</string>
+    <string name="settings_resonance_copy_command">%1$s ကို ကူးယူပါ</string>
+    <string name="settings_resonance_scan_code">ကုဒ် စကင်ဖတ်ပါ</string>
+    <string name="settings_resonance_add_manually">ဆာဗာကို ကိုယ်တိုင်ထည့်ပါ</string>
+    <string name="settings_resonance_scan_hint">သင့်ကွန်ပျူတာပေါ်ရှိ ကုဒ်ကို ချိန်ပါ</string>
+    <string name="settings_resonance_paste_link">လင့်ခ် ကူးထည့်ပါ</string>
+    <string name="settings_resonance_no_camera_title">ကင်မရာ မရရှိနိုင်ပါ</string>
+    <string name="settings_resonance_camera_off_title">ကင်မရာ ခွင့်ပြုချက် ပိတ်ထားသည်</string>
+    <string name="settings_resonance_camera_off_message">တွဲချိတ်ကုဒ်ကို စကင်ဖတ်ရန် ဆက်တင်များတွင် ကင်မရာ ခွင့်ပြုချက်ပေးပါ၊ သို့မဟုတ် လင့်ခ်ကို ကူးထည့်ပါ။</string>
+    <string name="settings_resonance_no_camera_message">သင့်ကွန်ပျူတာတွင် `opencode pair --remote` မှ ထုတ်ပေးသည့် လင့်ခ်ကို ကူးယူပြီး ဤနေရာတွင် ကူးထည့်ပါ။</string>
+    <string name="settings_resonance_pairing">တွဲချိတ်နေသည်…</string>
+    <string name="settings_resonance_connected">%1$s သို့\nချိတ်ဆက်ပြီးပါပြီ</string>
+    <string name="settings_resonance_failure_title">မတွဲချိတ်နိုင်ပါ</string>
+    <string name="settings_resonance_copy_error_report">အမှားအစီရင်ခံစာကို ကူးယူပါ</string>
+    <string name="settings_resonance_add_server">ဆာဗာထည့်ပါ။</string>
+    <string name="settings_resonance_link_header">Pairing လင့်ခ်</string>
+    <string name="settings_resonance_link_hint">Desktop ရှိ **ဆက်တင်များ → တွဲချိတ်ခြင်း** မှ ကူးယူပါ၊ သို့မဟုတ် `opencode pair --remote` ကို လုပ်ဆောင်ပါ။</string>
+    <string name="settings_resonance_name_header">ဆာဗာအမည် (ချန်လှပ်ထားနိုင်သည်)</string>
+    <string name="settings_resonance_name_label">ဆာဗာအမည်</string>
+    <string name="settings_resonance_paste">ကူးထည့်ပါ</string>
+    <string name="settings_resonance_pasted">ကူးထည့်ပြီး</string>
+    <string name="settings_resonance_connect">ချိတ်ဆက်ပါ။</string>
+    <string name="settings_resonance_address_header">ဆာဗာလိပ်စာ</string>
+    <string name="settings_resonance_password_header">စကားဝှက် (ချန်လှပ်ထားနိုင်သည်)</string>
+    <string name="settings_resonance_hide_password">စကားဝှက်ကို ဖျောက်ရန်</string>
+    <string name="settings_resonance_show_password">စကားဝှက်ကို ပြရန်</string>
+    <string name="settings_resonance_password_hint">၎င်းကို ကြည့်ရန် ဆာဗာ၏ ကွန်ပျူတာတွင် `opencode service get password` ကို လုပ်ဆောင်ပါ။</string>
+    <string name="settings_resonance_address_problem">မှန်ကန်သော HTTP သို့မဟုတ် HTTPS ဆာဗာလိပ်စာ ထည့်ပါ။</string>
+    <string name="settings_resonance_no_link_prompt">Pairing လင့်ခ် မရှိဘူးလား။</string>
+    <string name="settings_resonance_enter_address">ဆာဗာလိပ်စာ ရိုက်ထည့်ပါ</string>
+    <string name="settings_resonance_have_link_prompt">Pairing လင့်ခ် ရှိလား။</string>
+    <string name="settings_resonance_use_link">Pairing လင့်ခ် အသုံးပြုရန်</string>
+    <string name="settings_resonance_username_header">အသုံးပြုသူအမည်</string>
+    <string name="settings_resonance_headers_header">ခေါင်းစီးများ</string>
+    <string name="settings_resonance_header_name">အမည်</string>
+    <string name="settings_resonance_header_name_description">ခေါင်းစီး %1$d အမည်</string>
+    <string name="settings_resonance_header_value">တန်ဖိုး</string>
+    <string name="settings_resonance_header_value_description">ခေါင်းစီး %1$d တန်ဖိုး</string>
+    <string name="settings_resonance_header_remove_description">ခေါင်းစီး %1$d ကို ဖယ်ရှားပါ</string>
+    <string name="settings_resonance_header_add">ခေါင်းစီးထည့်ပါ</string>
+    <string name="settings_resonance_headers_detail">ဆာဗာရှေ့ရှိ Cloudflare Access ကဲ့သို့သော ပရောက်စီအတွက် တောင်းဆိုချက်တိုင်းနှင့်အတူ ပို့ပါသည်။</string>
+    <string name="settings_resonance_pair">တွဲချိတ်ခြင်း</string>
 </resources>

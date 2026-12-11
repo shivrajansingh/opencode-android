@@ -7,6 +7,8 @@
 
     <!-- Appearance › Themes -->
     <string name="settings_themes_title">主題</string>
+    <string name="settings_themes_search_placeholder">搜尋主題</string>
+    <string name="settings_themes_no_matches">沒有符合的主題</string>
     <string name="settings_themes_preview_description">對話紀錄預覽</string>
     <string name="settings_themes_preview_user_message">幫我改善工作階段畫面。告訴我你發現了什麼，並說明變更。</string>
     <string name="settings_themes_preview_reply">我在 %1$s 找到了版面配置問題。對話紀錄和輸入區共用可用高度，因此可以用鍵盤來測試版面的極限。</string>
@@ -49,29 +51,40 @@
 
     <!-- Notifications -->
     <string name="settings_notifications_title">通知</string>
-    <string name="settings_notifications_device_header">這台 %1$s</string>
-    <string name="settings_notifications_device_footer">通知透過中繼服務傳送，不會儲存任何資料。只有在這台 %1$s 上啟動的工作階段會傳送通知到這台裝置。</string>
-    <string name="settings_notifications_allow">允許通知</string>
+    <string name="settings_notifications_notify_about">通知內容</string>
+    <string name="settings_notifications_level_all">一切</string>
+    <string name="settings_notifications_level_attention">僅在需要我處理時</string>
+    <string name="settings_notifications_off_footer">在工作階段完成、提出問題或需要權限時收到通知。</string>
+    <string name="settings_notifications_blocked_footer">已在 Android 設定中關閉 OpenCode 的通知。</string>
+    <string name="settings_notifications_unsupported_footer">此伺服器不支援通知。請更新電腦上的 OpenCode。</string>
     <string name="settings_notifications_open_android_settings">開啟 Android 設定</string>
-    <string name="settings_notifications_turn_on">開啟通知</string>
-    <string name="settings_notifications_server_header">伺服器</string>
-    <string name="settings_notifications_set_up_footer">開啟工作階段，請 OpenCode 安裝外掛程式。傳送訊息後，再檢查一次。</string>
-    <string name="settings_notifications_plugin_needed_footer">伺服器需要 OpenCode notify 外掛程式。</string>
-    <string name="settings_notifications_notify_plugin">通知外掛程式</string>
-    <string name="settings_notifications_plugin_installed">已安裝</string>
-    <string name="settings_notifications_plugin_not_running">未執行</string>
-    <string name="settings_notifications_plugin_not_installed">未安裝</string>
-    <string name="settings_notifications_plugin_check_failed">無法檢查狀態</string>
-    <string name="settings_notifications_set_up">使用 OpenCode 設定</string>
-    <string name="settings_notifications_check_again">再次檢查</string>
 
     <!-- Sessions -->
     <string name="settings_sessions_title">工作階段</string>
     <string name="settings_sessions_composer_header">輸入區</string>
     <string name="settings_sessions_return_key_sends">按換行鍵傳送</string>
+    <string name="settings_sessions_dictation">聽寫</string>
+    <string name="settings_sessions_transcript_header">對話紀錄</string>
+    <string name="settings_sessions_verbosity">詳細程度</string>
+    <string name="settings_sessions_verbosity_low">低</string>
+    <string name="settings_sessions_verbosity_medium">中</string>
+    <string name="settings_sessions_verbosity_high">高</string>
+    <string name="settings_sessions_verbosity_low_summary">工具呼叫會摺疊為一行。</string>
+    <string name="settings_sessions_verbosity_medium_summary">每個工具呼叫各佔一行。</string>
+    <string name="settings_sessions_verbosity_high_summary">Shell 命令、編輯與思考也會顯示詳細資訊。</string>
+    <string name="settings_sessions_show_thinking">顯示思考過程</string>
     <string name="settings_sessions_new_sessions_header">新增工作階段</string>
     <string name="settings_sessions_server_default">伺服器預設</string>
     <string name="settings_sessions_default_agent">預設代理程式</string>
+    <string name="settings_sessions_list_header">工作階段清單</string>
+    <string name="settings_sessions_group_by">分組依據</string>
+    <string name="settings_sessions_open_sessions">已開啟的工作階段</string>
+    <string name="settings_sessions_open_sessions_footer">「已開啟的工作階段」會將你開啟的工作階段保留在清單頂端，直到你將其關閉。</string>
+    <string name="settings_sessions_servers_header">顯示工作階段來源</string>
+    <string name="settings_sessions_servers_footer">工作階段清單也會顯示你其他伺服器的工作階段。開啟其中一個就會切換到該伺服器。</string>
+    <plurals name="settings_sessions_servers_show_all">
+        <item quantity="other">顯示全部 %1$d 台伺服器</item>
+    </plurals>
 
     <!-- Shared values -->
     <string name="settings_value_on">開啟</string>
@@ -124,6 +137,7 @@
     <!-- Voice › API Key -->
     <string name="settings_voice_account_title">你的 OpenAI 帳號</string>
     <string name="settings_voice_account_place">在這台手機上</string>
+    <string name="settings_voice_account_place_tablet">在這台平板上</string>
     <string name="settings_voice_account_key_footer">通話會使用你的 OpenAI 帳號，而非伺服器。</string>
     <string name="settings_voice_account_use_for_calls">用於通話</string>
 

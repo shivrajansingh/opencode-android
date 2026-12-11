@@ -102,6 +102,7 @@
 
     <!-- Message menus -->
     <string name="transcript_message_select">নির্বাচন করুন</string>
+    <string name="transcript_goal_label">লক্ষ্য</string>
     <string name="transcript_pending_send_now">এখনই পাঠান</string>
     <string name="transcript_pending_move_to_queue">সারিতে সরান</string>
     <string name="transcript_message_revert_to_here">বার্তা প্রত্যাবর্তন করুন</string>
@@ -132,6 +133,12 @@
     <string name="transcript_tool_search">%1$s অনুসন্ধান করুন</string>
     <string name="transcript_tool_search_quoted">“%1$s” অনুসন্ধান করুন</string>
     <string name="transcript_tool_group_updates">আপডেট</string>
+    <string name="transcript_thought">চিন্তা</string>
+    <string name="transcript_thinking">ভাবছেন</string>
+    <plurals name="transcript_thought_count">
+        <item quantity="one">%1$dটি চিন্তা</item>
+        <item quantity="other">%1$dটি চিন্তা</item>
+    </plurals>
     <plurals name="transcript_tool_group_used">
         <item quantity="one">%1$dটি টুল ব্যবহার করা হয়েছে</item>
         <item quantity="other">%1$dটি টুল ব্যবহার করা হয়েছে</item>

@@ -3,6 +3,7 @@ package ai.opencode.feature.composer.modelpicker
 import ai.opencode.core.motion.MotionRubberBand
 import ai.opencode.core.motion.SpringSolver
 import ai.opencode.core.ui.OpenCodeShapeGeometry
+import ai.opencode.feature.media.TranscriptMetrics
 import ai.opencode.server.model.ModelSearch
 import ai.opencode.server.model.OpenCodeModel
 import androidx.compose.ui.geometry.Rect
@@ -142,8 +143,21 @@ class OnePickerSimulation(
         fun restingTopY(detent: ModelListDetent): Double =
             if (keyboardTop != null || detent == ModelListDetent.Large) ceiling else compactTopY
 
-        val targetMinX: Double get() = viewport.left + sideInset
-        val targetMaxX: Double get() = viewport.right - sideInset
+        // On a pane wider than the readable column the picker keeps to the composer's column.
+        private val targetWidth: Double
+            get() {
+                val readable = TranscriptMetrics.readableColumnWidth.value
+                if (viewport.width <= readable) return viewport.width - 2 * sideInset
+                return min(sourceRect.width.toDouble(), readable - 2 * sideInset)
+            }
+
+        val targetMinX: Double
+            get() {
+                val first = viewport.left + sideInset
+                val last = max(first, viewport.right - sideInset - targetWidth)
+                return (sourceRect.center.x - targetWidth / 2).coerceIn(first, last)
+            }
+        val targetMaxX: Double get() = targetMinX + targetWidth
     }
 
     data class FramePose(

@@ -20,7 +20,15 @@ class ThemePaletteTests {
     @Test
     fun allCuratedThemesResolveLightAndDarkPalettes() {
         assertEquals(
-            listOf("system", "oc-2", "tokyonight", "catppuccin", "dracula", "rosepine", "github"),
+            listOf(
+                "system", "oc-2", "alabaster", "amoled", "aura", "ayu", "carbonfox", "catppuccin",
+                "catppuccin-frappe", "catppuccin-macchiato", "cobalt2", "cursor", "cyberdream", "dracula",
+                "dune", "eink", "espresso", "everforest", "flexoki", "github", "gruvbox", "kanagawa",
+                "lucent-orng", "material", "matrix", "mercury", "modus", "monokai", "nightowl", "nord",
+                "one-dark", "onedarkpro", "orng", "osaka-jade", "oxocarbon", "palenight", "poimandres",
+                "rosepine", "sakura", "shadesofpurple", "solarized", "synthwave84", "tokyonight", "vercel",
+                "vesper", "vscode", "witchhazel", "zenburn",
+            ),
             AppTheme.entries.map { it.rawValue },
         )
 

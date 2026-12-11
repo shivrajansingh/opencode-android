@@ -27,7 +27,7 @@
     <string name="settings_whatsnew_entry_pair_from_anywhere_title">ག་ཏེ་ལས་འབད་རུང་ཆ་སྒྲིག</string>
     <string name="settings_whatsnew_entry_pair_from_anywhere_summary">ཀམ་པུ་ཊར་ནང་ opencode pair --remote གཡོག་བཀོལ་ཏེ་ Wi-Fi གཅིག་པ་ཡང་ན་ Tailscale མེད་པར་ ཡོངས་འབྲེལ་ག་ཅི་ལས་འབད་རུང་མཐུད།</string>
     <string name="settings_whatsnew_entry_pair_from_anywhere_detail_1">དེ་གིས་སྟོན་པའི་ཨང་རྟགས་པར་བཤུས་འབད་ ཡང་ན་བཏོན་པའི་འབྲེལ་མཐུད་སྦྱར།</string>
-    <string name="settings_whatsnew_entry_pair_from_anywhere_example">opencode pair --remote གཡོག་བཀོལ་ཞིནམ་ལས་ འགྲུལ་འཕྲིན་ནང་སར་བར་ཁ་སྐོང་འབད།</string>
+    <string name="settings_whatsnew_entry_pair_from_anywhere_example">opencode pair --remote གཡོག་བཀོལ་ཞིནམ་ལས་ ཁྱོད་ཀྱི་ %1$s གུ་ སར་བར་ཁ་སྐོང་འབད།</string>
 
     <!-- 2026-10-08-04-drawer-peek -->
     <string name="settings_whatsnew_entry_drawer_peek_title">ལཱ་ཡུན་ནམ་ཤུགས་ལྡན་ཡོད་ཡོདཔ།</string>
@@ -65,18 +65,11 @@
     <string name="settings_whatsnew_entry_math_and_diagrams_example">འཕྲིན་དོན་ག་དེ་སྦེ་གཏངམ་ཨིན་ནའི་ལས་རིམ་རི་མོ་ཅིག་འབྲི་བཅུག</string>
     <string name="settings_whatsnew_entry_math_and_diagrams_prompt">འཕྲིན་དོན་ག་དེ་སྦེ་གཏངམ་ཨིན་ནའི་ལས་རིམ་རི་མོ་ཅིག་བྲིས།</string>
 
-    <!-- 2026-10-09-04-always-notify -->
-    <string name="settings_whatsnew_entry_always_notify_title">འབད་ཚརཝ་ད་བརྡ་བསྐུལ་གཏང་།</string>
-    <string name="settings_whatsnew_entry_always_notify_summary">ཁྱོད་ཀྱིས་ནཱ་ལས་འགོ་བཙུགས་པའི་ལཱ་ཡུན་འབད་ཚརཝ་ད་ ག་ཅི་འབད་ཡི་གི་བཅུད་དོན་ཐུང་ཀུ་དང་བཅས་བརྡ་བསྐུལ་ཐོབ།</string>
-    <string name="settings_whatsnew_entry_always_notify_detail_1">ཀམ་པུ་ཊར་ནང་འགོ་བཙུགས་མི་ཡང་བརྩིས་ཏེ་ ལན་འདེབས་རེ་རེའི་བརྡ་བསྐུལ་ཐོབ་ནི་ལུ་ ལཱ་ཡུན་གྱི་ཤོག་ལེབ་ནང་ ཨ་རྟག་ར་བརྡ་བསྐུལ་གཏང་འདི་ཨཱོན་འབད།</string>
-    <string name="settings_whatsnew_entry_always_notify_detail_2">ལཱ་ཡུན་ཁ་ཕྱེ་ནི་ལུ་བརྡ་བསྐུལ་ཨེབ།</string>
-    <string name="settings_whatsnew_entry_always_notify_example">འཕྲིན་དོན་ཅིག་བཏང་ཞིནམ་ལས་ འགྲུལ་འཕྲིན་བསྡམ་བཞག</string>
-
     <!-- 2026-10-09-05-server-switcher -->
     <string name="settings_whatsnew_entry_server_switcher_title">སར་བར་སོར།</string>
     <string name="settings_whatsnew_entry_server_switcher_summary">ད་ལྟོ་མཐུད་ཡོད་པའི་སར་བར་འདི་ ཟུར་ཐོའི་མགོ་མིང་ཨིན། སར་བར་གཞན་ལུ་སོར་ནི་ཡང་ན་ཁ་སྐོང་འབད་ནི་ལུ་དེ་ཨེབ།</string>
     <string name="settings_whatsnew_entry_server_switcher_detail_1">སྒྲིག་སྟངས་ནང་ མཐུད་ལམ་འདི་སྙིང་འཕར་བཟུམ་སྦེ་སྟོན་ནི་དང་ སར་བར་མིང་གི་ཟུར་ཁར་འགྱོ་ལོག་གི་དུས་ཚོད་སྟོནམ་ཨིན།</string>
-    <string name="settings_whatsnew_entry_server_switcher_detail_2">སར་བར་གྱི་མིང་བསྒྱུར། མིང་འདི་འགྲུལ་འཕྲིན་འདི་ནང་རྐྱངམ་ཅིག་ལག་ལེན་འཐབ་ཨིན།</string>
+    <string name="settings_whatsnew_entry_server_switcher_detail_2">སར་བར་གྱི་མིང་བསྒྱུར། མིང་དེ་ %1$s འདི་གིས་རྐྱངམ་ཅིག་ ལག་ལེན་འཐབ་ཨིན།</string>
     <string name="settings_whatsnew_entry_server_switcher_example">ཟུར་ཐོ་ཁ་ཕྱེ་ སར་བར་གྱི་མིང་ཨེབ་སྟེ་ ཁྱོད་ཀྱི་ཀམ་པུ་ཊར་གཞན་ཁ་སྐོང་འབད།</string>
 
     <!-- 2026-10-10-01-share-opened-files -->
@@ -178,13 +171,6 @@
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_3">«OpenCode ནང་འཕྲོ་མཐུད» ཨེབ་པ་ཅིན་ བགོ་བཤའ་རྐྱབ་མི་འདི་འཕྲིན་དོན་སྒྲོམ་ནང་བཙུགས་ཏེ་ ལཱ་ཡུན་ཁ་ཕྱེཝ་ཨིན།</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_4">གཏང་མ་ཚུགས་པ་ཅིན་ «ཤུལ་ལས་གཏང་» གིས་ ཤུལ་མ་གློག་རིམ་ཁ་ཕྱེཝ་ད་གཏངམ་ཨིན།</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_example">གསལ་གཞིའི་པར་ཅིག་ OpenCode ལུ་བགོ་བཤའ་རྐྱབས་ དྲི་བ་ཅིག་བྲིས་ཏེ་ «གཏང་» ཨེབ།</string>
-
-    <!-- 2026-10-12-08-app-icon-badge -->
-    <string name="settings_whatsnew_entry_app_icon_badge_title">གློག་རིམ་ངོས་དཔར་གུ་གྱངས་ཁ།</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_summary">གློག་རིམ་ངོས་དཔར་གྱིས་ མ་ལྷག་པའམ་ཁྱོད་ལུ་བསྒུག་མི་ལཱ་ཡུན་གྱི་གྱངས་ཁ་སྟོནམ་ཨིན། འདི་ «དུས་མཐུན་བལྟ» ནང་གི་གྱངས་ཁ་དང་ཅོག་འཐདཔ་ཨིན།</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_detail_1">བརྡ་བསྐུལ་བཀག་ཡོད་པའི་ལཱ་ཡུན་ཚུ་མི་བརྩི།</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_detail_2">བརྡ་བསྐུལ་ཚུ་ཨོན་འབད་དགོ།</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_example">ལཱ་ཡུན་ཅིག་དྲི་བའི་ལན་ལུ་བསྒུག་སྟེ་བཞག་ དེ་ལས་ཁྱིམ་གསལ་གཞི་ལུ་འགྱོ།</string>
 
     <!-- 2026-10-12-09-drawer-keeps-keyboard -->
     <string name="settings_whatsnew_entry_drawer_keeps_keyboard_title">ལྡེ་སྒྲོམ་ཟུར་ཐོ་དང་མཉམ་སྤོཝ་ཨིན།</string>
@@ -607,7 +593,7 @@
 
     <!-- 2026-10-23-04-voice-server-picker -->
     <string name="settings_whatsnew_entry_voice_server_picker_title">སྐད་ཀྱི་སར་བར་གདམ་ཁ་རྐྱབས།</string>
-    <string name="settings_whatsnew_entry_voice_server_picker_summary">སྒྲིག་སྟངས་ཚུ་ › སྐད་ › སྐད་ཀྱི་བྱིན་མི་ནང་ བོད་བརྡ་གཏང་ནི་ལུ་བསྲུངས་ཡོད་པའི་སར་བར་ཅིག་ ཡང་ན་ འགྲུལ་འཕྲིན་འདི་ནང་གི་ཁྱོད་རའི་ OpenAI རྩིས་ཐོ་གདམ་ཁ་རྐྱབས།</string>
+    <string name="settings_whatsnew_entry_voice_server_picker_summary">སྒྲིག་སྟངས་ཚུ་ › སྐད་ › སྐད་བྱིན་མི་ ནང་ ཁྱོད་ཀྱི་བོད་བརྡ་ཚུ་ བསྲུངས་ཡོད་པའི་སར་བར་ག་འདི་བརྒྱུད་དེ་འགྱོ་ནི་ཨིན་ན་ ཡང་ན་ %1$s འདི་གུ་ཡོད་པའི་ ཁྱོད་རའི་ OpenAI རྩིས་ཐོ་ལག་ལེན་འཐབ་ནི་ཨིན་ན་ གདམ་ཁ་རྐྱབས།</string>
 
     <!-- 2026-10-24-01-living-orb-floats -->
     <string name="settings_whatsnew_entry_living_orb_floats_title">སྲོག་ལྡན་སྒོར་རྟགས་ག་ཏེ་ཡང་ལྡིངམ་ཨིན།</string>
@@ -710,10 +696,6 @@
     <string name="settings_whatsnew_entry_first_pairing_ready_session_title">ལཱ་ཡུན་དང་པ་གྲ་སྒྲིག་ཡོདཔ།</string>
     <string name="settings_whatsnew_entry_first_pairing_ready_session_summary">གློག་རིག་དང་པ་ཆ་སྒྲིག་འབདཝ་ད་ དེའི་འཕྲལ་གྱི་ལས་འགུལ་ནང་ལཱ་ཡུན་གསརཔ་ཁ་ཕྱེ་སྟེ་ ཚོད་ལྟ་འབད་ནིའི་དྲི་བ་དག་པ་ཅིག་སྟོནམ་ཨིན། ཚར་གཅིག་ཨེབ་སྟེ་མཐུད་ཡོདཔ་གཏན་འཁེལ་བཟོ་ཚུགས། གསརཔ་བཙུགསཔ་ད་ཡང་ གསརཔ་ག་ཅི་ཡོད་འདི་ལྷག་ཡོདཔ་སྦེ་འགོ་བཙུགསཔ་ཨིན།</string>
 
-    <!-- 2026-10-28-02-welcome-preview -->
-    <string name="settings_whatsnew_entry_welcome_preview_title">བྱོན་པ་ལེགས་སོའི་སྔོན་ལྟ།</string>
-    <string name="settings_whatsnew_entry_welcome_preview_summary">འགོ་དང་པའི་བྱོན་པ་ལེགས་སོ་གསརཔ་ནང་ OpenCode གིས་པང་གློག་གུ་ལཱ་འབད་མི་འདི་འགྲུལ་འཕྲིན་གྱིས་ཁ་སྒྱུར་འབད་ས་སྟོན་ཏེ་ གོམ་པ་གཅིག་ནང་ཆ་སྒྲིག་འབདཝ་ཨིན། བལྟ་ནི་ལུ་ སྒྲིག་སྟངས་ཚུ་ › བརྟག་དཔྱད་འབད་མི་ › ཟུར་ཐོ་ནང་ བྱོན་པ་ལེགས་སོའི་སྔོན་ལྟ་ཨོན་འབད་དེ་ བྱོན་པ་ལེགས་སོ་སྟོན་ལུ་ཨེབ། ཁ་བསྡམས་པ་ཅིན་ཧེ་མའི་ས་ལུ་ལོགཔ་ཨིན།</string>
-
     <!-- 2026-10-29-01-composer-text-selection -->
     <string name="settings_whatsnew_entry_composer_text_selection_title">འཕྲིན་དོན་འབྲི་ས་ནང་ཡིག་གུ་སེལ་འཐུ་འབད།</string>
     <string name="settings_whatsnew_entry_composer_text_selection_summary">ཟིན་བྲིས་ནང་ སེལ་འཐུའི་འཛིན་ས་ཡང་ན་ཆེ་ཤེལ་འདྲུད་རུང་ ད་ལས་ལྡེ་སྒྲོམ་མི་སྦ་ནི་དང་ འཕྲིན་དོན་འབྲི་ས་ཡར་མར་མི་འཐེན།</string>
@@ -730,17 +712,9 @@
     <string name="settings_whatsnew_entry_wisp_orb_title">སྐད་ཀྱི་སྒོར་རྟགས་ད་ལས་ Wisp ཨིན།</string>
     <string name="settings_whatsnew_entry_wisp_orb_summary">བོད་བརྡའི་སྒོར་རྟགས་ལུ་ད་ལས་ Wisp གི་བཟོ་རྣམ་ཡོད། སྐད་གཉིས་ཆ་ར་གིས་འོད་འབར་བཅུག་མི་ཚག་ཚུའི་ལྟག་ལུ་ཤེལ་གྱི་ལེནསི་ཡོདཔ་དང་ མཐུད་པ་ ཉན་པ་ ལཱ་འབད་བ་ སླབ་པ་དང་ཁྱོད་ལུ་སྒུག་པའི་གནས་སྟངས་ཚུ་ Wisp གི་ཉམས་ཀྱིས་སྟོནམ་ཨིན། སྒོར་རྟགས་ཀྱི་བཟོ་རྣམ་འདི་རྐྱངམ་ཅིག་ཡོདཔ་ལས་ བཟོ་རྣམ་རྙིངམ་དང་སྒོར་རྟགས་ཀྱི་སྒྲིག་སྟངས་ཚུ་བཏོན་བཏང་ཡོད།</string>
 
-    <!-- 2026-10-31-01-encrypted-notification-previews -->
-    <string name="settings_whatsnew_entry_encrypted_notification_previews_title">གསང་བཟོས་བརྡ་བསྐུལ་སྔོན་ལྟ།</string>
-    <string name="settings_whatsnew_entry_encrypted_notification_previews_summary">བརྡ་བསྐུལ་པ་ལག་ཨིན་དུས་མཐུན་དང་ HTTPS མཐུད་ལམ་ཡོད་པ་ཅིན་ སར་བར་གྱིས་ཐབས་འཕྲུལ་འདིའི་དོན་ལུ་མགོ་མིང་དང་འཕྲིན་དོན་གསང་བཟོ་འབདཝ་ཨིན། སྔོན་ལྟ་ཁ་ཕྱེ་མ་ཚུགས་པ་ཅིན་ བརྡ་བསྐུལ་ནང་ “བྱ་བ་གསརཔ།” ཟེར་རྐྱངམ་ཅིག་སྟོནམ་ཨིན།</string>
-
     <!-- 2026-10-31-02-move-session-folder-gone -->
     <string name="settings_whatsnew_entry_move_session_folder_gone_title">སྣོད་འཛིན་མེད་རུང་ལཱ་ཡུན་གནས་ཚུགས།</string>
     <string name="settings_whatsnew_entry_move_session_folder_gone_summary">བཏོན་བཏང་མི་ལཱ་གི་ས་སྒོ་བཟུམ་ ལཱ་ཡུན་གྱི་སྣོད་འཛིན་མེདཔ་འགྱོ་སྟེ་གཏང་མ་ཚུགས་པ་ཅིན་ ལས་འགུལ་གྱི་སྣོད་འཛིན་ནང་སྤོ་ནིའི་གདམ་ཁ་བྱིན་ཏེ་ལོག་གཏངམ་ཨིན།</string>
-
-    <!-- 2026-10-31-03-notification-plugin-setup -->
-    <string name="settings_whatsnew_entry_notification_plugin_setup_title">OpenCode དང་གཅིག་ཁར་བརྡ་བསྐུལ་གཞི་སྒྲིག་འབད།</string>
-    <string name="settings_whatsnew_entry_notification_plugin_setup_summary">སྒྲིག་སྟངས་ཚུ་ → བརྡ་བསྐུལ་ཚུ་ནང་ OpenCode དང་གཅིག་ཁར་གཞི་སྒྲིག་འབད་ལུ་ཨེབ་སྟེ་ མེད་པའི་བརྡ་བསྐུལ་པ་ལག་ཨིན་བཙུགས་མི་འདི་འཕྲོ་ལས་ལུ་བསྐྱར་ཞིབ་འབད།</string>
 
     <!-- 2026-11-01-01-call-card-takes-over -->
     <string name="settings_whatsnew_entry_call_card_takes_over_title">བོད་བརྡའི་ཤོག་བྱང་གིས་མཇུག་ཁ་བཀངམ་ཨིན།</string>
@@ -868,14 +842,14 @@
     <string name="settings_whatsnew_entry_server_addresses_title">སར་བར་མཐུད་ལམ་བརྟན་ཏོག་ཏོ།</string>
     <string name="settings_whatsnew_entry_server_addresses_summary">OpenCode གིས་སར་བར་གྱི་ཁ་བྱང་ཆ་མཉམ་དུས་གཅིག་ལུ་ཚོད་བལྟ་སྟེ་ ཧེ་མ་ལན་བྱིན་མི་འདི་ལག་ལེན་འཐབཔ་ཨིན། དེ་གིས་ཁྱིམ་ལས་འཐོནམ་ད་ VPN ཨོཕ་དང་ཨོན་མ་འབད་རུང་ལོག་མཐུདཔ་ཨིན།</string>
     <string name="settings_whatsnew_entry_server_addresses_detail_1">ཁྱིམ་གྱི་ཡོངས་འབྲེལ་ནང་ལཱ་འབད་མི་ཁ་བྱང་འདི་ ད་ས་གནས་གཞན་ཆ་མཉམ་ནང་ཧེ་མ་ཚོད་མི་བལྟ།</string>
-    <string name="settings_whatsnew_entry_server_addresses_detail_2">མཐུད་ལམ་ཐེངས་ཅིག་ཆདཔ་ འགྲུལ་འཕྲིན་གྱི་ལྡེ་མིག་ཕྱེཝ་ཡང་ན་མགྱོགས་མྱུར་སྒྲིག་སྟངས་མར་འཐེནམ་ད་ ད་བརྡ་འཕྲལ་ཙམ་མི་སྟོན། སྐར་ཆ་དག་པ་ཅིག་གི་ཤུལ་ལས་ལོག་མཐུད་དོ་ཟེར་སྟོནམ་ཨིན། སྐར་ཆ་ 12 དེ་ཅིག་གི་ཤུལ་ལས་མཐུད་ལམ་མེད་ཟེར་སྟོནམ་ཨིན། འགྲུལ་འཕྲིན་ལུ་ཡོངས་འབྲེལ་མེད་པ་ཅིན་སྐར་ཆ་ 4 གི་ཤུལ་ལས་སྟོནམ་ཨིན།</string>
+    <string name="settings_whatsnew_entry_server_addresses_detail_2">མཐུད་ལམ་དུས་ཡུན་ཐུང་ཀུ་ཅིག་ཆད་པ་ ཁྱོད་ཀྱི་ %1$s ལྡེ་མིག་ཕྱེ་བ་ ཡང་ན་ མགྱོགས་དྲགས་སྒྲིག་སྟངས་མར་འཐེན་པའི་སྐབས་ ད་ལས་ཕར་བརྡ་བྱང་འཁྱུག་སྟེ་མི་འཐོན། སྐར་ཆ་དག་པ་ཅིག་གི་ཤུལ་ལས་ ལོག་མཐུད་དོ་ འཐོནམ་ཨིནམ་དང་ མཐུད་ལམ་མེད་ ཟེར་མི་འདི་ སྐར་ཆ་ 12 དེ་ཅིག་གི་ཤུལ་ལས་ ཡང་ན་ ཁྱོད་ཀྱི་ %1$s ལུ་ཡོངས་འབྲེལ་མེད་པའི་སྐབས་ སྐར་ཆ་ 4 གི་ཤུལ་ལས་འཐོནམ་ཨིན།</string>
     <string name="settings_whatsnew_entry_server_addresses_example">Tailscale དང་ཆ་སྒྲིག་འབད་མི་སར་བར་ནང་ལཱ་ཡུན་ཁ་ཕྱེ་བཞག་སྟེ་ Wi-Fi ཨོཕ་འབད་ཞིནམ་ལས་ལཱ་འཕྲོ་མཐུད་འབད།</string>
 
     <!-- 2026-11-07-01-server-voice -->
     <string name="settings_whatsnew_entry_server_voice_title">སར་བར་གྱི་ལྡེ་མིག་གིས་བོད་བརྡ།</string>
-    <string name="settings_whatsnew_entry_server_voice_summary">སར་བར་གྱི་སྐད་ད་ཨེབ་ལྡེ་མེད་པར་ཆ་མཉམ་ལུ་ཨོན་འབད་ཡོད། བོད་བརྡ་གིས་ OpenCode སར་བར་གྱི་ལྡེ་མིག་ཚུ་ལག་ལེན་འཐབ་ཚུགསཔ་ལས་ འགྲུལ་འཕྲིན་འདི་ལུ་རང་གི་ OpenAI ལྡེ་མིག་མི་དགོ།</string>
-    <string name="settings_whatsnew_entry_server_voice_detail_1">རང་བཞིན་གདམ་ཁ་ཨོན་འབད་བ་ཅིན་ བོད་བརྡ་གིས་ད་ལྟོ་མཐུད་མི་སར་བར་ དེ་ལས་འགྲུལ་འཕྲིན་འདི་ནང་གི་ OpenAI ལྡེ་མིག་ དེ་ལས་བསྲུངས་བཞག་མི་གྲ་སྒྲིག་ཡོད་པའི་སར་བར་གཞན་ཅིག་གི་གོ་རིམ་ནང་ལག་ལེན་འཐབཔ་ཨིན།</string>
-    <string name="settings_whatsnew_entry_server_voice_detail_2">འགྲུལ་འཕྲིན་འདི་དང་སར་བར་གཉིས་ཆ་ར་ལུ་ OpenAI ལྡེ་མིག་ཡོད་པ་ཅིན་ ད་བོད་བརྡ་གིས་སར་བར་གྱི་ལྡེ་མིག་ལག་ལེན་འཐབཔ་ཨིན། ཁྱོད་རའི་ལྡེ་མིག་རང་ལག་ལེན་འཐབ་ནི་ལུ་ སྐད་བྱིན་མི་ནང་ཁྱོད་ཀྱི་ OpenAI རྩིས་ཁྲ་ཁ་ཕྱེ་སྟེ་ བོད་བརྡའི་དོན་ལུ་ལག་ལེན་འཐབ་ཨེབ།</string>
+    <string name="settings_whatsnew_entry_server_voice_summary">སར་བར་སྐད་འདི་ སོར་གློག་མེད་པར་ ད་ལྟོ་ག་ར་གི་དོན་ལུ་ཁ་ཕྱེ་སྟེ་ཡོད། བོད་བརྡ་ཚུ་གིས་ ཁྱོད་ཀྱི་ OpenCode སར་བར་གྱི་ལྡེ་མིག་ཚུ་ ལག་ལེན་འཐབ་ཚུགསཔ་ལས་ %1$s འདི་ལུ་ རང་གི་ OpenAI ལྡེ་མིག་མི་དགོ།</string>
+    <string name="settings_whatsnew_entry_server_voice_detail_1">རང་བཞིན་གྱིས་གདམ་ཁ་རྐྱབས་ ཁ་ཕྱེ་སྟེ་ཡོད་པའི་སྐབས་ བོད་བརྡ་ཚུ་གིས་ ཁྱོད་ད་ལྟོ་ཡོད་པའི་སར་བར་ དེ་ལས་ %1$s འདི་གུ་ཡོད་པའི་ཁྱོད་ཀྱི་ OpenAI ལྡེ་མིག་ དེ་ལས་ བསྲུངས་ཡོད་པའི་སར་བར་གྲ་སྒྲིག་ཡོད་མི་གཞན་ཅིག་ ལག་ལེན་འཐབ་ཨིན།</string>
+    <string name="settings_whatsnew_entry_server_voice_detail_2">%1$s འདི་དང་ ཁྱོད་ཀྱི་སར་བར་གཉིས་ཆ་ར་ལུ་ OpenAI ལྡེ་མིག་ཡོད་པ་ཅིན་ ད་ལྟོ་བོད་བརྡ་ཚུ་གིས་ སར་བར་གྱི་ལྡེ་མིག་ལག་ལེན་འཐབ་ཨིན། ཁྱོད་རའི་ལྡེ་མིག་འཕྲོ་མཐུད་ལག་ལེན་འཐབ་ནིའི་དོན་ལུ་ སྐད་བྱིན་མི་ ནང་ ཁྱོད་ཀྱི་ OpenAI རྩིས་ཐོ་ ཁ་ཕྱེ་སྟེ་ བོད་བརྡའི་དོན་ལུ་ལག་ལེན་འཐབ་ གུ་ཨེབ།</string>
     <string name="settings_whatsnew_entry_server_voice_detail_3">Gemini ལྡེ་མིག་ཡོད་པའི་སར་བར་ཚུ་ནང་ ད་ Gemini Live ཡང་བྱིན་མི་ཅིག་ཨིན།</string>
     <string name="settings_whatsnew_entry_server_voice_detail_4">བོད་བརྡ་འགོ་བཙུགས་མ་ཚུགས་པ་ཅིན་ རྒྱུ་མཚན་སླབ་སྟེ་དཀའ་ངལ་སེལ་ནིའི་ཨེབ་ལྡེ་སྟོནམ་ཨིན།</string>
     <string name="settings_whatsnew_entry_server_voice_example">སྒྲིག་སྟངས་ཚུ་ › སྐད་ཁ་ཕྱེ་སྟེ་ སྐད་བྱིན་མི་ཨེབ།</string>
@@ -935,4 +909,8 @@
     <!-- 2026-11-19-01-background-scripts -->
     <string name="settings_whatsnew_entry_background_scripts_title">རྒྱབ་ལོགས་ལཱ་ནང་ཡིག་ཚུགས་ཚུ།</string>
     <string name="settings_whatsnew_entry_background_scripts_summary">ལས་ཚབ་ཀྱིས་རྒྱབ་ལོགས་ལུ་སྤོ་མི་ཡིག་ཚུགས་ཚུ་ ཡན་ལག་ལས་ཚབ་དང་ཤལ་ཚུ་གི་སྦོ་ལོགས་ཁར་སྟོནམ་ཨིན། ཡན་ལག་ལས་ཚབ་ཀྱི་པར་དང་གློག་བརྙན་ ཡིག་ཚུགས་ཚུ་ད་རུང་གཡོག་བཀོལ་དོ་ཡོད་ཚེ་ ཡན་ལག་ལས་ཚབ་འདི་ཐོ་ནང་སྡོདཔ་ཨིན། གཉིས་ཆ་རང་ཐོ་ནང་ལས་བཀག་ཚུགས།</string>
+
+    <!-- 2026-12-01-01-resonance-onboarding -->
+    <string name="settings_whatsnew_entry_resonance_onboarding_title">ཆ་སྒྲིག་གསལ་གཞི་གསརཔ་ཚུ།</string>
+    <string name="settings_whatsnew_entry_resonance_onboarding_summary">ད་ལྟོ་འགྲུལ་འཕྲིན་གསརཔ་གཞི་སྒྲིག་འབད་ནི་འདི་ “ཁྱོད་ཀྱི་གློག་རིག་དང་ཆ་སྒྲིག་འབད” ལས་འགོ་བཙུགསཔ་ཨིན། ཌེཀསི་ཊོཔ་གློག་རིམ་ཡང་ན་ CLI གི་དོན་ལུ་གོམ་པ་ཚུ་ཡོདཔ་དང་ དེ་ལས་ཁྱོད་ཀྱི་མཛུབ་མོ་ལུ་ལན་སྟོན་མི་རྒྱབ་གཞི་གུར་ གསང་གྲངས་པར་བཤུས་འབད་ འབྲེལ་མཐུད་སྦྱར་ ཡང་ན་སར་བར་ལག་ཐོག་ལས་ཁ་སྐོང་འབད་ཚུགས།</string>
 </resources>

@@ -7,6 +7,8 @@
 
     <!-- Appearance › Themes -->
     <string name="settings_themes_title">Temat</string>
+    <string name="settings_themes_search_placeholder">Kërko tema</string>
+    <string name="settings_themes_no_matches">Nuk ka tema që përputhen</string>
     <string name="settings_themes_preview_description">Pamja paraprake e transkriptit</string>
     <string name="settings_themes_preview_user_message">Më ndihmo të përmirësoj ekranin e sesionit. Më trego çfarë gjen dhe shpjego ndryshimet.</string>
     <string name="settings_themes_preview_reply">E gjeta problemin e paraqitjes te %1$s. Transkripti dhe fusha e mesazhit ndajnë lartësinë e disponueshme, ndaj tastiera është një provë e mirë për hapësirën e kufizuar.</string>
@@ -50,29 +52,41 @@
 
     <!-- Notifications -->
     <string name="settings_notifications_title">Njoftimet</string>
-    <string name="settings_notifications_device_header">Ky %1$s</string>
-    <string name="settings_notifications_device_footer">Njoftimet kalojnë përmes një ndërmjetësi që nuk ruan asgjë. Vetëm sesionet e nisura në këtë %1$s dërgojnë njoftime këtu.</string>
-    <string name="settings_notifications_allow">Lejo njoftimet</string>
+    <string name="settings_notifications_notify_about">Njofto për</string>
+    <string name="settings_notifications_level_all">Gjithçka</string>
+    <string name="settings_notifications_level_attention">Vetëm kur ka nevojë për mua</string>
+    <string name="settings_notifications_off_footer">Merr një njoftim kur një sesion përfundon, bën një pyetje ose kërkon leje.</string>
+    <string name="settings_notifications_blocked_footer">Njoftimet janë çaktivizuar për OpenCode në cilësimet e Android.</string>
+    <string name="settings_notifications_unsupported_footer">Ky server nuk mbështet njoftime. Përditëso OpenCode në kompjuterin tënd.</string>
     <string name="settings_notifications_open_android_settings">Hap cilësimet e Android</string>
-    <string name="settings_notifications_turn_on">Aktivizo njoftimet</string>
-    <string name="settings_notifications_server_header">Serveri</string>
-    <string name="settings_notifications_set_up_footer">Hap një sesion me një kërkesë që OpenCode të instalojë shtojcën. Dërgoje, pastaj kontrollo sërish.</string>
-    <string name="settings_notifications_plugin_needed_footer">Serverit i duhet shtojca notify e OpenCode.</string>
-    <string name="settings_notifications_notify_plugin">Shtojca notify</string>
-    <string name="settings_notifications_plugin_installed">E instaluar</string>
-    <string name="settings_notifications_plugin_not_running">Jo në ekzekutim</string>
-    <string name="settings_notifications_plugin_not_installed">E painstaluar</string>
-    <string name="settings_notifications_plugin_check_failed">Statusi nuk u kontrollua dot</string>
-    <string name="settings_notifications_set_up">Konfiguro me OpenCode</string>
-    <string name="settings_notifications_check_again">Kontrollo sërish</string>
 
     <!-- Sessions -->
     <string name="settings_sessions_title">Sesionet</string>
     <string name="settings_sessions_composer_header">Shkrimi i mesazheve</string>
     <string name="settings_sessions_return_key_sends">Tasti Enter dërgon</string>
+    <string name="settings_sessions_dictation">Diktimi</string>
+    <string name="settings_sessions_transcript_header">Transkripti</string>
+    <string name="settings_sessions_verbosity">Niveli i detajeve</string>
+    <string name="settings_sessions_verbosity_low">I ulët</string>
+    <string name="settings_sessions_verbosity_medium">Mesatar</string>
+    <string name="settings_sessions_verbosity_high">I lartë</string>
+    <string name="settings_sessions_verbosity_low_summary">Thirrjet e mjeteve mblidhen në një rresht.</string>
+    <string name="settings_sessions_verbosity_medium_summary">Çdo thirrje mjeti ka rreshtin e vet.</string>
+    <string name="settings_sessions_verbosity_high_summary">Komandat shell, redaktimet dhe mendimet shfaqin edhe detajet e tyre.</string>
+    <string name="settings_sessions_show_thinking">Trego të menduarit</string>
     <string name="settings_sessions_new_sessions_header">Sesione të reja</string>
     <string name="settings_sessions_server_default">I paracaktuar nga serveri</string>
     <string name="settings_sessions_default_agent">Agjenti i paracaktuar</string>
+    <string name="settings_sessions_list_header">Lista e sesioneve</string>
+    <string name="settings_sessions_group_by">Grupo sipas</string>
+    <string name="settings_sessions_open_sessions">Sesionet e hapura</string>
+    <string name="settings_sessions_open_sessions_footer">“Sesionet e hapura” i mban në krye të listës sesionet që hap, derisa t\'i mbyllësh.</string>
+    <string name="settings_sessions_servers_header">Trego sesionet nga</string>
+    <string name="settings_sessions_servers_footer">Lista e sesioneve tregon edhe sesione nga serverët e tu të tjerë. Kur hap një sesion, kalon te serveri i tij.</string>
+    <plurals name="settings_sessions_servers_show_all">
+        <item quantity="one">Trego %1$d server</item>
+        <item quantity="other">Trego të gjithë %1$d serverët</item>
+    </plurals>
 
     <!-- Shared values -->
     <string name="settings_value_on">Aktivizuar</string>
@@ -126,6 +140,7 @@
     <!-- Voice › API Key -->
     <string name="settings_voice_account_title">Llogaria jote OpenAI</string>
     <string name="settings_voice_account_place">Në këtë telefon</string>
+    <string name="settings_voice_account_place_tablet">Në këtë tablet</string>
     <string name="settings_voice_account_key_footer">Thirrjet përdorin llogarinë tënde OpenAI në vend të një serveri.</string>
     <string name="settings_voice_account_use_for_calls">Përdor për thirrje</string>
 

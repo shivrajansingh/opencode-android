@@ -49,7 +49,7 @@
     <string name="voice_call_history_options_description">Параметри історії</string>
     <string name="voice_call_history_delete_all">Видалити все</string>
     <string name="voice_call_history_empty_title">Голосових дзвінків ще немає</string>
-    <string name="voice_call_history_empty_message">Дзвінки зберігаються на цьому телефоні, щоб ви могли прослухати їх знову.</string>
+    <string name="voice_call_history_empty_message">Цей %1$s зберігає дзвінки, щоб ви могли прослухати їх знову.</string>
     <string name="voice_call_history_delete_all_confirm_title">Видалити всі голосові дзвінки?</string>
 
     <!-- Call replay -->
@@ -104,6 +104,7 @@
     <string name="voice_provider_state_needs_update">Оновіть OpenCode</string>
     <string name="voice_provider_state_offline">Не в мережі</string>
     <string name="voice_provider_place_phone">Цей телефон</string>
+    <string name="voice_provider_place_tablet">Цей планшет</string>
     <string name="voice_provider_brand_openai_account">Ваш обліковий запис OpenAI</string>
     <string name="voice_provider_name">%1$s на %2$s</string>
     <string name="voice_provider_subtitle">На %1$s</string>
@@ -118,6 +119,7 @@
 
     <!-- Call failure fixes and diagnosis -->
     <string name="voice_fix_set_up_on_phone">Налаштувати на цьому телефоні</string>
+    <string name="voice_fix_set_up_on_tablet">Налаштувати на цьому планшеті</string>
     <string name="voice_fix_choose_provider">Вибрати провайдера</string>
     <string name="voice_fix_update_opencode">Оновити OpenCode</string>
     <string name="voice_diagnosis_needs_update">Для голосових дзвінків на %1$s потрібна новіша версія OpenCode.</string>
@@ -128,8 +130,8 @@
     <string name="voice_diagnosis_your_server_unreachable">Не вдалося підключитися до вашого сервера.</string>
     <string name="voice_diagnosis_failed">Не вдалося почати дзвінок через %1$s.</string>
     <string name="voice_diagnosis_your_server_failed">Ваш сервер не зміг почати дзвінок.</string>
-    <string name="voice_diagnosis_key_rejected">OpenAI не прийняв ключ на цьому телефоні.</string>
-    <string name="voice_diagnosis_missing_phone_key">Додайте свій ключ API %1$s, щоб дзвонити з цього телефона.</string>
+    <string name="voice_diagnosis_key_rejected">OpenAI не прийняв ключ, доданий на цей %1$s.</string>
+    <string name="voice_diagnosis_missing_phone_key">Додайте свій ключ API %1$s, щоб дзвонити через цей %2$s.</string>
 
     <!-- Call errors -->
     <string name="voice_error_microphone_denied">Дозвольте доступ до мікрофона в налаштуваннях, щоб розмовляти зі своєю сесією.</string>

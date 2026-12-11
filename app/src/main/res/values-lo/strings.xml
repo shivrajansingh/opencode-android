@@ -10,20 +10,9 @@
     <string name="app_servers_title">ເຊີບເວີ</string>
     <string name="app_servers_back_description">ກັບໄປທີ່ %1$s</string>
     <string name="app_server_fallback_name">ເຊີບເວີ</string>
-    <string name="app_connection_intro_new">ສືບຕໍ່ເຊດຊັນຂຽນໂຄດຈາກ %1$s ຂອງເຈົ້າ.</string>
     <string name="app_connection_intro_returning">ສືບຕໍ່ຈາກບ່ອນທີ່ຄ້າງໄວ້ ຫຼື ຈັບຄູ່ກັບຄອມພິວເຕີອີກເຄື່ອງ.</string>
     <string name="app_connection_enter_manually">ປ້ອນເຊີບເວີເອງ</string>
     <string name="app_connection_scan_pairing_code">ສະແກນລະຫັດຈັບຄູ່</string>
-
-    <!-- Setup steps -->
-    <string name="app_setup_instructions">ໃນຄອມພິວເຕີ, ເປີດ OpenCode ແລ້ວໄປທີ່ ການຕັ້ງຄ່າ → ການຈັບຄູ່ ຫຼື ແລ່ນ opencode pair --remote ໃນສະຖານີ. ຈາກນັ້ນສະແກນລະຫັດດ້ວຍ %1$s ນີ້.</string>
-    <string name="app_setup_install_title">ຍັງບໍ່ມີ OpenCode ເທື່ອບໍ?</string>
-    <string name="app_setup_other_ways_to_install">ວິທີຕິດຕັ້ງອື່ນໆ</string>
-    <string name="app_setup_terminal_title">ຫຼື ແລ່ນຄຳສັ່ງນີ້ໃນສະຖານີ</string>
-    <string name="app_setup_terminal_detail">ໃຊ້ໄດ້ຈາກທຸກເຄືອຂ່າຍ.</string>
-    <string name="app_setup_paste_prompt">ຫຼື ສຳເນົາລິ້ງທີ່ສະແດງອອກມາ ແລ້ວ</string>
-    <string name="app_setup_paste">ວາງ</string>
-    <string name="app_setup_copy_command_description">ສຳເນົາ %1$s</string>
 
     <!-- Saved servers -->
     <string name="app_servers_connecting_description">ກຳລັງເຊື່ອມຕໍ່</string>
@@ -86,6 +75,12 @@
     <string name="app_error_title_pair">ຈັບຄູ່ບໍ່ໄດ້</string>
     <string name="app_error_title_load_sessions">ໂຫຼດເຊດຊັນບໍ່ໄດ້</string>
     <string name="app_error_title_connect">ເຊື່ອມຕໍ່ກັບ %1$s ບໍ່ໄດ້</string>
+    <!-- Title of the onboarding's failure page when the computer didn't answer. %1$s is the computer's name. -->
+    <string name="app_resonance_title_connect">ເຊື່ອມຕໍ່ກັບ %1$s ບໍ່ໄດ້</string>
+    <!-- Stands in for the computer's name in “Couldn’t Connect to Server” when it has none. -->
+    <string name="app_resonance_server_fallback_name">ເຊີບເວີ</string>
+    <!-- Placeholder of the onboarding's server name field before anything is typed. -->
+    <string name="app_resonance_name_prompt">ຊື່</string>
     <string name="app_error_announcement">%1$s. %2$s</string>
 
     <!-- App messages (AppFeature) -->

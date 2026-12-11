@@ -1,54 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Onboarding: Welcome -->
-    <string name="settings_onboarding_get_started">開始使用</string>
-    <string name="settings_onboarding_scan_pairing_code">掃描配對碼</string>
-    <string name="settings_onboarding_other_ways_title">其他連線方式</string>
-    <string name="settings_onboarding_other_ways_terminal_header">在終端機執行此命令</string>
-    <string name="settings_onboarding_other_ways_terminal_footer">會顯示可掃描的配對碼或可貼上的連結，任何網路都能使用。</string>
-    <string name="settings_onboarding_other_ways_paste_link">貼上配對連結</string>
-    <string name="settings_onboarding_other_ways_enter_address">輸入伺服器 URL</string>
-    <string name="settings_onboarding_other_ways_install_header">還沒有 OpenCode？</string>
-    <string name="settings_onboarding_other_ways_install">其他安裝方式</string>
-    <string name="settings_onboarding_command_copy_description">複製 %1$s</string>
-
-    <!-- Onboarding: Welcome scene accessibility labels -->
-    <string name="settings_onboarding_scene_pairing_description">筆電上顯示 OpenCode 配對碼，手機相機正在掃描</string>
-    <string name="settings_onboarding_scene_story_description">有人對著手機口述任務，OpenCode 在筆電上完成任務並擷取螢幕畫面，再將截圖傳回手機</string>
-
-    <!-- Onboarding: Welcome scene, mock website -->
-    <string name="settings_onboarding_site_docs">文件</string>
-    <string name="settings_onboarding_site_headline">開放原始碼的\nAI 程式設計代理程式。</string>
-    <string name="settings_onboarding_site_subhead">Claude、GPT 與 Gemini — 終端機、桌面或手機都能用。</string>
-    <string name="settings_onboarding_site_platforms">macOS 與 Linux</string>
-    <string name="settings_onboarding_site_download_android">下載 Android 版</string>
-    <string name="settings_onboarding_site_couch_ready">坐在沙發上也能用 →</string>
-
-    <!-- Onboarding: Welcome scene, mock desktop app -->
-    <string name="settings_onboarding_desktop_new_session">新增工作階段</string>
-    <string name="settings_onboarding_tool_exploring">正在探索</string>
-    <string name="settings_onboarding_tool_explored">已探索</string>
-    <string name="settings_onboarding_tool_explored_counts">讀取 1 次、搜尋 1 次</string>
-    <string name="settings_onboarding_tool_browser">瀏覽器</string>
-    <string name="settings_onboarding_tool_edit">編輯</string>
-    <string name="settings_onboarding_tool_screenshot">螢幕截圖</string>
-    <string name="settings_onboarding_tool_running_commands">正在執行命令</string>
-    <string name="settings_onboarding_desktop_composer_placeholder">想問什麼都可以，輸入 / 使用命令，@ 加入上下文…</string>
-    <string name="settings_onboarding_desktop_composer_follow_up_placeholder">補充訊息，輸入 / 使用命令，@ 加入上下文…</string>
-    <string name="settings_onboarding_desktop_back_to_app">返回應用程式</string>
-    <string name="settings_onboarding_desktop_pairing_title">配對</string>
-    <string name="settings_onboarding_desktop_pairing_subtitle">將其他裝置連線到這台電腦的 OpenCode 伺服器。</string>
-    <string name="settings_onboarding_desktop_pair_device">配對裝置</string>
-    <string name="settings_onboarding_desktop_pair_device_message">使用另一台裝置上的 OpenCode 應用程式掃描配對碼，或複製連結。</string>
-    <string name="settings_onboarding_desktop_copy_link">複製連結</string>
-    <string name="settings_onboarding_desktop_pair_expires">4:52 後失效 · 產生新碼</string>
-
-    <!-- Onboarding: Welcome scene, mock phone app -->
-    <string name="settings_onboarding_phone_new_session">新增工作階段</string>
-    <string name="settings_onboarding_phone_tool_explored_read_search">已探索：讀取 1 次、搜尋 1 次</string>
-    <string name="settings_onboarding_phone_tool_explored_read">已探索：讀取 1 次</string>
-    <string name="settings_onboarding_phone_message_placeholder">訊息</string>
-
     <!-- What’s New -->
     <string name="settings_whatsnew_developer_updates">開發者更新</string>
     <string name="settings_whatsnew_smaller_changes">小幅變更</string>
@@ -56,28 +7,6 @@
     <string name="settings_whatsnew_options_description">最新消息的選項</string>
     <string name="settings_whatsnew_show_in_drawer">在側邊欄顯示</string>
     <string name="settings_whatsnew_new_state">最新</string>
-
-    <!-- Onboarding: WelcomeCopy -->
-    <string name="settings_onboarding_headline">OpenCode\n隨處可用。</string>
-    <string name="settings_onboarding_headline_spoken">OpenCode 隨處可用。</string>
-    <string name="settings_onboarding_subhead">離開桌前，也能啟動任務、回答問題和檢閱變更。</string>
-    <string name="settings_onboarding_instruction">在電腦上開啟 OpenCode，前往「設定 → 配對」。</string>
-
-    <!-- Onboarding: WelcomeStory, the mock conversation (the reply's backticks mark code) -->
-    <string name="settings_onboarding_story_prompt">新增 Android 下載按鈕，讓我看看</string>
-    <string name="settings_onboarding_story_ship_it">發布吧</string>
-    <string name="settings_onboarding_story_reply">完成：已在首頁的 `Hero.tsx` 加入「下載 Android 版」按鈕。</string>
-    <string name="settings_onboarding_story_title">下載 Android 版</string>
-
-    <!-- Onboarding: Welcome scene, mock desktop settings sidebar -->
-    <string name="settings_onboarding_desktop_nav_preferences">偏好設定</string>
-    <string name="settings_onboarding_desktop_nav_appearance">外觀</string>
-    <string name="settings_onboarding_desktop_nav_notifications">通知</string>
-    <string name="settings_onboarding_desktop_nav_shortcuts">快速鍵</string>
-    <string name="settings_onboarding_desktop_nav_projects">專案</string>
-    <string name="settings_onboarding_desktop_nav_worktrees">工作區</string>
-    <string name="settings_onboarding_desktop_nav_providers">提供者</string>
-    <string name="settings_onboarding_desktop_nav_models">模型</string>
 
     <!-- What’s New: WhatsNewActions -->
     <string name="settings_whatsnew_action_new_session">新增工作階段</string>
@@ -89,4 +18,57 @@
     <string name="settings_whatsnew_action_manage_servers">管理伺服器</string>
     <string name="settings_whatsnew_action_open_page">開啟 %1$s</string>
     <string name="settings_whatsnew_page_servers">伺服器</string>
+    <string name="settings_resonance_clipboard_empty">剪貼簿是空的</string>
+    <string name="settings_resonance_link_problem">請輸入「設定 → 配對」或 opencode pair --remote 提供的完整配對連結。</string>
+    <string name="settings_resonance_title">與電腦配對</string>
+    <string name="settings_resonance_mode_label">OpenCode 執行位置</string>
+    <string name="settings_resonance_mode_desktop">桌面版</string>
+    <string name="settings_resonance_mode_cli">CLI</string>
+    <string name="settings_resonance_desktop_step_open">在電腦上開啟 **OpenCode**</string>
+    <string name="settings_resonance_desktop_step_settings">前往**設定 → 配對**</string>
+    <string name="settings_resonance_desktop_step_pair">點選**配對裝置**</string>
+    <string name="settings_resonance_cli_step_run">在終端機中執行</string>
+    <string name="settings_resonance_cli_step_scan">掃描顯示的 QR 碼</string>
+    <string name="settings_resonance_step">%1$d，%2$s</string>
+    <string name="settings_resonance_copy_command">複製 %1$s</string>
+    <string name="settings_resonance_scan_code">掃描配對碼</string>
+    <string name="settings_resonance_add_manually">手動新增伺服器</string>
+    <string name="settings_resonance_scan_hint">對準電腦上的配對碼</string>
+    <string name="settings_resonance_paste_link">貼上連結</string>
+    <string name="settings_resonance_no_camera_title">沒有可用的相機</string>
+    <string name="settings_resonance_camera_off_title">相機權限已關閉</string>
+    <string name="settings_resonance_camera_off_message">請在「設定」中允許相機權限以掃描配對碼，或改為貼上連結。</string>
+    <string name="settings_resonance_no_camera_message">複製電腦上 `opencode pair --remote` 顯示的連結，然後貼到這裡。</string>
+    <string name="settings_resonance_pairing">配對中…</string>
+    <string name="settings_resonance_connected">已連線至\n%1$s</string>
+    <string name="settings_resonance_failure_title">無法配對</string>
+    <string name="settings_resonance_copy_error_report">複製錯誤報告</string>
+    <string name="settings_resonance_add_server">新增伺服器</string>
+    <string name="settings_resonance_link_header">配對連結</string>
+    <string name="settings_resonance_link_hint">從桌面版的**設定 → 配對**複製，或執行 `opencode pair --remote`。</string>
+    <string name="settings_resonance_name_header">伺服器名稱（選填）</string>
+    <string name="settings_resonance_name_label">伺服器名稱</string>
+    <string name="settings_resonance_paste">貼上</string>
+    <string name="settings_resonance_pasted">已貼上</string>
+    <string name="settings_resonance_connect">連線</string>
+    <string name="settings_resonance_address_header">伺服器 URL</string>
+    <string name="settings_resonance_password_header">密碼（選填）</string>
+    <string name="settings_resonance_hide_password">隱藏密碼</string>
+    <string name="settings_resonance_show_password">顯示密碼</string>
+    <string name="settings_resonance_password_hint">若要查看，請在伺服器的電腦上執行 `opencode service get password`。</string>
+    <string name="settings_resonance_address_problem">請輸入有效的 HTTP 或 HTTPS 伺服器位址。</string>
+    <string name="settings_resonance_no_link_prompt">沒有配對連結？</string>
+    <string name="settings_resonance_enter_address">輸入伺服器 URL</string>
+    <string name="settings_resonance_have_link_prompt">有配對連結？</string>
+    <string name="settings_resonance_use_link">使用配對連結</string>
+    <string name="settings_resonance_username_header">使用者名稱</string>
+    <string name="settings_resonance_headers_header">標頭</string>
+    <string name="settings_resonance_header_name">名稱</string>
+    <string name="settings_resonance_header_name_description">標頭 %1$d 的名稱</string>
+    <string name="settings_resonance_header_value">值</string>
+    <string name="settings_resonance_header_value_description">標頭 %1$d 的值</string>
+    <string name="settings_resonance_header_remove_description">移除標頭 %1$d</string>
+    <string name="settings_resonance_header_add">新增標頭</string>
+    <string name="settings_resonance_headers_detail">隨每個要求傳送，供伺服器前端的代理服務（如 Cloudflare Access）使用。</string>
+    <string name="settings_resonance_pair">配對</string>
 </resources>

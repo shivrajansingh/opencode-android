@@ -7,6 +7,8 @@
 
     <!-- Appearance › Themes -->
     <string name="settings_themes_title">Θέματα</string>
+    <string name="settings_themes_search_placeholder">Αναζήτηση θεμάτων</string>
+    <string name="settings_themes_no_matches">Δεν βρέθηκαν αντίστοιχα θέματα</string>
     <string name="settings_themes_preview_description">Προεπισκόπηση καταγραφής συνομιλίας</string>
     <string name="settings_themes_preview_user_message">Βοήθησέ με να βελτιώσω την οθόνη της συνεδρίας. Δείξε μου τι βρίσκεις και εξήγησε τις αλλαγές.</string>
     <string name="settings_themes_preview_reply">Βρήκα το πρόβλημα διάταξης στο %1$s. Η καταγραφή συνομιλίας και η σύνταξη μοιράζονται το διαθέσιμο ύψος, οπότε το πληκτρολόγιο είναι μια καλή δοκιμή αντοχής.</string>
@@ -50,29 +52,41 @@
 
     <!-- Notifications -->
     <string name="settings_notifications_title">Ειδοποιήσεις</string>
-    <string name="settings_notifications_device_header">Αυτό το %1$s</string>
-    <string name="settings_notifications_device_footer">Οι ειδοποιήσεις περνούν από έναν ενδιάμεσο διακομιστή που δεν αποθηκεύει τίποτα. Μόνο οι συνεδρίες που ξεκινούν σε αυτό το %1$s στέλνουν ειδοποιήσεις εδώ.</string>
-    <string name="settings_notifications_allow">Να επιτρέπονται οι ειδοποιήσεις</string>
+    <string name="settings_notifications_notify_about">Ειδοποίηση για</string>
+    <string name="settings_notifications_level_all">Τα πάντα</string>
+    <string name="settings_notifications_level_attention">Μόνο όταν με χρειάζεται</string>
+    <string name="settings_notifications_off_footer">Λάβετε ειδοποίηση όταν μια συνεδρία ολοκληρωθεί, κάνει μια ερώτηση ή χρειαστεί άδεια.</string>
+    <string name="settings_notifications_blocked_footer">Οι ειδοποιήσεις για το OpenCode είναι απενεργοποιημένες στις ρυθμίσεις του Android.</string>
+    <string name="settings_notifications_unsupported_footer">Αυτός ο διακομιστής δεν υποστηρίζει ειδοποιήσεις. Ενημερώστε το OpenCode στον υπολογιστή σας.</string>
     <string name="settings_notifications_open_android_settings">Άνοιγμα ρυθμίσεων Android</string>
-    <string name="settings_notifications_turn_on">Ενεργοποίηση ειδοποιήσεων</string>
-    <string name="settings_notifications_server_header">Διακομιστής</string>
-    <string name="settings_notifications_set_up_footer">Ανοίγει μια συνεδρία που ζητά από το OpenCode να εγκαταστήσει την προσθήκη. Στείλτε το μήνυμα και ελέγξτε ξανά.</string>
-    <string name="settings_notifications_plugin_needed_footer">Ο διακομιστής χρειάζεται την προσθήκη ειδοποιήσεων του OpenCode.</string>
-    <string name="settings_notifications_notify_plugin">Προσθήκη ειδοποιήσεων</string>
-    <string name="settings_notifications_plugin_installed">Εγκατεστημένη</string>
-    <string name="settings_notifications_plugin_not_running">Δεν εκτελείται</string>
-    <string name="settings_notifications_plugin_not_installed">Δεν έχει εγκατασταθεί</string>
-    <string name="settings_notifications_plugin_check_failed">Αδυναμία ελέγχου κατάστασης</string>
-    <string name="settings_notifications_set_up">Ρύθμιση με το OpenCode</string>
-    <string name="settings_notifications_check_again">Νέος έλεγχος</string>
 
     <!-- Sessions -->
     <string name="settings_sessions_title">Συνεδρίες</string>
     <string name="settings_sessions_composer_header">Σύνταξη</string>
     <string name="settings_sessions_return_key_sends">Αποστολή με Enter</string>
+    <string name="settings_sessions_dictation">Υπαγόρευση</string>
+    <string name="settings_sessions_transcript_header">Καταγραφή συνομιλίας</string>
+    <string name="settings_sessions_verbosity">Επίπεδο λεπτομέρειας</string>
+    <string name="settings_sessions_verbosity_low">Χαμηλό</string>
+    <string name="settings_sessions_verbosity_medium">Μεσαίο</string>
+    <string name="settings_sessions_verbosity_high">Υψηλό</string>
+    <string name="settings_sessions_verbosity_low_summary">Οι κλήσεις εργαλείων συμπτύσσονται σε μία γραμμή.</string>
+    <string name="settings_sessions_verbosity_medium_summary">Κάθε κλήση εργαλείου έχει τη δική της γραμμή.</string>
+    <string name="settings_sessions_verbosity_high_summary">Εμφανίζονται επίσης λεπτομέρειες για εντολές κελύφους, επεξεργασίες και σκέψεις.</string>
+    <string name="settings_sessions_show_thinking">Εμφάνιση σκέψης</string>
     <string name="settings_sessions_new_sessions_header">Νέες συνεδρίες</string>
     <string name="settings_sessions_server_default">Προεπιλογή διακομιστή</string>
     <string name="settings_sessions_default_agent">Προεπιλεγμένος πράκτορας</string>
+    <string name="settings_sessions_list_header">Λίστα συνεδριών</string>
+    <string name="settings_sessions_group_by">Ομαδοποίηση κατά</string>
+    <string name="settings_sessions_open_sessions">Ανοιχτές συνεδρίες</string>
+    <string name="settings_sessions_open_sessions_footer">Η επιλογή «Ανοιχτές συνεδρίες» διατηρεί τις συνεδρίες που ανοίγετε στην κορυφή της λίστας μέχρι να τις κλείσετε.</string>
+    <string name="settings_sessions_servers_header">Εμφάνιση συνεδριών από</string>
+    <string name="settings_sessions_servers_footer">Η λίστα συνεδριών εμφανίζει επίσης συνεδρίες από τους άλλους διακομιστές σας. Αν ανοίξετε μία, γίνεται εναλλαγή στον διακομιστή της.</string>
+    <plurals name="settings_sessions_servers_show_all">
+        <item quantity="one">Εμφάνιση του %1$d διακομιστή</item>
+        <item quantity="other">Εμφάνιση όλων των %1$d διακομιστών</item>
+    </plurals>
 
     <!-- Shared values -->
     <string name="settings_value_on">Ενεργό</string>
@@ -126,6 +140,7 @@
     <!-- Voice › API Key -->
     <string name="settings_voice_account_title">Ο λογαριασμός σας OpenAI</string>
     <string name="settings_voice_account_place">Σε αυτό το κινητό</string>
+    <string name="settings_voice_account_place_tablet">Σε αυτό το τάμπλετ</string>
     <string name="settings_voice_account_key_footer">Οι κλήσεις χρησιμοποιούν τον λογαριασμό σας OpenAI αντί για διακομιστή.</string>
     <string name="settings_voice_account_use_for_calls">Χρήση για κλήσεις</string>
 

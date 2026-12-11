@@ -14,7 +14,7 @@ Each module has its English text in `src/main/res/values/`:
 | `server/…/strings.xml` | Connection and server error messages |
 | `app/…/strings.xml` | The connection screen and server form |
 | `feature/<name>/…/strings.xml` | That feature's screens |
-| `feature/settings/…/strings_onboarding.xml` | The welcome screens and the What’s New page |
+| `feature/settings/…/strings_onboarding.xml` | The onboarding and the What’s New page |
 | `feature/settings/…/strings_whatsnew_entries.xml` | Every What’s New entry |
 
 `python3 scripts/translations.py` lists every file.

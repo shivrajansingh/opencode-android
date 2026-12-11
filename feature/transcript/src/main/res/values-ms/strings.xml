@@ -100,6 +100,7 @@
 
     <!-- Message menus -->
     <string name="transcript_message_select">Pilih</string>
+    <string name="transcript_goal_label">Matlamat</string>
     <string name="transcript_pending_send_now">Hantar sekarang</string>
     <string name="transcript_pending_move_to_queue">Alih ke baris gilir</string>
     <string name="transcript_message_revert_to_here">Kembalikan mesej</string>
@@ -130,6 +131,11 @@
     <string name="transcript_tool_search">cari %1$s</string>
     <string name="transcript_tool_search_quoted">cari “%1$s”</string>
     <string name="transcript_tool_group_updates">Kemas kini</string>
+    <string name="transcript_thought">Pemikiran</string>
+    <string name="transcript_thinking">Berfikir</string>
+    <plurals name="transcript_thought_count">
+        <item quantity="other">%1$d pemikiran</item>
+    </plurals>
     <plurals name="transcript_tool_group_used">
         <item quantity="other">Menggunakan %1$d alat</item>
     </plurals>

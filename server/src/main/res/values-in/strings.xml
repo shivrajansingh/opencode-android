@@ -34,7 +34,6 @@
     <string name="server_run_error_rate_limit">Batas laju tercapai</string>
     <string name="server_run_error_quota">Batas penggunaan tercapai</string>
     <string name="server_run_error_auth">Penyedia menolak kuncinya</string>
-    <string name="server_run_error_context_overflow">Sesi terlalu panjang untuk model ini</string>
     <string name="server_run_error_invalid_request">Penyedia menolak permintaan</string>
     <string name="server_run_error_overloaded">Model kelebihan beban</string>
     <string name="server_run_error_internal">Penyedia mengalami masalah</string>
@@ -44,6 +43,14 @@
     <string name="server_run_error_unavailable">Model ini tidak tersedia</string>
     <string name="server_run_error_unsupported_operation">Model ini tidak bisa melakukannya</string>
     <string name="server_run_error_tool_execution">Alat gagal dan proses berhenti</string>
+    <string name="server_run_error_free_limit">Anda telah menghabiskan pesan gratis hari ini.</string>
+    <string name="server_run_error_free_limit_reset">Anda telah menghabiskan pesan gratis hari ini. Diatur ulang pada %1$s.</string>
+    <string name="server_run_error_go_limit">Anda telah mencapai batas penggunaan OpenCode Go.</string>
+    <string name="server_run_error_go_limit_reset">Anda telah mencapai batas penggunaan OpenCode Go. Diatur ulang pada %1$s.</string>
+    <string name="server_run_error_budget_limit">Anggaran ruang kerja tercapai · model berbayar dijeda hingga diatur ulang · model gratis tetap berfungsi</string>
+    <string name="server_run_error_budget_limit_reset">Anggaran ruang kerja tercapai · model berbayar dijeda hingga %1$s · model gratis tetap berfungsi</string>
+    <string name="server_run_error_model_budget_limit">Anggaran model tercapai · model ini dijeda hingga diatur ulang</string>
+    <string name="server_run_error_model_budget_limit_reset">Anggaran model tercapai · model ini dijeda hingga %1$s</string>
     <string name="server_run_error_other">Proses berhenti karena kesalahan</string>
     <string name="server_run_retry_in_seconds">%1$s · mencoba ulang dalam %2$d dtk</string>
     <string name="server_run_retry_now">%1$s · mencoba ulang</string>
@@ -101,7 +108,6 @@
     <!-- LiveConnection.kt -->
     <string name="server_error_pairing_expired">Kode pemasangan ini sudah kedaluwarsa atau sudah digunakan. Jalankan `opencode pair --remote` lagi.</string>
     <string name="server_error_pairing_unsupported">Server ini tidak mendukung tautan pemasangan. Perbarui OpenCode di komputer Anda, atau masukkan server secara manual.</string>
-    <string name="server_error_notification_previews_need_https">Pratinjau notifikasi terenkripsi memerlukan koneksi server HTTPS.</string>
 
     <!-- LiveEvents.kt, LiveTransport.kt, LiveFiles.kt, MediaReferenceFetch.kt, SharedEvents.kt -->
     <string name="server_error_invalid_url">Masukkan URL server HTTP atau HTTPS yang valid.</string>
@@ -109,6 +115,7 @@
     <string name="server_error_http_status">Server mengembalikan HTTP %1$d.</string>
     <string name="server_error_event_stream_http">Aliran event mengembalikan HTTP %1$d.</string>
     <string name="server_error_event_stream_oversized_frame">Aliran event mengirim bingkai yang terlalu besar.</string>
+    <string name="server_error_response_too_large">Respons server terlalu besar untuk perangkat ini.</string>
     <string name="server_error_event_stream_ended">Aliran event berakhir.</string>
     <string name="server_error_event_stream_server_failure">Aliran event melaporkan kegagalan server.</string>
     <string name="server_tool_failed">Alat gagal</string>
@@ -117,7 +124,6 @@
     <!-- LiveFamily.kt, LiveSessions.kt, OpenCodeReadCache.kt -->
     <string name="server_error_load_projects_and_sessions">Gagal memuat proyek dan sesi</string>
     <string name="server_error_load_session_family">Gagal memuat keluarga sesi</string>
-    <string name="server_error_update_session">Gagal memperbarui sesi</string>
     <string name="server_error_load_session_ancestry">Gagal memuat silsilah sesi aktif</string>
 
     <!-- LiveRequests.kt: a question settled elsewhere -->

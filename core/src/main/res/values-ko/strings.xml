@@ -9,18 +9,23 @@
 
     <!-- Text field -->
     <string name="core_text_field_invalid_input_description">잘못된 입력</string>
+    <!-- Session list grouping -->
+    <string name="core_session_list_grouping_none_title">없음</string>
+    <string name="core_session_list_grouping_date_title">날짜</string>
+    <string name="core_session_list_grouping_project_title">프로젝트</string>
     <!-- Experimental features -->
     <string name="core_experiment_agent_selection_title">에이전트 선택</string>
     <string name="core_experiment_hide_models_title">사용하지 않는 모델 숨기기</string>
+    <string name="core_experiment_auto_accept_permissions_title">권한 자동 수락</string>
     <string name="core_experiment_background_call_intent_title">백그라운드 통화 단축키</string>
     <string name="core_experiment_voice_session_delegator_title">OpenCode 세션 위임</string>
     <string name="core_experiment_share_screen_with_agents_title">에이전트와 화면 공유</string>
     <string name="core_experiment_inbox_sidebar_title">받은 편지함 사이드바</string>
+    <string name="core_experiment_session_list_title">세션 목록 옵션</string>
     <string name="core_experiment_session_live_activity_title">세션 실시간 업데이트</string>
     <string name="core_experiment_sound_effects_title">효과음</string>
     <string name="core_experiment_server_address_links_title">서버 URL로 링크 열기</string>
     <string name="core_experiment_in_app_browser_title">앱 내 브라우저</string>
-    <string name="core_experiment_welcome_preview_title">환영 화면 미리보기</string>
     <string name="core_experiment_since_you_left_title">자리를 비운 동안</string>
     <string name="core_experiment_session_switcher_title">세션 전환</string>
     <string name="core_experiment_server_title_switch_title">제목으로 전환</string>

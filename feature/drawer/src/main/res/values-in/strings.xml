@@ -45,6 +45,12 @@
     <!-- Section headers, shortcut rows and list footer -->
     <string name="drawer_section_pinned">Disematkan</string>
     <string name="drawer_section_recents">Terbaru</string>
+    <string name="drawer_section_open">Terbuka</string>
+    <string name="drawer_section_today">Hari ini</string>
+    <string name="drawer_section_older">Lebih lama</string>
+    <string name="drawer_show_all">Tampilkan semua</string>
+    <string name="drawer_all_projects">Semua proyek</string>
+    <string name="drawer_new_session_in_project">Sesi baru di %1$s</string>
     <plurals name="drawer_catch_up_session_count">
         <item quantity="other">%1$d sesi</item>
     </plurals>
@@ -77,6 +83,8 @@
 
     <!-- Drawer button -->
     <string name="drawer_button_open_sessions_description">Buka sesi</string>
+    <string name="drawer_button_hide_sidebar_description">Sembunyikan panel samping</string>
+    <string name="drawer_button_show_sidebar_description">Tampilkan panel samping</string>
     <string name="drawer_button_attention_state">Ada sesi yang perlu masukan Anda</string>
     <string name="drawer_button_unread_state">Sesi belum dibaca</string>
 
@@ -125,8 +133,6 @@
     <string name="drawer_row_unsent_sending_state">Mengirim</string>
 
     <!-- Errors -->
-    <string name="drawer_notifications_request_error">Gagal meminta izin. Coba lagi.</string>
-    <string name="drawer_notifications_open_settings_error">Gagal membuka pengaturan. Buka pengaturan Android dan pilih Notifikasi → OpenCode.</string>
     <string name="drawer_delete_session_error">Gagal menghapus “%1$s”</string>
     <plurals name="drawer_delete_sessions_error">
         <item quantity="other">Gagal menghapus %1$d sesi</item>
@@ -159,4 +165,9 @@
     <!-- Appearance settings transcript preview -->
     <string name="drawer_appearance_preview_user_text">Bantu saya memperbaiki layar sesi. Tunjukkan temuan Anda dan jelaskan perubahannya.</string>
     <string name="drawer_appearance_preview_assistant_text">Saya menemukan masalah tata letak di `SessionView.swift`. Transkrip dan kolom pesan berbagi ruang vertikal yang tersedia, jadi keyboard berguna untuk menguji batas tata letaknya.</string>
+    <string name="drawer_appearance_preview_changes_heading">Yang akan saya ubah</string>
+    <string name="drawer_appearance_preview_change_composer">Jaga kolom pesan tetap di atas keyboard.</string>
+    <string name="drawer_appearance_preview_change_scroll">Tahan posisi gulir saat teks masuk.</string>
+    <string name="drawer_appearance_preview_change_tools">Buat **progres alat** mudah dibaca.</string>
+    <string name="drawer_notifications_change_error">Gagal mengubah notifikasi. Coba lagi.</string>
 </resources>

@@ -7,6 +7,8 @@
 
     <!-- Appearance › Themes -->
     <string name="settings_themes_title">Сэдвүүд</string>
+    <string name="settings_themes_search_placeholder">Сэдэв хайх</string>
+    <string name="settings_themes_no_matches">Тохирох сэдэв алга</string>
     <string name="settings_themes_preview_description">Ярианы бичвэрийг урьдчилан харах</string>
     <string name="settings_themes_preview_user_message">Сессийн дэлгэцийг сайжруулахад туслаач. Олсон зүйлээ харуулж, өөрчлөлтүүдийг тайлбарлаарай.</string>
     <string name="settings_themes_preview_reply">%1$s дотроос байрлалын алдааг оллоо. Ярианы бичвэр, мессеж бичих хэсэг хоёр дэлгэцийн өндрийг хувааж ашигладаг тул гар нээж шалгах нь үр дүнтэй.</string>
@@ -50,29 +52,41 @@
 
     <!-- Notifications -->
     <string name="settings_notifications_title">Мэдэгдэл</string>
-    <string name="settings_notifications_device_header">Энэ %1$s</string>
-    <string name="settings_notifications_device_footer">Мэдэгдэл нь юу ч хадгалдаггүй дамжуулагчаар дамжина. Зөвхөн энэ %1$s дээр эхлүүлсэн сессүүдийн мэдэгдэл энд ирнэ.</string>
-    <string name="settings_notifications_allow">Мэдэгдэл зөвшөөрөх</string>
+    <string name="settings_notifications_notify_about">Мэдэгдэх зүйлс</string>
+    <string name="settings_notifications_level_all">Бүх зүйл</string>
+    <string name="settings_notifications_level_attention">Зөвхөн миний оролцоо хэрэгтэй үед</string>
+    <string name="settings_notifications_off_footer">Сесс дуусах, асуулт асуух эсвэл зөвшөөрөл хэрэгтэй үед мэдэгдэл авна.</string>
+    <string name="settings_notifications_blocked_footer">Android-ын тохиргоонд OpenCode-ийн мэдэгдэл унтраалттай байна.</string>
+    <string name="settings_notifications_unsupported_footer">Энэ сервер мэдэгдэл дэмждэггүй. Компьютер дээрээ OpenCode-ийг шинэчилнэ үү.</string>
     <string name="settings_notifications_open_android_settings">Android тохиргоог нээх</string>
-    <string name="settings_notifications_turn_on">Мэдэгдэл асаах</string>
-    <string name="settings_notifications_server_header">Сервер</string>
-    <string name="settings_notifications_set_up_footer">OpenCode-оор нэмэлт суулгуулах хүсэлттэй сесс нээнэ. Хүсэлтийг илгээгээд дахин шалгана уу.</string>
-    <string name="settings_notifications_plugin_needed_footer">Серверт OpenCode мэдэгдлийн нэмэлт хэрэгтэй.</string>
-    <string name="settings_notifications_notify_plugin">Мэдэгдлийн нэмэлт</string>
-    <string name="settings_notifications_plugin_installed">Суулгасан</string>
-    <string name="settings_notifications_plugin_not_running">Ажиллаагүй байна</string>
-    <string name="settings_notifications_plugin_not_installed">Суулгаагүй</string>
-    <string name="settings_notifications_plugin_check_failed">Төлөвийг шалгаж чадсангүй</string>
-    <string name="settings_notifications_set_up">OpenCode-оор тохируулах</string>
-    <string name="settings_notifications_check_again">Дахин шалгах</string>
 
     <!-- Sessions -->
     <string name="settings_sessions_title">Хурал</string>
     <string name="settings_sessions_composer_header">Мессеж бичих хэсэг</string>
     <string name="settings_sessions_return_key_sends">Return товчоор илгээх</string>
+    <string name="settings_sessions_dictation">Дуугаар бичих</string>
+    <string name="settings_sessions_transcript_header">Ярианы бичвэр</string>
+    <string name="settings_sessions_verbosity">Дэлгэрэнгүйн түвшин</string>
+    <string name="settings_sessions_verbosity_low">Бага</string>
+    <string name="settings_sessions_verbosity_medium">Дунд</string>
+    <string name="settings_sessions_verbosity_high">Өндөр</string>
+    <string name="settings_sessions_verbosity_low_summary">Хэрэгслийн дуудлагууд нэг мөрөнд хураагдана.</string>
+    <string name="settings_sessions_verbosity_medium_summary">Хэрэгслийн дуудлага бүр тусдаа мөрөнд харагдана.</string>
+    <string name="settings_sessions_verbosity_high_summary">Shell тушаал, засвар болон бодлын дэлгэрэнгүй мөн харагдана.</string>
+    <string name="settings_sessions_show_thinking">Бодолтыг харуулах</string>
     <string name="settings_sessions_new_sessions_header">Шинэ сессүүд</string>
     <string name="settings_sessions_server_default">Серверийн өгөгдмөл</string>
     <string name="settings_sessions_default_agent">Өгөгдмөл агент</string>
+    <string name="settings_sessions_list_header">Сессийн жагсаалт</string>
+    <string name="settings_sessions_group_by">Бүлэглэх</string>
+    <string name="settings_sessions_open_sessions">Нээлттэй сессүүд</string>
+    <string name="settings_sessions_open_sessions_footer">Нээлттэй сессүүд нь таны нээсэн сессүүдийг хаах хүртэл жагсаалтын эхэнд байлгана.</string>
+    <string name="settings_sessions_servers_header">Сесс харуулах серверүүд</string>
+    <string name="settings_sessions_servers_footer">Сессийн жагсаалтад таны бусад серверийн сессүүд мөн харагдана. Аль нэгийг нь нээхэд тухайн сервер рүү шилжинэ.</string>
+    <plurals name="settings_sessions_servers_show_all">
+        <item quantity="one">Бүх %1$d серверийг харуулах</item>
+        <item quantity="other">Бүх %1$d серверийг харуулах</item>
+    </plurals>
 
     <!-- Shared values -->
     <string name="settings_value_on">Асаалттай</string>
@@ -126,6 +140,7 @@
     <!-- Voice › API Key -->
     <string name="settings_voice_account_title">Таны OpenAI бүртгэл</string>
     <string name="settings_voice_account_place">Энэ утсан дээр</string>
+    <string name="settings_voice_account_place_tablet">Энэ таблет дээр</string>
     <string name="settings_voice_account_key_footer">Дуудлагад серверийн оронд таны OpenAI бүртгэлийг ашиглана.</string>
     <string name="settings_voice_account_use_for_calls">Дуудлагад ашиглах</string>
 

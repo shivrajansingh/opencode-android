@@ -40,7 +40,6 @@
     <string name="server_run_error_rate_limit">Tíðnimörkum náð</string>
     <string name="server_run_error_quota">Notkunarhámarki náð</string>
     <string name="server_run_error_auth">Þjónustuveitan hafnaði lyklinum</string>
-    <string name="server_run_error_context_overflow">Setan er of löng fyrir þetta líkan</string>
     <string name="server_run_error_invalid_request">Þjónustuveitan hafnaði beiðninni</string>
     <string name="server_run_error_overloaded">Of mikið álag er á líkaninu</string>
     <string name="server_run_error_internal">Vandamál kom upp hjá þjónustuveitunni</string>
@@ -50,6 +49,14 @@
     <string name="server_run_error_unavailable">Þetta líkan er ekki tiltækt</string>
     <string name="server_run_error_unsupported_operation">Þetta líkan getur ekki gert það</string>
     <string name="server_run_error_tool_execution">Verkfæri brást og keyrslan stöðvaðist</string>
+    <string name="server_run_error_free_limit">Þú hefur notað ókeypis skilaboð dagsins.</string>
+    <string name="server_run_error_free_limit_reset">Þú hefur notað ókeypis skilaboð dagsins. Þau endurstillast %1$s.</string>
+    <string name="server_run_error_go_limit">Þú hefur náð notkunarhámarkinu þínu í OpenCode Go.</string>
+    <string name="server_run_error_go_limit_reset">Þú hefur náð notkunarhámarkinu þínu í OpenCode Go. Það endurstillist %1$s.</string>
+    <string name="server_run_error_budget_limit">Fjárhagsáætlun vinnusvæðis náð · greidd líkön í hléi þar til hún endurstillist · ókeypis líkön virka enn</string>
+    <string name="server_run_error_budget_limit_reset">Fjárhagsáætlun vinnusvæðis náð · greidd líkön í hléi til %1$s · ókeypis líkön virka enn</string>
+    <string name="server_run_error_model_budget_limit">Fjárhagsáætlun líkans náð · þetta líkan er í hléi þar til hún endurstillist</string>
+    <string name="server_run_error_model_budget_limit_reset">Fjárhagsáætlun líkans náð · þetta líkan er í hléi til %1$s</string>
     <string name="server_run_error_other">Keyrslan stöðvaðist vegna villu</string>
     <string name="server_run_retry_in_seconds">%1$s · reynir aftur eftir %2$d s</string>
     <string name="server_run_retry_now">%1$s · reynir aftur</string>
@@ -107,7 +114,6 @@
     <!-- LiveConnection.kt -->
     <string name="server_error_pairing_expired">Þessi pörunarkóði er útrunninn eða hefur þegar verið notaður. Keyrðu `opencode pair --remote` aftur.</string>
     <string name="server_error_pairing_unsupported">Þessi netþjónn styður ekki pörunartengla. Uppfærðu OpenCode á tölvunni eða sláðu inn netþjóninn handvirkt.</string>
-    <string name="server_error_notification_previews_need_https">Dulkóðuð forskoðun tilkynninga krefst HTTPS-tengingar við netþjón.</string>
 
     <!-- LiveEvents.kt, LiveTransport.kt, LiveFiles.kt, MediaReferenceFetch.kt, SharedEvents.kt -->
     <string name="server_error_invalid_url">Sláðu inn gilt HTTP- eða HTTPS-veffang netþjóns.</string>
@@ -115,6 +121,7 @@
     <string name="server_error_http_status">Netþjónninn skilaði HTTP %1$d.</string>
     <string name="server_error_event_stream_http">Atburðastraumurinn skilaði HTTP %1$d.</string>
     <string name="server_error_event_stream_oversized_frame">Atburðastraumurinn sendi of stóran ramma.</string>
+    <string name="server_error_response_too_large">Svar netþjónsins er of stórt fyrir þetta tæki.</string>
     <string name="server_error_event_stream_ended">Atburðastraumnum lauk.</string>
     <string name="server_error_event_stream_server_failure">Atburðastraumurinn tilkynnti bilun í netþjóni.</string>
     <string name="server_tool_failed">Verkfæri mistókst</string>
@@ -123,7 +130,6 @@
     <!-- LiveFamily.kt, LiveSessions.kt, OpenCodeReadCache.kt -->
     <string name="server_error_load_projects_and_sessions">Ekki tókst að hlaða verkefnum og setum</string>
     <string name="server_error_load_session_family">Ekki tókst að hlaða tengdum setum</string>
-    <string name="server_error_update_session">Ekki tókst að uppfæra setuna</string>
     <string name="server_error_load_session_ancestry">Ekki tókst að hlaða upprunakeðju virku setunnar</string>
 
     <!-- LiveRequests.kt: a question settled elsewhere -->

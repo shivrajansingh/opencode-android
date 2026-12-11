@@ -68,10 +68,26 @@ class RunErrorTests {
         assertEquals(Action.SwitchModel, error("provider.auth").action)
         assertEquals(Action.Edit, error("provider.invalid-request", "Bad tool schema").action)
         assertEquals(Action.Compact, error("provider.invalid-request", "This model's maximum context length is 200000 tokens").action)
-        assertEquals("The model is overloaded", error("provider.internal", "Overloaded", status = 529).line)
-        assertEquals("The provider had a problem", error("provider.internal", "Internal server error", status = 500).line)
+        assertEquals("The model is overloaded", error("provider.internal", status = 529).line())
+        assertEquals("Internal server error", error("provider.internal", "Internal server error", status = 500).line())
         assertEquals(Action.TryAgain, error("provider.timeout").action)
-        assertEquals("The run stopped with an error", error("something.new").line)
+        assertEquals("The run stopped with an error", error("something.new").line())
+        assertEquals("Agent not found: review", error("unknown", "Agent not found: review").line())
+        assertEquals(
+            "overloaded_error: Overloaded",
+            error("provider.internal", """Error: {"type":"error","error":{"type":"overloaded_error","message":"Overloaded"}}""").line(),
+        )
+        assertEquals(Action.SwitchModel, error("provider.free-limit").action)
+        assertEquals("You’ve used today’s free messages.", error("provider.free-limit", "Free usage limit reached.").line())
+        assertEquals(
+            "You’ve used today’s free messages. They reset at 12:56 AM.",
+            error("provider.free-limit", "Free usage limit reached.").line(resetTime = "12:56 AM"),
+        )
         assertTrue(error("permission.rejected").isStop)
+    }
+
+    @Test fun theMessageUpToItsFirstColonIsItsTitle() {
+        assertEquals(listOf(0 to 17), runErrorText("overloaded_error: Overloaded").spanStyles.map { it.start to it.end })
+        assertEquals(emptyList<Pair<Int, Int>>(), runErrorText("See https://opencode.ai/go").spanStyles.map { it.start to it.end })
     }
 }

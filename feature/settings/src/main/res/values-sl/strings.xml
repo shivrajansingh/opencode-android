@@ -7,6 +7,8 @@
 
     <!-- Appearance › Themes -->
     <string name="settings_themes_title">Teme</string>
+    <string name="settings_themes_search_placeholder">Išči teme</string>
+    <string name="settings_themes_no_matches">Ni ustreznih tem</string>
     <string name="settings_themes_preview_description">Predogled prepisa</string>
     <string name="settings_themes_preview_user_message">Pomagaj mi izboljšati zaslon seje. Pokaži, kaj najdeš, in pojasni spremembe.</string>
     <string name="settings_themes_preview_reply">V %1$s sem našel težavo s postavitvijo. Prepis in urejevalnik sporočil si delita razpoložljivo višino, zato je tipkovnica dober preizkus.</string>
@@ -52,29 +54,43 @@
 
     <!-- Notifications -->
     <string name="settings_notifications_title">Obvestila</string>
-    <string name="settings_notifications_device_header">Ta %1$s</string>
-    <string name="settings_notifications_device_footer">Obvestila potujejo prek posrednika, ki ničesar ne shranjuje. Na napravo %1$s prihajajo le obvestila sej, začetih na njej.</string>
-    <string name="settings_notifications_allow">Dovoli obvestila</string>
+    <string name="settings_notifications_notify_about">Obveščaj o</string>
+    <string name="settings_notifications_level_all">Vse</string>
+    <string name="settings_notifications_level_attention">Samo, ko me potrebuje</string>
+    <string name="settings_notifications_off_footer">Prejmite obvestilo, ko se seja konča, postavi vprašanje ali potrebuje dovoljenje.</string>
+    <string name="settings_notifications_blocked_footer">Obvestila za OpenCode so v nastavitvah sistema Android izklopljena.</string>
+    <string name="settings_notifications_unsupported_footer">Ta strežnik ne podpira obvestil. Posodobite OpenCode na svojem računalniku.</string>
     <string name="settings_notifications_open_android_settings">Odpri nastavitve Androida</string>
-    <string name="settings_notifications_turn_on">Vklopi obvestila</string>
-    <string name="settings_notifications_server_header">Strežnik</string>
-    <string name="settings_notifications_set_up_footer">Odpre sejo s pozivom, naj OpenCode namesti vtičnik. Pošlji ga in nato znova preveri.</string>
-    <string name="settings_notifications_plugin_needed_footer">Strežnik potrebuje vtičnik OpenCode notify.</string>
-    <string name="settings_notifications_notify_plugin">Vtičnik za obvestila</string>
-    <string name="settings_notifications_plugin_installed">Nameščen</string>
-    <string name="settings_notifications_plugin_not_running">Ne deluje</string>
-    <string name="settings_notifications_plugin_not_installed">Ni nameščen</string>
-    <string name="settings_notifications_plugin_check_failed">Stanja ni bilo mogoče preveriti</string>
-    <string name="settings_notifications_set_up">Nastavi z OpenCode</string>
-    <string name="settings_notifications_check_again">Preveri znova</string>
 
     <!-- Sessions -->
     <string name="settings_sessions_title">Seje</string>
     <string name="settings_sessions_composer_header">Urejevalnik sporočil</string>
     <string name="settings_sessions_return_key_sends">Pošlji s tipko Enter</string>
+    <string name="settings_sessions_dictation">Narekovanje</string>
+    <string name="settings_sessions_transcript_header">Prepis</string>
+    <string name="settings_sessions_verbosity">Podrobnost</string>
+    <string name="settings_sessions_verbosity_low">Nizka</string>
+    <string name="settings_sessions_verbosity_medium">Srednja</string>
+    <string name="settings_sessions_verbosity_high">Visoka</string>
+    <string name="settings_sessions_verbosity_low_summary">Klici orodij se strnejo v eno vrstico.</string>
+    <string name="settings_sessions_verbosity_medium_summary">Vsak klic orodja ima svojo vrstico.</string>
+    <string name="settings_sessions_verbosity_high_summary">Prikažejo se tudi podrobnosti ukazov lupine, urejanj in misli.</string>
+    <string name="settings_sessions_show_thinking">Prikaži razmišljanje</string>
     <string name="settings_sessions_new_sessions_header">Nove seje</string>
     <string name="settings_sessions_server_default">Privzeto za strežnik</string>
     <string name="settings_sessions_default_agent">Privzeti agent</string>
+    <string name="settings_sessions_list_header">Seznam sej</string>
+    <string name="settings_sessions_group_by">Združi po</string>
+    <string name="settings_sessions_open_sessions">Odprte seje</string>
+    <string name="settings_sessions_open_sessions_footer">Možnost Odprte seje obdrži seje, ki jih odprete, na vrhu seznama, dokler jih ne zaprete.</string>
+    <string name="settings_sessions_servers_header">Prikaži seje s strežnikov</string>
+    <string name="settings_sessions_servers_footer">Seznam sej prikazuje tudi seje z vaših drugih strežnikov. Če katero odprete, preklopite na njen strežnik.</string>
+    <plurals name="settings_sessions_servers_show_all">
+        <item quantity="one">Prikaži %1$d strežnik</item>
+        <item quantity="two">Prikaži vse strežnike (%1$d)</item>
+        <item quantity="few">Prikaži vse %1$d strežnike</item>
+        <item quantity="other">Prikaži vseh %1$d strežnikov</item>
+    </plurals>
 
     <!-- Shared values -->
     <string name="settings_value_on">Vklopljeno</string>
@@ -130,6 +146,7 @@
     <!-- Voice › API Key -->
     <string name="settings_voice_account_title">Vaš račun OpenAI</string>
     <string name="settings_voice_account_place">Na tem telefonu</string>
+    <string name="settings_voice_account_place_tablet">Na tej tablici</string>
     <string name="settings_voice_account_key_footer">Klici uporabljajo vaš račun OpenAI namesto strežnika.</string>
     <string name="settings_voice_account_use_for_calls">Uporabi za klice</string>
 

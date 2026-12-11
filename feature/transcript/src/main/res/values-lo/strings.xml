@@ -100,6 +100,7 @@
 
     <!-- Message menus -->
     <string name="transcript_message_select">ເລືອກ</string>
+    <string name="transcript_goal_label">ເປົ້າໝາຍ</string>
     <string name="transcript_pending_send_now">ສົ່ງຕອນນີ້</string>
     <string name="transcript_pending_move_to_queue">ຍ້າຍເຂົ້າຄິວ</string>
     <string name="transcript_message_revert_to_here">ກັບຄືນຂໍ້ຄວາມ</string>
@@ -130,6 +131,11 @@
     <string name="transcript_tool_search">ຄົ້ນຫາ %1$s</string>
     <string name="transcript_tool_search_quoted">ຄົ້ນຫາ “%1$s”</string>
     <string name="transcript_tool_group_updates">ອັບເດດ</string>
+    <string name="transcript_thought">ຄວາມຄິດ</string>
+    <string name="transcript_thinking">ຄິດ</string>
+    <plurals name="transcript_thought_count">
+        <item quantity="other">%1$d ຄວາມຄິດ</item>
+    </plurals>
     <plurals name="transcript_tool_group_used">
         <item quantity="other">ໃຊ້ເຄື່ອງມື %1$d ຢ່າງ</item>
     </plurals>

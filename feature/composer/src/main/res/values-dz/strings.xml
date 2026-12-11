@@ -160,6 +160,7 @@
     <string name="composer_autocomplete_skill">རིག་རྩལ</string>
     <string name="composer_autocomplete_subagent">ཡན་ལག་ལས་ཚབ།</string>
     <string name="composer_autocomplete_command">བརྡ་བཀོད།</string>
+    <string name="composer_autocomplete_btw">ཟུར་ཁའི་དྲི་བ་ཅིག་འདྲི།</string>
     <string name="composer_autocomplete_no_matches">“%1$s” དང་མཐུན་མི་མེད།</string>
     <string name="composer_autocomplete_skill_description">རིག་རྩལ་, %1$s</string>
     <string name="composer_autocomplete_subagent_description">ཡན་ལག་ལས་ཚབ་, %1$s</string>
@@ -184,8 +185,6 @@
     <!-- File attachments -->
     <string name="composer_file_uploading_description">སྐྱེལ་བཙུགས་འབད་དོ་, %1$s</string>
     <!-- Diff preview -->
-    <string name="composer_diff_added_description">ཁ་སྐོང་བརྐྱབ་: %1$s</string>
-    <string name="composer_diff_removed_description">བཏོན་གཏང་ཡོདཔ་: %1$s</string>
     <!-- Request dock -->
     <string name="composer_request_dismiss_failed">ཞུ་བ་ཁུངས་མེད་བརྩི་མ་ཚུགས།</string>
     <string name="composer_request_answer_failed">ལན་གཏང་མ་ཚུགས།</string>

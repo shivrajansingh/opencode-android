@@ -46,7 +46,6 @@
     <string name="server_run_error_rate_limit">S\'ha arribat al límit de sol·licituds</string>
     <string name="server_run_error_quota">S\'ha arribat al límit d\'ús</string>
     <string name="server_run_error_auth">El proveïdor ha rebutjat la seva clau</string>
-    <string name="server_run_error_context_overflow">La sessió és massa llarga per a aquest model</string>
     <string name="server_run_error_invalid_request">El proveïdor ha rebutjat la sol·licitud</string>
     <string name="server_run_error_overloaded">El model està sobrecarregat</string>
     <string name="server_run_error_internal">El proveïdor ha tingut un problema</string>
@@ -56,6 +55,14 @@
     <string name="server_run_error_unavailable">Aquest model no està disponible</string>
     <string name="server_run_error_unsupported_operation">Aquest model no pot fer això</string>
     <string name="server_run_error_tool_execution">Una eina ha fallat i l\'execució s\'ha aturat</string>
+    <string name="server_run_error_free_limit">Has esgotat els missatges gratuïts d\'avui.</string>
+    <string name="server_run_error_free_limit_reset">Has esgotat els missatges gratuïts d\'avui. Es restableixen a les %1$s.</string>
+    <string name="server_run_error_go_limit">Has arribat al teu límit d\'ús d\'OpenCode Go.</string>
+    <string name="server_run_error_go_limit_reset">Has arribat al teu límit d\'ús d\'OpenCode Go. Es restableix a les %1$s.</string>
+    <string name="server_run_error_budget_limit">S\'ha arribat al pressupost de l\'espai de treball · models de pagament en pausa fins que es restableixi · els models gratuïts continuen funcionant</string>
+    <string name="server_run_error_budget_limit_reset">S\'ha arribat al pressupost de l\'espai de treball · models de pagament en pausa fins a %1$s · els models gratuïts continuen funcionant</string>
+    <string name="server_run_error_model_budget_limit">S\'ha arribat al pressupost del model · aquest model està en pausa fins que es restableixi</string>
+    <string name="server_run_error_model_budget_limit_reset">S\'ha arribat al pressupost del model · aquest model està en pausa fins a %1$s</string>
     <string name="server_run_error_other">L\'execució s\'ha aturat amb un error</string>
     <string name="server_run_retry_in_seconds">%1$s · es tornarà a provar d\'aquí a %2$d s</string>
     <string name="server_run_retry_now">%1$s · tornant a provar</string>
@@ -113,7 +120,6 @@
     <!-- LiveConnection.kt -->
     <string name="server_error_pairing_expired">Aquest codi d\'aparellament ha caducat o ja s\'ha fet servir. Torna a executar `opencode pair --remote`.</string>
     <string name="server_error_pairing_unsupported">Aquest servidor no admet enllaços d\'aparellament. Actualitza OpenCode a l\'ordinador o afegeix el servidor manualment.</string>
-    <string name="server_error_notification_previews_need_https">Les vistes prèvies xifrades de les notificacions necessiten una connexió HTTPS al servidor.</string>
 
     <!-- LiveEvents.kt, LiveTransport.kt, LiveFiles.kt, MediaReferenceFetch.kt, SharedEvents.kt -->
     <string name="server_error_invalid_url">Introdueix un URL de servidor HTTP o HTTPS vàlid.</string>
@@ -121,6 +127,7 @@
     <string name="server_error_http_status">El servidor ha retornat HTTP %1$d.</string>
     <string name="server_error_event_stream_http">El flux d\'esdeveniments ha retornat HTTP %1$d.</string>
     <string name="server_error_event_stream_oversized_frame">El flux d\'esdeveniments ha enviat una trama massa gran.</string>
+    <string name="server_error_response_too_large">La resposta del servidor és massa gran per a aquest dispositiu.</string>
     <string name="server_error_event_stream_ended">El flux d\'esdeveniments ha finalitzat.</string>
     <string name="server_error_event_stream_server_failure">El flux d\'esdeveniments ha informat d\'un error del servidor.</string>
     <string name="server_tool_failed">L\'eina ha fallat</string>
@@ -129,7 +136,6 @@
     <!-- LiveFamily.kt, LiveSessions.kt, OpenCodeReadCache.kt -->
     <string name="server_error_load_projects_and_sessions">No s\'han pogut carregar els projectes i les sessions</string>
     <string name="server_error_load_session_family">No s\'ha pogut carregar la família de sessions</string>
-    <string name="server_error_update_session">No s\'ha pogut actualitzar la sessió</string>
     <string name="server_error_load_session_ancestry">No s\'ha pogut carregar l\'ascendència de la sessió activa</string>
 
     <!-- LiveRequests.kt: a question settled elsewhere -->

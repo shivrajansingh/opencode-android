@@ -10,20 +10,9 @@
     <string name="app_servers_title">Сервери</string>
     <string name="app_servers_back_description">Назад до %1$s</string>
     <string name="app_server_fallback_name">сервер</string>
-    <string name="app_connection_intro_new">Продовжуйте роботу над кодом на %1$s.</string>
     <string name="app_connection_intro_returning">Продовжуйте з того ж місця або сполучіть інший комп’ютер.</string>
     <string name="app_connection_enter_manually">Ввести сервер вручну</string>
     <string name="app_connection_scan_pairing_code">Сканувати код сполучення</string>
-
-    <!-- Setup steps -->
-    <string name="app_setup_instructions">На комп’ютері відкрийте OpenCode і перейдіть у Налаштування → Сполучення або виконайте opencode pair --remote у терміналі. Потім скануйте код цим пристроєм (%1$s).</string>
-    <string name="app_setup_install_title">Ще не маєте OpenCode?</string>
-    <string name="app_setup_other_ways_to_install">Інші способи встановлення</string>
-    <string name="app_setup_terminal_title">Або виконайте це в терміналі</string>
-    <string name="app_setup_terminal_detail">Працює з будь-якої мережі.</string>
-    <string name="app_setup_paste_prompt">Або скопіюйте виведене посилання, а потім</string>
-    <string name="app_setup_paste">Вставити</string>
-    <string name="app_setup_copy_command_description">Копіювати %1$s</string>
 
     <!-- Saved servers -->
     <string name="app_servers_connecting_description">Підключення</string>
@@ -86,6 +75,12 @@
     <string name="app_error_title_pair">Не вдалося сполучити</string>
     <string name="app_error_title_load_sessions">Не вдалося завантажити сесії</string>
     <string name="app_error_title_connect">Не вдалося підключитися до %1$s</string>
+    <!-- Title of the onboarding's failure page when the computer didn't answer. %1$s is the computer's name. -->
+    <string name="app_resonance_title_connect">Не вдалося підключитися до %1$s</string>
+    <!-- Stands in for the computer's name in “Couldn’t Connect to Server” when it has none. -->
+    <string name="app_resonance_server_fallback_name">сервера</string>
+    <!-- Placeholder of the onboarding's server name field before anything is typed. -->
+    <string name="app_resonance_name_prompt">Назва</string>
     <string name="app_error_announcement">%1$s. %2$s</string>
 
     <!-- App messages (AppFeature) -->

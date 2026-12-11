@@ -6,7 +6,6 @@ import ai.opencode.server.OpenCodePairingLink
 import ai.opencode.server.OpenCodeServer
 import ai.opencode.server.R
 import ai.opencode.server.ServerLinkStore
-import ai.opencode.server.model.OpenCodeNotifyPluginStatus
 import ai.opencode.server.retry.RequestIdempotency
 import ai.opencode.server.retry.RetryPolicy
 import kotlinx.coroutines.cancelChildren
@@ -111,46 +110,91 @@ private fun pairingFailure(failures: List<OpenCodeClientError>): OpenCodeClientE
     return failure.copy(connectionFailures = details)
 }
 
-internal suspend fun requestNotifyPluginStatus(server: OpenCodeServer): OpenCodeNotifyPluginStatus {
-    val payload = request<DataPayload<List<PluginPayload>>>("/api/plugin", server = server)
-    val plugin = payload.data.firstOrNull { it.id == OpenCodeNotifyPluginStatus.PLUGIN_ID } ?: return OpenCodeNotifyPluginStatus.Missing
-    return if (plugin.state?.status == "active") OpenCodeNotifyPluginStatus.Active else OpenCodeNotifyPluginStatus.Inactive
+@Serializable
+private data class PushRegisterBody(
+    val callbackURL: String,
+    val expiresAt: Long,
+    val publicKey: String,
+    val platform: String,
+    val name: String,
+    val settings: Settings,
+) {
+    @Serializable
+    data class Settings(val default: String)
 }
 
 @Serializable
-private data class NotificationPreviewPairBody(val input: Input) {
+private data class PushRegisterReply(val data: Data) {
     @Serializable
-    data class Input(val callbackURL: String, val ref: String, val publicKey: String)
+    data class Data(val publicKey: String)
 }
 
-@Serializable
-private data class NotificationPreviewPairReply(val output: Output) {
-    @Serializable
-    data class Output(val publicKey: String)
-}
-
-/**
- * Exchanges public keys on the saved server, never on the push relay. A plain LAN connection can't
- * authenticate this exchange, so only a paired HTTPS address is used; without one it fails before
- * sending anything.
- */
-internal suspend fun requestPairNotificationPreview(
+internal suspend fun requestRegisterPushDevice(
     server: OpenCodeServer,
+    deviceID: String,
     callbackURL: String,
-    ref: String,
+    expiresAt: Long,
     publicKey: String,
+    name: String,
+    level: String,
 ): String {
-    val secure = server.candidateURLs.firstOrNull { it.substringBefore("://", "").lowercase() == "https" }
-        ?: throw OpenCodeClientError(localized(R.string.server_error_notification_previews_need_https))
-    val reply = request<NotificationPreviewPairReply>(
-        "/api/rpc/mobile-notifications/pair",
-        method = "POST",
-        body = encodedBody(NotificationPreviewPairBody(NotificationPreviewPairBody.Input(callbackURL, ref, publicKey))),
+    val reply = request<PushRegisterReply>(
+        "/api/experimental/push/device/$deviceID",
+        method = "PUT",
+        body = encodedBody(PushRegisterBody(callbackURL, expiresAt, publicKey, "android", name, PushRegisterBody.Settings(level))),
         timeout = 3.seconds,
-        idempotency = RequestIdempotency.Idempotent,
         retry = RetryPolicy.once,
         followsRedirects = false,
-        server = server.at(secure),
+        server = server,
     )
-    return reply.output.publicKey
+    return reply.data.publicKey
+}
+
+internal suspend fun requestRemovePushDevice(server: OpenCodeServer, deviceID: String) {
+    perform(
+        "/api/experimental/push/device/$deviceID",
+        method = "DELETE",
+        timeout = 3.seconds,
+        retry = RetryPolicy.once,
+        followsRedirects = false,
+        server = server,
+    )
+}
+
+internal suspend fun requestOffersPush(server: OpenCodeServer): Boolean = try {
+    perform("/api/experimental/push", timeout = 3.seconds, retry = RetryPolicy.once, followsRedirects = false, server = server)
+    true
+} catch (error: OpenCodeClientError) {
+    if (error.statusCode != 404) throw error
+    false
+}
+
+@Serializable
+private data class PushBell(val level: String)
+
+@Serializable
+private data class PushInfoReply(val data: Data) {
+    @Serializable
+    data class Data(val devices: List<Device>)
+
+    @Serializable
+    data class Device(val id: String, val sessions: Map<String, PushBell>)
+}
+
+internal suspend fun requestMutedPushSessions(server: OpenCodeServer, deviceID: String): Set<String>? {
+    val reply = request<PushInfoReply>("/api/experimental/push", timeout = 3.seconds, retry = RetryPolicy.once, followsRedirects = false, server = server)
+    val device = reply.data.devices.firstOrNull { it.id == deviceID } ?: return null
+    return device.sessions.filterValues { it.level == "none" }.keys
+}
+
+internal suspend fun requestSetPushSessionMuted(server: OpenCodeServer, deviceID: String, sessionID: String, muted: Boolean) {
+    perform(
+        "/api/experimental/push/device/$deviceID/session/$sessionID",
+        method = if (muted) "PUT" else "DELETE",
+        body = if (muted) encodedBody(PushBell("none")) else null,
+        timeout = 3.seconds,
+        retry = RetryPolicy.once,
+        followsRedirects = false,
+        server = server,
+    )
 }

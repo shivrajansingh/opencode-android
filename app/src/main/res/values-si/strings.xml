@@ -10,20 +10,9 @@
     <string name="app_servers_title">සේවාදායකයන්</string>
     <string name="app_servers_back_description">%1$s වෙත ආපසු</string>
     <string name="app_server_fallback_name">සේවාදායකය</string>
-    <string name="app_connection_intro_new">ඔබේ %1$s එකෙන් කේත ලිවීමේ සැසි දිගටම කරගෙන යන්න.</string>
     <string name="app_connection_intro_returning">නැවැත්වූ තැනින් දිගටම කරගෙන යන්න, නැත්නම් වෙනත් පරිගණකයක් යුගල කරන්න.</string>
     <string name="app_connection_enter_manually">සේවාදායකයක් අතින් ඇතුළත් කරන්න</string>
     <string name="app_connection_scan_pairing_code">යුගල කිරීමේ කේතය පරිලෝකනය කරන්න</string>
-
-    <!-- Setup steps -->
-    <string name="app_setup_instructions">ඔබේ පරිගණකයේ OpenCode විවෘත කර සැකසීම් → යුගල කිරීම වෙත යන්න, නැත්නම් පර්යන්තයක opencode pair --remote ධාවනය කරන්න. ඉන්පසු මෙම %1$s එකෙන් කේතය පරිලෝකනය කරන්න.</string>
-    <string name="app_setup_install_title">තවම OpenCode නැද්ද?</string>
-    <string name="app_setup_other_ways_to_install">ස්ථාපනය කළ හැකි වෙනත් ක්‍රම</string>
-    <string name="app_setup_terminal_title">නැත්නම් මෙය පර්යන්තයක ධාවනය කරන්න</string>
-    <string name="app_setup_terminal_detail">එය ඕනෑම ජාලයකින් ක්‍රියා කරයි.</string>
-    <string name="app_setup_paste_prompt">නැත්නම් එයින් පෙන්වන සබැඳිය පිටපත් කර, ඉන්පසු</string>
-    <string name="app_setup_paste">අලවන්න</string>
-    <string name="app_setup_copy_command_description">%1$s පිටපත් කරන්න</string>
 
     <!-- Saved servers -->
     <string name="app_servers_connecting_description">සම්බන්ධ වෙමින්</string>
@@ -86,6 +75,12 @@
     <string name="app_error_title_pair">යුගල කිරීමට නොහැකි විය</string>
     <string name="app_error_title_load_sessions">සැසි පූරණය කිරීමට නොහැකි විය</string>
     <string name="app_error_title_connect">%1$s වෙත සම්බන්ධ වීමට නොහැකි විය</string>
+    <!-- Title of the onboarding's failure page when the computer didn't answer. %1$s is the computer's name. -->
+    <string name="app_resonance_title_connect">%1$s වෙත සම්බන්ධ වීමට නොහැකි විය</string>
+    <!-- Stands in for the computer's name in “Couldn’t Connect to Server” when it has none. -->
+    <string name="app_resonance_server_fallback_name">සේවාදායකය</string>
+    <!-- Placeholder of the onboarding's server name field before anything is typed. -->
+    <string name="app_resonance_name_prompt">නම</string>
     <string name="app_error_announcement">%1$s. %2$s</string>
 
     <!-- App messages (AppFeature) -->

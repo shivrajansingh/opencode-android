@@ -3,9 +3,6 @@
     <string name="system_new_session">Nova sesija</string>
     <string name="system_start_call">Pokreni poziv</string>
     <string name="system_open_session">Otvori sesiju</string>
-    <string name="widget_start_call_description">Pokreće glasovni poziv u odabranoj ili zadnjoj prikazanoj sesiji.</string>
-    <string name="widget_open_session_description">Otvara sesiju koju odabereš.</string>
-    <string name="widget_new_session_description">Otvara novu OpenCode sesiju.</string>
 
     <!-- Shared across screens -->
     <string name="system_selected_description">Odabrano</string>
@@ -82,6 +79,77 @@
     <string name="system_channel_session_runs">Pokretanja sesija</string>
     <string name="system_channel_session_updates">Ažuriranja sesija</string>
     <string name="system_channel_shared_items">Podijeljene stavke</string>
+    <string name="system_channel_push_attention">Zahtijeva pažnju</string>
+    <string name="system_channel_push_finished">Završeno</string>
+    <string name="system_channel_push_failed">Neuspješno</string>
+
+    <!-- Push notifications -->
+    <plurals name="system_push_permission_shell">
+        <item quantity="one">Želi pokrenuti %1$d komandu</item>
+        <item quantity="few">Želi pokrenuti %1$d komande</item>
+        <item quantity="other">Želi pokrenuti %1$d komandi</item>
+    </plurals>
+    <plurals name="system_push_permission_edit">
+        <item quantity="one">Želi urediti %1$d datoteku</item>
+        <item quantity="few">Želi urediti %1$d datoteke</item>
+        <item quantity="other">Želi urediti %1$d datoteka</item>
+    </plurals>
+    <plurals name="system_push_permission_read">
+        <item quantity="one">Želi pročitati %1$d datoteku</item>
+        <item quantity="few">Želi pročitati %1$d datoteke</item>
+        <item quantity="other">Želi pročitati %1$d datoteka</item>
+    </plurals>
+    <string name="system_push_permission_webfetch">Želi preuzeti stranicu</string>
+    <string name="system_push_permission_websearch">Želi pretražiti web</string>
+    <string name="system_push_permission_external_directory">Želi koristiti fasciklu izvan projekta</string>
+    <string name="system_push_permission_other">Želi koristiti %1$s</string>
+    <!-- %1$s is one of the "Wants to…" lines, %2$s the first command, path or address. -->
+    <string name="system_push_permission_collapsed">%1$s: %2$s</string>
+    <plurals name="system_push_more">
+        <item quantity="one">Još %1$d</item>
+        <item quantity="few">Još %1$d</item>
+        <item quantity="other">Još %1$d</item>
+    </plurals>
+    <string name="system_push_question_position">Pitanje %1$d od %2$d</string>
+    <plurals name="system_push_question_options">
+        <item quantity="one">%1$d opcija</item>
+        <item quantity="few">%1$d opcije</item>
+        <item quantity="other">%1$d opcija</item>
+    </plurals>
+    <plurals name="system_push_question_more_options">
+        <item quantity="one">Još %1$d opcija</item>
+        <item quantity="few">Još %1$d opcije</item>
+        <item quantity="other">Još %1$d opcija</item>
+    </plurals>
+    <plurals name="system_push_background">
+        <item quantity="one">%1$d pozadinski zadatak je još u toku</item>
+        <item quantity="few">%1$d pozadinska zadatka su još u toku</item>
+        <item quantity="other">%1$d pozadinskih zadataka je još u toku</item>
+    </plurals>
+    <string name="system_push_finished">Završeno</string>
+    <string name="system_push_failed">Neuspješno</string>
+    <string name="system_push_failed_rate_limit">Previše zahtjeva</string>
+    <plurals name="system_push_failed_rate_limit_seconds">
+        <item quantity="one">Previše zahtjeva. Pokušaj ponovo za %1$d sekundu.</item>
+        <item quantity="few">Previše zahtjeva. Pokušaj ponovo za %1$d sekunde.</item>
+        <item quantity="other">Previše zahtjeva. Pokušaj ponovo za %1$d sekundi.</item>
+    </plurals>
+    <plurals name="system_push_failed_rate_limit_minutes">
+        <item quantity="one">Previše zahtjeva. Pokušaj ponovo za %1$d minutu.</item>
+        <item quantity="few">Previše zahtjeva. Pokušaj ponovo za %1$d minute.</item>
+        <item quantity="other">Previše zahtjeva. Pokušaj ponovo za %1$d minuta.</item>
+    </plurals>
+    <string name="system_push_failed_auth">Provajder nije prihvatio prijavu</string>
+    <string name="system_push_public_permission">Potrebna dozvola</string>
+    <string name="system_push_public_question">Ima pitanje</string>
+    <string name="system_push_action_allow">Dozvoli</string>
+    <string name="system_push_action_always_allow">Uvijek dozvoli</string>
+    <string name="system_push_action_deny">Odbij</string>
+    <string name="system_push_action_reply">Odgovori</string>
+    <string name="system_push_action_open">Otvori</string>
+    <string name="system_push_hint_answer">Upiši svoj odgovor</string>
+    <string name="system_push_hint_reply">Odgovor za OpenCode</string>
+    <string name="system_push_send_failed">Slanje nije uspjelo. Dodirni da otvoriš sesiju.</string>
 
     <!-- Share sheet: notifications -->
     <string name="system_share_continue_notification_body">Dodirni za nastavak u OpenCode</string>
@@ -139,5 +207,4 @@
     <string name="system_share_recents_header">Nedavne</string>
 
     <!-- Widget configuration -->
-    <string name="system_widget_choose_session_title">Odaberi sesiju</string>
 </resources>

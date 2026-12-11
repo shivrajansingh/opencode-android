@@ -9,18 +9,23 @@
 
     <!-- Text field -->
     <string name="core_text_field_invalid_input_description">Μη έγκυρη είσοδος</string>
+    <!-- Session list grouping -->
+    <string name="core_session_list_grouping_none_title">Καμία</string>
+    <string name="core_session_list_grouping_date_title">Ημερομηνία</string>
+    <string name="core_session_list_grouping_project_title">Έργο</string>
     <!-- Experimental features -->
     <string name="core_experiment_agent_selection_title">Επιλογή πράκτορα</string>
     <string name="core_experiment_hide_models_title">Απόκρυψη αχρησιμοποίητων μοντέλων</string>
+    <string name="core_experiment_auto_accept_permissions_title">Αυτόματη αποδοχή δικαιωμάτων</string>
     <string name="core_experiment_background_call_intent_title">Συντόμευση κλήσης στο παρασκήνιο</string>
     <string name="core_experiment_voice_session_delegator_title">Ανάθεση συνεδριών OpenCode</string>
     <string name="core_experiment_share_screen_with_agents_title">Κοινοποίηση οθόνης σε πράκτορες</string>
     <string name="core_experiment_inbox_sidebar_title">Πλαϊνή στήλη εισερχομένων</string>
+    <string name="core_experiment_session_list_title">Επιλογές λίστας συνεδριών</string>
     <string name="core_experiment_session_live_activity_title">Ζωντανές ενημερώσεις συνεδρίας</string>
     <string name="core_experiment_sound_effects_title">Ηχητικά εφέ</string>
     <string name="core_experiment_server_address_links_title">Άνοιγμα συνδέσμων βάσει διεύθυνσης διακομιστή</string>
     <string name="core_experiment_in_app_browser_title">Πρόγραμμα περιήγησης εντός εφαρμογής</string>
-    <string name="core_experiment_welcome_preview_title">Προεπισκόπηση υποδοχής</string>
     <string name="core_experiment_since_you_left_title">Όσο λείπατε</string>
     <string name="core_experiment_session_switcher_title">Εναλλαγή συνεδριών</string>
     <string name="core_experiment_server_title_switch_title">Εναλλαγή από τον τίτλο</string>

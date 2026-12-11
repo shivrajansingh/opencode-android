@@ -8,6 +8,26 @@
     <string name="session_background_work_expanded_description">已展开</string>
     <string name="session_background_work_open_subagent_label">打开子代理的会话</string>
     <string name="session_background_work_show_shell_label">显示 Shell 输出</string>
+    <!-- Goal capsule and panel -->
+    <string name="session_goal_show_label">显示目标</string>
+    <string name="session_goal_following">目标进行中</string>
+    <string name="session_goal_paused">目标已暂停</string>
+    <string name="session_goal_reached">目标已达成</string>
+    <string name="session_goal_pause">暂停</string>
+    <string name="session_goal_resume">继续</string>
+    <string name="session_goal_clear">清除</string>
+    <string name="session_goal_command_failed">无法更新目标</string>
+    <string name="session_btw_show_label">显示顺便提问</string>
+    <string name="session_btw_summary">顺便提问</string>
+    <string name="session_btw_summary_answering">正在回答顺便提的问题</string>
+    <string name="session_btw_summary_unread">顺便提问有新回答</string>
+    <string name="session_btw_summary_failed">无法回答顺便提的问题</string>
+    <string name="session_btw_show_answer">显示回答</string>
+    <string name="session_btw_answering">正在回答</string>
+    <string name="session_btw_failed">无法回答这个问题</string>
+    <string name="session_btw_empty">模型的回复中没有文本。</string>
+    <string name="session_btw_copy">复制回答</string>
+    <string name="session_btw_forget">移除此问题</string>
     <!-- The session's images and videos, paged in the full-screen viewer -->
     <string name="session_visual_attached_image">附加图片</string>
     <string name="session_visual_tool_image">工具图片</string>
@@ -71,9 +91,6 @@
     <string name="session_sheet_cost">费用</string>
     <string name="session_sheet_media">媒体</string>
     <string name="session_sheet_media_value">文件和链接</string>
-    <string name="session_always_notify">始终通知</string>
-    <string name="session_always_notify_message_phone">每次回复完成时都通知这台手机，即使消息不是从这里发送的。</string>
-    <string name="session_always_notify_message_tablet">每次回复完成时都通知这台平板，即使消息不是从这里发送的。</string>
     <string name="session_delete_session">删除会话</string>
     <string name="session_rename_placeholder">标题</string>
     <string name="session_auto_rename">自动重命名</string>
@@ -250,9 +267,6 @@
     <string name="session_sheet_fork_failed_title">无法创建分支会话</string>
     <string name="session_sheet_save_export_failed">无法保存导出文件</string>
     <string name="session_sheet_export_failed_title">无法导出会话</string>
-    <string name="session_sheet_notifications_off_message">请先在设置中开启通知。</string>
-    <string name="session_sheet_always_notify_on_failed_title">无法开启始终通知</string>
-    <string name="session_sheet_always_notify_off_failed_title">无法关闭始终通知</string>
 
     <!-- Attachments -->
     <string name="session_attachment_files_unsupported">服务器不支持文件</string>

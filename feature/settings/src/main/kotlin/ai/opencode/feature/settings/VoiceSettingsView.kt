@@ -106,6 +106,10 @@ internal fun rememberVoiceSharedRevision(): Any {
         remember { shared(VoiceSharedKeys.voiceDelegatorChoice).flow }.collectAsState().value,
         remember { shared(VoiceSharedKeys.voiceModelsByServer).flow }.collectAsState().value,
         remember { shared(VoiceSharedKeys.callSoundPack).flow }.collectAsState().value,
+        remember { shared(VoiceSharedKeys.speechServers).flow }.collectAsState().value,
+        remember { shared(VoiceSharedKeys.speechServerID).flow }.collectAsState().value,
+        remember { shared(VoiceSharedKeys.speechVoiceByServer).flow }.collectAsState().value,
+        remember { shared(VoiceSharedKeys.speechVoiceListsByServer).flow }.collectAsState().value,
         remember { shared(ServerSharedKeys.cachedHomeSnapshots).flow }.collectAsState().value,
     )
     return values

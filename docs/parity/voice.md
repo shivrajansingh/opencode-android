@@ -4,6 +4,8 @@ Module: `:feature:voice`. iOS folders: `OpenCode/Voice/`. 68 files, 26,557 lines
 
 Status values: `todo`, `partial: <what is missing>`, `done`, `n/a: <reason and what it maps to>`. Fill in the Kotlin file(s) as you port; see [README.md](README.md).
 
+Cloud voice (OpenAI GPT-Live/Realtime, Gemini Live, server-brokered voice) stays in the module but unreachable on purpose: Settings › Voice offers Speech Servers only, and a call runs the local path whenever one is saved. Removing the cloud paths is a later fork decision; don't re-expose them without it.
+
 | iOS file | Lines | Kotlin file(s) | Status | Notes |
 | --- | ---: | --- | --- | --- |
 | `OpenCode/Core/AudioSessionOwner.swift` | 199 | `AudioSessionOwner.kt`, `VoiceAudioEngine.kt` | done | Moved to :feature:voice for composer/dictation reuse. Shared-holder activation/release, epoch-guarded retries and generation cancellation; live controller maps to Android focus/mode/communication device. Sync f657969b: `Holder.withdraw()` (a hang-up mid-setup withdraws; the start releases, so only it deactivates, d3b48973), `withIdleState`/`onHolderActivating` for Sound Effects borrowing the session (a7cd868c). The Sound Effects player (`:core`) can’t reach this class while it lives in `:feature:voice`; the coordinator wires it. |

@@ -790,7 +790,10 @@ private fun rememberVoiceAvailable(server: OpenCodeServer): Boolean {
     val provider by preferences.provider.flow.collectAsState()
     val voiceServer by preferences.voiceServer.flow.collectAsState()
     val support by preferences.support.flow.collectAsState()
-    return remember(server, enabled, engine, openAIKey, xaiKey, provider, voiceServer, support) {
+    val speechServers by preferences.speechServers.flow.collectAsState()
+    val speechServerID by preferences.speechServerID.flow.collectAsState()
+    val legacySpeechServer by preferences.legacySpeechServer.flow.collectAsState()
+    return remember(server, enabled, engine, openAIKey, xaiKey, provider, voiceServer, support, speechServers, speechServerID, legacySpeechServer) {
         preferences.isAvailable(server)
     }
 }

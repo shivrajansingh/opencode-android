@@ -124,9 +124,6 @@ internal fun VoiceProviderDetailPage(store: SettingsStore, opensAccount: Boolean
 
     val automaticFooter = stringResource(R.string.settings_voice_provider_automatic_footer, active.placeName)
     val othersHeader = stringResource(R.string.settings_voice_provider_others_header)
-    val speechHeader = stringResource(R.string.settings_voice_speech_server_header)
-    val speechFooter = stringResource(R.string.settings_voice_speech_server_footer)
-    val speechPlaceholder = stringResource(R.string.settings_voice_speech_server_placeholder)
 
     SettingsPageScaffold(title = stringResource(R.string.settings_voice_provider_title), store = store) {
         item(key = "header") {
@@ -140,27 +137,6 @@ internal fun VoiceProviderDetailPage(store: SettingsStore, opensAccount: Boolean
         if (active.place == VoiceProviderOption.Place.Phone) {
             settingsSection(key = "account") {
                 SettingsRow(stringResource(R.string.settings_voice_api_key_title), symbol = null, value = state.keyBadgeTitle, onClick = openAccount)
-            }
-        }
-        settingsSection(
-            key = "speech-server",
-            header = speechHeader,
-            footer = footerText(speechFooter),
-        ) {
-            Column(Modifier.padding(horizontal = 16.dp, vertical = 8.dp)) {
-                var speechServer by rememberSaveable { mutableStateOf(state.speechServer) }
-                OpenCodeTextField(
-                    value = speechServer,
-                    onValueChange = { value ->
-                        speechServer = value
-                        voice.send(VoiceSettingsFeature.Action.SpeechServerEdited(value))
-                    },
-                    placeholder = speechPlaceholder,
-                    singleLine = true,
-                    keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Uri, autoCorrectEnabled = false),
-                    textStyle = SettingsText.title,
-                    modifier = Modifier.fillMaxWidth(),
-                )
             }
         }
         settingsSection(

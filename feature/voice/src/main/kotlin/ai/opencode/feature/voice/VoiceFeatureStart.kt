@@ -88,7 +88,6 @@ internal fun VoiceFeature.startCall(state: VoiceFeature.State): Reduced<VoiceFea
     }
     val route = resolve(broker, initialSupport)
     next = next.copy(diagnosesFailure = selectedEngine != VoiceEngine.grok, callPlace = null)
-    val shouldProbe = serverVoiceEnabled && selectedEngine != VoiceEngine.grok && initialSupport != ServerVoiceSupport.supported
     // No provider key anywhere, but a speech server is set: this phone can run the call itself.
     // A draft's words go to the session its first request creates. After a server switch the
     // screen can still draw a session whose identity has not landed: fall back to the session
@@ -97,10 +96,12 @@ internal fun VoiceFeature.startCall(state: VoiceFeature.State): Reduced<VoiceFea
         ?: next.draftSessionID
         ?: next.lastMove?.sessionID
         ?: next.visitedSessionIDs.lastOrNull()
-    val localSessionID = screenSessionID?.takeIf { ai.opencode.core.sharing.shared(ai.opencode.core.sharing.SharedKeys.voiceSpeechServer).value.isNotBlank() }
+    val localSessionID = screenSessionID?.takeIf { SpeechServers.isConfigured() }
+    val shouldProbe = localSessionID == null && serverVoiceEnabled && selectedEngine != VoiceEngine.grok && initialSupport != ServerVoiceSupport.supported
     if (route is VoiceRoute.Unavailable && !shouldProbe && localSessionID == null) {
         next = next.setActiveRoute(route, usesDelegator = false).copy(callPlace = place(broker))
-        return Reduced(next.withPhase(VoiceFeature.State.Phase.Failed(route.reason.message)))
+        val message = if (SpeechServers.active() == null) SpeechServers.missingServerMessage() else route.reason.message
+        return Reduced(next.withPhase(VoiceFeature.State.Phase.Failed(message)))
     }
     val key = if (selectedEngine == VoiceEngine.grok) xaiKey else openAIKey
     val sounds = dependency(VoiceCallSounds)
@@ -145,9 +146,9 @@ internal fun VoiceFeature.startCall(state: VoiceFeature.State): Reduced<VoiceFea
     }
     next = next.setActiveRoute(
         route,
-        usesDelegator = usesBuiltInDelegatorForRoute(route),
-        usesSessionDelegator = usesSessionDelegatorForRoute(route),
-    ).copy(callPlace = if (route.isServer) place(broker) else null)
+        usesDelegator = localSessionID == null && usesBuiltInDelegatorForRoute(route),
+        usesSessionDelegator = localSessionID == null && usesSessionDelegatorForRoute(route),
+    ).copy(callPlace = if (route.isServer && localSessionID == null) place(broker) else null)
     val voice = next.callVoice.resolved(selectedEngine)
     // On Server Voice with Built-in, OpenAI runs the delegator on the server's
     // key (Responses delegation); with OpenCode Session or a phone key, the
@@ -346,11 +347,8 @@ internal fun VoiceFeature.startCall(state: VoiceFeature.State): Reduced<VoiceFea
                     currentCoroutineContext().ensureActive()
                     // Server Voice pins one broker; a call on another server would prompt that
                     // other server's session ID and be refused (404 / "no key"). Run it here.
-                    val localHere = if (localSessionID != null && brokerServer.persistenceID != target.server.persistenceID) {
-                        startLocal(target.server)
-                    } else {
-                        null
-                    }
+                    // A speech server makes this phone's call: no broker, no key.
+                    val localHere = localSessionID?.let { startLocal(target.server) }
                     val events = localHere ?: when (val chosen = resolvedRoute) {
                         is VoiceRoute.Server -> {
                             try {

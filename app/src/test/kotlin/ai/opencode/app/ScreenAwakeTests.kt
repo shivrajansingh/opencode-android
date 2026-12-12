@@ -144,7 +144,7 @@ class ScreenAwakeTests {
         store.send(AppFeature.Action.Home(HomeFeature.Action.detail(SessionFeature.Action.VoiceTapped)))
         assertEquals(listOf(true), calls.value)
         voice(store, VoiceFeature.Action.Start)
-        assertEquals(VoiceFeature.State.Phase.Failed("Add your OpenAI API key in Settings to use Voice."), store.phase)
+        assertEquals(VoiceFeature.State.Phase.Failed("Add a speech server in Settings to use Voice."), store.phase)
         assertEquals(listOf(true, false), calls.value)
         effects.skipInFlightEffects()
     }

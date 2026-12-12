@@ -2,6 +2,7 @@ package ai.opencode.feature.settings
 
 import ai.opencode.core.dependencies.Clock
 import ai.opencode.core.dependencies.Dependency
+import ai.opencode.core.dependencies.UuidClient
 import ai.opencode.core.experiments.ExperimentalFeature
 import ai.opencode.core.experiments.key
 import ai.opencode.core.sharing.SharedKeys
@@ -18,6 +19,11 @@ import ai.opencode.feature.voice.ServerVoiceClient
 import ai.opencode.feature.voice.ServerVoiceModelsAnswer
 import ai.opencode.feature.voice.ServerVoiceProvider
 import ai.opencode.feature.voice.ServerVoiceSupport
+import ai.opencode.feature.voice.SpeechServer
+import ai.opencode.feature.voice.SpeechServers
+import ai.opencode.feature.voice.SpeechVoice
+import ai.opencode.feature.voice.SpeechVoiceList
+import ai.opencode.feature.voice.SpeechVoicesClient
 import ai.opencode.feature.voice.VoiceCallSoundPack
 import ai.opencode.feature.voice.VoiceDelegatorChoice
 import ai.opencode.feature.voice.VoiceEngine
@@ -54,6 +60,10 @@ class VoiceSettingsFeature : Reducer<VoiceSettingsFeature.State, VoiceSettingsFe
         val keyVerificationError: String? = null,
         val previewingVoice: CallVoice? = null,
         val previewError: String? = null,
+        /** A speech server's voice being previewed. */
+        val previewingSpeechVoice: String? = null,
+        val isLoadingSpeechVoices: Boolean = false,
+        val speechVoicesError: String? = null,
     ) {
         val serverVoiceSupportByServer: Map<String, ServerVoiceSupport> get() = shared(VoiceSharedKeys.serverVoiceSupportByServer).value
         val savedServer: OpenCodeServer? get() = shared(ServerSharedKeys.savedServer).value
@@ -75,7 +85,16 @@ class VoiceSettingsFeature : Reducer<VoiceSettingsFeature.State, VoiceSettingsFe
         val verifiedKeyFingerprint: String? get() = shared(SharedKeys.verifiedVoiceKeyFingerprint).value
 
         /** An OpenAI-compatible speech server previews speak through; empty uses the provider. */
-        val speechServer: String get() = shared(SharedKeys.voiceSpeechServer).value
+        val speechServer: SpeechServer? get() = SpeechServers.active()
+
+        val speechServers: List<SpeechServer> get() = SpeechServers.saved()
+
+        val speechVoice: String get() = SpeechServers.voiceID(speechServer)
+
+        val speechVoiceList: SpeechVoiceList? get() = SpeechServers.voices(speechServer)
+
+        /** The Voice row's value: the picked voice's name, else the server's first, else none. */
+        val speechVoiceTitle: String? get() = SpeechServers.voiceTitle(speechServer)
 
         val activeProvider: VoiceProvider get() = voiceEngine.provider
         /** The model alone while Voice Provider names who runs it. */
@@ -119,7 +138,7 @@ class VoiceSettingsFeature : Reducer<VoiceSettingsFeature.State, VoiceSettingsFe
             }
 
         val keyBadgeTitle: String get() = keyStatus.badgeTitle
-        val canPreviewVoices: Boolean get() = activeAPIKey.isNotEmpty() || speechServer.isNotBlank()
+        val canPreviewVoices: Boolean get() = speechServer != null
         val previewDisabledHint: String?
             get() = if (canPreviewVoices) null else localized(R.string.settings_voice_preview_disabled_hint, activeProvider.displayName)
     }
@@ -135,7 +154,15 @@ class VoiceSettingsFeature : Reducer<VoiceSettingsFeature.State, VoiceSettingsFe
         data object VerifyKeyTapped : Action
         data class KeyVerificationFinished(val key: String, val model: String, val result: Result<String>) : Action
         data class CallVoiceSelected(val voice: CallVoice) : Action
-        data class SpeechServerEdited(val value: String) : Action
+        data object SpeechVoicesShown : Action
+        data class SpeechVoicesLoaded(val serverID: String, val answer: SpeechVoiceList) : Action
+        data class SpeechVoiceSelected(val voiceID: String) : Action
+        data class SpeechServerSelected(val serverID: String) : Action
+        data class SpeechServerSaved(val serverID: String?, val name: String, val address: String) : Action
+        data class SpeechServerRemoved(val serverID: String) : Action
+        data class PreviewSpeechVoiceTapped(val voice: SpeechVoice) : Action
+        data class SpeechVoicePreviewFinished(val voiceID: String) : Action
+        data class SpeechVoicePreviewFailed(val voiceID: String) : Action
         data class PreviewVoiceTapped(val voice: CallVoice) : Action
         data class VoicePreviewFinished(val voice: CallVoice) : Action
         data class VoicePreviewFailed(val voice: CallVoice) : Action
@@ -154,11 +181,15 @@ class VoiceSettingsFeature : Reducer<VoiceSettingsFeature.State, VoiceSettingsFe
         data object VoicePreview : CancelID
         data class VoiceModels(val serverID: String) : CancelID
         data object DelegatorSessions : CancelID
+        data object SpeechVoices : CancelID
+        data object SpeechPreview : CancelID
     }
 
     private val clock by Dependency(Clock)
+    private val uuid by Dependency(UuidClient)
     private val realtimePreflight by Dependency(RealtimePreflightClient)
     private val voicePreview by Dependency(VoicePreviewClient)
+    private val speechVoices by Dependency(SpeechVoicesClient)
     internal val serverVoice by Dependency(ServerVoiceClient)
     private val openCodeClient by Dependency(OpenCodeClient)
 
@@ -177,7 +208,11 @@ class VoiceSettingsFeature : Reducer<VoiceSettingsFeature.State, VoiceSettingsFe
             if (!action.on) {
                 val next = state.copy(isEditingKey = false, revealsKey = false, isCheckingKey = false, keyVerificationError = null)
                 val stopped = stopPreview(next)
-                Reduced(stopped.state, Effect.merge(Effect.cancel(CancelID.VerifyKey), stopped.effect))
+                val speechStopped = stopSpeechPreview(stopped.state)
+                Reduced(
+                    speechStopped.state,
+                    Effect.merge(Effect.cancel(CancelID.VerifyKey), Effect.merge(stopped.effect, speechStopped.effect)),
+                )
             } else if (!state.keySource.isPhoneKey) {
                 Reduced(state)
             } else {
@@ -239,11 +274,85 @@ class VoiceSettingsFeature : Reducer<VoiceSettingsFeature.State, VoiceSettingsFe
             if (state.callVoice != action.voice) shared(VoiceSharedKeys.callVoice).set(action.voice)
             Reduced(state)
         }
-        is Action.SpeechServerEdited -> {
-            val trimmed = action.value.trim()
-            if (state.speechServer != trimmed) shared(SharedKeys.voiceSpeechServer).set(trimmed)
+        is Action.SpeechVoicesShown -> {
+            val server = state.speechServer
+            if (server == null) {
+                Reduced(state)
+            } else {
+                val client = speechVoices
+                Reduced(
+                    state.copy(isLoadingSpeechVoices = true, speechVoicesError = null),
+                    Effect.run<Action> { send ->
+                        val answer = try {
+                            client.voices(server)
+                        } catch (cancelled: CancellationException) {
+                            throw cancelled
+                        } catch (_: Exception) {
+                            SpeechVoiceList.NoAnswer
+                        }
+                        send(Action.SpeechVoicesLoaded(server.id, answer))
+                    }.cancellable(CancelID.SpeechVoices, cancelInFlight = true),
+                )
+            }
+        }
+        is Action.SpeechVoicesLoaded -> {
+            val server = state.speechServers.firstOrNull { it.id == action.serverID }
+            var next = state.copy(isLoadingSpeechVoices = false)
+            if (server == null) {
+                Reduced(next)
+            } else {
+                SpeechServers.rememberVoices(server, action.answer)
+                if (action.answer is SpeechVoiceList.NoAnswer) {
+                    next = next.copy(speechVoicesError = localized(R.string.settings_voice_voices_load_failed))
+                } else if (SpeechServers.voiceID(server).isEmpty()) {
+                    action.answer.voices.firstOrNull()?.let { SpeechServers.setVoice(server, it.id) }
+                }
+                Reduced(next)
+            }
+        }
+        is Action.SpeechVoiceSelected -> {
+            state.speechServer?.let { SpeechServers.setVoice(it, action.voiceID) }
+            stopSpeechPreview(state)
+        }
+        is Action.SpeechServerSelected -> {
+            state.speechServers.firstOrNull { it.id == action.serverID }?.let { SpeechServers.select(it) }
             Reduced(state)
         }
+        is Action.SpeechServerSaved -> {
+            val address = action.address.trim()
+            val existing = action.serverID?.let { id -> state.speechServers.firstOrNull { it.id == id } }
+            if (address.isEmpty()) {
+                Reduced(state)
+            } else {
+                val saved = SpeechServer(
+                    id = existing?.id ?: uuid.next().toString(),
+                    name = action.name.trim(),
+                    address = address,
+                )
+                val servers = if (existing == null) state.speechServers + saved else state.speechServers.map { if (it.id == saved.id) saved else it }
+                SpeechServers.save(servers, saved.id)
+                if (existing != null && existing.baseURL != saved.baseURL) {
+                    shared(VoiceSharedKeys.speechVoiceListsByServer).update { it - saved.id }
+                    shared(VoiceSharedKeys.speechVoiceByServer).update { it - saved.id }
+                }
+                Reduced(state.copy(speechVoicesError = null))
+            }
+        }
+        is Action.SpeechServerRemoved -> {
+            SpeechServers.save(state.speechServers.filterNot { it.id == action.serverID })
+            shared(VoiceSharedKeys.speechVoiceListsByServer).update { it - action.serverID }
+            shared(VoiceSharedKeys.speechVoiceByServer).update { it - action.serverID }
+            Reduced(state.copy(speechVoicesError = null))
+        }
+        is Action.PreviewSpeechVoiceTapped -> previewSpeechVoice(state, action.voice)
+        is Action.SpeechVoicePreviewFinished ->
+            Reduced(if (state.previewingSpeechVoice == action.voiceID) state.copy(previewingSpeechVoice = null) else state)
+        is Action.SpeechVoicePreviewFailed -> Reduced(
+            state.copy(
+                previewingSpeechVoice = if (state.previewingSpeechVoice == action.voiceID) null else state.previewingSpeechVoice,
+                previewError = VoicePreviewError.Failed.errorDescription,
+            ),
+        )
         is Action.PreviewVoiceTapped -> previewVoice(state, action.voice)
         is Action.VoicePreviewFinished ->
             Reduced(if (state.previewingVoice == action.voice) state.copy(previewingVoice = null) else state)
@@ -253,7 +362,11 @@ class VoiceSettingsFeature : Reducer<VoiceSettingsFeature.State, VoiceSettingsFe
                 previewError = VoicePreviewError.Failed.errorDescription,
             ),
         )
-        Action.VoicePickerDisappeared -> stopPreview(state.copy(previewError = null))
+        Action.VoicePickerDisappeared -> {
+            val stopped = stopPreview(state.copy(previewError = null))
+            val speechStopped = stopSpeechPreview(stopped.state)
+            Reduced(speechStopped.state, Effect.merge(stopped.effect, speechStopped.effect))
+        }
         is Action.RaiseToTalkChanged -> {
             if (state.raiseToTalk != action.on) shared(SharedKeys.raiseToTalk).set(action.on)
             Reduced(state)
@@ -339,6 +452,34 @@ class VoiceSettingsFeature : Reducer<VoiceSettingsFeature.State, VoiceSettingsFe
         return Reduced(
             state.copy(previewingVoice = null),
             Effect.merge(Effect.cancel(CancelID.VoicePreview), Effect.run { preview.stop() }),
+        )
+    }
+
+    private fun previewSpeechVoice(state: State, voice: SpeechVoice): Reduced<State, Action> {
+        val server = state.speechServer ?: return Reduced(state)
+        if (state.previewingSpeechVoice == voice.id) return stopSpeechPreview(state)
+        val preview = voicePreview
+        return Reduced(
+            state.copy(previewingSpeechVoice = voice.id, previewError = null),
+            Effect.run<Action> { send ->
+                try {
+                    preview.playVoice(voice, server)
+                    send(Action.SpeechVoicePreviewFinished(voice.id))
+                } catch (cancelled: CancellationException) {
+                    throw cancelled
+                } catch (_: Exception) {
+                    send(Action.SpeechVoicePreviewFailed(voice.id))
+                }
+            }.cancellable(CancelID.SpeechPreview, cancelInFlight = true),
+        )
+    }
+
+    private fun stopSpeechPreview(state: State): Reduced<State, Action> {
+        if (state.previewingSpeechVoice == null) return Reduced(state)
+        val preview = voicePreview
+        return Reduced(
+            state.copy(previewingSpeechVoice = null),
+            Effect.merge(Effect.cancel(CancelID.SpeechPreview), Effect.run { preview.stop() }),
         )
     }
 

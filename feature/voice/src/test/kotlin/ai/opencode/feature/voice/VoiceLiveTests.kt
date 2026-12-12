@@ -616,7 +616,7 @@ class VoiceEnginePersistenceTests {
         assertEquals("Grok Voice", voiceEngine.title)
         assertEquals(VoiceProvider.xAI, voiceEngine.provider)
         store.send(VoiceFeature.Action.Start)
-        assertEquals(VoiceFeature.State.Phase.Failed("Add your xAI API key in Settings to use Voice."), store.state.phase)
+        assertEquals(VoiceFeature.State.Phase.Failed("Add a speech server in Settings to use Voice."), store.state.phase)
         assertEquals(2, startedKeys.size)
         // The voice module's part is that Grok has no key from the OpenAI one.
         assertNull(voiceEngine.apiKey(openAI = "sk-test", xAI = null))

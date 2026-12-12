@@ -19,6 +19,9 @@ data class VoiceRoutePreferences(
     val voiceServer: Shared<VoiceServerChoice> = shared(VoiceSharedKeys.voiceServerChoice),
     val support: Shared<Map<String, ServerVoiceSupport>> = shared(VoiceSharedKeys.serverVoiceSupportByServer),
     val voiceModels: Shared<Map<String, ServerVoiceModelsAnswer>> = shared(VoiceSharedKeys.voiceModelsByServer),
+    val speechServers: Shared<List<SpeechServer>> = shared(VoiceSharedKeys.speechServers),
+    val speechServerID: Shared<String> = shared(VoiceSharedKeys.speechServerID),
+    val legacySpeechServer: Shared<String> = shared(SharedKeys.voiceSpeechServer),
 ) {
     fun route(server: OpenCodeServer): VoiceRoute {
         val hasOpenAIKey = !(openAIKey.value ?: "").trim().isEmpty()
@@ -43,6 +46,6 @@ data class VoiceRoutePreferences(
     fun isAvailable(server: OpenCodeServer): Boolean {
         // The lab's scripted call, stand-in servers and lab key (debug builds only).
         if (VoiceLabFlags.isEnabled || VoiceLabFlags.hasStandInServer || VoiceLabFlags.labAPIKey != null) return true
-        return enabled.value && route(server).isAvailable
+        return enabled.value && (SpeechServers.isConfigured(speechServers.value, speechServerID.value, legacySpeechServer.value) || route(server).isAvailable)
     }
 }

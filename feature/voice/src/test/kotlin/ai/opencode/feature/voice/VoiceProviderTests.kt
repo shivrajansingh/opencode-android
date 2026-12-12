@@ -485,10 +485,9 @@ class VoiceProviderTests {
 
     /**
      * A server that places calls but has no key, on a new session's draft: the speech server runs
-     * the call on the session that draft's first request creates, instead of the card saying the
-     * server has no key. No session has been visited yet to stand in for it.
+     * the call on the session that draft's first request creates, without asking the server.
      */
-    @Test fun aDraftFallsBackToTheSpeechServerWhenTheServerHasNoKey() = runBlocking {
+    @Test fun aDraftCallsOnTheSpeechServerWhenTheServerHasNoKey() = runBlocking {
         val shared = reset()
         shared.save(listOf(server))
         shared.know(support = mapOf(server.persistenceID to ServerVoiceSupport.supported))
@@ -518,7 +517,7 @@ class VoiceProviderTests {
         store.exhaustive = false
         store.send(VoiceFeature.Action.Start)
         store.receive(VoiceFeature.Action.CallEnded(errorMessage = null), timeout = 4.seconds)
-        assertEquals("The server's start, then the speech server on the draft's session", listOf(null, "ses_minted"), attempts.value.map { it.localSessionID })
+        assertEquals("The speech server runs the draft's call", listOf("ses_minted"), attempts.value.map { it.localSessionID })
         store.finish()
         effects.cancel()
     }
@@ -587,7 +586,7 @@ class VoiceProviderTests {
     @Test fun aGrokFailureOpensVoiceSettings() = runBlocking {
         val shared = reset()
         val state = shared.run { VoiceFeature.State(server, session) }
-            .withPhase(VoiceFeature.State.Phase.Failed("Add your xAI API key in Settings to use Voice."))
+            .withPhase(VoiceFeature.State.Phase.Failed("Add a speech server in Settings to use Voice."))
         val effects = detachedScope(coroutineContext)
         val store = TestStore(state, VoiceFeature(), effects) { this[SharedStore] = shared.store }
         assertNull(store.state.failureDiagnosis)

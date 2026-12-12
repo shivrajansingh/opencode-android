@@ -2,7 +2,6 @@ package ai.opencode.feature.voice
 
 import ai.opencode.core.dependencies.DependencyKey
 import ai.opencode.core.dependencies.dependency
-import ai.opencode.core.sharing.SharedKeys
 import ai.opencode.core.sharing.shared
 import ai.opencode.core.log.AppLog
 import ai.opencode.server.OpenCodeTransport
@@ -115,7 +114,7 @@ object LocalSpeech {
 
     fun request(
         text: String,
-        voice: CallVoice,
+        voiceID: String,
         server: String,
         apiKey: String = "",
         newGeneration: Boolean = false,
@@ -124,7 +123,7 @@ object LocalSpeech {
         val body = encoder.encodeToString(
             LocalSpeechPayload.serializer(),
             LocalSpeechPayload(
-                voice = voice.synthesizedVoice,
+                voice = voiceID,
                 input = text,
                 new_generation = if (newGeneration) true else null,
             ),
@@ -156,7 +155,7 @@ class LocalSpeechClient(
         override val testValue: LocalSpeechClient = LocalSpeechClient(speak = { false }, stop = {})
 
         fun makeLive(
-            server: () -> String = { shared(SharedKeys.voiceSpeechServer).value },
+            server: () -> SpeechServer? = { SpeechServers.active() },
             voice: () -> CallVoice = { shared(VoiceSharedKeys.callVoice).value },
             send: suspend (Request) -> VoiceHttpResponse = { request ->
                 dependency(OpenCodeTransport).request.withVoiceTimeout(60).voiceSend(request)
@@ -165,10 +164,11 @@ class LocalSpeechClient(
             stopPlayback: suspend () -> Unit = { LocalSpeechPlayer.stop() },
         ): LocalSpeechClient = LocalSpeechClient(
             speak = { text ->
-                val address = server().trim()
-                if (address.isEmpty() || text.isBlank()) {
+                val target = server()?.takeIf { it.isUsable }
+                if (target == null || text.isBlank()) {
                     false
                 } else {
+                    val voiceID = SpeechServers.voiceID(target).ifEmpty { voice().synthesizedVoice }
                     // Sentence by sentence: the first plays while the next are being made.
                     val chunks = LocalSpeech.sentences(text)
                     coroutineScope {
@@ -176,7 +176,7 @@ class LocalSpeechClient(
                         fun fetch(index: Int) = queue.addLast(
                             index to async {
                                 try {
-                                    val request = LocalSpeech.request(chunks[index], voice(), address) ?: return@async null
+                                    val request = LocalSpeech.request(chunks[index], voiceID, target.address) ?: return@async null
                                     val response = send(request)
                                     if (response.statusCode !in 200..<300) null else SpokenAudio.fromResponse(response.body)
                                 } catch (cancelled: CancellationException) {
@@ -204,9 +204,10 @@ class LocalSpeechClient(
             },
             stop = stopPlayback,
             engage = engage@{ text, onWords ->
-                val address = server().trim()
-                if (address.isEmpty() || text.isBlank()) return@engage null
-                val request = LocalSpeech.request(text, voice(), address, newGeneration = true)
+                val target = server()?.takeIf { it.isUsable }
+                if (target == null || text.isBlank()) return@engage null
+                val voiceID = SpeechServers.voiceID(target).ifEmpty { voice().synthesizedVoice }
+                val request = LocalSpeech.request(text, voiceID, target.address, newGeneration = true)
                     ?: return@engage null
                 val response = try {
                     send(request)

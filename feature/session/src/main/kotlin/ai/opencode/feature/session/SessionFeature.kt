@@ -49,6 +49,7 @@ import ai.opencode.feature.composer.SharedLocation
 import ai.opencode.feature.composer.LocationClientError
 import ai.opencode.feature.media.UniversalLinkClient
 import ai.opencode.feature.voice.LiveSocketWarmerClient
+import ai.opencode.feature.voice.SpeechServer
 import ai.opencode.feature.voice.VoiceFeature
 import ai.opencode.feature.voice.VoiceServerChoice
 import ai.opencode.feature.voice.ServerVoiceProvider
@@ -314,6 +315,9 @@ class SessionFeature : Reducer<SessionFeature.State, SessionFeature.Action> {
         val modelDisplayNamesByServer: Shared<Map<String, ModelDisplayNames>> = shared(ModelDisplayNames.modelDisplayNamesByServer),
         val voiceModeEnabled: Shared<Boolean> = shared(SharedKeys.voiceModeEnabled),
         val openAIAPIKey: Shared<String?> = shared(SharedKeys.openAIAPIKey),
+        val speechServers: Shared<List<SpeechServer>> = shared(VoiceSharedKeys.speechServers),
+        val speechServerID: Shared<String> = shared(VoiceSharedKeys.speechServerID),
+        val legacySpeechServer: Shared<String> = shared(SharedKeys.voiceSpeechServer),
         val xaiAPIKey: Shared<String?> = shared(SharedKeys.xaiAPIKey),
         val voiceEngine: Shared<VoiceEngine> = shared(VoiceSharedKeys.voiceEngine),
         val serverVoiceProvider: Shared<ServerVoiceProvider> = shared(VoiceSharedKeys.serverVoiceProvider),

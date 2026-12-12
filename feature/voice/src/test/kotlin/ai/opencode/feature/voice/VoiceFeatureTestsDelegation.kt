@@ -599,7 +599,7 @@ class VoiceFeatureTestsDelegation {
         h = harness
         val store = makeStore(apiKey = null)
         store.send(Action.Start) {
-            it.withPhase(State.Phase.Failed("Add your OpenAI API key in Settings to use Voice."))
+            it.withPhase(State.Phase.Failed("Add a speech server in Settings to use Voice."))
         }
         store.send(Action.EndPressed)
         store.receive(Action.EndTapped::class)
@@ -640,7 +640,7 @@ class VoiceFeatureTestsDelegation {
             voiceCall { copy(start = { _, _ -> throw AssertionError("must not connect without a key") }) }
         }
         store.send(Action.Start) {
-            it.withPhase(State.Phase.Failed("Add your OpenAI API key in Settings to use Voice."))
+            it.withPhase(State.Phase.Failed("Add a speech server in Settings to use Voice."))
         }
     }
 
@@ -681,7 +681,7 @@ class VoiceFeatureTestsDelegation {
         }
         store.send(Action.StartIfNeeded)
         store.receive(Action.Start::class) {
-            it.withPhase(State.Phase.Failed("Add your OpenAI API key in Settings to use Voice."))
+            it.withPhase(State.Phase.Failed("Add a speech server in Settings to use Voice."))
         }
         assertFalse(store.state.awaitsFirstStart)
         // Exhaustive from here: a second `.start` would go unreceived and fail.

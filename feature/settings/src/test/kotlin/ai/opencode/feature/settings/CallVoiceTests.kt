@@ -10,6 +10,8 @@ import ai.opencode.feature.settings.VoiceSettingsFeature.Action
 import ai.opencode.feature.voice.CallVoice
 import ai.opencode.feature.voice.RealtimePreflightClient
 import ai.opencode.feature.voice.ServerVoiceProvider
+import ai.opencode.feature.voice.SpeechVoice
+import ai.opencode.feature.voice.SpeechVoiceList
 import ai.opencode.feature.voice.VoiceEngine
 import ai.opencode.feature.voice.VoiceKeyFingerprint
 import ai.opencode.feature.voice.VoicePreviewClient
@@ -125,7 +127,7 @@ class CallVoiceTests {
         store.finish()
     }
 
-    @Test fun previewRequiresAKeyPlaysOneAtATimeAndStopsOnTapOrDisappear() = runTest {
+    @Test fun previewNeedsASpeechServerAndPlaysOneAtATimeStopsOnTapOrDisappear() = runTest {
         val clock = TestClock()
         val played = Locked(listOf<Triple<CallVoice, VoiceProvider, String>>())
         val stopCount = Locked(0)
@@ -150,7 +152,7 @@ class CallVoiceTests {
             )
         }
 
-        // No key: preview is disabled with a hint and tapping is a no-op.
+        // No speech server: preview is disabled with a hint and tapping is a no-op.
         store.withDependencies {
             assertFalse(store.state.canPreviewVoices)
             assertEquals("Add your OpenAI key to preview voices", store.state.previewDisabledHint)
@@ -158,12 +160,8 @@ class CallVoiceTests {
         store.send(Action.PreviewVoiceTapped(CallVoice.marin))
         assertTrue(played.value.isEmpty())
 
-        // Save an OpenAI key: previewing Marin starts playback.
-        val previewKeyFingerprint = VoiceKeyFingerprint.make(key = "sk-preview", model = VoiceEngine.gptLive.modelID)
-        store.send(Action.ApiKeyEdited("sk-preview"))
-        clock.advance(800.milliseconds)
-        store.receive(Action.KeyVerificationFinished("sk-preview", VoiceEngine.gptLive.modelID, Result.success(previewKeyFingerprint)))
-        assertEquals(previewKeyFingerprint, shared.get(SharedKeys.verifiedVoiceKeyFingerprint))
+        // A speech server: previewing Marin starts playback.
+        shared.set(SharedKeys.voiceSpeechServer, "https://kokoro.example.com")
         store.withDependencies {
             assertTrue(store.state.canPreviewVoices)
             assertNull(store.state.previewDisabledHint)
@@ -175,7 +173,7 @@ class CallVoiceTests {
         testScheduler.runCurrent()
         assertEquals(listOf(CallVoice.marin, CallVoice.cedar), played.value.map { it.first })
         assertEquals(VoiceProvider.openAI, played.value.first().second)
-        assertEquals("sk-preview", played.value.first().third)
+        assertEquals("", played.value.first().third)
 
         // Tapping Cedar again while it plays stops it immediately.
         store.send(Action.PreviewVoiceTapped(CallVoice.cedar)) { it.copy(previewingVoice = null) }
@@ -191,6 +189,41 @@ class CallVoiceTests {
         // A failed preview shows "Couldn’t play preview".
         store.send(Action.PreviewVoiceTapped(CallVoice.coral)) { it.copy(previewingVoice = CallVoice.coral) }
         store.receive(Action.VoicePreviewFailed(CallVoice.coral)) { it.copy(previewingVoice = null, previewError = "Couldn’t play preview") }
+        store.finish()
+    }
+
+    @Test fun savingServersPicksTheNewOneAndItsFirstVoice() = runTest {
+        val shared = SettingsTestShared()
+        shared.set(SharedKeys.voiceModeEnabled, true)
+        val store = TestStore(VoiceSettingsFeature.State(), VoiceSettingsFeature(), this) {
+            this[SharedStore] = shared.store
+            this[ai.opencode.core.dependencies.UuidClient] = ai.opencode.core.dependencies.UuidClient.incrementing()
+        }
+        store.exhaustive = false
+
+        store.send(Action.SpeechServerSaved(null, "Home", "http://127.0.0.1:8880"))
+        assertEquals(listOf("Home"), shared.get(VoiceSharedKeys.speechServers).map { it.name })
+
+        store.send(Action.SpeechServerSaved(null, "Studio", "http://studio.local:8880"))
+        val saved = shared.get(VoiceSharedKeys.speechServers)
+        assertEquals(listOf("Home", "Studio"), saved.map { it.name })
+        assertEquals("The newest server takes the calls", "Studio", saved.first { it.id == shared.get(VoiceSharedKeys.speechServerID) }.name)
+
+        val studio = saved.first { it.name == "Studio" }
+        store.send(
+            Action.SpeechVoicesLoaded(
+                studio.id,
+                SpeechVoiceList.Listed(listOf(SpeechVoice("a000", "Ava"), SpeechVoice("am6", "Milo")), defaultVoice = "am6"),
+            ),
+        )
+        store.withDependencies {
+            assertEquals("The server's default speaks", "am6", store.state.speechVoice)
+            assertEquals("Milo", store.state.speechVoiceTitle)
+        }
+
+        store.send(Action.SpeechVoiceSelected("a000"))
+        assertEquals("a000", shared.get(VoiceSharedKeys.speechVoiceByServer)[studio.id])
+        store.withDependencies { assertEquals("Ava", store.state.speechVoiceTitle) }
         store.finish()
     }
 }

@@ -40,7 +40,7 @@ class LocalSpeechTests {
     }
 
     @Test fun asksTheServerInTheCallsOwnFormat() {
-        val request = LocalSpeech.request("Hello there.", CallVoice.marin, "https://kokoro.example.com/")
+        val request = LocalSpeech.request("Hello there.", "af_heart", "https://kokoro.example.com/")
 
         assertEquals("https://kokoro.example.com/v1/audio/speech", request?.url.toString())
         assertNull(request?.header("Authorization"))
@@ -53,25 +53,25 @@ class LocalSpeechTests {
     }
 
     @Test fun noServerMeansTheProviderSpeaks() {
-        assertNull(LocalSpeech.request("Hello there.", CallVoice.marin, ""))
+        assertNull(LocalSpeech.request("Hello there.", "af_heart", ""))
     }
 
     @Test fun aKeyIsSentOnlyWhenThereIsOne() {
-        val request = LocalSpeech.request("Hi.", CallVoice.alloy, "https://kokoro.example.com", apiKey = " local-key ")
+        val request = LocalSpeech.request("Hi.", "af_alloy", "https://kokoro.example.com", apiKey = " local-key ")
 
         assertEquals("Bearer local-key", request?.header("Authorization"))
     }
 
     @Test fun anUnknownVoiceStillSpeaksAsTheDefault() {
-        val request = LocalSpeech.request("Hi.", CallVoice.zenith, "https://kokoro.example.com")
+        val request = LocalSpeech.request("Hi.", "af_heart", "https://kokoro.example.com")
 
         val body = Buffer().also { requireNotNull(request?.body).writeTo(it) }.readUtf8()
         assertTrue(body.contains("af_heart"))
     }
 
     @Test fun asksForANewLineOnlyWhenItWantsOne() {
-        val plain = LocalSpeech.request("Hi.", CallVoice.marin, "https://kokoro.example.com")
-        val rewritten = LocalSpeech.request("Hi.", CallVoice.marin, "https://kokoro.example.com", newGeneration = true)
+        val plain = LocalSpeech.request("Hi.", "af_heart", "https://kokoro.example.com")
+        val rewritten = LocalSpeech.request("Hi.", "af_heart", "https://kokoro.example.com", newGeneration = true)
 
         val plainBody = Buffer().also { requireNotNull(plain?.body).writeTo(it) }.readUtf8()
         val rewrittenBody = Buffer().also { requireNotNull(rewritten?.body).writeTo(it) }.readUtf8()
@@ -84,7 +84,7 @@ class LocalSpeechTests {
         val encoded = java.util.Base64.getEncoder().encodeToString(words.toByteArray())
         val played = mutableListOf<SpokenAudio>()
         val client = LocalSpeechClient.makeLive(
-            server = { "https://kokoro.example.com" },
+            server = { SpeechServer(id = "kokoro", address = "https://kokoro.example.com") },
             voice = { CallVoice.marin },
             send = { VoiceHttpResponse(200, okhttp3.Headers.headersOf("X-Generated-Text", encoded), wav(byteArrayOf(1, 0, 2, 0), sampleRate = 24000)) },
             play = { played += it },
@@ -102,7 +102,7 @@ class LocalSpeechTests {
     @Test fun aServerThatDoesNotRewriteSaysNothing() = kotlinx.coroutines.runBlocking {
         val played = mutableListOf<SpokenAudio>()
         val client = LocalSpeechClient.makeLive(
-            server = { "https://kokoro.example.com" },
+            server = { SpeechServer(id = "kokoro", address = "https://kokoro.example.com") },
             voice = { CallVoice.marin },
             send = { VoiceHttpResponse(200, okhttp3.Headers.headersOf(), wav(byteArrayOf(1, 0, 2, 0), sampleRate = 24000)) },
             play = { played += it },

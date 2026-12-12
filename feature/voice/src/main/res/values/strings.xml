@@ -190,4 +190,8 @@
     <string name="voice_replay_track_voice">Voice</string>
     <string name="voice_replay_track_delegator">Delegator</string>
     <string name="voice_replay_track_tools">Tools</string>
+
+    <!-- Speech servers -->
+    <string name="voice_error_missing_speech_server">Add a speech server in Settings to use Voice.</string>
+    <string name="voice_error_speech_server_unreachable">Couldn’t reach your speech server.</string>
 </resources>

@@ -179,6 +179,20 @@ object VoicePreviewRequest {
         return "$trimmed/v1/audio/speech"
     }
 
+    /** A speech server's own synthesis request, spoken in the voice it names. */
+    fun serverRequest(server: SpeechServer, voiceID: String, text: String): Request? {
+        val url = server.speechURL() ?: return null
+        val body = encoder.encodeToString(
+            OpenAIPayload.serializer(),
+            OpenAIPayload(model = localTTSModel, voice = voiceID, input = text, response_format = "wav"),
+        )
+        return Request.Builder()
+            .url(url)
+            .header("Content-Type", "application/json")
+            .post(body.toByteArray().toRequestBody(voiceJsonMediaType))
+            .build()
+    }
+
     fun make(voice: CallVoice, provider: VoiceProvider, apiKey: String, speechServer: String = ""): Request {
         val trimmedKey = apiKey.trim()
         val server = speechURL(speechServer)
@@ -222,6 +236,26 @@ class VoicePreviewCache(val directory: File = defaultDirectory()) {
     fun save(data: ByteArray, voice: CallVoice, provider: VoiceProvider, speechServer: String = "") {
         if (data.isEmpty()) return
         val url = fileURL(voice, provider, speechServer)
+        write(data, url)
+    }
+
+    /** A speech server's voice clip, keyed by the server and the voice it names. */
+    fun serverFileURL(server: SpeechServer, voiceID: String): File {
+        val safe = voiceID.replace(Regex("[^A-Za-z0-9._-]"), "_")
+        return File(directory, "server-${server.baseURL.hashCode()}-$safe.wav")
+    }
+
+    fun loadServer(server: SpeechServer, voiceID: String): ByteArray? {
+        val data = try { serverFileURL(server, voiceID).readBytes() } catch (_: Exception) { return null }
+        return data.takeIf { it.isNotEmpty() }
+    }
+
+    fun saveServer(data: ByteArray, server: SpeechServer, voiceID: String) {
+        if (data.isEmpty()) return
+        write(data, serverFileURL(server, voiceID))
+    }
+
+    private fun write(data: ByteArray, url: File) {
         try {
             directory.mkdirs()
             // Atomic: a temporary file renamed over the clip.
@@ -246,6 +280,8 @@ class VoicePreviewClient(
     /** Throws [VoicePreviewError] (or cancellation). */
     val play: suspend (voice: CallVoice, provider: VoiceProvider, apiKey: String) -> Unit,
     val stop: suspend () -> Unit,
+    /** Speaks one of a speech server's own voices, cached on disk per server and voice. */
+    val playVoice: suspend (voice: SpeechVoice, server: SpeechServer) -> Unit = { _, _ -> },
 ) {
     companion object Key : DependencyKey<VoicePreviewClient> {
         override val liveValue: VoicePreviewClient by lazy { makeLive() }
@@ -275,6 +311,7 @@ class VoicePreviewClient(
             return VoicePreviewClient(
                 play = { voice, provider, apiKey -> coordinator.play(voice, provider, apiKey, speechServer()) },
                 stop = { coordinator.stop() },
+                playVoice = { voice, server -> coordinator.playServer(voice, server) },
             )
         }
 
@@ -374,6 +411,72 @@ class VoicePreviewCoordinator(
     suspend fun stop() {
         synchronized(lock) { activeID = null }
         stopAudio()
+    }
+
+    /** Speaks one of the server's voices: its clip is cached per server and voice. */
+    suspend fun playServer(voice: SpeechVoice, server: SpeechServer) {
+        val id = UUID.randomUUID()
+        synchronized(lock) { activeID = id }
+        stopAudio()
+
+        try {
+            val clip: ByteArray
+            val cached = cache.loadServer(server, voice.id)
+            if (cached != null) {
+                clip = cached
+            } else {
+                val fetched = fetchServerClip(voice, server)
+                currentCoroutineContext().ensureActive()
+                if (!isActive(id)) throw CancellationException()
+                cache.saveServer(fetched, server, voice.id)
+                clip = fetched
+            }
+            currentCoroutineContext().ensureActive()
+            if (!isActive(id)) throw CancellationException()
+            try {
+                playAudio(clip)
+            } catch (error: CancellationException) {
+                throw error
+            } catch (_: Exception) {
+                if (!currentCoroutineContext().isActive || !isActive(id)) throw CancellationException()
+                throw VoicePreviewError.Failed
+            }
+            if (!isActive(id)) throw CancellationException()
+            synchronized(lock) { activeID = null }
+        } catch (error: CancellationException) {
+            if (!currentCoroutineContext().isActive) withContext(NonCancellable) { cancel(id) }
+            throw error
+        }
+    }
+
+    private suspend fun fetchServerClip(voice: SpeechVoice, server: SpeechServer): ByteArray {
+        val request = VoicePreviewRequest.serverRequest(server, voice.id, voice.previewPrompt)
+            ?: throw VoicePreviewError.Failed
+        val failed = VoicePreviewError.Failed.errorDescription
+        try {
+            return NetworkRetry.run(idempotency = RequestIdempotency.Unsafe, label = "POST ${server.speechURL()}") { _ ->
+                val response = try {
+                    send(request)
+                } catch (error: CancellationException) {
+                    throw error
+                } catch (error: Exception) {
+                    throw OpenCodeClientError(failed, transport = TransportFailure.of(error))
+                }
+                if (response.statusCode !in 200..<300 || response.body.isEmpty()) {
+                    throw OpenCodeClientError(
+                        failed,
+                        statusCode = response.statusCode,
+                        retryAfter = OpenCodeClientError.retryAfter(response.header("Retry-After")),
+                    )
+                }
+                response.body
+            }
+        } catch (error: CancellationException) {
+            throw error
+        } catch (_: Exception) {
+            currentCoroutineContext().ensureActive()
+            throw VoicePreviewError.Failed
+        }
     }
 
     private suspend fun cancel(id: UUID) {

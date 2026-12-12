@@ -13,6 +13,8 @@ import ai.opencode.feature.transcript.markdown.OpenCodeMarkdownBlock
 import ai.opencode.feature.composer.SharedLocation
 import ai.opencode.feature.transcript.TranscriptEntry
 import ai.opencode.feature.transcript.TranscriptSubagent
+import ai.opencode.feature.voice.SpeechServer
+import ai.opencode.feature.voice.SpeechServers
 import ai.opencode.feature.voice.VoiceBroker
 import ai.opencode.feature.voice.VoiceFeature
 import ai.opencode.feature.voice.VoiceLabDemo
@@ -353,7 +355,10 @@ val State.voiceRoute: VoiceRoute
         )
     }
 
-val State.isVoiceAvailable: Boolean get() = voiceLabOverride || (voiceModeEnabled.value && voiceRoute.isAvailable)
+val State.isVoiceAvailable: Boolean
+    get() = voiceLabOverride ||
+        (voiceModeEnabled.value &&
+            (SpeechServers.isConfigured(speechServers.value, speechServerID.value, legacySpeechServer.value) || voiceRoute.isAvailable))
 
 /**
  * A scripted call, a stand-in server, or the lab's key make the call button available.

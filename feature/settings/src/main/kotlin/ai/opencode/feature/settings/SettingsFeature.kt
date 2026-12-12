@@ -51,6 +51,10 @@ sealed interface SettingsPage {
     data object VoiceDelegator : SettingsPage
     /** Settings › Voice › Voice (`CallVoicePicker`). */
     data object CallVoicePicker : SettingsPage
+    /** Settings › Voice › Speech Servers. */
+    data object SpeechServers : SettingsPage
+    /** Settings › Voice › Voice for a speech server. */
+    data object SpeechVoices : SettingsPage
     /** Settings › Voice › Call History (`VoiceCallLogList`, `:feature:voice`). */
     data object CallHistory : SettingsPage
     /** Settings › Voice › Call History › one call (`VoiceCallReplayView`, `:feature:voice`). */

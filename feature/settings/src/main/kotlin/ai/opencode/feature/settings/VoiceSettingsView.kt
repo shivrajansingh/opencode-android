@@ -132,20 +132,17 @@ internal fun rememberVoiceState(voice: VoiceStore): VoiceSettingsFeature.State {
 fun VoiceSettingsView(store: SettingsStore) {
     val voice = rememberVoiceStore(store)
     val state = rememberVoiceState(voice)
-    val reduceMotion = rememberReduceMotion()
     val settings = { action: HomeSettingsFeature.Action -> store.send(SettingsFeature.Action.Settings(action)) }
     LaunchedEffect(voice) { voice.send(VoiceSettingsFeature.Action.Task) }
-    // The server that brokers calls, asked again when it changes.
-    val brokerID = state.broker.server?.persistenceID
-    LaunchedEffect(brokerID) {
-        if (brokerID != null) settings(HomeSettingsFeature.Action.CheckServerVoiceSupport)
-    }
-    val keySource = state.keySource
-    LaunchedEffect(keySource) { voice.send(VoiceSettingsFeature.Action.RouteChanged) }
     val showsRaiseToTalk = remember { ai.opencode.core.dependencies.dependency(ai.opencode.feature.voice.RaiseToEarClient).isSupported() }
     val callSetupHeader = stringResource(R.string.settings_voice_call_setup_header)
     val callsHeader = stringResource(R.string.settings_voice_calls_header)
     val raiseToTalkHint = stringResource(R.string.settings_voice_raise_to_talk_hint)
+    val speechServersFooter = stringResource(R.string.settings_voice_speech_servers_footer)
+    val speechServersTitle = stringResource(R.string.settings_voice_speech_servers_title)
+    val addServerLabel = stringResource(R.string.settings_voice_speech_servers_add)
+    val voiceTitle = stringResource(R.string.settings_voice_call_voice)
+    val noServerLabel = stringResource(R.string.settings_voice_voices_need_server)
 
     SettingsPageScaffold(title = stringResource(R.string.settings_voice_title), store = store) {
         item(key = "scope") {
@@ -161,7 +158,7 @@ fun VoiceSettingsView(store: SettingsStore) {
         }
         settingsSection(
             key = "enable",
-            footer = if (!state.voiceModeEnabled) footerText(keySource.footer) else null,
+            footer = if (!state.voiceModeEnabled) footerText(speechServersFooter) else null,
         ) {
             SettingsToggleRow(
                 stringResource(R.string.settings_voice_enable),
@@ -176,55 +173,19 @@ fun VoiceSettingsView(store: SettingsStore) {
             settingsSection(
                 key = "configuration",
                 header = callSetupHeader,
-                description = keySource.footer.removeSuffix("."),
+                description = speechServersFooter,
             ) {
-                var first = true
-                fun divider() = if (first) { first = false; false } else true
-                if (state.showsProviderRow) {
-                    divider()
-                    VoiceProviderSettingsRow(state) { store.send(SettingsFeature.Action.PagePushed(SettingsPage.VoiceProvider())) }
-                }
-                val route = state.route
-                if (route != VoiceRoute.Server(VoiceRoute.ServerRoute.GeminiLive)) {
-                    if (divider()) SettingsDivider()
-                    SettingsMenuRow(
-                        title = stringResource(R.string.settings_voice_model),
-                        value = state.modelRowValue,
-                        selection = state.voiceEngine,
-                        sections = VoiceProvider.allCases.map { provider ->
-                            provider.displayName to provider.engines.map { SettingsMenuOption(it, it.title) }
-                        },
-                        onSelect = {
-                            voice.send(VoiceSettingsFeature.Action.VoiceEngineChanged(it))
-                            settings(HomeSettingsFeature.Action.VoiceEngineChanged(it))
-                        },
-                        accessibilityLabel = stringResource(R.string.settings_voice_model_description),
-                    )
-                }
-                if (!state.showsProviderRow) {
-                    if (divider()) SettingsDivider()
-                    KeyRow(state, reduceMotion) { voice.send(VoiceSettingsFeature.Action.KeyRowTapped) }
-                    // Under Reduce Motion it fades in place.
-                    AnimatedVisibility(
-                        visible = state.isEditingKey && keySource.isPhoneKey,
-                        enter = keyEditorEnter(reduceMotion),
-                        exit = keyEditorExit(reduceMotion),
-                    ) {
-                        Column {
-                            SettingsDivider()
-                            VoiceKeyEditor(state, voice, settings)
-                        }
-                    }
-                }
-                if (divider()) SettingsDivider()
+                SettingsRow(
+                    speechServersTitle,
+                    symbol = null,
+                    value = state.speechServer?.title ?: addServerLabel,
+                    onClick = { store.send(SettingsFeature.Action.PagePushed(SettingsPage.SpeechServers)) },
+                )
+                SettingsDivider()
                 SettingsChoiceRow(
-                    stringResource(R.string.settings_voice_call_voice),
-                    value = CallVoicePicker.rowValue(state.callVoice, state.voiceEngine),
-                ) { store.send(SettingsFeature.Action.PagePushed(SettingsPage.CallVoicePicker)) }
-                if (state.showsDelegatorRow) {
-                    SettingsDivider()
-                    VoiceDelegatorSettingsRow(state) { store.send(SettingsFeature.Action.PagePushed(SettingsPage.VoiceDelegator)) }
-                }
+                    voiceTitle,
+                    value = state.speechVoiceTitle ?: noServerLabel,
+                ) { store.send(SettingsFeature.Action.PagePushed(SettingsPage.SpeechVoices)) }
             }
         }
         settingsSection(key = "options", header = callsHeader) {

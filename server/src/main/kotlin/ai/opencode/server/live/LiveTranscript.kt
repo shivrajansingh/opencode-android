@@ -37,6 +37,9 @@ import ai.opencode.server.model.trimmedWhitespace
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 import kotlinx.serialization.json.JsonElement
+import java.time.Instant
+import java.time.OffsetDateTime
+import java.time.format.DateTimeParseException
 import java.util.concurrent.atomic.AtomicInteger
 import kotlin.time.Duration.Companion.seconds
 
@@ -205,8 +208,38 @@ private fun runErrorText(error: ErrorPayload): String {
     return if (human.isEmpty()) "Run failed: $kind" else "Run failed: $kind — $human"
 }
 
-private fun runError(error: ErrorPayload, beforeReply: Boolean = false) =
-    OpenCodeRunError(type = error.type ?: "unknown", message = error.message ?: "", status = error.status, beforeReply = beforeReply)
+private fun runError(error: ErrorPayload, time: MessageTimePayload?, beforeReply: Boolean = false) =
+    OpenCodeRunError(
+        type = error.type ?: "unknown",
+        message = error.message ?: "",
+        status = error.status,
+        beforeReply = beforeReply,
+        resetAt = limitResetAt(error, time),
+    )
+
+private const val MAX_RETRY_AFTER_MS = 45 * 86_400_000.0
+private val resetsAtField = Regex("\"resetsAt\"\\s*:\\s*\"([^\"]+)\"")
+
+/** When a usage limit comes back: the retry delay from when the step failed, or the `resetsAt` Console names for a budget. */
+private fun limitResetAt(error: ErrorPayload, time: MessageTimePayload?): Instant? {
+    when (error.type) {
+        "provider.free-limit", "provider.go-limit" -> {
+            val delay = error.retryAfterMs ?: return null
+            val base = time?.completed ?: time?.created ?: return null
+            if (delay < 0 || delay > MAX_RETRY_AFTER_MS) return null
+            return instantFromMillis(base + delay)
+        }
+        "provider.budget-limit", "provider.model-budget-limit" -> {
+            val stated = resetsAtField.find(error.response?.body ?: "")?.groupValues?.get(1) ?: return null
+            return try {
+                OffsetDateTime.parse(stated).toInstant()
+            } catch (_: DateTimeParseException) {
+                null
+            }
+        }
+        else -> return null
+    }
+}
 
 internal fun transcriptItems(message: MessagePayload): List<OpenCodeTranscriptItem> = when (message.type) {
     "user" -> {
@@ -230,6 +263,7 @@ internal fun transcriptItems(message: MessagePayload): List<OpenCodeTranscriptIt
 
     "assistant" -> {
         var textOrdinal = 0
+        var reasoningOrdinal = 0
         val parts = (message.content ?: emptyList()).mapNotNull<ContentPartPayload, OpenCodeTranscriptItem> { part ->
             when (part.type) {
                 "text" -> {
@@ -237,6 +271,12 @@ internal fun transcriptItems(message: MessagePayload): List<OpenCodeTranscriptIt
                     textOrdinal += 1
                     val text = part.text?.trimmedWhitespace()?.nonEmpty ?: return@mapNotNull null
                     OpenCodeTranscriptItem.AssistantMarkdown(partID, text)
+                }
+                "reasoning" -> {
+                    val partID = "${message.id}-reasoning-$reasoningOrdinal"
+                    reasoningOrdinal += 1
+                    val text = part.text?.trimmedWhitespace()?.nonEmpty ?: return@mapNotNull null
+                    OpenCodeTranscriptItem.Reasoning(partID, text)
                 }
                 "tool" -> {
                     val partID = "${message.id}-tool-${part.id ?: "unknown"}"
@@ -266,11 +306,11 @@ internal fun transcriptItems(message: MessagePayload): List<OpenCodeTranscriptIt
         val error = message.error
         val retry = message.retry
         if (error != null) {
-            parts += OpenCodeTranscriptItem.RunError("${message.id}-error", runError(error))
+            parts += OpenCodeTranscriptItem.RunError("${message.id}-error", runError(error, message.time))
         } else if (retry?.error != null) {
             parts += OpenCodeTranscriptItem.RunRetry(
                 "${message.id}-retry",
-                OpenCodeRunRetry(attempt = retry.attempt ?: 1, at = instantFromMillis(retry.at), error = runError(retry.error)),
+                OpenCodeRunRetry(attempt = retry.attempt ?: 1, at = instantFromMillis(retry.at), error = runError(retry.error, message.time)),
             )
         }
         parts
@@ -320,7 +360,7 @@ internal fun transcriptItems(message: MessagePayload): List<OpenCodeTranscriptIt
     // only a run that failed before any step is new here.
     "idle" -> {
         val error = message.error
-        if (message.outcome == "failed" && error != null) listOf(OpenCodeTranscriptItem.RunError(message.id, runError(error, beforeReply = true)))
+        if (message.outcome == "failed" && error != null) listOf(OpenCodeTranscriptItem.RunError(message.id, runError(error, message.time, beforeReply = true)))
         else emptyList()
     }
 
@@ -587,5 +627,7 @@ internal fun syntheticNotice(id: String, description: String?, metadata: Map<Str
         )
     }
     val label = kind?.heading(metadata?.get("agent")?.string) ?: localized(R.string.server_notice_session_update)
-    return OpenCodeTranscriptItem.Notice(id, "$label · $text", isError = failed, kind = kind)
+    // The server describes a goal's kickoff as "Goal: <objective>".
+    val goal = if (source == "goal") text.removePrefix("Goal: ") else null
+    return OpenCodeTranscriptItem.Notice(id, "$label · $text", isError = failed, kind = kind, goal = goal)
 }

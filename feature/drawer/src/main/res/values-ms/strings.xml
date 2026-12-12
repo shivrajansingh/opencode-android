@@ -45,6 +45,12 @@
     <!-- Section headers, shortcut rows and list footer -->
     <string name="drawer_section_pinned">Disematkan</string>
     <string name="drawer_section_recents">Terkini</string>
+    <string name="drawer_section_open">Terbuka</string>
+    <string name="drawer_section_today">Hari ini</string>
+    <string name="drawer_section_older">Lama</string>
+    <string name="drawer_show_all">Tunjuk semua</string>
+    <string name="drawer_all_projects">Semua projek</string>
+    <string name="drawer_new_session_in_project">Sesi baharu dalam %1$s</string>
     <plurals name="drawer_catch_up_session_count">
         <item quantity="other">%1$d sesi</item>
     </plurals>
@@ -77,6 +83,8 @@
 
     <!-- Drawer button -->
     <string name="drawer_button_open_sessions_description">Buka sesi</string>
+    <string name="drawer_button_hide_sidebar_description">Sembunyi panel sisi</string>
+    <string name="drawer_button_show_sidebar_description">Tunjukkan panel sisi</string>
     <string name="drawer_button_attention_state">Satu sesi memerlukan input anda</string>
     <string name="drawer_button_unread_state">Sesi belum dibaca</string>
 
@@ -125,8 +133,6 @@
     <string name="drawer_row_unsent_sending_state">Menghantar</string>
 
     <!-- Errors -->
-    <string name="drawer_notifications_request_error">Tidak dapat meminta kebenaran. Cuba lagi.</string>
-    <string name="drawer_notifications_open_settings_error">Tidak dapat membuka tetapan. Buka tetapan Android dan pilih Notifikasi → OpenCode.</string>
     <string name="drawer_delete_session_error">Tidak dapat memadam “%1$s”</string>
     <plurals name="drawer_delete_sessions_error">
         <item quantity="other">Tidak dapat memadam %1$d sesi</item>
@@ -159,4 +165,9 @@
     <!-- Appearance settings transcript preview -->
     <string name="drawer_appearance_preview_user_text">Bantu saya menambah baik skrin sesi. Tunjukkan apa yang anda temui dan jelaskan perubahannya.</string>
     <string name="drawer_appearance_preview_assistant_text">Saya menemui masalah susun atur dalam `SessionView.swift`. Transkrip dan ruang karang berkongsi ketinggian yang tersedia, jadi papan kekunci berguna untuk menguji had susun atur ini.</string>
+    <string name="drawer_appearance_preview_changes_heading">Apa yang akan saya ubah</string>
+    <string name="drawer_appearance_preview_change_composer">Kekalkan ruang karang di atas papan kekunci.</string>
+    <string name="drawer_appearance_preview_change_scroll">Kekalkan kedudukan tatalan semasa teks masuk.</string>
+    <string name="drawer_appearance_preview_change_tools">Jadikan **kemajuan alat** mudah diimbas.</string>
+    <string name="drawer_notifications_change_error">Tidak dapat mengubah notifikasi. Cuba lagi.</string>
 </resources>

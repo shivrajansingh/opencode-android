@@ -27,7 +27,7 @@
     <string name="settings_whatsnew_entry_pair_from_anywhere_title">Pasangkan dari mana saja</string>
     <string name="settings_whatsnew_entry_pair_from_anywhere_summary">Jalankan opencode pair --remote di komputer untuk terhubung dari jaringan mana pun, tanpa Wi-Fi yang sama atau Tailscale.</string>
     <string name="settings_whatsnew_entry_pair_from_anywhere_detail_1">Pindai kode yang ditampilkan, atau tempel tautan yang dihasilkan.</string>
-    <string name="settings_whatsnew_entry_pair_from_anywhere_example">Jalankan opencode pair --remote, lalu tambahkan server di ponsel</string>
+    <string name="settings_whatsnew_entry_pair_from_anywhere_example">Jalankan opencode pair --remote, lalu tambahkan server di %1$s Anda</string>
 
     <!-- 2026-10-08-04-drawer-peek -->
     <string name="settings_whatsnew_entry_drawer_peek_title">Waktu sesi aktif</string>
@@ -65,18 +65,11 @@
     <string name="settings_whatsnew_entry_math_and_diagrams_example">Minta diagram alir tentang cara pesan dikirim</string>
     <string name="settings_whatsnew_entry_math_and_diagrams_prompt">Buat diagram alir tentang cara pesan dikirim</string>
 
-    <!-- 2026-10-09-04-always-notify -->
-    <string name="settings_whatsnew_entry_always_notify_title">Beri tahu saat selesai</string>
-    <string name="settings_whatsnew_entry_always_notify_summary">Dapatkan notifikasi saat sesi yang Anda mulai di sini selesai, beserta ringkasan singkat hasilnya.</string>
-    <string name="settings_whatsnew_entry_always_notify_detail_1">Aktifkan Selalu beri notifikasi di panel sesi untuk mendapat notifikasi setiap balasan, termasuk yang dimulai di komputer.</string>
-    <string name="settings_whatsnew_entry_always_notify_detail_2">Ketuk notifikasi untuk membuka sesinya.</string>
-    <string name="settings_whatsnew_entry_always_notify_example">Kirim pesan, lalu kunci ponsel</string>
-
     <!-- 2026-10-09-05-server-switcher -->
     <string name="settings_whatsnew_entry_server_switcher_title">Ganti server</string>
     <string name="settings_whatsnew_entry_server_switcher_summary">Server yang digunakan menjadi judul panel samping. Ketuk untuk beralih ke server lain atau menambahkan server.</string>
     <string name="settings_whatsnew_entry_server_switcher_detail_1">Pengaturan menampilkan koneksi sebagai denyut langsung, dengan waktu pulang-pergi di samping nama server.</string>
-    <string name="settings_whatsnew_entry_server_switcher_detail_2">Ganti nama server; nama ini hanya digunakan di ponsel ini.</string>
+    <string name="settings_whatsnew_entry_server_switcher_detail_2">Ganti nama server; hanya %1$s ini yang menggunakan nama tersebut.</string>
     <string name="settings_whatsnew_entry_server_switcher_example">Buka panel samping, ketuk nama server, lalu tambahkan komputer Anda yang lain</string>
 
     <!-- 2026-10-10-01-share-opened-files -->
@@ -178,13 +171,6 @@
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_3">Lanjutkan di OpenCode membuka sesi dengan konten yang Anda bagikan di kotak pesan.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_4">Jika belum bisa dikirim, Kirim nanti akan mengirimnya saat Anda membuka aplikasi lagi.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_example">Bagikan tangkapan layar ke OpenCode, tulis pertanyaan, lalu ketuk Kirim</string>
-
-    <!-- 2026-10-12-08-app-icon-badge -->
-    <string name="settings_whatsnew_entry_app_icon_badge_title">Lencana di ikon aplikasi</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_summary">Ikon aplikasi menampilkan jumlah sesi yang belum dibaca atau menunggu Anda, sama seperti di Tinjau pembaruan.</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_detail_1">Sesi yang dibisukan tidak dihitung.</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_detail_2">Notifikasi harus diaktifkan.</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_example">Biarkan sesi menunggu jawaban Anda, lalu buka layar utama</string>
 
     <!-- 2026-10-12-09-drawer-keeps-keyboard -->
     <string name="settings_whatsnew_entry_drawer_keeps_keyboard_title">Keyboard bergeser bersama panel samping</string>
@@ -607,7 +593,7 @@
 
     <!-- 2026-10-23-04-voice-server-picker -->
     <string name="settings_whatsnew_entry_voice_server_picker_title">Pilih server suara</string>
-    <string name="settings_whatsnew_entry_voice_server_picker_summary">Di Pengaturan › Suara › Penyedia suara, pilih server tersimpan untuk panggilan Anda, atau gunakan akun OpenAI Anda sendiri di ponsel ini.</string>
+    <string name="settings_whatsnew_entry_voice_server_picker_summary">Di Pengaturan › Suara › Penyedia suara, pilih server tersimpan mana yang digunakan panggilan Anda, atau akun OpenAI Anda sendiri di %1$s ini.</string>
 
     <!-- 2026-10-24-01-living-orb-floats -->
     <string name="settings_whatsnew_entry_living_orb_floats_title">Bola hidup melayang di mana saja</string>
@@ -710,10 +696,6 @@
     <string name="settings_whatsnew_entry_first_pairing_ready_session_title">Sesi pertama siap digunakan</string>
     <string name="settings_whatsnew_entry_first_pairing_ready_session_summary">Memasangkan komputer pertama kini membuka sesi baru di proyek terbarunya, dengan beberapa pertanyaan untuk dicoba. Ketuk sekali untuk memastikan Anda terhubung. Instalasi baru juga dimulai dengan Yang baru sudah ditandai dibaca.</string>
 
-    <!-- 2026-10-28-02-welcome-preview -->
-    <string name="settings_whatsnew_entry_welcome_preview_title">Pratinjau sambutan</string>
-    <string name="settings_whatsnew_entry_welcome_preview_summary">Sambutan baru saat pertama dibuka menampilkan OpenCode bekerja di laptop yang diarahkan dari ponsel, lalu memasangkan dalam satu langkah. Aktifkan Pratinjau sambutan di Pengaturan › Eksperimental › Panel samping dan ketuk Tampilkan sambutan untuk melihatnya; tutup untuk kembali.</string>
-
     <!-- 2026-10-29-01-composer-text-selection -->
     <string name="settings_whatsnew_entry_composer_text_selection_title">Pilih teks di kolom pesan</string>
     <string name="settings_whatsnew_entry_composer_text_selection_summary">Menyeret gagang pilihan teks atau kaca pembesar dalam draf tidak lagi menutup keyboard atau menggeser kolom pesan ke atas atau ke bawah.</string>
@@ -730,17 +712,9 @@
     <string name="settings_whatsnew_entry_wisp_orb_title">Bola suara kini menjadi Wisp</string>
     <string name="settings_whatsnew_entry_wisp_orb_summary">Bola panggilan kini tampil seperti Wisp: lensa kaca di atas titik-titik bercahaya yang menyala oleh kedua suara, dengan ekspresi Wisp saat menghubungkan, mendengarkan, bekerja, bicara, dan menunggu Anda. Ini satu-satunya gaya bola, jadi gaya lama dan pengaturan Bola dihapus.</string>
 
-    <!-- 2026-10-31-01-encrypted-notification-previews -->
-    <string name="settings_whatsnew_entry_encrypted_notification_previews_title">Pratinjau notifikasi terenkripsi</string>
-    <string name="settings_whatsnew_entry_encrypted_notification_previews_summary">Dengan plugin notifikasi terbaru dan koneksi HTTPS, server mengenkripsi judul dan pesan untuk perangkat ini. Jika pratinjau tidak bisa dibuka, notifikasi hanya menampilkan “Aktivitas baru.”</string>
-
     <!-- 2026-10-31-02-move-session-folder-gone -->
     <string name="settings_whatsnew_entry_move_session_folder_gone_title">Sesi tetap ada meski folder hilang</string>
     <string name="settings_whatsnew_entry_move_session_folder_gone_summary">Jika folder sesi sudah tidak ada, misalnya ruang kerja yang dihapus, pengiriman yang gagal akan menawarkan pemindahan sesi ke folder proyeknya, lalu mengirim ulang.</string>
-
-    <!-- 2026-10-31-03-notification-plugin-setup -->
-    <string name="settings_whatsnew_entry_notification_plugin_setup_title">Siapkan notifikasi dengan OpenCode</string>
-    <string name="settings_whatsnew_entry_notification_plugin_setup_summary">Di Pengaturan → Notifikasi, ketuk Siapkan dengan OpenCode untuk meninjau prompt yang memasang plugin notifikasi yang belum ada.</string>
 
     <!-- 2026-11-01-01-call-card-takes-over -->
     <string name="settings_whatsnew_entry_call_card_takes_over_title">Kartu panggilan mengisi bagian bawah</string>
@@ -868,14 +842,14 @@
     <string name="settings_whatsnew_entry_server_addresses_title">Koneksi server lebih stabil</string>
     <string name="settings_whatsnew_entry_server_addresses_summary">OpenCode mencoba semua alamat server sekaligus dan memakai yang merespons lebih dulu, sehingga koneksi pulih saat Anda meninggalkan rumah tanpa perlu mematikan lalu menyalakan VPN.</string>
     <string name="settings_whatsnew_entry_server_addresses_detail_1">Alamat yang berhasil di jaringan rumah tidak lagi selalu dicoba lebih dulu di jaringan lain.</string>
-    <string name="settings_whatsnew_entry_server_addresses_detail_2">Koneksi terputus sesaat, membuka kunci ponsel, atau menarik Pengaturan cepat tidak lagi memunculkan spanduk sekilas. Menyambungkan ulang muncul setelah beberapa detik, lalu Luring setelah sekitar 12 detik, atau 4 detik jika ponsel tidak punya jaringan.</string>
+    <string name="settings_whatsnew_entry_server_addresses_detail_2">Koneksi terputus sebentar, membuka kunci %1$s Anda, atau menarik turun Pengaturan Cepat tidak lagi memunculkan banner sekilas. Menghubungkan kembali muncul setelah beberapa detik, dan Luring setelah sekitar 12 detik, atau 4 detik saat %1$s Anda tidak memiliki jaringan.</string>
     <string name="settings_whatsnew_entry_server_addresses_example">Saat sesi terbuka di server yang dipasangkan lewat Tailscale, matikan Wi-Fi dan terus bekerja</string>
 
     <!-- 2026-11-07-01-server-voice -->
     <string name="settings_whatsnew_entry_server_voice_title">Panggilan memakai kunci server</string>
-    <string name="settings_whatsnew_entry_server_voice_summary">Suara server kini aktif untuk semua pengguna, tanpa sakelar. Panggilan dapat memakai kunci server OpenCode, jadi ponsel ini tidak perlu kunci OpenAI sendiri.</string>
-    <string name="settings_whatsnew_entry_server_voice_detail_1">Saat Pilih otomatis aktif, panggilan memakai server yang sedang terhubung, lalu kunci OpenAI di ponsel ini, lalu server tersimpan lain yang siap.</string>
-    <string name="settings_whatsnew_entry_server_voice_detail_2">Jika ponsel dan server sama-sama punya kunci OpenAI, panggilan kini memakai kunci server. Untuk tetap memakai kunci di ponsel, buka Akun OpenAI Anda di Penyedia suara lalu ketuk Gunakan untuk panggilan.</string>
+    <string name="settings_whatsnew_entry_server_voice_summary">Suara server kini aktif untuk semua orang, tanpa sakelar. Panggilan dapat menggunakan kunci server OpenCode Anda, jadi %1$s ini tidak memerlukan kunci OpenAI sendiri.</string>
+    <string name="settings_whatsnew_entry_server_voice_detail_1">Saat Pilih otomatis aktif, panggilan menggunakan server yang sedang Anda gunakan, lalu kunci OpenAI Anda di %1$s ini, lalu server tersimpan lain yang siap.</string>
+    <string name="settings_whatsnew_entry_server_voice_detail_2">Jika %1$s ini dan server Anda sama-sama memiliki kunci OpenAI, panggilan kini menggunakan kunci milik server. Untuk tetap menggunakan milik Anda, buka Akun OpenAI Anda di Penyedia suara dan ketuk Gunakan untuk panggilan.</string>
     <string name="settings_whatsnew_entry_server_voice_detail_3">Gemini Live kini juga tersedia sebagai penyedia di server yang memiliki kunci Gemini.</string>
     <string name="settings_whatsnew_entry_server_voice_detail_4">Jika panggilan tidak bisa dimulai, alasannya ditampilkan beserta tombol untuk mengatasinya.</string>
     <string name="settings_whatsnew_entry_server_voice_example">Buka Pengaturan › Suara lalu ketuk Penyedia suara</string>
@@ -935,4 +909,8 @@
     <!-- 2026-11-19-01-background-scripts -->
     <string name="settings_whatsnew_entry_background_scripts_title">Skrip dalam pekerjaan latar belakang</string>
     <string name="settings_whatsnew_entry_background_scripts_summary">Skrip yang dipindahkan agen ke latar belakang tampil bersama subagen dan shell. Subagen tetap tercantum selama gambar, video, atau skripnya masih diproses. Hentikan skrip atau subagen langsung dari daftar.</string>
+
+    <!-- 2026-12-01-01-resonance-onboarding -->
+    <string name="settings_whatsnew_entry_resonance_onboarding_title">Layar pemasangan baru</string>
+    <string name="settings_whatsnew_entry_resonance_onboarding_summary">Menyiapkan ponsel baru sekarang dimulai dengan Pasangkan dengan komputer Anda: langkah untuk aplikasi desktop atau CLI, lalu pindai kode, tempel tautan, atau tambah server secara manual, di atas latar yang merespons sentuhan jari Anda.</string>
 </resources>

@@ -8,6 +8,26 @@
     <string name="session_background_work_expanded_description">Развёрнуто</string>
     <string name="session_background_work_open_subagent_label">Открыть сессию субагента</string>
     <string name="session_background_work_show_shell_label">Показать вывод оболочки</string>
+    <!-- Goal capsule and panel -->
+    <string name="session_goal_show_label">Показать цель</string>
+    <string name="session_goal_following">Работа над целью</string>
+    <string name="session_goal_paused">Цель на паузе</string>
+    <string name="session_goal_reached">Цель достигнута</string>
+    <string name="session_goal_pause">Пауза</string>
+    <string name="session_goal_resume">Продолжить</string>
+    <string name="session_goal_clear">Очистить</string>
+    <string name="session_goal_command_failed">Не удалось обновить цель</string>
+    <string name="session_btw_show_label">Показать попутные вопросы</string>
+    <string name="session_btw_summary">Попутные вопросы</string>
+    <string name="session_btw_summary_answering">Отвечает на попутный вопрос</string>
+    <string name="session_btw_summary_unread">Новый ответ на попутный вопрос</string>
+    <string name="session_btw_summary_failed">Не удалось ответить на попутный вопрос</string>
+    <string name="session_btw_show_answer">Показать ответ</string>
+    <string name="session_btw_answering">Отвечает</string>
+    <string name="session_btw_failed">Не удалось ответить на этот вопрос</string>
+    <string name="session_btw_empty">Модель ответила без текста.</string>
+    <string name="session_btw_copy">Копировать ответ</string>
+    <string name="session_btw_forget">Забыть этот вопрос</string>
     <!-- The session's images and videos, paged in the full-screen viewer -->
     <string name="session_visual_attached_image">Прикреплённое изображение</string>
     <string name="session_visual_tool_image">Изображение инструмента</string>
@@ -71,9 +91,6 @@
     <string name="session_sheet_cost">Стоимость</string>
     <string name="session_sheet_media">Медиа</string>
     <string name="session_sheet_media_value">Файлы и ссылки</string>
-    <string name="session_always_notify">Всегда уведомлять</string>
-    <string name="session_always_notify_message_phone">Уведомлять на этом телефоне о каждом готовом ответе, даже на запросы с других устройств.</string>
-    <string name="session_always_notify_message_tablet">Уведомлять на этом планшете о каждом готовом ответе, даже на запросы с других устройств.</string>
     <string name="session_delete_session">Удалить сессию</string>
     <string name="session_rename_placeholder">Название</string>
     <string name="session_auto_rename">Назвать автоматически</string>
@@ -274,9 +291,6 @@
     <string name="session_sheet_fork_failed_title">Не удалось создать ответвление сессии</string>
     <string name="session_sheet_save_export_failed">Не удалось сохранить экспорт</string>
     <string name="session_sheet_export_failed_title">Не удалось экспортировать сессию</string>
-    <string name="session_sheet_notifications_off_message">Сначала включите уведомления в настройках.</string>
-    <string name="session_sheet_always_notify_on_failed_title">Не удалось включить «Всегда уведомлять»</string>
-    <string name="session_sheet_always_notify_off_failed_title">Не удалось выключить «Всегда уведомлять»</string>
 
     <!-- Attachments -->
     <string name="session_attachment_files_unsupported">Сервер не поддерживает файлы</string>

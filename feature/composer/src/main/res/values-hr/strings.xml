@@ -166,6 +166,7 @@
     <string name="composer_autocomplete_skill">Vještina</string>
     <string name="composer_autocomplete_subagent">Subagent</string>
     <string name="composer_autocomplete_command">Naredba</string>
+    <string name="composer_autocomplete_btw">Postavi usputno pitanje</string>
     <string name="composer_autocomplete_no_matches">Nema podudaranja za „%1$s”</string>
     <string name="composer_autocomplete_skill_description">Vještina, %1$s</string>
     <string name="composer_autocomplete_subagent_description">Subagent, %1$s</string>
@@ -190,8 +191,6 @@
     <!-- File attachments -->
     <string name="composer_file_uploading_description">Prijenos, %1$s</string>
     <!-- Diff preview -->
-    <string name="composer_diff_added_description">Dodano: %1$s</string>
-    <string name="composer_diff_removed_description">Uklonjeno: %1$s</string>
     <!-- Request dock -->
     <string name="composer_request_dismiss_failed">Nije moguće odbaciti zahtjev</string>
     <string name="composer_request_answer_failed">Nije moguće poslati odgovor</string>

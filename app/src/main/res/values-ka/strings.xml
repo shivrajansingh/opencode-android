@@ -10,20 +10,9 @@
     <string name="app_servers_title">სერვერები</string>
     <string name="app_servers_back_description">%1$s-ზე დაბრუნება</string>
     <string name="app_server_fallback_name">სერვერი</string>
-    <string name="app_connection_intro_new">განაგრძეთ კოდზე მუშაობა თქვენი %1$s-დან.</string>
     <string name="app_connection_intro_returning">განაგრძეთ იქიდან, სადაც შეჩერდით, ან დააწყვილეთ სხვა კომპიუტერი.</string>
     <string name="app_connection_enter_manually">სერვერის ხელით შეყვანა</string>
     <string name="app_connection_scan_pairing_code">დაწყვილების კოდის სკანირება</string>
-
-    <!-- Setup steps -->
-    <string name="app_setup_instructions">კომპიუტერზე გახსენით OpenCode და გადადით პარამეტრები → დაწყვილება, ან ტერმინალში გაუშვით opencode pair --remote. შემდეგ დაასკანირეთ კოდი ამ %1$s-ით.</string>
-    <string name="app_setup_install_title">ჯერ არ გაქვთ OpenCode?</string>
-    <string name="app_setup_other_ways_to_install">დაყენების სხვა გზები</string>
-    <string name="app_setup_terminal_title">ან გაუშვით ეს ტერმინალში</string>
-    <string name="app_setup_terminal_detail">მუშაობს ნებისმიერი ქსელიდან.</string>
-    <string name="app_setup_paste_prompt">ან დააკოპირეთ გამოტანილი ბმული, შემდეგ</string>
-    <string name="app_setup_paste">ჩასმა</string>
-    <string name="app_setup_copy_command_description">%1$s-ის კოპირება</string>
 
     <!-- Saved servers -->
     <string name="app_servers_connecting_description">მიმდინარეობს დაკავშირება</string>
@@ -86,6 +75,12 @@
     <string name="app_error_title_pair">დაწყვილება ვერ მოხერხდა</string>
     <string name="app_error_title_load_sessions">სესიები ვერ ჩაიტვირთა</string>
     <string name="app_error_title_connect">%1$s-თან დაკავშირება ვერ მოხერხდა</string>
+    <!-- Title of the onboarding's failure page when the computer didn't answer. %1$s is the computer's name. -->
+    <string name="app_resonance_title_connect">%1$s-თან დაკავშირება ვერ მოხერხდა</string>
+    <!-- Stands in for the computer's name in “Couldn’t Connect to Server” when it has none. -->
+    <string name="app_resonance_server_fallback_name">სერვერი</string>
+    <!-- Placeholder of the onboarding's server name field before anything is typed. -->
+    <string name="app_resonance_name_prompt">სახელი</string>
     <string name="app_error_announcement">%1$s. %2$s</string>
 
     <!-- App messages (AppFeature) -->

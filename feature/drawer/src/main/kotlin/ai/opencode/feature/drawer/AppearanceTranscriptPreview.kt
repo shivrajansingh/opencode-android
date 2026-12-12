@@ -25,7 +25,7 @@ import androidx.compose.ui.Modifier
 
 /**
  * The real transcript rows behind Settings › Appearance › Themes: a user bubble and an assistant
- * Markdown reply with inline code and a code band, drawn by `TranscriptMessageRow` at real
+ * Markdown reply with inline code, a heading, a list and a code band, drawn by `TranscriptMessageRow` at real
  * transcript spacing. `:feature:settings` sits beside `:feature:transcript`, so Home provides this
  * through `LocalAppearanceTranscriptPreview`; Settings themes it, caps its type and labels it.
  */
@@ -82,6 +82,12 @@ private val previewEntries: List<TranscriptEntry>
         OpenCodeTranscriptItem.AssistantMarkdown(
             id = "msg_preview_assistant",
             text = localized(R.string.drawer_appearance_preview_assistant_text) + "\n\n" + """
+                |## ${localized(R.string.drawer_appearance_preview_changes_heading)}
+                |
+                |1. ${localized(R.string.drawer_appearance_preview_change_composer)}
+                |2. ${localized(R.string.drawer_appearance_preview_change_scroll)}
+                |3. ${localized(R.string.drawer_appearance_preview_change_tools)}
+                |
                 |```swift
                 |struct SessionSummary: Equatable {
                 |  var title: String

@@ -236,6 +236,7 @@ class MarkdownStreamTests {
         assertEquals("Line one **bold\ncontinues**", MarkdownTailHeal.healLastBlock("Line one **bold\ncontinues"))
         assertEquals("# Title\nBody *it*", MarkdownTailHeal.healLastBlock("# Title\nBody *it"))
         assertEquals("| a | b |\n|---|---|\n| **x | `y`", MarkdownTailHeal.healLastBlock("| a | b |\n|---|---|\n| **x | `y"))
+        assertEquals("| a |\n|---|\n| `x\\|y`", MarkdownTailHeal.healLastBlock("| a |\n|---|\n| `x\\|y"))
         assertEquals("> q **a\n> b**", MarkdownTailHeal.healLastBlock("> q **a\n> b"))
         assertEquals("\$\$\n\\sum_{i}^{*}", MarkdownTailHeal.healLastBlock("\$\$\n\\sum_{i}^{*}"))
     }

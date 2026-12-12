@@ -27,7 +27,7 @@
     <string name="settings_whatsnew_entry_pair_from_anywhere_title">कहीं से भी पेयर करें</string>
     <string name="settings_whatsnew_entry_pair_from_anywhere_summary">एक ही Wi-Fi या Tailscale के बिना किसी भी नेटवर्क से कनेक्ट करने के लिए अपने कंप्यूटर पर opencode pair --remote चलाएँ।</string>
     <string name="settings_whatsnew_entry_pair_from_anywhere_detail_1">दिखाया गया कोड स्कैन करें या मिला हुआ लिंक पेस्ट करें।</string>
-    <string name="settings_whatsnew_entry_pair_from_anywhere_example">opencode pair --remote चलाएँ, फिर फ़ोन पर सर्वर जोड़ें</string>
+    <string name="settings_whatsnew_entry_pair_from_anywhere_example">opencode pair --remote चलाएँ, फिर अपने %1$s पर सर्वर जोड़ें</string>
 
     <!-- 2026-10-08-04-drawer-peek -->
     <string name="settings_whatsnew_entry_drawer_peek_title">सेशन कब सक्रिय थे</string>
@@ -65,18 +65,11 @@
     <string name="settings_whatsnew_entry_math_and_diagrams_example">संदेश कैसे भेजा जाता है, इसका फ़्लोचार्ट माँगें</string>
     <string name="settings_whatsnew_entry_math_and_diagrams_prompt">संदेश कैसे भेजा जाता है, इसका फ़्लोचार्ट बनाएँ</string>
 
-    <!-- 2026-10-09-04-always-notify -->
-    <string name="settings_whatsnew_entry_always_notify_title">पूरा होने पर सूचना दें</string>
-    <string name="settings_whatsnew_entry_always_notify_summary">यहाँ शुरू किया गया सेशन पूरा होने पर सूचना पाएँ, साथ में हुए काम का छोटा सार भी।</string>
-    <string name="settings_whatsnew_entry_always_notify_detail_1">हर जवाब की सूचना पाने के लिए सेशन की शीट में \'हमेशा सूचना दें\' चालू करें, चाहे काम कंप्यूटर से शुरू हुआ हो।</string>
-    <string name="settings_whatsnew_entry_always_notify_detail_2">सेशन खोलने के लिए उसकी सूचना पर टैप करें।</string>
-    <string name="settings_whatsnew_entry_always_notify_example">संदेश भेजें, फिर फ़ोन लॉक कर दें</string>
-
     <!-- 2026-10-09-05-server-switcher -->
     <string name="settings_whatsnew_entry_server_switcher_title">सर्वर बदलें</string>
     <string name="settings_whatsnew_entry_server_switcher_summary">जिस सर्वर से आप जुड़े हैं, उसका नाम ड्रॉअर का शीर्षक है। दूसरा सर्वर चुनने या जोड़ने के लिए उस पर टैप करें।</string>
     <string name="settings_whatsnew_entry_server_switcher_detail_1">सेटिंग्स में संबंध की स्थिति धड़कन की तरह दिखती है और सर्वर के नाम के पास आने-जाने में लगने वाला समय दिखता है।</string>
-    <string name="settings_whatsnew_entry_server_switcher_detail_2">सर्वर का नाम बदलें; यह नाम सिर्फ़ इस फ़ोन पर इस्तेमाल होगा।</string>
+    <string name="settings_whatsnew_entry_server_switcher_detail_2">सर्वर का नाम बदलें; केवल यह %1$s इस नाम का उपयोग करता है।</string>
     <string name="settings_whatsnew_entry_server_switcher_example">ड्रॉअर खोलें, सर्वर के नाम पर टैप करें और अपना दूसरा कंप्यूटर जोड़ें</string>
 
     <!-- 2026-10-10-01-share-opened-files -->
@@ -178,13 +171,6 @@
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_3">“OpenCode में जारी रखें” से सेशन खुलता है और शेयर की गई सामग्री संदेश बॉक्स में दिखती है।</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_4">अगर संदेश न भेजा जा सके, तो “बाद में भेजें” उसे अगली बार ऐप खोलने पर भेज देता है।</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_example">OpenCode पर स्क्रीनशॉट शेयर करें, प्रश्न लिखें और “भेजें” पर टैप करें</string>
-
-    <!-- 2026-10-12-08-app-icon-badge -->
-    <string name="settings_whatsnew_entry_app_icon_badge_title">ऐप आइकन पर बैज</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_summary">ऐप आइकन पर न पढ़े गए या आपके जवाब का इंतज़ार कर रहे सेशन की संख्या दिखती है, जो “अपडेट देखें” में भी दिखती है।</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_detail_1">म्यूट किए गए सेशन नहीं गिने जाते।</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_detail_2">इसके लिए सूचनाएँ चालू होनी चाहिए।</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_example">किसी सेशन में प्रश्न का जवाब दिए बिना होम स्क्रीन पर जाएँ</string>
 
     <!-- 2026-10-12-09-drawer-keeps-keyboard -->
     <string name="settings_whatsnew_entry_drawer_keeps_keyboard_title">ड्रॉअर के साथ खिसकता कीबोर्ड</string>
@@ -607,7 +593,7 @@
 
     <!-- 2026-10-23-04-voice-server-picker -->
     <string name="settings_whatsnew_entry_voice_server_picker_title">वॉइस सर्वर चुनें</string>
-    <string name="settings_whatsnew_entry_voice_server_picker_summary">सेटिंग्स › आवाज़ › वॉइस प्रोवाइडर में चुनें कि आपकी कॉल किस सहेजे गए सर्वर से होंगी, या इस फ़ोन पर अपने OpenAI खाते का उपयोग करें।</string>
+    <string name="settings_whatsnew_entry_voice_server_picker_summary">सेटिंग्स › आवाज़ › वॉइस प्रोवाइडर में चुनें कि आपकी कॉल किस सहेजे गए सर्वर से होकर जाएँ, या इस %1$s पर अपना OpenAI खाता चुनें।</string>
 
     <!-- 2026-10-24-01-living-orb-floats -->
     <string name="settings_whatsnew_entry_living_orb_floats_title">जीवंत गोला हर स्क्रीन पर</string>
@@ -710,10 +696,6 @@
     <string name="settings_whatsnew_entry_first_pairing_ready_session_title">पहला सेशन तैयार</string>
     <string name="settings_whatsnew_entry_first_pairing_ready_session_summary">पहला कंप्यूटर पेयर करने पर अब उसके सबसे हाल के प्रोजेक्ट में नया सेशन खुलता है, साथ में आज़माने के लिए कुछ प्रश्न भी। एक टैप से कनेक्ट होने की पुष्टि हो जाती है। नई इंस्टॉल में नया क्या है भी पहले से पढ़ा हुआ रहता है।</string>
 
-    <!-- 2026-10-28-02-welcome-preview -->
-    <string name="settings_whatsnew_entry_welcome_preview_title">स्वागत का पूर्वावलोकन</string>
-    <string name="settings_whatsnew_entry_welcome_preview_summary">पहली बार खुलने वाला नया स्वागत दिखाता है कि लैपटॉप पर OpenCode कैसे काम करता है और फ़ोन से उसे कैसे दिशा दी जाती है। फिर एक चरण में पेयरिंग होती है। देखने के लिए सेटिंग्स › प्रायोगिक › ड्रॉअर में स्वागत का पूर्वावलोकन चालू करें और स्वागत दिखाएँ पर टैप करें। बंद करने पर आप वापस लौट आते हैं।</string>
-
     <!-- 2026-10-29-01-composer-text-selection -->
     <string name="settings_whatsnew_entry_composer_text_selection_title">संदेश लेखन में टेक्स्ट चुनें</string>
     <string name="settings_whatsnew_entry_composer_text_selection_summary">ड्राफ़्ट में चयन के हैंडल या टेक्स्ट बड़ा करके दिखाने वाला लेंस खींचने पर अब कीबोर्ड बंद नहीं होता और न ही संदेश लेखन ऊपर-नीचे खिसकता है।</string>
@@ -730,17 +712,9 @@
     <string name="settings_whatsnew_entry_wisp_orb_title">वॉइस गोला अब Wisp है</string>
     <string name="settings_whatsnew_entry_wisp_orb_summary">कॉल के गोले को अब Wisp का रूप मिला है: चमकते बिंदुओं पर काँच का लेंस, जिसे दोनों की आवाज़ें रोशन करती हैं। कनेक्ट होने, सुनने, काम करने, बोलने और आपके इंतज़ार के लिए Wisp के अलग भाव हैं। अब यही एक शैली है, इसलिए पुरानी शैलियाँ और गोले की सेटिंग्स हटा दी गई हैं।</string>
 
-    <!-- 2026-10-31-01-encrypted-notification-previews -->
-    <string name="settings_whatsnew_entry_encrypted_notification_previews_title">एन्क्रिप्ट किए गए सूचना पूर्वावलोकन</string>
-    <string name="settings_whatsnew_entry_encrypted_notification_previews_summary">अपडेट किए गए सूचना प्लग-इन और HTTPS संबंध के साथ, सर्वर इस डिवाइस के लिए शीर्षक और संदेश एन्क्रिप्ट करता है। पूर्वावलोकन न खुल सके तो सूचना में सिर्फ़ “नई गतिविधि” दिखता है।</string>
-
     <!-- 2026-10-31-02-move-session-folder-gone -->
     <string name="settings_whatsnew_entry_move_session_folder_gone_title">फ़ोल्डर हटे, सेशन बना रहे</string>
     <string name="settings_whatsnew_entry_move_session_folder_gone_summary">सेशन का फ़ोल्डर मौजूद न हो, जैसे हटाए गए वर्कस्पेस में, तो संदेश भेजना असफल होने पर उसे प्रोजेक्ट के फ़ोल्डर में ले जाने का विकल्प मिलता है। फिर संदेश दोबारा भेजा जाता है।</string>
-
-    <!-- 2026-10-31-03-notification-plugin-setup -->
-    <string name="settings_whatsnew_entry_notification_plugin_setup_title">OpenCode से सूचनाएँ सेट अप करें</string>
-    <string name="settings_whatsnew_entry_notification_plugin_setup_summary">सेटिंग्स → सूचनाएँ में OpenCode से सेट अप करें पर टैप करें। इससे उस प्रॉम्प्ट की समीक्षा कर सकते हैं जो मौजूद न होने वाला सूचना प्लग-इन इंस्टॉल करता है।</string>
 
     <!-- 2026-11-01-01-call-card-takes-over -->
     <string name="settings_whatsnew_entry_call_card_takes_over_title">नीचे का हिस्सा अब कॉल कार्ड के लिए</string>
@@ -868,14 +842,14 @@
     <string name="settings_whatsnew_entry_server_addresses_title">सर्वर से ज़्यादा स्थिर संबंध</string>
     <string name="settings_whatsnew_entry_server_addresses_summary">OpenCode सर्वर के सभी पते एक साथ आज़माता है और जो पहले जवाब दे, उससे जुड़ता है। इसलिए घर से निकलने पर VPN बंद-चालू किए बिना फिर से कनेक्ट हो जाता है।</string>
     <string name="settings_whatsnew_entry_server_addresses_detail_1">घर के नेटवर्क पर काम करने वाला पता अब हर दूसरी जगह सबसे पहले नहीं आज़माया जाता।</string>
-    <string name="settings_whatsnew_entry_server_addresses_detail_2">थोड़ी देर के लिए संबंध टूटने, फ़ोन अनलॉक करने या झटपट सेटिंग्स नीचे खींचने पर अब बैनर नहीं चमकता। फिर से कनेक्ट होने का संकेत कुछ सेकंड बाद और ऑफ़लाइन लगभग 12 सेकंड बाद दिखता है, या फ़ोन में नेटवर्क न हो तो 4 सेकंड बाद।</string>
+    <string name="settings_whatsnew_entry_server_addresses_detail_2">कनेक्शन पल भर टूटने, अपना %1$s अनलॉक करने या क्विक सेटिंग्स नीचे खींचने पर अब अचानक बैनर नहीं दिखता। कुछ सेकंड बाद “फिर से कनेक्ट हो रहा है” और लगभग 12 सेकंड बाद “ऑफ़लाइन” दिखता है, या आपके %1$s में नेटवर्क न होने पर 4 सेकंड बाद।</string>
     <string name="settings_whatsnew_entry_server_addresses_example">Tailscale से पेयर किए गए सर्वर पर सेशन खोलें, वाई-फ़ाई बंद करें और काम जारी रखें</string>
 
     <!-- 2026-11-07-01-server-voice -->
     <string name="settings_whatsnew_entry_server_voice_title">सर्वर की कुंजियों से कॉल</string>
-    <string name="settings_whatsnew_entry_server_voice_summary">सर्वर वॉइस अब सभी के लिए चालू है, बिना किसी स्विच के। कॉल आपके OpenCode सर्वर की कुंजियाँ इस्तेमाल कर सकती हैं, इसलिए इस फ़ोन को अलग OpenAI कुंजी की ज़रूरत नहीं है।</string>
-    <string name="settings_whatsnew_entry_server_voice_detail_1">अपने आप चुनें चालू होने पर कॉल पहले मौजूदा सर्वर, फिर इस फ़ोन की OpenAI कुंजी, और फिर किसी अन्य सहेजे गए तैयार सर्वर का उपयोग करती हैं।</string>
-    <string name="settings_whatsnew_entry_server_voice_detail_2">अगर इस फ़ोन और सर्वर दोनों पर OpenAI कुंजी है, तो कॉल अब सर्वर की कुंजी इस्तेमाल करती हैं। फ़ोन वाली कुंजी इस्तेमाल करते रहने के लिए आवाज़ के प्रोवाइडर में आपका OpenAI खाता खोलें और कॉल के लिए उपयोग करें पर टैप करें।</string>
+    <string name="settings_whatsnew_entry_server_voice_summary">सर्वर वॉइस अब सभी के लिए बिना किसी स्विच के चालू है। कॉल आपके OpenCode सर्वर की कुंजियों का उपयोग कर सकती हैं, इसलिए इस %1$s को अपनी OpenAI कुंजी की ज़रूरत नहीं है।</string>
+    <string name="settings_whatsnew_entry_server_voice_detail_1">“अपने आप चुनें” चालू होने पर, कॉल उस सर्वर का उपयोग करती हैं जिस पर आप हैं, फिर इस %1$s पर आपकी OpenAI कुंजी का, और फिर किसी अन्य सहेजे गए सर्वर का जो तैयार हो।</string>
+    <string name="settings_whatsnew_entry_server_voice_detail_2">अगर इस %1$s और आपके सर्वर दोनों में OpenAI कुंजी है, तो कॉल अब सर्वर की कुंजी का उपयोग करती हैं। अपनी कुंजी का उपयोग जारी रखने के लिए, वॉइस प्रोवाइडर में “आपका OpenAI खाता” खोलें और “कॉल के लिए उपयोग करें” पर टैप करें।</string>
     <string name="settings_whatsnew_entry_server_voice_detail_3">Gemini की कुंजी वाले सर्वर पर Gemini Live भी अब एक प्रोवाइडर है।</string>
     <string name="settings_whatsnew_entry_server_voice_detail_4">कॉल शुरू न हो पाए तो अब उसका कारण और उसे ठीक करने वाला बटन दिखता है।</string>
     <string name="settings_whatsnew_entry_server_voice_example">सेटिंग्स › आवाज़ खोलें और आवाज़ के प्रोवाइडर पर टैप करें</string>
@@ -935,4 +909,8 @@
     <!-- 2026-11-19-01-background-scripts -->
     <string name="settings_whatsnew_entry_background_scripts_title">बैकग्राउंड में चलती स्क्रिप्ट</string>
     <string name="settings_whatsnew_entry_background_scripts_summary">एजेंट जिन स्क्रिप्ट को बैकग्राउंड में चलाता है, वे सबएजेंट और शेल के साथ दिखती हैं। सबएजेंट की छवियों, वीडियो या स्क्रिप्ट पर काम जारी रहने तक वह सूची में दिखता रहता है। स्क्रिप्ट या सबएजेंट को सूची से ही रोकें।</string>
+
+    <!-- 2026-12-01-01-resonance-onboarding -->
+    <string name="settings_whatsnew_entry_resonance_onboarding_title">नई पेयरिंग स्क्रीन</string>
+    <string name="settings_whatsnew_entry_resonance_onboarding_summary">नए फ़ोन का सेटअप अब “अपने कंप्यूटर से पेयर करें” से शुरू होता है: डेस्कटॉप ऐप या CLI के चरण, फिर कोड स्कैन करें, लिंक पेस्ट करें या सर्वर खुद जोड़ें — एक ऐसे बैकग्राउंड पर जो आपकी उंगली के स्पर्श पर प्रतिक्रिया देता है।</string>
 </resources>

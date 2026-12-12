@@ -49,7 +49,7 @@
     <string name="voice_call_history_options_description">ඉතිහාස විකල්ප</string>
     <string name="voice_call_history_delete_all">සියල්ල මකන්න</string>
     <string name="voice_call_history_empty_title">තවම හඬ ඇමතුම් නැත</string>
-    <string name="voice_call_history_empty_message">නැවත ඇසීමට හැකි වන ලෙස ඇමතුම් මෙම දුරකථනයේ සුරැකේ.</string>
+    <string name="voice_call_history_empty_message">ඔබට නැවත වාදනය කළ හැකි වන සේ ඇමතුම් මෙම %1$s තුළ සුරැකේ.</string>
     <string name="voice_call_history_delete_all_confirm_title">සියලු හඬ ඇමතුම් මකන්නද?</string>
 
     <!-- Call replay -->
@@ -100,6 +100,7 @@
     <string name="voice_provider_state_needs_update">OpenCode යාවත්කාලීන කරන්න</string>
     <string name="voice_provider_state_offline">නොබැඳි</string>
     <string name="voice_provider_place_phone">මෙම දුරකථනය</string>
+    <string name="voice_provider_place_tablet">මෙම ටැබ්ලටය</string>
     <string name="voice_provider_brand_openai_account">ඔබේ OpenAI ගිණුම</string>
     <string name="voice_provider_name">%2$s හි %1$s</string>
     <string name="voice_provider_subtitle">%1$s හි</string>
@@ -114,6 +115,7 @@
 
     <!-- Call failure fixes and diagnosis -->
     <string name="voice_fix_set_up_on_phone">මෙම දුරකථනයේ සකසන්න</string>
+    <string name="voice_fix_set_up_on_tablet">මෙම ටැබ්ලටයේ සකසන්න</string>
     <string name="voice_fix_choose_provider">සපයන්නා තෝරන්න</string>
     <string name="voice_fix_update_opencode">OpenCode යාවත්කාලීන කරන්න</string>
     <string name="voice_diagnosis_needs_update">හඬ ඇමතුම් සඳහා %1$s වෙත වඩා අලුත් OpenCode අනුවාදයක් අවශ්‍යයි.</string>
@@ -124,8 +126,8 @@
     <string name="voice_diagnosis_your_server_unreachable">ඔබේ සේවාදායකයට සම්බන්ධ වීමට නොහැකි විය.</string>
     <string name="voice_diagnosis_failed">%1$s වෙත ඇමතුම ඇරඹීමට නොහැකි විය.</string>
     <string name="voice_diagnosis_your_server_failed">ඔබේ සේවාදායකයට ඇමතුම ඇරඹීමට නොහැකි විය.</string>
-    <string name="voice_diagnosis_key_rejected">OpenAI මෙම දුරකථනයේ යතුර පිළිගත්තේ නැත.</string>
-    <string name="voice_diagnosis_missing_phone_key">මෙම දුරකථනයෙන් ඇමතීමට ඔබේ %1$s API යතුර එකතු කරන්න.</string>
+    <string name="voice_diagnosis_key_rejected">OpenAI මෙම %1$s තුළ ඇති යතුර පිළිගත්තේ නැත.</string>
+    <string name="voice_diagnosis_missing_phone_key">මෙම %2$s හරහා ඇමතුම් ගැනීමට ඔබේ %1$s API යතුර එකතු කරන්න.</string>
 
     <!-- Call errors -->
     <string name="voice_error_microphone_denied">ඔබේ සැසියට කතා කිරීමට සැකසීම් තුළ මයික්‍රෆෝනය භාවිතයට අවසර දෙන්න.</string>

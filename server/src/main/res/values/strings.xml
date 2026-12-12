@@ -40,7 +40,6 @@
     <string name="server_run_error_rate_limit">Rate limit reached</string>
     <string name="server_run_error_quota">Usage limit reached</string>
     <string name="server_run_error_auth">The provider rejected its key</string>
-    <string name="server_run_error_context_overflow">Session too long for this model</string>
     <string name="server_run_error_invalid_request">The provider rejected the request</string>
     <string name="server_run_error_overloaded">The model is overloaded</string>
     <string name="server_run_error_internal">The provider had a problem</string>
@@ -50,6 +49,14 @@
     <string name="server_run_error_unavailable">This model isn’t available</string>
     <string name="server_run_error_unsupported_operation">This model can’t do that</string>
     <string name="server_run_error_tool_execution">A tool failed and the run stopped</string>
+    <string name="server_run_error_free_limit">You’ve used today’s free messages.</string>
+    <string name="server_run_error_free_limit_reset">You’ve used today’s free messages. They reset at %1$s.</string>
+    <string name="server_run_error_go_limit">You’ve reached your OpenCode Go usage limit.</string>
+    <string name="server_run_error_go_limit_reset">You’ve reached your OpenCode Go usage limit. It resets at %1$s.</string>
+    <string name="server_run_error_budget_limit">Workspace budget reached · paid models paused until it resets · free models still work</string>
+    <string name="server_run_error_budget_limit_reset">Workspace budget reached · paid models paused until %1$s · free models still work</string>
+    <string name="server_run_error_model_budget_limit">Model budget reached · this model is paused until it resets</string>
+    <string name="server_run_error_model_budget_limit_reset">Model budget reached · this model is paused until %1$s</string>
     <string name="server_run_error_other">The run stopped with an error</string>
     <string name="server_run_retry_in_seconds">%1$s · retrying in %2$d s</string>
     <string name="server_run_retry_now">%1$s · retrying</string>
@@ -107,7 +114,6 @@
     <!-- LiveConnection.kt -->
     <string name="server_error_pairing_expired">This pairing code expired or was already used. Run `opencode pair --remote` again.</string>
     <string name="server_error_pairing_unsupported">This server doesn’t support pairing links. Update OpenCode on your computer, or enter the server manually.</string>
-    <string name="server_error_notification_previews_need_https">Encrypted notification previews need an HTTPS server connection.</string>
 
     <!-- LiveEvents.kt, LiveTransport.kt, LiveFiles.kt, MediaReferenceFetch.kt, SharedEvents.kt -->
     <string name="server_error_invalid_url">Enter a valid HTTP or HTTPS server URL.</string>
@@ -115,6 +121,7 @@
     <string name="server_error_http_status">The server returned HTTP %1$d.</string>
     <string name="server_error_event_stream_http">The event stream returned HTTP %1$d.</string>
     <string name="server_error_event_stream_oversized_frame">The event stream sent an oversized frame.</string>
+    <string name="server_error_response_too_large">The server’s response is too large for this device.</string>
     <string name="server_error_event_stream_ended">The event stream ended.</string>
     <string name="server_error_event_stream_server_failure">The event stream reported a server failure.</string>
     <string name="server_tool_failed">Tool failed</string>
@@ -123,7 +130,6 @@
     <!-- LiveFamily.kt, LiveSessions.kt, OpenCodeReadCache.kt -->
     <string name="server_error_load_projects_and_sessions">Couldn’t load projects and sessions</string>
     <string name="server_error_load_session_family">Couldn’t load the session family</string>
-    <string name="server_error_update_session">Couldn’t update the session</string>
     <string name="server_error_load_session_ancestry">Couldn’t load active session ancestry</string>
 
     <!-- LiveRequests.kt: a question settled elsewhere -->

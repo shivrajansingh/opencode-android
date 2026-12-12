@@ -192,6 +192,26 @@ class RunErrorTests {
         h.skipInFlightEffects()
     }
 
+    @Test fun aCommittedUndoIsForgottenByTheOutbox() = sessionTest { h ->
+        val outbox = PromptOutbox()
+        outbox.recordAdmitted(
+            PendingPrompt(messageID = "msg_ask", text = "Tighten the drawer", attachments = emptyList(), requestEpoch = 0),
+            sessionID = "ses_1",
+            serverKey = server.persistenceID,
+        )
+        val store = h.store(h.state(failedTurn).withSessionRevert("msg_ask")) {
+            this[PromptOutbox] = outbox
+            this[OpenCodeClient] = this[OpenCodeClient].copy(
+                getSession = { _, _ -> awaitCancellation() },
+                transcript = { _, _, _ -> awaitCancellation() },
+            )
+        }
+        store.exhaustive = false
+        store.send(Action.RevertChanged(sessionID = "ses_1", messageID = null, committed = true))
+        assertEquals(emptyList<PendingPrompt>(), outbox.contents(server.persistenceID, "ses_1").admitted)
+        h.skipInFlightEffects()
+    }
+
     @Test fun onlyActionsTheErrorOffersRun() = sessionTest { h ->
         val store = h.store(h.state(failedTurn))
         // Compact isn't one of a content filter's actions.

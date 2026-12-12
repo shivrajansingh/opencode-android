@@ -10,20 +10,9 @@
     <string name="app_servers_title">Սերվերներ</string>
     <string name="app_servers_back_description">Հետ դեպի %1$s</string>
     <string name="app_server_fallback_name">սերվեր</string>
-    <string name="app_connection_intro_new">Շարունակեք ծրագրավորման նիստերը ձեր %1$s-ից։</string>
     <string name="app_connection_intro_returning">Շարունակեք այնտեղից, որտեղ կանգ եք առել, կամ զուգակցեք մեկ այլ համակարգիչ։</string>
     <string name="app_connection_enter_manually">Ձեռքով մուտքագրել սերվերը</string>
     <string name="app_connection_scan_pairing_code">Սկանավորել զուգակցման կոդը</string>
-
-    <!-- Setup steps -->
-    <string name="app_setup_instructions">Համակարգչում բացեք OpenCode-ը և անցեք Կարգավորումներ → Զուգակցում կամ տերմինալում գործարկեք opencode pair --remote։ Ապա սկանավորեք կոդը այս %1$s-ով։</string>
-    <string name="app_setup_install_title">Դեռ չունե՞ք OpenCode։</string>
-    <string name="app_setup_other_ways_to_install">Տեղադրման այլ եղանակներ</string>
-    <string name="app_setup_terminal_title">Կամ գործարկեք սա տերմինալում</string>
-    <string name="app_setup_terminal_detail">Աշխատում է ցանկացած ցանցից։</string>
-    <string name="app_setup_paste_prompt">Կամ պատճենեք ցուցադրված հղումը, ապա</string>
-    <string name="app_setup_paste">Տեղադրել</string>
-    <string name="app_setup_copy_command_description">Պատճենել %1$s</string>
 
     <!-- Saved servers -->
     <string name="app_servers_connecting_description">Կապ է հաստատվում</string>
@@ -86,6 +75,12 @@
     <string name="app_error_title_pair">Չհաջողվեց զուգակցել</string>
     <string name="app_error_title_load_sessions">Չհաջողվեց բեռնել նիստերը</string>
     <string name="app_error_title_connect">Չհաջողվեց կապվել %1$s-ի հետ</string>
+    <!-- Title of the onboarding's failure page when the computer didn't answer. %1$s is the computer's name. -->
+    <string name="app_resonance_title_connect">Չհաջողվեց կապվել %1$s-ի հետ</string>
+    <!-- Stands in for the computer's name in “Couldn’t Connect to Server” when it has none. -->
+    <string name="app_resonance_server_fallback_name">սերվեր</string>
+    <!-- Placeholder of the onboarding's server name field before anything is typed. -->
+    <string name="app_resonance_name_prompt">Անուն</string>
     <string name="app_error_announcement">%1$s. %2$s</string>
 
     <!-- App messages (AppFeature) -->

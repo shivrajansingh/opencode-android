@@ -1,54 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Onboarding: Welcome -->
-    <string name="settings_onboarding_get_started">Boshlash</string>
-    <string name="settings_onboarding_scan_pairing_code">Juftlash kodini skanerlash</string>
-    <string name="settings_onboarding_other_ways_title">Ulanishning boshqa usullari</string>
-    <string name="settings_onboarding_other_ways_terminal_header">Buni terminalda ishga tushiring</string>
-    <string name="settings_onboarding_other_ways_terminal_footer">Skanerlash uchun kod yoki joylashtirish uchun havola ko‘rsatiladi. Istalgan tarmoqda ishlaydi.</string>
-    <string name="settings_onboarding_other_ways_paste_link">Juftlash havolasini joylashtirish</string>
-    <string name="settings_onboarding_other_ways_enter_address">Server manzilini kiritish</string>
-    <string name="settings_onboarding_other_ways_install_header">Hali OpenCode yo‘qmi?</string>
-    <string name="settings_onboarding_other_ways_install">O‘rnatishning boshqa usullari</string>
-    <string name="settings_onboarding_command_copy_description">%1$s ni nusxalash</string>
-
-    <!-- Onboarding: Welcome scene accessibility labels -->
-    <string name="settings_onboarding_scene_pairing_description">Noutbukda OpenCode juftlash kodi, telefon kamerasi uni skanerlamoqda</string>
-    <string name="settings_onboarding_scene_story_description">Kimdir telefonda vazifani aytmoqda, OpenCode uni noutbukda bajarib, ekran tasvirini olmoqda va tasvir telefonga qaytmoqda</string>
-
-    <!-- Onboarding: Welcome scene, mock website -->
-    <string name="settings_onboarding_site_docs">Hujjatlar</string>
-    <string name="settings_onboarding_site_headline">Ochiq kodli\nAI dasturlash agenti.</string>
-    <string name="settings_onboarding_site_subhead">Claude, GPT va Gemini — terminal, kompyuter yoki telefonda.</string>
-    <string name="settings_onboarding_site_platforms">macOS va Linux</string>
-    <string name="settings_onboarding_site_download_android">Android uchun yuklab olish</string>
-    <string name="settings_onboarding_site_couch_ready">divanda ham qulay →</string>
-
-    <!-- Onboarding: Welcome scene, mock desktop app -->
-    <string name="settings_onboarding_desktop_new_session">Yangi sessiya</string>
-    <string name="settings_onboarding_tool_exploring">Tadqiq qilish</string>
-    <string name="settings_onboarding_tool_explored">Tadqiq qilingan</string>
-    <string name="settings_onboarding_tool_explored_counts">1 o‘qish, 1 qidiruv</string>
-    <string name="settings_onboarding_tool_browser">Brauzer</string>
-    <string name="settings_onboarding_tool_edit">Tahrirlash</string>
-    <string name="settings_onboarding_tool_screenshot">Ekran tasviri</string>
-    <string name="settings_onboarding_tool_running_commands">Buyruqlarni ishga tushirish</string>
-    <string name="settings_onboarding_desktop_composer_placeholder">Istalgan savolni bering, buyruqlar uchun /, kontekst uchun @…</string>
-    <string name="settings_onboarding_desktop_composer_follow_up_placeholder">Qo‘shimcha yozing, buyruqlar uchun /, kontekst uchun @…</string>
-    <string name="settings_onboarding_desktop_back_to_app">Ilovaga qaytish</string>
-    <string name="settings_onboarding_desktop_pairing_title">Juftlanmoqda</string>
-    <string name="settings_onboarding_desktop_pairing_subtitle">Boshqa qurilmani bu kompyuterdagi OpenCode serveriga ulang.</string>
-    <string name="settings_onboarding_desktop_pair_device">Qurilmani juftlash</string>
-    <string name="settings_onboarding_desktop_pair_device_message">Kodni boshqa qurilmadagi OpenCode ilovasida skanerlang yoki havolani nusxalang.</string>
-    <string name="settings_onboarding_desktop_copy_link">Havolani nusxalash</string>
-    <string name="settings_onboarding_desktop_pair_expires">4:52 dan so‘ng eskiradi · Yangi kod</string>
-
-    <!-- Onboarding: Welcome scene, mock phone app -->
-    <string name="settings_onboarding_phone_new_session">Yangi sessiya</string>
-    <string name="settings_onboarding_phone_tool_explored_read_search">Tadqiq qilingan: 1 o‘qish, 1 qidiruv</string>
-    <string name="settings_onboarding_phone_tool_explored_read">Tadqiq qilingan: 1 o‘qish</string>
-    <string name="settings_onboarding_phone_message_placeholder">Xabar</string>
-
     <!-- What’s New -->
     <string name="settings_whatsnew_developer_updates">Dasturchidan yangiliklar</string>
     <string name="settings_whatsnew_smaller_changes">Kichik o‘zgarishlar</string>
@@ -56,28 +7,6 @@
     <string name="settings_whatsnew_options_description">Nima yangilik? variantlari</string>
     <string name="settings_whatsnew_show_in_drawer">Yon panelda ko‘rsatish</string>
     <string name="settings_whatsnew_new_state">Yangi</string>
-
-    <!-- Onboarding: WelcomeCopy -->
-    <string name="settings_onboarding_headline">OpenCode\nhamma joyda.</string>
-    <string name="settings_onboarding_headline_spoken">OpenCode hamma joyda.</string>
-    <string name="settings_onboarding_subhead">Kompyuterdan uzoqda ham vazifalarni boshlang, savollarga javob bering va o‘zgarishlarni ko‘rib chiqing.</string>
-    <string name="settings_onboarding_instruction">Kompyuterda OpenCode ilovasini oching va Sozlamalar → Juftlanmoqda bo‘limiga o‘ting.</string>
-
-    <!-- Onboarding: WelcomeStory, the mock conversation (the reply's backticks mark code) -->
-    <string name="settings_onboarding_story_prompt">Android uchun yuklab olish tugmasini qo‘shib, menga ko‘rsat</string>
-    <string name="settings_onboarding_story_ship_it">Chiqaraver</string>
-    <string name="settings_onboarding_story_reply">Tayyor: bosh sahifadagi `Hero.tsx` fayliga Android uchun yuklab olish tugmasi qo‘shildi.</string>
-    <string name="settings_onboarding_story_title">Android uchun yuklab olish</string>
-
-    <!-- Onboarding: Welcome scene, mock desktop settings sidebar -->
-    <string name="settings_onboarding_desktop_nav_preferences">Afzalliklar</string>
-    <string name="settings_onboarding_desktop_nav_appearance">Tashqi ko\'rinish</string>
-    <string name="settings_onboarding_desktop_nav_notifications">Bildirishnomalar</string>
-    <string name="settings_onboarding_desktop_nav_shortcuts">Yorliqlar</string>
-    <string name="settings_onboarding_desktop_nav_projects">Loyihalar</string>
-    <string name="settings_onboarding_desktop_nav_worktrees">Ish maydonlari</string>
-    <string name="settings_onboarding_desktop_nav_providers">Provayderlar</string>
-    <string name="settings_onboarding_desktop_nav_models">Modellar</string>
 
     <!-- What’s New: WhatsNewActions -->
     <string name="settings_whatsnew_action_new_session">Yangi sessiya</string>
@@ -89,4 +18,57 @@
     <string name="settings_whatsnew_action_manage_servers">Serverlarni boshqarish</string>
     <string name="settings_whatsnew_action_open_page">%1$s sahifasini ochish</string>
     <string name="settings_whatsnew_page_servers">Serverlar</string>
+    <string name="settings_resonance_clipboard_empty">Buferingiz bo‘sh</string>
+    <string name="settings_resonance_link_problem">Sozlamalar → Juftlash bo‘limidan yoki opencode pair --remote buyrug‘idan olingan to‘liq ulash havolasini kiriting.</string>
+    <string name="settings_resonance_title">Kompyuteringiz bilan juftlash</string>
+    <string name="settings_resonance_mode_label">OpenCode qayerda ishlaydi</string>
+    <string name="settings_resonance_mode_desktop">Desktop</string>
+    <string name="settings_resonance_mode_cli">CLI</string>
+    <string name="settings_resonance_desktop_step_open">Kompyuteringizda **OpenCode**’ni oching</string>
+    <string name="settings_resonance_desktop_step_settings">**Sozlamalar → Juftlash** bo‘limiga o‘ting</string>
+    <string name="settings_resonance_desktop_step_pair">**Qurilmani juftlash** tugmasini bosing</string>
+    <string name="settings_resonance_cli_step_run">Terminalda ishga tushiring</string>
+    <string name="settings_resonance_cli_step_scan">Chiqarilgan QR kodini skanerlang</string>
+    <string name="settings_resonance_step">%1$d, %2$s</string>
+    <string name="settings_resonance_copy_command">%1$s ni nusxalash</string>
+    <string name="settings_resonance_scan_code">Kodni skanerlash</string>
+    <string name="settings_resonance_add_manually">Serverni qo‘lda qo‘shish</string>
+    <string name="settings_resonance_scan_hint">Kompyuteringizdagi kodga qarating</string>
+    <string name="settings_resonance_paste_link">Havolani joylashtirish</string>
+    <string name="settings_resonance_no_camera_title">Kamera mavjud emas</string>
+    <string name="settings_resonance_camera_off_title">Kameraga ruxsat o‘chirilgan</string>
+    <string name="settings_resonance_camera_off_message">Juftlash kodini skanerlash uchun Sozlamalarda kameraga ruxsat bering yoki uning o‘rniga havolani joylashtiring.</string>
+    <string name="settings_resonance_no_camera_message">Kompyuteringizda `opencode pair --remote` chiqargan havolani nusxalang va shu yerga joylashtiring.</string>
+    <string name="settings_resonance_pairing">Juftlanmoqda…</string>
+    <string name="settings_resonance_connected">Ulandi:\n%1$s</string>
+    <string name="settings_resonance_failure_title">Juftlab bo‘lmadi</string>
+    <string name="settings_resonance_copy_error_report">Xato hisobotini nusxalash</string>
+    <string name="settings_resonance_add_server">Server qo\'shish</string>
+    <string name="settings_resonance_link_header">Ulash havolasi</string>
+    <string name="settings_resonance_link_hint">Desktop’dagi **Sozlamalar → Juftlash** bo‘limidan nusxalang yoki `opencode pair --remote` buyrug‘ini ishga tushiring.</string>
+    <string name="settings_resonance_name_header">Server nomi (ixtiyoriy)</string>
+    <string name="settings_resonance_name_label">Server nomi</string>
+    <string name="settings_resonance_paste">Joylashtirish</string>
+    <string name="settings_resonance_pasted">Joylashtirildi</string>
+    <string name="settings_resonance_connect">Ulanish</string>
+    <string name="settings_resonance_address_header">Server manzili</string>
+    <string name="settings_resonance_password_header">Parol (ixtiyoriy)</string>
+    <string name="settings_resonance_hide_password">Parolni yashirish</string>
+    <string name="settings_resonance_show_password">Parolni ko\'rsatish</string>
+    <string name="settings_resonance_password_hint">Uni ko‘rish uchun server kompyuterida `opencode service get password` buyrug‘ini ishga tushiring.</string>
+    <string name="settings_resonance_address_problem">Yaroqli HTTP yoki HTTPS server manzilini kiriting.</string>
+    <string name="settings_resonance_no_link_prompt">Ulash havolasi yo‘qmi?</string>
+    <string name="settings_resonance_enter_address">Server manzilini kiritish</string>
+    <string name="settings_resonance_have_link_prompt">Ulash havolasi bormi?</string>
+    <string name="settings_resonance_use_link">Ulash havolasidan foydalanish</string>
+    <string name="settings_resonance_username_header">Foydalanuvchi nomi</string>
+    <string name="settings_resonance_headers_header">Sarlavhalar</string>
+    <string name="settings_resonance_header_name">Nomi</string>
+    <string name="settings_resonance_header_name_description">%1$d-sarlavha nomi</string>
+    <string name="settings_resonance_header_value">Qiymat</string>
+    <string name="settings_resonance_header_value_description">%1$d-sarlavha qiymati</string>
+    <string name="settings_resonance_header_remove_description">%1$d-sarlavhani olib tashlash</string>
+    <string name="settings_resonance_header_add">Sarlavha qo\'shish</string>
+    <string name="settings_resonance_headers_detail">Cloudflare Access kabi server oldidagi proksi uchun har bir so\'rov bilan yuboriladi.</string>
+    <string name="settings_resonance_pair">Juftlash</string>
 </resources>

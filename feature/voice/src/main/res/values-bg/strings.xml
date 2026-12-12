@@ -49,7 +49,7 @@
     <string name="voice_call_history_options_description">Опции за историята</string>
     <string name="voice_call_history_delete_all">Изтриване на всички</string>
     <string name="voice_call_history_empty_title">Все още няма гласови обаждания</string>
-    <string name="voice_call_history_empty_message">Обажданията се запазват на този телефон, за да ги слушате отново.</string>
+    <string name="voice_call_history_empty_message">Обажданията се запазват на този %1$s, за да можете да ги слушате отново.</string>
     <string name="voice_call_history_delete_all_confirm_title">Изтриване на всички гласови обаждания?</string>
 
     <!-- Call replay -->
@@ -100,6 +100,7 @@
     <string name="voice_provider_state_needs_update">Актуализирайте OpenCode</string>
     <string name="voice_provider_state_offline">Офлайн</string>
     <string name="voice_provider_place_phone">Този телефон</string>
+    <string name="voice_provider_place_tablet">Този таблет</string>
     <string name="voice_provider_brand_openai_account">Вашият OpenAI акаунт</string>
     <string name="voice_provider_name">%1$s на %2$s</string>
     <string name="voice_provider_subtitle">На %1$s</string>
@@ -114,6 +115,7 @@
 
     <!-- Call failure fixes and diagnosis -->
     <string name="voice_fix_set_up_on_phone">Настройване на този телефон</string>
+    <string name="voice_fix_set_up_on_tablet">Настройване на този таблет</string>
     <string name="voice_fix_choose_provider">Изберете доставчик</string>
     <string name="voice_fix_update_opencode">Актуализирайте OpenCode</string>
     <string name="voice_diagnosis_needs_update">%1$s се нуждае от по-нова версия на OpenCode за гласови обаждания.</string>
@@ -124,8 +126,8 @@
     <string name="voice_diagnosis_your_server_unreachable">Неуспешно свързване с вашия сървър.</string>
     <string name="voice_diagnosis_failed">%1$s не успя да започне обаждането.</string>
     <string name="voice_diagnosis_your_server_failed">Вашият сървър не успя да започне обаждането.</string>
-    <string name="voice_diagnosis_key_rejected">OpenAI не прие ключа на този телефон.</string>
-    <string name="voice_diagnosis_missing_phone_key">Добавете своя API ключ за %1$s, за да се обаждате от този телефон.</string>
+    <string name="voice_diagnosis_key_rejected">OpenAI не прие ключа на този %1$s.</string>
+    <string name="voice_diagnosis_missing_phone_key">Добавете API ключа си за %1$s, за да се обаждате от този %2$s.</string>
 
     <!-- Call errors -->
     <string name="voice_error_microphone_denied">Разрешете достъпа до микрофона в Настройки, за да говорите със сесията си.</string>

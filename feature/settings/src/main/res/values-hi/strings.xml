@@ -7,6 +7,8 @@
 
     <!-- Appearance › Themes -->
     <string name="settings_themes_title">थीम</string>
+    <string name="settings_themes_search_placeholder">थीम खोजें</string>
+    <string name="settings_themes_no_matches">कोई मेल खाती थीम नहीं</string>
     <string name="settings_themes_preview_description">बातचीत के टेक्स्ट का पूर्वावलोकन</string>
     <string name="settings_themes_preview_user_message">सेशन स्क्रीन बेहतर बनाने में मेरी मदद करें। जो मिले, वह दिखाएँ और बदलाव समझाएँ।</string>
     <string name="settings_themes_preview_reply">मुझे %1$s में लेआउट की समस्या मिली। बातचीत का टेक्स्ट और संदेश लेखन उपलब्ध ऊँचाई साझा करते हैं, इसलिए कीबोर्ड खोलकर इसकी अच्छी जाँच हो जाती है।</string>
@@ -50,29 +52,41 @@
 
     <!-- Notifications -->
     <string name="settings_notifications_title">सूचनाएँ</string>
-    <string name="settings_notifications_device_header">यह %1$s</string>
-    <string name="settings_notifications_device_footer">सूचनाएँ एक रिले से होकर आती हैं, जो कुछ भी सहेजता नहीं है। इस %1$s पर शुरू किए गए सेशन की सूचनाएँ ही यहाँ आती हैं।</string>
-    <string name="settings_notifications_allow">सूचनाओं की अनुमति दें</string>
+    <string name="settings_notifications_notify_about">इनके बारे में सूचित करें</string>
+    <string name="settings_notifications_level_all">सब कुछ</string>
+    <string name="settings_notifications_level_attention">केवल जब मेरी ज़रूरत हो</string>
+    <string name="settings_notifications_off_footer">जब कोई सेशन पूरा हो, प्रश्न पूछे या अनुमति चाहिए हो, तो सूचना पाएँ।</string>
+    <string name="settings_notifications_blocked_footer">Android सेटिंग्स में OpenCode के लिए सूचनाएँ बंद हैं।</string>
+    <string name="settings_notifications_unsupported_footer">यह सर्वर सूचनाओं का समर्थन नहीं करता। अपने कंप्यूटर पर OpenCode अपडेट करें।</string>
     <string name="settings_notifications_open_android_settings">Android सेटिंग्स खोलें</string>
-    <string name="settings_notifications_turn_on">सूचनाएँ चालू करें</string>
-    <string name="settings_notifications_server_header">सर्वर</string>
-    <string name="settings_notifications_set_up_footer">ऐसा सेशन खोलता है जो OpenCode से प्लग-इन इंस्टॉल करने को कहता है। संदेश भेजें, फिर दोबारा जाँचें।</string>
-    <string name="settings_notifications_plugin_needed_footer">सर्वर को OpenCode notify प्लग-इन चाहिए।</string>
-    <string name="settings_notifications_notify_plugin">Notify प्लग-इन</string>
-    <string name="settings_notifications_plugin_installed">इंस्टॉल है</string>
-    <string name="settings_notifications_plugin_not_running">चल नहीं रहा है</string>
-    <string name="settings_notifications_plugin_not_installed">इंस्टॉल नहीं है</string>
-    <string name="settings_notifications_plugin_check_failed">स्थिति की जाँच नहीं हो सकी</string>
-    <string name="settings_notifications_set_up">OpenCode से सेट अप करें</string>
-    <string name="settings_notifications_check_again">फिर से जाँचें</string>
 
     <!-- Sessions -->
     <string name="settings_sessions_title">सेशन</string>
     <string name="settings_sessions_composer_header">संदेश लेखन</string>
     <string name="settings_sessions_return_key_sends">रिटर्न कुंजी से भेजें</string>
+    <string name="settings_sessions_dictation">बोलकर लिखना</string>
+    <string name="settings_sessions_transcript_header">बातचीत का टेक्स्ट</string>
+    <string name="settings_sessions_verbosity">विवरण स्तर</string>
+    <string name="settings_sessions_verbosity_low">कम</string>
+    <string name="settings_sessions_verbosity_medium">मध्यम</string>
+    <string name="settings_sessions_verbosity_high">उच्च</string>
+    <string name="settings_sessions_verbosity_low_summary">टूल कॉल एक पंक्ति में सिमट जाते हैं।</string>
+    <string name="settings_sessions_verbosity_medium_summary">हर टूल कॉल को अपनी अलग पंक्ति मिलती है।</string>
+    <string name="settings_sessions_verbosity_high_summary">शेल कमांड, संपादन और विचारों का विवरण भी दिखता है।</string>
+    <string name="settings_sessions_show_thinking">विचार दिखाएँ</string>
     <string name="settings_sessions_new_sessions_header">नए सेशन</string>
     <string name="settings_sessions_server_default">सर्वर का डिफ़ॉल्ट</string>
     <string name="settings_sessions_default_agent">डिफ़ॉल्ट एजेंट</string>
+    <string name="settings_sessions_list_header">सेशन सूची</string>
+    <string name="settings_sessions_group_by">समूहित करें</string>
+    <string name="settings_sessions_open_sessions">खुले सेशन</string>
+    <string name="settings_sessions_open_sessions_footer">खुले सेशन से आपके खोले हुए सेशन तब तक सूची में सबसे ऊपर रहते हैं, जब तक आप उन्हें बंद न करें।</string>
+    <string name="settings_sessions_servers_header">इन सर्वर के सेशन दिखाएँ</string>
+    <string name="settings_sessions_servers_footer">सेशन सूची में आपके अन्य सर्वर के सेशन भी दिखते हैं। कोई सेशन खोलने पर आप उसके सर्वर पर स्विच हो जाते हैं।</string>
+    <plurals name="settings_sessions_servers_show_all">
+        <item quantity="one">सभी %1$d सर्वर दिखाएँ</item>
+        <item quantity="other">सभी %1$d सर्वर दिखाएँ</item>
+    </plurals>
 
     <!-- Shared values -->
     <string name="settings_value_on">चालू</string>
@@ -126,6 +140,7 @@
     <!-- Voice › API Key -->
     <string name="settings_voice_account_title">आपका OpenAI खाता</string>
     <string name="settings_voice_account_place">इस फ़ोन पर</string>
+    <string name="settings_voice_account_place_tablet">इस टैबलेट पर</string>
     <string name="settings_voice_account_key_footer">कॉल के लिए सर्वर के बजाय आपका OpenAI खाता इस्तेमाल होता है।</string>
     <string name="settings_voice_account_use_for_calls">कॉल के लिए उपयोग करें</string>
 

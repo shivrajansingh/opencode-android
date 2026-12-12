@@ -10,20 +10,9 @@
     <string name="app_servers_title">Netþjónar</string>
     <string name="app_servers_back_description">Til baka í %1$s</string>
     <string name="app_server_fallback_name">netþjónn</string>
-    <string name="app_connection_intro_new">Haltu áfram að kóða með %1$s.</string>
     <string name="app_connection_intro_returning">Haltu áfram þar sem frá var horfið eða paraðu aðra tölvu.</string>
     <string name="app_connection_enter_manually">Slá inn netþjón handvirkt</string>
     <string name="app_connection_scan_pairing_code">Skanna pörunarkóða</string>
-
-    <!-- Setup steps -->
-    <string name="app_setup_instructions">Opnaðu OpenCode á tölvunni og farðu í Stillingar → Pörun, eða keyrðu opencode pair --remote í skel. Skannaðu svo kóðann með þessu tæki: %1$s.</string>
-    <string name="app_setup_install_title">Ertu ekki með OpenCode enn?</string>
-    <string name="app_setup_other_ways_to_install">Aðrar uppsetningarleiðir</string>
-    <string name="app_setup_terminal_title">Eða keyrðu þetta í skel</string>
-    <string name="app_setup_terminal_detail">Þetta virkar á hvaða neti sem er.</string>
-    <string name="app_setup_paste_prompt">Eða afritaðu tengilinn sem birtist og veldu svo</string>
-    <string name="app_setup_paste">Líma</string>
-    <string name="app_setup_copy_command_description">Afrita %1$s</string>
 
     <!-- Saved servers -->
     <string name="app_servers_connecting_description">Tengist</string>
@@ -86,6 +75,12 @@
     <string name="app_error_title_pair">Ekki tókst að para</string>
     <string name="app_error_title_load_sessions">Ekki tókst að hlaða fundum</string>
     <string name="app_error_title_connect">Ekki tókst að tengjast %1$s</string>
+    <!-- Title of the onboarding's failure page when the computer didn't answer. %1$s is the computer's name. -->
+    <string name="app_resonance_title_connect">Ekki tókst að tengjast %1$s</string>
+    <!-- Stands in for the computer's name in “Couldn’t Connect to Server” when it has none. -->
+    <string name="app_resonance_server_fallback_name">netþjóni</string>
+    <!-- Placeholder of the onboarding's server name field before anything is typed. -->
+    <string name="app_resonance_name_prompt">Nafn</string>
     <string name="app_error_announcement">%1$s. %2$s</string>
 
     <!-- App messages (AppFeature) -->

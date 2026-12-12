@@ -193,4 +193,11 @@
     <string name="media_mermaid_type_radar">Netzdiagramm</string>
     <string name="media_mermaid_type_treemap">Kacheldiagramm</string>
     <string name="media_viewer_page_counter">%1$d / %2$d</string>
+    <string name="media_diff_added_description">Hinzugefügt: %1$s</string>
+    <string name="media_diff_removed_description">Entfernt: %1$s</string>
+
+    <!-- MCP App: a view an MCP server's tool draws under its call in the transcript. %1$s is the MCP server's name -->
+    <string name="media_mcp_app_title">%1$s-App</string>
+    <string name="media_mcp_app_loading">App wird geladen</string>
+    <string name="media_mcp_app_failed">Die %1$s-App konnte nicht angezeigt werden</string>
 </resources>

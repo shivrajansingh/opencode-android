@@ -7,6 +7,8 @@
 
     <!-- Appearance › Themes -->
     <string name="settings_themes_title">Мавзӯъҳо</string>
+    <string name="settings_themes_search_placeholder">Ҷустуҷӯи мавзӯъҳо</string>
+    <string name="settings_themes_no_matches">Мавзӯи мувофиқ нест</string>
     <string name="settings_themes_preview_description">Пешнамоиши матни суҳбат</string>
     <string name="settings_themes_preview_user_message">Барои беҳтар кардани экрани сессия кӯмак кунед. Чизи ёфтаатонро нишон диҳед ва тағйиротро шарҳ диҳед.</string>
     <string name="settings_themes_preview_reply">Мушкили ҷойгиршавиро дар %1$s ёфтам. Матни суҳбат ва майдони паём баландии дастрасро байни худ тақсим мекунанд, бинобар ин клавиатура барои санҷидани маҳдудиятҳо муфид аст.</string>
@@ -50,29 +52,41 @@
 
     <!-- Notifications -->
     <string name="settings_notifications_title">Огоҳиҳо</string>
-    <string name="settings_notifications_device_header">Ин %1$s</string>
-    <string name="settings_notifications_device_footer">Огоҳиҳо аз сервери миёнараве мегузаранд, ки чизеро нигоҳ намедорад. Танҳо сессияҳои дар ин %1$s оғозшуда ба он огоҳӣ мефиристанд.</string>
-    <string name="settings_notifications_allow">Ба огоҳиҳо иҷозат диҳед</string>
+    <string name="settings_notifications_notify_about">Огоҳ кардан дар бораи</string>
+    <string name="settings_notifications_level_all">Ҳама чиз</string>
+    <string name="settings_notifications_level_attention">Танҳо вақте ба ман ниёз дорад</string>
+    <string name="settings_notifications_off_footer">Вақте сессия анҷом меёбад, савол медиҳад ё ба иҷозат ниёз дорад, огоҳӣ гиред.</string>
+    <string name="settings_notifications_blocked_footer">Огоҳиҳо барои OpenCode дар танзимоти Android хомӯш карда шудаанд.</string>
+    <string name="settings_notifications_unsupported_footer">Ин сервер огоҳиҳоро дастгирӣ намекунад. OpenCode-ро дар компютери худ навсозӣ кунед.</string>
     <string name="settings_notifications_open_android_settings">Танзимоти Android-ро кушоед</string>
-    <string name="settings_notifications_turn_on">Огоҳиҳоро фаъол кунед</string>
-    <string name="settings_notifications_server_header">Сервер</string>
-    <string name="settings_notifications_set_up_footer">Сессияеро мекушояд, ки аз OpenCode насби плагинро мепурсад. Паёмро фиристед, сипас аз нав санҷед.</string>
-    <string name="settings_notifications_plugin_needed_footer">Ба сервер плагини notify-и OpenCode лозим аст.</string>
-    <string name="settings_notifications_notify_plugin">Плагини notify</string>
-    <string name="settings_notifications_plugin_installed">Насб шудааст</string>
-    <string name="settings_notifications_plugin_not_running">Иҷро намешавад</string>
-    <string name="settings_notifications_plugin_not_installed">Насб нашудааст</string>
-    <string name="settings_notifications_plugin_check_failed">Ҳолат санҷида нашуд</string>
-    <string name="settings_notifications_set_up">Бо OpenCode танзим кунед</string>
-    <string name="settings_notifications_check_again">Аз нав санҷед</string>
 
     <!-- Sessions -->
     <string name="settings_sessions_title">Сеансхо</string>
     <string name="settings_sessions_composer_header">Майдони паём</string>
     <string name="settings_sessions_return_key_sends">Фиристодан бо тугмаи Return</string>
+    <string name="settings_sessions_dictation">Дикта</string>
+    <string name="settings_sessions_transcript_header">Матни суҳбат</string>
+    <string name="settings_sessions_verbosity">Сатҳи тафсилот</string>
+    <string name="settings_sessions_verbosity_low">Паст</string>
+    <string name="settings_sessions_verbosity_medium">Миёна</string>
+    <string name="settings_sessions_verbosity_high">Баланд</string>
+    <string name="settings_sessions_verbosity_low_summary">Даъватҳои абзор дар як сатр ҷамъ мешаванд.</string>
+    <string name="settings_sessions_verbosity_medium_summary">Ҳар даъвати абзор сатри алоҳида мегирад.</string>
+    <string name="settings_sessions_verbosity_high_summary">Фармонҳои shell, таҳрирҳо ва андешаҳо низ бо тафсилот нишон дода мешаванд.</string>
+    <string name="settings_sessions_show_thinking">Андешарониро нишон диҳед</string>
     <string name="settings_sessions_new_sessions_header">Сессияҳои нав</string>
     <string name="settings_sessions_server_default">Пешфарзи сервер</string>
     <string name="settings_sessions_default_agent">Агенти пешфарз</string>
+    <string name="settings_sessions_list_header">Рӯйхати сессияҳо</string>
+    <string name="settings_sessions_group_by">Гурӯҳбандӣ аз рӯи</string>
+    <string name="settings_sessions_open_sessions">Сессияҳои кушода</string>
+    <string name="settings_sessions_open_sessions_footer">«Сессияҳои кушода» сессияҳоеро, ки мекушоед, то пӯшидани онҳо дар болои рӯйхат нигоҳ медорад.</string>
+    <string name="settings_sessions_servers_header">Намоиши сессияҳо аз</string>
+    <string name="settings_sessions_servers_footer">Рӯйхати сессияҳо инчунин сессияҳои серверҳои дигари шуморо нишон медиҳад. Бо кушодани яке аз онҳо ба сервери он мегузаред.</string>
+    <plurals name="settings_sessions_servers_show_all">
+        <item quantity="one">Ҳамаи %1$d серверро нишон диҳед</item>
+        <item quantity="other">Ҳамаи %1$d серверро нишон диҳед</item>
+    </plurals>
 
     <!-- Shared values -->
     <string name="settings_value_on">Фаъол</string>
@@ -126,6 +140,7 @@
     <!-- Voice › API Key -->
     <string name="settings_voice_account_title">Ҳисоби OpenAI-и шумо</string>
     <string name="settings_voice_account_place">Дар ин телефон</string>
+    <string name="settings_voice_account_place_tablet">Дар ин планшет</string>
     <string name="settings_voice_account_key_footer">Зангҳо ба ҷойи сервер ҳисоби OpenAI-и шуморо истифода мебаранд.</string>
     <string name="settings_voice_account_use_for_calls">Барои зангҳо истифода баред</string>
 

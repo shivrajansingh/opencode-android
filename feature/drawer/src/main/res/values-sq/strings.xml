@@ -46,6 +46,12 @@
     <!-- Section headers, shortcut rows and list footer -->
     <string name="drawer_section_pinned">Të fiksuara</string>
     <string name="drawer_section_recents">Të fundit</string>
+    <string name="drawer_section_open">Hapur</string>
+    <string name="drawer_section_today">Sot</string>
+    <string name="drawer_section_older">Më të vjetra</string>
+    <string name="drawer_show_all">Trego të gjitha</string>
+    <string name="drawer_all_projects">Të gjitha projektet</string>
+    <string name="drawer_new_session_in_project">Sesion i ri në %1$s</string>
     <plurals name="drawer_catch_up_session_count">
         <item quantity="one">%1$d sesion</item>
         <item quantity="other">%1$d sesione</item>
@@ -81,6 +87,8 @@
 
     <!-- Drawer button -->
     <string name="drawer_button_open_sessions_description">Hap sesionet</string>
+    <string name="drawer_button_hide_sidebar_description">Fshih panelin anësor</string>
+    <string name="drawer_button_show_sidebar_description">Trego panelin anësor</string>
     <string name="drawer_button_attention_state">Një sesion kërkon përgjigjen tënde</string>
     <string name="drawer_button_unread_state">Sesione të palexuara</string>
 
@@ -129,8 +137,6 @@
     <string name="drawer_row_unsent_sending_state">Po dërgohet</string>
 
     <!-- Errors -->
-    <string name="drawer_notifications_request_error">Nuk u kërkua dot leja. Provo sërish.</string>
-    <string name="drawer_notifications_open_settings_error">Nuk u hapën dot cilësimet. Hap cilësimet e Android dhe zgjidh Njoftimet → OpenCode.</string>
     <string name="drawer_delete_session_error">Nuk u fshi dot “%1$s”</string>
     <plurals name="drawer_delete_sessions_error">
         <item quantity="one">Nuk u fshi dot %1$d sesion</item>
@@ -169,4 +175,9 @@
     <!-- Appearance settings transcript preview -->
     <string name="drawer_appearance_preview_user_text">Më ndihmo të përmirësoj ekranin e sesionit. Më trego çfarë gjen dhe shpjego ndryshimet.</string>
     <string name="drawer_appearance_preview_assistant_text">E gjeta problemin e paraqitjes në `SessionView.swift`. Transkripti dhe zona e shkrimit të mesazheve ndajnë lartësinë e disponueshme, ndaj tastiera është një provë e mirë për këtë.</string>
+    <string name="drawer_appearance_preview_changes_heading">Çfarë do të ndryshoja</string>
+    <string name="drawer_appearance_preview_change_composer">Mbaje fushën e shkrimit mbi tastierë.</string>
+    <string name="drawer_appearance_preview_change_scroll">Ruaje pozicionin e lëvizjes ndërsa vjen teksti.</string>
+    <string name="drawer_appearance_preview_change_tools">Bëje **ecurinë e mjeteve** të lehtë për t’u lexuar.</string>
+    <string name="drawer_notifications_change_error">Nuk u ndryshuan dot njoftimet. Provo sërish.</string>
 </resources>

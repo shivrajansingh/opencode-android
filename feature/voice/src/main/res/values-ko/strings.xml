@@ -49,7 +49,7 @@
     <string name="voice_call_history_options_description">기록 옵션</string>
     <string name="voice_call_history_delete_all">모두 삭제</string>
     <string name="voice_call_history_empty_title">아직 음성 통화가 없어요</string>
-    <string name="voice_call_history_empty_message">통화는 다시 들을 수 있도록 이 휴대폰에 저장돼요.</string>
+    <string name="voice_call_history_empty_message">통화가 이 %1$s에 저장되어 다시 들을 수 있어요.</string>
     <string name="voice_call_history_delete_all_confirm_title">모든 음성 통화를 삭제할까요?</string>
 
     <!-- Call replay -->
@@ -98,6 +98,7 @@
     <string name="voice_provider_state_needs_update">OpenCode 업데이트</string>
     <string name="voice_provider_state_offline">오프라인</string>
     <string name="voice_provider_place_phone">이 휴대폰</string>
+    <string name="voice_provider_place_tablet">이 태블릿</string>
     <string name="voice_provider_brand_openai_account">내 OpenAI 계정</string>
     <string name="voice_provider_name">%2$s의 %1$s</string>
     <string name="voice_provider_subtitle">%1$s에서</string>
@@ -112,6 +113,7 @@
 
     <!-- Call failure fixes and diagnosis -->
     <string name="voice_fix_set_up_on_phone">이 휴대폰에서 설정</string>
+    <string name="voice_fix_set_up_on_tablet">이 태블릿에서 설정</string>
     <string name="voice_fix_choose_provider">공급자 선택</string>
     <string name="voice_fix_update_opencode">OpenCode 업데이트</string>
     <string name="voice_diagnosis_needs_update">%1$s에서 음성 통화를 하려면 OpenCode를 업데이트해야 해요.</string>
@@ -122,8 +124,8 @@
     <string name="voice_diagnosis_your_server_unreachable">내 서버에 연결할 수 없어요.</string>
     <string name="voice_diagnosis_failed">%1$s에서 통화를 시작할 수 없어요.</string>
     <string name="voice_diagnosis_your_server_failed">내 서버에서 통화를 시작할 수 없어요.</string>
-    <string name="voice_diagnosis_key_rejected">OpenAI에서 이 휴대폰의 키를 거부했어요.</string>
-    <string name="voice_diagnosis_missing_phone_key">이 휴대폰에서 통화하려면 내 %1$s API 키를 추가하세요.</string>
+    <string name="voice_diagnosis_key_rejected">OpenAI에서 이 %1$s의 키를 수락하지 않았어요.</string>
+    <string name="voice_diagnosis_missing_phone_key">이 %2$s에서 통화하려면 %1$s API 키를 추가하세요.</string>
 
     <!-- Call errors -->
     <string name="voice_error_microphone_denied">세션과 대화하려면 설정에서 마이크 접근을 허용하세요.</string>

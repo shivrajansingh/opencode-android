@@ -49,7 +49,7 @@
     <string name="voice_call_history_options_description">ལོ་རྒྱུས་ཀྱི་གདམ་ཁ་ཚུ།</string>
     <string name="voice_call_history_delete_all">ཆ་མཉམ་བཏོན་གཏང་།</string>
     <string name="voice_call_history_empty_title">ད་ལྟོ་སྐད་ཀྱི་བོད་བརྡ་མེད།</string>
-    <string name="voice_call_history_empty_message">ལོག་ཉན་ཚུགས་ནིའི་དོན་ལུ་ བོད་བརྡ་ཚུ་འགྲུལ་འཕྲིན་འདི་གུ་བསྲུང་བཞགཔ་ཨིན།</string>
+    <string name="voice_call_history_empty_message">བོད་བརྡ་ཚུ་ %1$s འདི་གུ་བསྲུངས་བཞགཔ་ཨིནམ་ལས་ ཁྱོད་ཀྱིས་ལོག་ཉན་ཚུགས།</string>
     <string name="voice_call_history_delete_all_confirm_title">སྐད་ཀྱི་བོད་བརྡ་ཆ་མཉམ་བཏོན་གཏང་ནི་ཨིན་ན?</string>
 
     <!-- Call replay -->
@@ -98,6 +98,7 @@
     <string name="voice_provider_state_needs_update">OpenCode དུས་མཐུན་བཟོ།</string>
     <string name="voice_provider_state_offline">མཐུད་ལམ་མེད།</string>
     <string name="voice_provider_place_phone">འགྲུལ་འཕྲིན་འདི།</string>
+    <string name="voice_provider_place_tablet">ཊེབ་ལེཊ་འདི།</string>
     <string name="voice_provider_brand_openai_account">ཁྱོད་ཀྱི་ OpenAI རྩིས་ཁྲ།</string>
     <string name="voice_provider_name">%2$s གུའི་ %1$s</string>
     <string name="voice_provider_subtitle">%1$s གུ།</string>
@@ -112,6 +113,7 @@
 
     <!-- Call failure fixes and diagnosis -->
     <string name="voice_fix_set_up_on_phone">འགྲུལ་འཕྲིན་འདི་གུ་གཞི་སྒྲིག་འབད།</string>
+    <string name="voice_fix_set_up_on_tablet">ཊེབ་ལེཊ་འདི་གུ་གཞི་སྒྲིག་འབད།</string>
     <string name="voice_fix_choose_provider">བྱིན་མི་གདམ་ཁ་རྐྱབས།</string>
     <string name="voice_fix_update_opencode">OpenCode དུས་མཐུན་བཟོ།</string>
     <string name="voice_diagnosis_needs_update">%1$s ལུ་ སྐད་ཀྱི་བོད་བརྡའི་དོན་ལུ་ OpenCode གསརཔ་ཅིག་དགོཔ་ཨིན།</string>
@@ -122,8 +124,8 @@
     <string name="voice_diagnosis_your_server_unreachable">ཁྱོད་ཀྱི་སར་བར་ལུ་མཐུད་མ་ཚུགས།</string>
     <string name="voice_diagnosis_failed">%1$s གིས་བོད་བརྡ་འགོ་བཙུགས་མ་ཚུགས།</string>
     <string name="voice_diagnosis_your_server_failed">ཁྱོད་ཀྱི་སར་བར་གྱིས་བོད་བརྡ་འགོ་བཙུགས་མ་ཚུགས།</string>
-    <string name="voice_diagnosis_key_rejected">OpenAI གིས་འགྲུལ་འཕྲིན་འདི་གུའི་ལྡེ་མིག་ངོས་ལེན་མ་འབད།</string>
-    <string name="voice_diagnosis_missing_phone_key">འགྲུལ་འཕྲིན་འདི་ལས་བོད་བརྡ་གཏང་ནི་ལུ་ ཁྱོད་ཀྱི་ %1$s APIལྡེ་མིག་ཁ་སྐོང་འབད།</string>
+    <string name="voice_diagnosis_key_rejected">OpenAI གིས་ %1$s འདི་གུའི་ལྡེ་མིག་འདི་ངོས་ལེན་མ་འབད་བས།</string>
+    <string name="voice_diagnosis_missing_phone_key">%2$s འདི་ལས་བོད་བརྡ་གཏང་ནིའི་དོན་ལུ་ ཁྱོད་ཀྱི་ %1$s APIལྡེ་མིག་ཁ་སྐོང་འབད།</string>
 
     <!-- Call errors -->
     <string name="voice_error_microphone_denied">ཁྱོད་ཀྱི་ལཱ་ཡུན་དང་ཁ་སླབ་ནི་ལུ་ སྒྲིག་སྟངས་ནང་མའི་ཀྲོ་ཕོན་ལག་ལེན་གྱི་གནང་བ་བྱིན།</string>

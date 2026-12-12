@@ -100,6 +100,7 @@
 
     <!-- Message menus -->
     <string name="transcript_message_select">선택</string>
+    <string name="transcript_goal_label">목표</string>
     <string name="transcript_pending_send_now">지금 보내기</string>
     <string name="transcript_pending_move_to_queue">대기열로 이동</string>
     <string name="transcript_message_revert_to_here">메시지 되돌리기</string>
@@ -130,6 +131,11 @@
     <string name="transcript_tool_search">%1$s 검색</string>
     <string name="transcript_tool_search_quoted">“%1$s” 검색</string>
     <string name="transcript_tool_group_updates">업데이트</string>
+    <string name="transcript_thought">생각</string>
+    <string name="transcript_thinking">생각 중</string>
+    <plurals name="transcript_thought_count">
+        <item quantity="other">생각 %1$d개</item>
+    </plurals>
     <plurals name="transcript_tool_group_used">
         <item quantity="other">도구 %1$d개 사용</item>
     </plurals>

@@ -192,4 +192,11 @@
     <string name="media_mermaid_type_radar">རེ་ཌར་རི་མོ།</string>
     <string name="media_mermaid_type_treemap">ཤིང་སྡོང་ས་ཁྲ།</string>
     <string name="media_viewer_page_counter">%1$d / %2$d</string>
+    <string name="media_diff_added_description">ཁ་སྐོང་བརྐྱབ་: %1$s</string>
+    <string name="media_diff_removed_description">བཏོན་གཏང་ཡོདཔ་: %1$s</string>
+
+    <!-- MCP App: a view an MCP server's tool draws under its call in the transcript. %1$s is the MCP server's name -->
+    <string name="media_mcp_app_title">%1$s གློག་རིམ།</string>
+    <string name="media_mcp_app_loading">གློག་རིམ་མངོན་གསལ་འབད་དོ།</string>
+    <string name="media_mcp_app_failed">%1$s གློག་རིམ་སྟོན་མ་ཚུགས།</string>
 </resources>

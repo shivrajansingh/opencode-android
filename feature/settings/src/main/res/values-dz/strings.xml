@@ -7,6 +7,8 @@
 
     <!-- Appearance › Themes -->
     <string name="settings_themes_title">བརྗོད་དོན་ཚུ།</string>
+    <string name="settings_themes_search_placeholder">བརྗོད་དོན་འཚོལ་ཞིབ་འབད།</string>
+    <string name="settings_themes_no_matches">མཐུན་པའི་བརྗོད་དོན་མེད།</string>
     <string name="settings_themes_preview_description">ཁ་སླབ་ཡིག་འབེབས་ཀྱི་སྔོན་ལྟ།</string>
     <string name="settings_themes_preview_user_message">ལཱ་ཡུན་གྱི་གསལ་གཞི་ལེགས་བཅོས་འབད་ནི་ལུ་ཆ་རོགས་འབད། ག་ཅི་འཚོལ་ཐོབ་ཅི་ག་སྟོན་ཏེ་ བསྒྱུར་བཅོས་ཚུ་འགྲེལ་བཤད་རྐྱབས།</string>
     <string name="settings_themes_preview_reply">%1$s ནང་བཀོད་རིས་ཀྱི་དཀའ་ངལ་འཚོལ་ཐོབ་ཅི། ཁ་སླབ་ཡིག་འབེབས་དང་འཕྲིན་དོན་འབྲི་ས་གཉིས་ཀྱིས་ཡོད་པའི་མཐོ་ཚད་བགོ་ལེན་འབདཝ་ལས་ ལྡེ་སྒྲོམ་ཁ་ཕྱེ་སྟེ་བརྟག་ཞིབ་འབད་བ་ཅིན་ཕན་ཐོགས་འོང་།</string>
@@ -49,29 +51,40 @@
 
     <!-- Notifications -->
     <string name="settings_notifications_title">བརྡ་བསྐུལ་ཚུ།</string>
-    <string name="settings_notifications_device_header">%1$s འདི།</string>
-    <string name="settings_notifications_device_footer">བརྡ་བསྐུལ་ཚུ་ག་ཅི་ཡང་གསོག་འཇོག་མ་འབད་མི་བར་བརྒྱུད་ཅིག་ལས་གཏངམ་ཨིན། %1$s འདི་ནང་འགོ་བཙུགས་པའི་ལཱ་ཡུན་ཚུ་གིས་རྐྱངམ་ཅིག་འདི་ལུ་བརྡ་བསྐུལ་གཏངམ་ཨིན།</string>
-    <string name="settings_notifications_allow">བརྡ་བསྐུལ་གནང་བ་བྱིན།</string>
+    <string name="settings_notifications_notify_about">བརྡ་བསྐུལ་འབད་ནི།</string>
+    <string name="settings_notifications_level_all">ག་ར།</string>
+    <string name="settings_notifications_level_attention">ང་དགོཔ་ད་རྐྱངམ་ཅིག</string>
+    <string name="settings_notifications_off_footer">ལཱ་ཡུན་མཇུག་བསྡུཝ་ད་ དྲི་བ་འདྲིཝ་ད་ ཡང་ན་གནང་བ་དགོཔ་ད་ བརྡ་བསྐུལ་ཐོབ་ཨིན།</string>
+    <string name="settings_notifications_blocked_footer">Android སྒྲིག་སྟངས་ནང་ OpenCode གི་བརྡ་བསྐུལ་ཚུ་ཁ་བསྡམས་ཡོདཔ་ཨིན།</string>
+    <string name="settings_notifications_unsupported_footer">སར་བར་འདི་གིས་བརྡ་བསྐུལ་ཚུ་ལུ་རྒྱབ་སྐྱོར་མི་འབད། ཁྱོད་ཀྱི་གློག་རིག་གུ་ OpenCode དུས་མཐུན་བཟོ།</string>
     <string name="settings_notifications_open_android_settings">Android སྒྲིག་སྟངས་ཁ་ཕྱེ།</string>
-    <string name="settings_notifications_turn_on">བརྡ་བསྐུལ་ཨོན་འབད།</string>
-    <string name="settings_notifications_server_header">སར་བར།</string>
-    <string name="settings_notifications_set_up_footer">OpenCode ལུ་པ་ལག་ཨིན་བཙུགས་གནང་ཟེར་ཞུ་མི་ལཱ་ཡུན་ཅིག་ཁ་ཕྱེཝ་ཨིན། དེ་བཏང་སྟེ་ ལོག་ཞིབ་དཔྱད་འབད།</string>
-    <string name="settings_notifications_plugin_needed_footer">སར་བར་ལུ་ OpenCode notify པ་ལག་ཨིན་དགོཔ་ཨིན།</string>
-    <string name="settings_notifications_notify_plugin">བརྡ་བསྐུལ་པ་ལག་ཨིན།</string>
-    <string name="settings_notifications_plugin_installed">བཙུགས་ཡོདཔ།</string>
-    <string name="settings_notifications_plugin_not_running">གཡོག་མི་བཀོལ་བས།</string>
-    <string name="settings_notifications_plugin_not_installed">མ་བཙུགས་པས།</string>
-    <string name="settings_notifications_plugin_check_failed">གནས་སྟངས་ཞིབ་དཔྱད་འབད་མ་ཚུགས།</string>
-    <string name="settings_notifications_set_up">OpenCode དང་གཅིག་ཁར་གཞི་སྒྲིག་འབད།</string>
-    <string name="settings_notifications_check_again">ལོག་ཞིབ་དཔྱད་འབད།</string>
 
     <!-- Sessions -->
     <string name="settings_sessions_title">ལཱ་ཡུན་ཚུ།</string>
     <string name="settings_sessions_composer_header">འཕྲིན་དོན་འབྲི་ས།</string>
     <string name="settings_sessions_return_key_sends">ལོག་ལྡེ་ཨེབ་ད་གཏང་།</string>
+    <string name="settings_sessions_dictation">སྐད་ལས་ཡིག་འབེབས</string>
+    <string name="settings_sessions_transcript_header">ཁ་སླབ་ཡིག་འབེབས།</string>
+    <string name="settings_sessions_verbosity">ཁ་གསལ་ཚད།</string>
+    <string name="settings_sessions_verbosity_low">དམའ་བ།</string>
+    <string name="settings_sessions_verbosity_medium">བར་མ།</string>
+    <string name="settings_sessions_verbosity_high">མཐོ་བ།</string>
+    <string name="settings_sessions_verbosity_low_summary">ལག་ཆ་བཀོལ་སྤྱོད་ཚུ་ གྲལ་ཐིག་གཅིག་ནང་བསྡུཝ་ཨིན།</string>
+    <string name="settings_sessions_verbosity_medium_summary">ལག་ཆ་བཀོལ་སྤྱོད་རེ་རེ་ལུ་ རང་སོའི་གྲལ་ཐིག་རེ་ཐོབ་ཨིན།</string>
+    <string name="settings_sessions_verbosity_high_summary">Shell བརྡ་བཀོད་དང་ ཞུན་དག་ དེ་ལས་ བསམ་བློ་ཚུ་གི་ཁ་གསལ་ཡང་སྟོནམ་ཨིན།</string>
+    <string name="settings_sessions_show_thinking">བསམ་ཤེས་སྟོན།</string>
     <string name="settings_sessions_new_sessions_header">ལཱ་ཡུན་གསརཔ་ཚུ།</string>
     <string name="settings_sessions_server_default">སར་བར་གྱི་འཐུས་ཤོར།</string>
     <string name="settings_sessions_default_agent">འཐུས་ཤོར་ལས་ཚབ།</string>
+    <string name="settings_sessions_list_header">ལཱ་ཡུན་ཐོ།</string>
+    <string name="settings_sessions_group_by">སྡེ་ཚན་བཟོ་ཐངས།</string>
+    <string name="settings_sessions_open_sessions">ཁ་ཕྱེ་ཡོད་པའི་ལཱ་ཡུན་ཚུ།</string>
+    <string name="settings_sessions_open_sessions_footer">ཁ་ཕྱེ་ཡོད་པའི་ལཱ་ཡུན་ཚུ་གིས་ ཁྱོད་ཀྱིས་ཁ་ཕྱེ་བའི་ལཱ་ཡུན་ཚུ་ ཁ་མ་བསྡམས་ཚུན་ཚོད་ ཐོའི་མགོ་ལུ་བཞགཔ་ཨིན།</string>
+    <string name="settings_sessions_servers_header">ལཱ་ཡུན་ཚུ་ག་ཏེ་ལས་སྟོན་ནི།</string>
+    <string name="settings_sessions_servers_footer">ལཱ་ཡུན་ཐོ་ནང་ ཁྱོད་ཀྱི་སར་བར་གཞན་ཚུ་གི་ལཱ་ཡུན་ཚུ་ཡང་སྟོནམ་ཨིན། གཅིག་ཁ་ཕྱེཝ་ད་ དེའི་སར་བར་ལུ་སོརཝ་ཨིན།</string>
+    <plurals name="settings_sessions_servers_show_all">
+        <item quantity="other">སར་བར་ %1$d ཆ་མཉམ་སྟོན།</item>
+    </plurals>
 
     <!-- Shared values -->
     <string name="settings_value_on">ཨོན།</string>
@@ -124,6 +137,7 @@
     <!-- Voice › API Key -->
     <string name="settings_voice_account_title">ཁྱོད་ཀྱི་ OpenAI རྩིས་ཁྲ།</string>
     <string name="settings_voice_account_place">འགྲུལ་འཕྲིན་འདི་གུ།</string>
+    <string name="settings_voice_account_place_tablet">ཊེབ་ལེཊ་འདི་གུ།</string>
     <string name="settings_voice_account_key_footer">བོད་བརྡ་ཚུ་གིས་སར་བར་གྱི་ཚབ་ལུ་ ཁྱོད་ཀྱི་ OpenAI རྩིས་ཁྲ་ལག་ལེན་འཐབ་ཨིན།</string>
     <string name="settings_voice_account_use_for_calls">བོད་བརྡའི་དོན་ལུ་ལག་ལེན་འཐབ།</string>
 

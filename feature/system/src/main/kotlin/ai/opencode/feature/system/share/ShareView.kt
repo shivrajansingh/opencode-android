@@ -60,6 +60,7 @@ import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.ime
 import androidx.compose.foundation.layout.navigationBars
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.safeDrawingPadding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.statusBars
 import androidx.compose.foundation.layout.union
@@ -118,6 +119,7 @@ import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.input.pointer.PointerEventPass
 import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.clearAndSetSemantics
@@ -173,26 +175,47 @@ fun ShareView(state: ShareModel.State, actions: ShareActions) {
     val reduceMotion = rememberReduceMotion()
     var showsSessionSearch by rememberSaveable { mutableStateOf(false) }
     val colors = OpenCodeTheme.colors
+    // Tablets and unfolded foldables get Ask OpenCode's dialog instead of a full-screen sheet.
+    val wide = LocalConfiguration.current.smallestScreenWidthDp >= 600
 
-    Box(Modifier.fillMaxSize()) {
+    Box(
+        if (wide) {
+            Modifier.fillMaxSize()
+                .clickable(indication = null, interactionSource = null) { if (!state.isBusy) actions.onCancel() }
+                .safeDrawingPadding()
+        } else {
+            Modifier.fillMaxSize()
+        },
+        contentAlignment = Alignment.Center,
+    ) {
         Surface(
-            modifier = Modifier
-                .fillMaxSize()
-                .windowInsetsPadding(WindowInsets.statusBars)
-                .padding(top = 8.dp)
-                // A swipe down cancels, as the system sheet's does; from Send until it closes the
-                // sheet is the send's to end, so it springs back.
-                .swipeDownToDismiss(enabled = !state.isBusy, reduceMotion = reduceMotion, onDismiss = actions.onCancel),
-            shape = OpenCodeShape.sheetTop,
-            color = colors.canvas,
+            modifier = if (wide) {
+                Modifier
+                    .padding(24.dp)
+                    .widthIn(max = 560.dp)
+                    .heightIn(max = 640.dp)
+                    .fillMaxWidth()
+                    .clickable(indication = null, interactionSource = null) {}
+            } else {
+                Modifier
+                    .fillMaxSize()
+                    .windowInsetsPadding(WindowInsets.statusBars)
+                    .padding(top = 8.dp)
+                    // A swipe down cancels, as the system sheet's does; from Send until it closes the
+                    // sheet is the send's to end, so it springs back.
+                    .swipeDownToDismiss(enabled = !state.isBusy, reduceMotion = reduceMotion, onDismiss = actions.onCancel)
+            },
+            shape = if (wide) OpenCodeSurfaces.dialogShape else OpenCodeShape.sheetTop,
+            color = if (wide) OpenCodeSurfaces.color else colors.canvas,
             contentColor = colors.text,
+            border = if (wide) OpenCodeSurfaces.border else null,
         ) {
-            Column(Modifier.fillMaxSize().windowInsetsPadding(WindowInsets.navigationBars.union(WindowInsets.ime))) {
+            Column(Modifier.fillMaxWidth().windowInsetsPadding(WindowInsets.navigationBars.union(WindowInsets.ime))) {
                 TopBar(state, actions)
                 if (state.targets == null) {
                     EmptyState(Modifier.weight(1f))
                 } else {
-                    Composer(state, actions, reduceMotion, Modifier.weight(1f)) {
+                    Composer(state, actions, reduceMotion, wide, Modifier.weight(1f, fill = !wide)) {
                         if (!state.isBusy) showsSessionSearch = true
                     }
                 }
@@ -339,13 +362,14 @@ private fun Composer(
     state: ShareModel.State,
     actions: ShareActions,
     reduceMotion: Boolean,
+    wide: Boolean,
     modifier: Modifier,
     onSearch: () -> Unit,
 ) {
     Column(modifier.fillMaxWidth()) {
         ShareItemsPreview(
             state,
-            Modifier.weight(1f).fillMaxWidth().sendingStage(state.phase, reduceMotion, rest = 0.85f),
+            Modifier.weight(1f, fill = !wide).fillMaxWidth().sendingStage(state.phase, reduceMotion, rest = 0.85f),
         )
         Status(state, actions, reduceMotion)
         ShareTargetChips(
@@ -444,10 +468,11 @@ private fun ShareItemsPreview(state: ShareModel.State, modifier: Modifier) {
         val imageHeight = maxOf(160.dp, maxHeight - 40.dp - extras)
         Column(
             Modifier
-                .fillMaxSize()
+                .fillMaxWidth()
+                .heightIn(min = minHeight)
                 .verticalScroll(rememberScrollState())
                 .padding(horizontal = 20.dp, vertical = 12.dp)
-                .heightIn(min = maxHeight - 24.dp),
+                .heightIn(min = minHeight - 24.dp),
             verticalArrangement = Arrangement.spacedBy(12.dp, Alignment.CenterVertically),
             horizontalAlignment = Alignment.CenterHorizontally,
         ) {

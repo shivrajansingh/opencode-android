@@ -9,18 +9,23 @@
 
     <!-- Text field -->
     <string name="core_text_field_invalid_input_description">Вуруди нодуруст</string>
+    <!-- Session list grouping -->
+    <string name="core_session_list_grouping_none_title">Ҳеҷ</string>
+    <string name="core_session_list_grouping_date_title">Сана</string>
+    <string name="core_session_list_grouping_project_title">Лоиҳа</string>
     <!-- Experimental features -->
     <string name="core_experiment_agent_selection_title">Интихоби агент</string>
     <string name="core_experiment_hide_models_title">Пинҳон кардани моделҳои истифоданашуда</string>
+    <string name="core_experiment_auto_accept_permissions_title">Қабули худкори иҷозатҳо</string>
     <string name="core_experiment_background_call_intent_title">Миёнабури занги заминавӣ</string>
     <string name="core_experiment_voice_session_delegator_title">Вогузори сессияҳои OpenCode</string>
     <string name="core_experiment_share_screen_with_agents_title">Мубодилаи экран бо агентҳо</string>
     <string name="core_experiment_inbox_sidebar_title">Панели паҳлуии паёмҳои воридотӣ</string>
+    <string name="core_experiment_session_list_title">Имконоти рӯйхати сессияҳо</string>
     <string name="core_experiment_session_live_activity_title">Навсозиҳои зиндаи сессия</string>
     <string name="core_experiment_sound_effects_title">Таъсири садо</string>
     <string name="core_experiment_server_address_links_title">Кушодани истинодҳо аз рӯи суроғаи сервер</string>
     <string name="core_experiment_in_app_browser_title">Браузери дохили барнома</string>
-    <string name="core_experiment_welcome_preview_title">Пешнамоиши хушомадгӯӣ</string>
     <string name="core_experiment_since_you_left_title">Пас аз рафтани шумо</string>
     <string name="core_experiment_session_switcher_title">Ивазкунандаи сессия</string>
     <string name="core_experiment_server_title_switch_title">Ивазкунӣ аз сарлавҳа</string>

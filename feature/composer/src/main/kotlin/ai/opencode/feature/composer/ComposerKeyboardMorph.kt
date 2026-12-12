@@ -5,6 +5,7 @@ import ai.opencode.core.motion.transitionBlur
 
 import ai.opencode.core.tuning.Tunable
 import ai.opencode.core.ui.LocalDrawerKeyboardSignals
+import ai.opencode.feature.media.TranscriptMetrics
 import androidx.compose.animation.core.Animatable
 import androidx.compose.animation.core.FiniteAnimationSpec
 import androidx.compose.foundation.layout.Box
@@ -259,9 +260,9 @@ fun ComposerKeyboardMorphState?.layoutProgress(inline: Boolean): Float =
  * iOS `ComposerKeyboardSpacing`: the composer's top padding (`innerVertical`, taken back as the
  * row opens unless folded for dictation, [fold] 0…1 animated with the fold) or its bottom gap
  * (`bottomGap` resting, `keyboardGap` above the keys, on the keyboard's progress). [sides] adds
- * side margins that go from `rest` to `keyboard` on the keyboard's progress, like the bottom gap;
- * null adds none. Measured frame by frame in layout, so the composer's size
- * follows without recomposing.
+ * side margins that go from `rest` to `keyboard` on the keyboard's progress, like the bottom gap,
+ * or stay at `rest` in a column capped at the readable width; null adds none. Measured frame by
+ * frame in layout, so the composer's size follows without recomposing.
  */
 fun Modifier.composerKeyboardSpacing(
     morph: ComposerKeyboardMorphState?,
@@ -281,7 +282,9 @@ fun Modifier.composerKeyboardSpacing(
     var side = 0
     if (sides != null) {
         val rest = sides.rest.toPx()
-        val keyboard = sides.keyboard.toPx()
+        // Capped at the readable column, the composer's edges are nowhere near the keyboard's.
+        val capped = constraints.maxWidth >= TranscriptMetrics.readableColumnWidth.roundToPx()
+        val keyboard = if (capped) rest else sides.keyboard.toPx()
         side = (rest + (keyboard - rest) * progress).roundToInt().coerceAtLeast(0)
     }
     val placeable = measurable.measure(constraints.offset(horizontal = -side * 2, vertical = -pad))

@@ -9,18 +9,23 @@
 
     <!-- Text field -->
     <string name="core_text_field_invalid_input_description">Ógyldugt inntak</string>
+    <!-- Session list grouping -->
+    <string name="core_session_list_grouping_none_title">Einki</string>
+    <string name="core_session_list_grouping_date_title">Dagfesting</string>
+    <string name="core_session_list_grouping_project_title">Verkætlan</string>
     <!-- Experimental features -->
     <string name="core_experiment_agent_selection_title">Val av agenti</string>
     <string name="core_experiment_hide_models_title">Goym óbrúkt modell</string>
+    <string name="core_experiment_auto_accept_permissions_title">Sjálvvirkandi góðtaka loyvi</string>
     <string name="core_experiment_background_call_intent_title">Snarvegur til bakgrundarsamrøðu</string>
     <string name="core_experiment_voice_session_delegator_title">OpenCode-setuútbýtari</string>
     <string name="core_experiment_share_screen_with_agents_title">Deil skíggja við agentar</string>
     <string name="core_experiment_inbox_sidebar_title">Innbakki í síðustiku</string>
+    <string name="core_experiment_session_list_title">Møguleikar fyri setulistan</string>
     <string name="core_experiment_session_live_activity_title">Beinleiðis setudagføringar</string>
     <string name="core_experiment_sound_effects_title">Ljóðeffektir</string>
     <string name="core_experiment_server_address_links_title">Opna leinkjur eftir ambætaraadressu</string>
     <string name="core_experiment_in_app_browser_title">Kagi í forritinum</string>
-    <string name="core_experiment_welcome_preview_title">Forskoðan av vælkomu</string>
     <string name="core_experiment_since_you_left_title">Síðan tú fórt</string>
     <string name="core_experiment_session_switcher_title">Setuskiftari</string>
     <string name="core_experiment_server_title_switch_title">Heitið er skiftarin</string>

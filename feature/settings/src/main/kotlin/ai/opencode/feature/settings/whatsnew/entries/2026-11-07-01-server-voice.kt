@@ -1,6 +1,7 @@
 package ai.opencode.feature.settings.whatsnew.entries
 
 import ai.opencode.core.strings.localized
+import ai.opencode.core.ui.ThisDevice
 import ai.opencode.feature.settings.R
 import ai.opencode.feature.settings.whatsnew.WhatsNewEntry
 import ai.opencode.feature.settings.whatsnew.WhatsNewEntry.Companion.feature
@@ -16,10 +17,10 @@ internal val WhatsNewShipped.serverVoice: WhatsNewEntry
         title = localized(R.string.settings_whatsnew_entry_server_voice_title),
         symbol = "waveform",
         tint = Tint.green,
-        summary = localized(R.string.settings_whatsnew_entry_server_voice_summary),
+        summary = localized(R.string.settings_whatsnew_entry_server_voice_summary, ThisDevice.name),
         details = listOf(
-            localized(R.string.settings_whatsnew_entry_server_voice_detail_1),
-            localized(R.string.settings_whatsnew_entry_server_voice_detail_2),
+            localized(R.string.settings_whatsnew_entry_server_voice_detail_1, ThisDevice.name),
+            localized(R.string.settings_whatsnew_entry_server_voice_detail_2, ThisDevice.name),
             localized(R.string.settings_whatsnew_entry_server_voice_detail_3),
             localized(R.string.settings_whatsnew_entry_server_voice_detail_4),
         ),

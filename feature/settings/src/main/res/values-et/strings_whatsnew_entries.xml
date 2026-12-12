@@ -27,7 +27,7 @@
     <string name="settings_whatsnew_entry_pair_from_anywhere_title">Seo kõikjalt</string>
     <string name="settings_whatsnew_entry_pair_from_anywhere_summary">Käivita arvutis opencode pair --remote, et ühenduda mis tahes võrgust ilma ühise Wi-Fi või Tailscale ühenduseta.</string>
     <string name="settings_whatsnew_entry_pair_from_anywhere_detail_1">Skaneeri kuvatav kood või kleebi väljastatud link.</string>
-    <string name="settings_whatsnew_entry_pair_from_anywhere_example">Käivita opencode pair --remote ja lisa seejärel server telefonis</string>
+    <string name="settings_whatsnew_entry_pair_from_anywhere_example">Käivita opencode pair --remote, seejärel võta oma %1$s ja lisa server</string>
 
     <!-- 2026-10-08-04-drawer-peek -->
     <string name="settings_whatsnew_entry_drawer_peek_title">Seansside viimane aktiivsus</string>
@@ -65,18 +65,11 @@
     <string name="settings_whatsnew_entry_math_and_diagrams_example">Küsi sõnumi saatmise vooskeemi</string>
     <string name="settings_whatsnew_entry_math_and_diagrams_prompt">Joonista sõnumi saatmise vooskeem</string>
 
-    <!-- 2026-10-09-04-always-notify -->
-    <string name="settings_whatsnew_entry_always_notify_title">Teavita valmimisest</string>
-    <string name="settings_whatsnew_entry_always_notify_summary">Saa siin alustatud seansi töö lõppedes teavitus koos lühikese kokkuvõttega tehtust.</string>
-    <string name="settings_whatsnew_entry_always_notify_detail_1">Lülita seansi paneelil sisse „Teavita alati”, et saada teavitus igast vastusest, ka arvutis algatatud vastustest.</string>
-    <string name="settings_whatsnew_entry_always_notify_detail_2">Seansi avamiseks puuduta teavitust.</string>
-    <string name="settings_whatsnew_entry_always_notify_example">Saada sõnum ja lukusta siis telefon</string>
-
     <!-- 2026-10-09-05-server-switcher -->
     <string name="settings_whatsnew_entry_server_switcher_title">Vaheta serverit</string>
     <string name="settings_whatsnew_entry_server_switcher_summary">Praegune server on külgpaneeli pealkiri. Puuduta seda, et valida teine server või lisada uus.</string>
     <string name="settings_whatsnew_entry_server_switcher_detail_1">Seadetes näitab ühendust pulseeriv indikaator ja serveri nime kõrval kuvatakse edasi-tagasi viivitus.</string>
-    <string name="settings_whatsnew_entry_server_switcher_detail_2">Nimeta server ümber; seda nime kasutab ainult see telefon.</string>
+    <string name="settings_whatsnew_entry_server_switcher_detail_2">Nimeta server ümber; seda nime kasutab ainult see %1$s.</string>
     <string name="settings_whatsnew_entry_server_switcher_example">Ava külgpaneel, puuduta serveri nime ja lisa oma teine arvuti</string>
 
     <!-- 2026-10-10-01-share-opened-files -->
@@ -178,13 +171,6 @@
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_3">„Jätka OpenCode’is“ avab seansi, kus jagatud sisu on sõnumikastis.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_4">Kui saatmine ei õnnestu, saadab „Saada hiljem“ selle järgmisel rakenduse avamisel.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_example">Jaga kuvatõmmist OpenCode’i, kirjuta küsimus ja puuduta „Saada“</string>
-
-    <!-- 2026-10-12-08-app-icon-badge -->
-    <string name="settings_whatsnew_entry_app_icon_badge_title">Märk rakenduse ikoonil</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_summary">Rakenduse ikoon näitab lugemata või sinu ootel seansside arvu, nagu vaade „Vaata üle“.</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_detail_1">Vaigistatud seansse ei loendata.</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_detail_2">Selleks peavad teavitused olema sisse lülitatud.</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_example">Jäta seanss küsimusele vastust ootama ja mine avakuvale</string>
 
     <!-- 2026-10-12-09-drawer-keeps-keyboard -->
     <string name="settings_whatsnew_entry_drawer_keeps_keyboard_title">Klaviatuur liigub koos külgpaneeliga</string>
@@ -607,7 +593,7 @@
 
     <!-- 2026-10-23-04-voice-server-picker -->
     <string name="settings_whatsnew_entry_voice_server_picker_title">Vali hääleserver</string>
-    <string name="settings_whatsnew_entry_voice_server_picker_summary">Vali jaotises Seaded › Hääl › Häälepakkuja, millise salvestatud serveri kaudu kõned käivad, või kasuta selles telefonis oma OpenAI kontot.</string>
+    <string name="settings_whatsnew_entry_voice_server_picker_summary">Ava Seaded › Hääl › Hääleteenuse pakkuja ja vali, millise salvestatud serveri kaudu kõned käivad või kas see %1$s kasutab sinu enda OpenAI kontot.</string>
 
     <!-- 2026-10-24-01-living-orb-floats -->
     <string name="settings_whatsnew_entry_living_orb_floats_title">Elav kera hõljub kõikjal</string>
@@ -710,10 +696,6 @@
     <string name="settings_whatsnew_entry_first_pairing_ready_session_title">Esimene seanss on valmis</string>
     <string name="settings_whatsnew_entry_first_pairing_ready_session_summary">Esimese arvuti sidumisel avaneb nüüd selle viimases projektis uus seanss koos mõne näidisküsimusega ning puudutus kinnitab, et ühendus toimib. Uuel paigaldusel on ka „Mis on uut” juba loetuks märgitud.</string>
 
-    <!-- 2026-10-28-02-welcome-preview -->
-    <string name="settings_whatsnew_entry_welcome_preview_title">Tervituse eelvaade</string>
-    <string name="settings_whatsnew_entry_welcome_preview_summary">Uus esmakäivituse tervitus näitab sülearvutis töötavat OpenCode’i, mida juhitakse telefonist, ja seejärel toimub sidumine ühe sammuga. Lülita jaotises Seaded › Eksperimentaalne › Külgpaneel sisse Tervituse eelvaade ning puuduta Näita tervitust. Sulgemisel naased eelmisse vaatesse.</string>
-
     <!-- 2026-10-29-01-composer-text-selection -->
     <string name="settings_whatsnew_entry_composer_text_selection_title">Teksti valimine sõnumiredaktoris</string>
     <string name="settings_whatsnew_entry_composer_text_selection_summary">Mustandis valikupidemeid või luupi lohistades ei peideta enam klaviatuuri ega liigutata sõnumiredaktorit üles-alla.</string>
@@ -730,17 +712,9 @@
     <string name="settings_whatsnew_entry_wisp_orb_title">Häälkera on nüüd Wisp</string>
     <string name="settings_whatsnew_entry_wisp_orb_summary">Kõnekera on nüüd Wispi nägu: klaaslääts helendavate täppide kohal, mida valgustavad mõlemad hääled. Wispi ilmed näitavad ühendamist, kuulamist, töötamist, rääkimist ja sinu järel ootamist. See on nüüd ainus stiil, nii et vanad stiilid ja kera seaded on eemaldatud.</string>
 
-    <!-- 2026-10-31-01-encrypted-notification-previews -->
-    <string name="settings_whatsnew_entry_encrypted_notification_previews_title">Krüptitud teavituste eelvaated</string>
-    <string name="settings_whatsnew_entry_encrypted_notification_previews_summary">Uuendatud teavitusplugina ja HTTPS-ühenduse korral krüptib server pealkirja ja sõnumi selle seadme jaoks. Kui eelvaadet ei saa avada, näitab teavitus vaid teksti „Uus tegevus”.</string>
-
     <!-- 2026-10-31-02-move-session-folder-gone -->
     <string name="settings_whatsnew_entry_move_session_folder_gone_title">Seansid säilivad ka kaustata</string>
     <string name="settings_whatsnew_entry_move_session_folder_gone_summary">Kui seansi kaust on kadunud, näiteks tööruumi kustutamisel, pakutakse nurjunud saatmise järel seansi teisaldamist projekti kausta ja saadetakse uuesti.</string>
-
-    <!-- 2026-10-31-03-notification-plugin-setup -->
-    <string name="settings_whatsnew_entry_notification_plugin_setup_title">Seadista teavitused OpenCode’iga</string>
-    <string name="settings_whatsnew_entry_notification_plugin_setup_summary">Puuduta jaotises Seaded → Teavitused valikut Seadista OpenCode’iga, et vaadata üle viip, mis paigaldab puuduva teavitusplugina.</string>
 
     <!-- 2026-11-01-01-call-card-takes-over -->
     <string name="settings_whatsnew_entry_call_card_takes_over_title">Kõnekaart täidab ekraani alaosa</string>
@@ -868,14 +842,14 @@
     <string name="settings_whatsnew_entry_server_addresses_title">Kindlamad serveriühendused</string>
     <string name="settings_whatsnew_entry_server_addresses_summary">OpenCode proovib korraga kõiki serveri aadresse ja kasutab esimesena vastanut, nii et kodust lahkudes taastub ühendus VPN-i välja ja sisse lülitamata.</string>
     <string name="settings_whatsnew_entry_server_addresses_detail_1">Koduvõrgus töötanud aadressi ei proovita enam igal pool mujal esimesena.</string>
-    <string name="settings_whatsnew_entry_server_addresses_detail_2">Lühike katkestus, telefoni avamine või kiirseadete alla tõmbamine ei pane enam teadet vilksatama. „Ühenduse taastamine” ilmub mõne sekundi pärast ja „Võrguühenduseta” umbes 12 sekundi pärast või 4 sekundi pärast, kui telefonil pole võrku.</string>
+    <string name="settings_whatsnew_entry_server_addresses_detail_2">Bänner ei vilgu enam lühikese katkestuse korral ega siis, kui sinu %1$s lukust avatakse või kiirseaded alla tõmmatakse. „Taasühendamine“ ilmub mõne sekundi ja „Võrguühenduseta“ umbes 12 sekundi pärast – või 4 sekundi pärast, kui sinu %1$s on võrguta.</string>
     <string name="settings_whatsnew_entry_server_addresses_example">Ava seanss Tailscale’i kaudu seotud serveris, lülita Wi-Fi välja ja jätka tööd</string>
 
     <!-- 2026-11-07-01-server-voice -->
     <string name="settings_whatsnew_entry_server_voice_title">Kõned serveri API klahvidega</string>
-    <string name="settings_whatsnew_entry_server_voice_summary">Serveri hääl on nüüd kõigil sisse lülitatud, ilma lülitita. Kõned saavad kasutada OpenCode’i serveri API klahve, nii et telefon ei vaja oma OpenAI API klahvi.</string>
-    <string name="settings_whatsnew_entry_server_voice_detail_1">Kui „Vali automaatselt” on sees, kasutavad kõned esmalt praegust serverit, siis telefoni OpenAI API klahvi ja seejärel mõnda teist valmis salvestatud serverit.</string>
-    <string name="settings_whatsnew_entry_server_voice_detail_2">Kui nii telefonis kui ka serveris on OpenAI API klahv, kasutavad kõned nüüd serveri oma. Enda oma kasutamiseks ava häälepakkuja alt „Sinu OpenAI konto” ja puuduta „Kasuta kõnedeks”.</string>
+    <string name="settings_whatsnew_entry_server_voice_summary">Serveri hääl on nüüd kõigil sees, ilma lülitita. Kõned saavad kasutada sinu OpenCode\'i serveri võtmeid, nii et see %1$s ei vaja oma OpenAI võtit.</string>
+    <string name="settings_whatsnew_entry_server_voice_detail_1">Kui „Vali automaatselt“ on sees, kasutavad kõned esmalt sinu praegust serverit, seejärel sinu OpenAI võtit selles seadmes (%1$s) ja siis mõnda teist salvestatud serverit, mis on valmis.</string>
+    <string name="settings_whatsnew_entry_server_voice_detail_2">Kui OpenAI võti on olemas nii selles seadmes (%1$s) kui ka sinu serveris, kasutavad kõned nüüd serveri oma. Et oma võtit edasi kasutada, ava jaotises Hääleteenuse pakkuja „Sinu OpenAI konto“ ja puuduta „Kasuta kõnedeks“.</string>
     <string name="settings_whatsnew_entry_server_voice_detail_3">Gemini API klahviga serverites on nüüd pakkujaks ka Gemini Live.</string>
     <string name="settings_whatsnew_entry_server_voice_detail_4">Kui kõnet ei saa alustada, näed põhjust ja nuppu, millega seda parandada.</string>
     <string name="settings_whatsnew_entry_server_voice_example">Ava Seaded › Hääl ja puuduta „Häälepakkuja”</string>
@@ -935,4 +909,8 @@
     <!-- 2026-11-19-01-background-scripts -->
     <string name="settings_whatsnew_entry_background_scripts_title">Skriptid taustatööde hulgas</string>
     <string name="settings_whatsnew_entry_background_scripts_summary">Agendi taustale viidud skriptid kuvatakse alamagentide ja shellide kõrval. Alamagent jääb nimekirja, kuni selle piltide, videote või skriptidega seotud töö kestab. Mõlemad saad peatada otse nimekirjast.</string>
+
+    <!-- 2026-12-01-01-resonance-onboarding -->
+    <string name="settings_whatsnew_entry_resonance_onboarding_title">Uued sidumisekraanid</string>
+    <string name="settings_whatsnew_entry_resonance_onboarding_summary">Uue telefoni seadistamine algab nüüd ekraaniga „Seo oma arvutiga“: sammud töölauarakenduse või CLI jaoks, seejärel skaneeri kood, kleebi link või lisa server käsitsi, taustaks sinu sõrmele reageeriv väli.</string>
 </resources>

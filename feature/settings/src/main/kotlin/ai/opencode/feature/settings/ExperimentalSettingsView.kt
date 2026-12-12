@@ -195,35 +195,12 @@ fun DeveloperSettingsView(store: SettingsStore) {
     )
 }
 
-/**
- * Onboarding ports here. Welcome Preview's switch and its Show Welcome row live here, out of
- * Experimental.
- */
 @Composable
 fun PlaygroundsSettingsView(store: SettingsStore) {
-    val welcomePreview by remember { shared(ExperimentalFeature.welcomePreview.key).flow }.collectAsState()
-    val send = { action: HomeSettingsFeature.Action -> store.send(SettingsFeature.Action.Settings(action)) }
     SettingsPageScaffold(title = "Playgrounds", store = store) {
         settingsSection(key = "playgrounds", footer = footerText("Try visual changes with built-in examples and no server.")) {
-            SettingsRow("Onboarding", "dot.radiowaves.left.and.right", SettingsTint.Indigo, showsChevron = false) {
-                send(HomeSettingsFeature.Action.OnboardingPlaygroundOpened)
-            }
-            SettingsDivider(inset = true)
             SettingsRow("Motion", "sparkles", SettingsTint.Indigo, showsChevron = false) {
                 store.send(SettingsFeature.Action.PagePushed(SettingsPage.MotionPlayground))
-            }
-        }
-        settingsSection(key = "welcome-preview", footer = footerText("The first-run welcome, shown before any server is paired.")) {
-            ExperimentalFeatureToggle(
-                feature = ExperimentalFeature.welcomePreview,
-                enabled = welcomePreview,
-                onChange = { send(HomeSettingsFeature.Action.ExperimentalFeatureChanged(ExperimentalFeature.welcomePreview, it)) },
-            )
-            if (ExperimentalFeature.welcomePreview.isActive(welcomePreview)) {
-                SettingsDivider(inset = true)
-                SettingsRow("Show Welcome", "hand.wave", SettingsTint.Indigo, showsChevron = false) {
-                    send(HomeSettingsFeature.Action.WelcomeOpened)
-                }
             }
         }
     }

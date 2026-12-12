@@ -47,7 +47,41 @@ data class OpenCodeToolCall(
 
     val imageAttachments: List<OpenCodeImageAttachment> get() = images ?: emptyList()
 
+    /** A call of a tool with an MCP App: where its view is, and the input and result the view draws. */
+    data class McpApp(val server: String, val resourceUri: String, val input: OpenCodeJSONValue, val result: OpenCodeJSONValue)
+
+    /**
+     * The call's MCP Apps by row: its own (`metadata.mcpApp`), or those of the tools a Code Mode
+     * script called (`metadata.toolCalls`).
+     */
+    val mcpApps: Map<Int, McpApp>
+        get() {
+            val apps = mutableMapOf<Int, McpApp>()
+            if (name != "execute") {
+                mcpApp(metadata, input)?.let { apps[0] = it }
+                return apps
+            }
+            val rows = (metadata["toolCalls"] as? OpenCodeJSONValue.Array)?.values ?: return apps
+            for ((index, row) in rows.withIndex()) {
+                val input = row.obj?.get("input") ?: OpenCodeJSONValue.Object(emptyMap())
+                mcpApp(row.obj?.get("metadata")?.obj, input)?.let { apps[index] = it }
+            }
+            return apps
+        }
+
+    private fun mcpApp(metadata: Map<String, OpenCodeJSONValue>?, input: OpenCodeJSONValue): McpApp? {
+        val app = metadata?.get("mcpApp")?.obj ?: return null
+        val server = app["server"]?.string ?: return null
+        val resourceUri = app["resourceUri"]?.string ?: return null
+        val result = mutableMapOf("content" to (app["content"] ?: return null))
+        app["structuredContent"]?.let { result["structuredContent"] = it }
+        app["meta"]?.let { result["_meta"] = it }
+        return McpApp(server, resourceUri, input, OpenCodeJSONValue.Object(result))
+    }
+
     val isShell: Boolean get() = name == "shell" || name == "bash"
+
+    val isEdit: Boolean get() = name == "edit" || name == "write" || name == "patch" || name == "apply_patch"
 
     /** The row title shared with the Used N summary: "Shell", "Read", "Web fetch". */
     val displayName: String get() = displayName(name)
@@ -64,6 +98,19 @@ data class OpenCodeToolCall(
             val path = inputPath ?: return null
             if (path.contains("*")) return null
             return AgentFileReference.withLocation(path)?.takeIf { it.hasViewableName }
+        }
+
+    /** A file the call changed, with its unified diff when the server kept one. */
+    data class FileChange(val path: String, val patch: String?)
+
+    /** The files the call changed (`metadata.files`): an edit's own, or everything a Code Mode script changed. */
+    val fileChanges: List<FileChange>
+        get() {
+            val files = (metadata["files"] as? OpenCodeJSONValue.Array)?.values ?: return emptyList()
+            return files.mapNotNull { value ->
+                val path = value.obj?.get("file")?.string ?: return@mapNotNull null
+                FileChange(path, value.obj?.get("patch")?.string?.nonEmpty)
+            }
         }
 
     /** The row's one-line detail: the command, file name, pattern, URL, or query. */
@@ -168,8 +215,9 @@ object OpenCodeToolBounds {
     fun output(texts: List<String>): List<String> = texts.map { it.bounded(TEXT_LIMIT) }
 
     fun metadata(metadata: Map<String, OpenCodeJSONValue>): Map<String, OpenCodeJSONValue> {
-        if (metadata.values.any { it.needsBounding(TEXT_LIMIT, 100) }) return metadata.mapValues { it.value.bounded() }
-        return metadata
+        // An MCP App's view draws its call's whole result, which a Code Mode script keeps on the call's row.
+        if (metadata.none { it.key != "mcpApp" && it.value.needsBounding(TEXT_LIMIT, 100, "mcpApp") }) return metadata
+        return metadata.mapValues { if (it.key == "mcpApp") it.value else it.value.bounded(keeping = "mcpApp") }
     }
 }
 

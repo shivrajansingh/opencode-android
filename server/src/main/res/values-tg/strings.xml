@@ -40,7 +40,6 @@
     <string name="server_run_error_rate_limit">Ба ҳадди басомади дархостҳо расид</string>
     <string name="server_run_error_quota">Ба ҳадди истифода расид</string>
     <string name="server_run_error_auth">Таъминкунанда калиди худро рад кард</string>
-    <string name="server_run_error_context_overflow">Сессия барои ин модел хеле дароз аст</string>
     <string name="server_run_error_invalid_request">Таъминкунанда дархостро рад кард</string>
     <string name="server_run_error_overloaded">Модел аз ҳад зиёд банд аст</string>
     <string name="server_run_error_internal">Дар таъминкунанда мушкил пеш омад</string>
@@ -50,6 +49,14 @@
     <string name="server_run_error_unavailable">Ин модел дастрас нест</string>
     <string name="server_run_error_unsupported_operation">Ин модел ин корро карда наметавонад</string>
     <string name="server_run_error_tool_execution">Абзор ноком шуд ва иҷро қатъ гардид</string>
+    <string name="server_run_error_free_limit">Шумо паёмҳои ройгони имрӯзаро истифода бурдед.</string>
+    <string name="server_run_error_free_limit_reset">Шумо паёмҳои ройгони имрӯзаро истифода бурдед. Онҳо дар %1$s аз нав барқарор мешаванд.</string>
+    <string name="server_run_error_go_limit">Шумо ба ҳадди истифодаи OpenCode Go расидед.</string>
+    <string name="server_run_error_go_limit_reset">Шумо ба ҳадди истифодаи OpenCode Go расидед. Он дар %1$s аз нав барқарор мешавад.</string>
+    <string name="server_run_error_budget_limit">Ба ҳадди буҷаи фазои корӣ расид · моделҳои пулакӣ то аз нав барқарор шудан таваққуф шудаанд · моделҳои ройгон ҳоло ҳам кор мекунанд</string>
+    <string name="server_run_error_budget_limit_reset">Ба ҳадди буҷаи фазои корӣ расид · моделҳои пулакӣ то %1$s таваққуф шудаанд · моделҳои ройгон ҳоло ҳам кор мекунанд</string>
+    <string name="server_run_error_model_budget_limit">Ба ҳадди буҷаи модел расид · ин модел то аз нав барқарор шудан таваққуф шудааст</string>
+    <string name="server_run_error_model_budget_limit_reset">Ба ҳадди буҷаи модел расид · ин модел то %1$s таваққуф шудааст</string>
     <string name="server_run_error_other">Иҷро бо хатогӣ қатъ шуд</string>
     <string name="server_run_retry_in_seconds">%1$s · кӯшиши дубора пас аз %2$d с</string>
     <string name="server_run_retry_now">%1$s · дубора кӯшиш кардан</string>
@@ -107,7 +114,6 @@
     <!-- LiveConnection.kt -->
     <string name="server_error_pairing_expired">Муҳлати ин рамзи ҷуфткунӣ гузаштааст ё он аллакай истифода шудааст. `opencode pair --remote`-ро аз нав иҷро кунед.</string>
     <string name="server_error_pairing_unsupported">Ин сервер истинодҳои ҷуфткуниро дастгирӣ намекунад. OpenCode-ро дар компютери худ навсозӣ кунед ё серверро дастӣ ворид кунед.</string>
-    <string name="server_error_notification_previews_need_https">Пешнамоишҳои рамзгузоришудаи огоҳиҳо пайвасти HTTPS ба серверро талаб мекунанд.</string>
 
     <!-- LiveEvents.kt, LiveTransport.kt, LiveFiles.kt, MediaReferenceFetch.kt, SharedEvents.kt -->
     <string name="server_error_invalid_url">URL-и дурусти HTTP ё HTTPS-и серверро ворид кунед.</string>
@@ -115,6 +121,7 @@
     <string name="server_error_http_status">Сервер HTTP %1$d баргардонд.</string>
     <string name="server_error_event_stream_http">Ҷараёни рӯйдодҳо HTTP %1$d баргардонд.</string>
     <string name="server_error_event_stream_oversized_frame">Ҷараёни рӯйдодҳо чорчӯбаи аз ҳад калон фиристод.</string>
+    <string name="server_error_response_too_large">Ҷавоби сервер барои ин дастгоҳ хеле калон аст.</string>
     <string name="server_error_event_stream_ended">Ҷараёни рӯйдодҳо анҷом ёфт.</string>
     <string name="server_error_event_stream_server_failure">Ҷараёни рӯйдодҳо аз хатои сервер хабар дод.</string>
     <string name="server_tool_failed">Абзор ноком шуд</string>
@@ -123,7 +130,6 @@
     <!-- LiveFamily.kt, LiveSessions.kt, OpenCodeReadCache.kt -->
     <string name="server_error_load_projects_and_sessions">Бор кардани лоиҳаҳо ва сессияҳо нашуд</string>
     <string name="server_error_load_session_family">Бор кардани гурӯҳи сессияҳои вобаста нашуд</string>
-    <string name="server_error_update_session">Навсозии сессия нашуд</string>
     <string name="server_error_load_session_ancestry">Бор кардани занҷираи сессияҳои волидайни сессияи фаъол нашуд</string>
 
     <!-- LiveRequests.kt: a question settled elsewhere -->

@@ -102,6 +102,7 @@
 
     <!-- Message menus -->
     <string name="transcript_message_select">Velja</string>
+    <string name="transcript_goal_label">Markmið</string>
     <string name="transcript_pending_send_now">Senda núna</string>
     <string name="transcript_pending_move_to_queue">Færa í biðröð</string>
     <string name="transcript_message_revert_to_here">Afturkalla að skilaboðum</string>
@@ -132,6 +133,12 @@
     <string name="transcript_tool_search">leita að %1$s</string>
     <string name="transcript_tool_search_quoted">leita að „%1$s“</string>
     <string name="transcript_tool_group_updates">Uppfærslur</string>
+    <string name="transcript_thought">Hugsun</string>
+    <string name="transcript_thinking">Að hugsa</string>
+    <plurals name="transcript_thought_count">
+        <item quantity="one">%1$d hugsun</item>
+        <item quantity="other">%1$d hugsanir</item>
+    </plurals>
     <plurals name="transcript_tool_group_used">
         <item quantity="one">Notaði %1$d verkfæri</item>
         <item quantity="other">Notaði %1$d verkfæri</item>

@@ -49,7 +49,7 @@
     <string name="voice_call_history_options_description">Opsi riwayat</string>
     <string name="voice_call_history_delete_all">Hapus semua</string>
     <string name="voice_call_history_empty_title">Belum ada panggilan suara</string>
-    <string name="voice_call_history_empty_message">Panggilan disimpan di ponsel ini agar bisa Anda putar ulang.</string>
+    <string name="voice_call_history_empty_message">Panggilan disimpan di %1$s ini agar Anda bisa memutarnya ulang.</string>
     <string name="voice_call_history_delete_all_confirm_title">Hapus semua panggilan suara?</string>
 
     <!-- Call replay -->
@@ -98,6 +98,7 @@
     <string name="voice_provider_state_needs_update">Perbarui OpenCode</string>
     <string name="voice_provider_state_offline">Luring</string>
     <string name="voice_provider_place_phone">Ponsel ini</string>
+    <string name="voice_provider_place_tablet">Tablet ini</string>
     <string name="voice_provider_brand_openai_account">Akun OpenAI Anda</string>
     <string name="voice_provider_name">%1$s di %2$s</string>
     <string name="voice_provider_subtitle">Di %1$s</string>
@@ -112,6 +113,7 @@
 
     <!-- Call failure fixes and diagnosis -->
     <string name="voice_fix_set_up_on_phone">Siapkan di ponsel ini</string>
+    <string name="voice_fix_set_up_on_tablet">Siapkan di tablet ini</string>
     <string name="voice_fix_choose_provider">Pilih penyedia</string>
     <string name="voice_fix_update_opencode">Perbarui OpenCode</string>
     <string name="voice_diagnosis_needs_update">%1$s memerlukan OpenCode versi lebih baru untuk panggilan suara.</string>
@@ -122,8 +124,8 @@
     <string name="voice_diagnosis_your_server_unreachable">Gagal menjangkau server Anda.</string>
     <string name="voice_diagnosis_failed">%1$s gagal memulai panggilan.</string>
     <string name="voice_diagnosis_your_server_failed">Server Anda gagal memulai panggilan.</string>
-    <string name="voice_diagnosis_key_rejected">OpenAI menolak kunci di ponsel ini.</string>
-    <string name="voice_diagnosis_missing_phone_key">Tambahkan kunci API %1$s Anda untuk menelepon dari ponsel ini.</string>
+    <string name="voice_diagnosis_key_rejected">OpenAI tidak menerima kunci di %1$s ini.</string>
+    <string name="voice_diagnosis_missing_phone_key">Tambahkan kunci API %1$s Anda untuk melakukan panggilan dari %2$s ini.</string>
 
     <!-- Call errors -->
     <string name="voice_error_microphone_denied">Izinkan akses mikrofon di pengaturan untuk berbicara dengan sesi Anda.</string>

@@ -7,6 +7,8 @@
 
     <!-- Appearance › Themes -->
     <string name="settings_themes_title">Թեմաներ</string>
+    <string name="settings_themes_search_placeholder">Որոնել թեմաներ</string>
+    <string name="settings_themes_no_matches">Համապատասխան թեմաներ չկան</string>
     <string name="settings_themes_preview_description">Սղագրության նախադիտում</string>
     <string name="settings_themes_preview_user_message">Օգնիր բարելավել նիստի էկրանը։ Ցույց տուր՝ ինչ ես գտել, և բացատրիր փոփոխությունները։</string>
     <string name="settings_themes_preview_reply">Դասավորության խնդիրը գտա %1$s-ում։ Սղագրությունն ու հաղորդագրության խմբագրիչը կիսում են հասանելի բարձրությունը, ուստի ստեղնաշարով կարելի է ստուգել՝ ինչպես է դասավորությունը դիմանում սահմանափակումներին։</string>
@@ -50,29 +52,41 @@
 
     <!-- Notifications -->
     <string name="settings_notifications_title">Ծանուցումներ</string>
-    <string name="settings_notifications_device_header">Այս %1$s-ը</string>
-    <string name="settings_notifications_device_footer">Ծանուցումներն անցնում են միջնորդ սերվերով, որը ոչինչ չի պահում։ Այս %1$s-ում ծանուցումներ են գալիս միայն այստեղ սկսված նիստերից։</string>
-    <string name="settings_notifications_allow">Թույլատրել ծանուցումները</string>
+    <string name="settings_notifications_notify_about">Ինչի մասին ծանուցել</string>
+    <string name="settings_notifications_level_all">Ամեն ինչ</string>
+    <string name="settings_notifications_level_attention">Միայն երբ իմ կարիքն ունի</string>
+    <string name="settings_notifications_off_footer">Ստացեք ծանուցում, երբ նիստն ավարտվում է, հարց է տալիս կամ թույլտվություն է պահանջում։</string>
+    <string name="settings_notifications_blocked_footer">Android-ի կարգավորումներում OpenCode-ի ծանուցումներն անջատված են։</string>
+    <string name="settings_notifications_unsupported_footer">Այս սերվերը չի աջակցում ծանուցումներին։ Թարմացրեք OpenCode-ը ձեր համակարգչում։</string>
     <string name="settings_notifications_open_android_settings">Բացել Android-ի կարգավորումները</string>
-    <string name="settings_notifications_turn_on">Միացնել ծանուցումները</string>
-    <string name="settings_notifications_server_header">Սերվեր</string>
-    <string name="settings_notifications_set_up_footer">Բացում է նիստ՝ OpenCode-ին ընդլայնումը տեղադրելու խնդրանքով։ Ուղարկեք այն, ապա կրկին ստուգեք։</string>
-    <string name="settings_notifications_plugin_needed_footer">Սերվերին անհրաժեշտ է OpenCode-ի notify ընդլայնումը։</string>
-    <string name="settings_notifications_notify_plugin">Notify ընդլայնում</string>
-    <string name="settings_notifications_plugin_installed">Տեղադրված է</string>
-    <string name="settings_notifications_plugin_not_running">Չի աշխատում</string>
-    <string name="settings_notifications_plugin_not_installed">Տեղադրված չէ</string>
-    <string name="settings_notifications_plugin_check_failed">Չհաջողվեց ստուգել կարգավիճակը</string>
-    <string name="settings_notifications_set_up">Կարգավորել OpenCode-ով</string>
-    <string name="settings_notifications_check_again">Կրկին ստուգել</string>
 
     <!-- Sessions -->
     <string name="settings_sessions_title">Նիստեր</string>
     <string name="settings_sessions_composer_header">Հաղորդագրության խմբագրիչ</string>
     <string name="settings_sessions_return_key_sends">Ուղարկել Return ստեղնով</string>
+    <string name="settings_sessions_dictation">Թելադրում</string>
+    <string name="settings_sessions_transcript_header">Սղագրություն</string>
+    <string name="settings_sessions_verbosity">Մանրամասնություն</string>
+    <string name="settings_sessions_verbosity_low">Ցածր</string>
+    <string name="settings_sessions_verbosity_medium">Միջին</string>
+    <string name="settings_sessions_verbosity_high">Բարձր</string>
+    <string name="settings_sessions_verbosity_low_summary">Գործիքների կանչերը ծալվում են մեկ տողում։</string>
+    <string name="settings_sessions_verbosity_medium_summary">Գործիքի յուրաքանչյուր կանչ առանձին տողում է։</string>
+    <string name="settings_sessions_verbosity_high_summary">Ցույց են տրվում նաև Shell հրամանների, խմբագրումների և մտքերի մանրամասները։</string>
+    <string name="settings_sessions_show_thinking">Ցույց տալ մտածումը</string>
     <string name="settings_sessions_new_sessions_header">Նոր նիստեր</string>
     <string name="settings_sessions_server_default">Սերվերի լռելյայնը</string>
     <string name="settings_sessions_default_agent">Լռելյայն գործակալ</string>
+    <string name="settings_sessions_list_header">Նիստերի ցուցակ</string>
+    <string name="settings_sessions_group_by">Խմբավորել ըստ</string>
+    <string name="settings_sessions_open_sessions">Բաց նիստեր</string>
+    <string name="settings_sessions_open_sessions_footer">«Բաց նիստեր»-ը ձեր բացած նիստերը պահում է ցուցակի վերևում, մինչև դրանք փակեք։</string>
+    <string name="settings_sessions_servers_header">Որտեղից ցույց տալ նիստերը</string>
+    <string name="settings_sessions_servers_footer">Նիստերի ցուցակում երևում են նաև ձեր մյուս սերվերների նիստերը։ Որևէ մեկը բացելիս կանցնեք դրա սերվերին։</string>
+    <plurals name="settings_sessions_servers_show_all">
+        <item quantity="one">Ցույց տալ բոլոր %1$d սերվերը</item>
+        <item quantity="other">Ցույց տալ բոլոր %1$d սերվերները</item>
+    </plurals>
 
     <!-- Shared values -->
     <string name="settings_value_on">Միացված</string>
@@ -126,6 +140,7 @@
     <!-- Voice › API Key -->
     <string name="settings_voice_account_title">Ձեր OpenAI հաշիվը</string>
     <string name="settings_voice_account_place">Այս հեռախոսում</string>
+    <string name="settings_voice_account_place_tablet">Այս պլանշետում</string>
     <string name="settings_voice_account_key_footer">Զանգերն օգտագործում են ձեր OpenAI հաշիվը՝ սերվերի փոխարեն։</string>
     <string name="settings_voice_account_use_for_calls">Օգտագործել զանգերի համար</string>
 

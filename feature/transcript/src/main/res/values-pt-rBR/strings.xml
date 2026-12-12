@@ -104,6 +104,7 @@
 
     <!-- Message menus -->
     <string name="transcript_message_select">Selecionar</string>
+    <string name="transcript_goal_label">Objetivo</string>
     <string name="transcript_pending_send_now">Enviar agora</string>
     <string name="transcript_pending_move_to_queue">Mover para a fila</string>
     <string name="transcript_message_revert_to_here">Redefinir para este ponto</string>
@@ -134,6 +135,13 @@
     <string name="transcript_tool_search">buscar %1$s</string>
     <string name="transcript_tool_search_quoted">buscar “%1$s”</string>
     <string name="transcript_tool_group_updates">Atualizações</string>
+    <string name="transcript_thought">Pensamento</string>
+    <string name="transcript_thinking">Pensando</string>
+    <plurals name="transcript_thought_count">
+        <item quantity="one">%1$d pensamento</item>
+        <item quantity="many">%1$d pensamentos</item>
+        <item quantity="other">%1$d pensamentos</item>
+    </plurals>
     <plurals name="transcript_tool_group_used">
         <item quantity="one">Usou %1$d ferramenta</item>
         <item quantity="many">Usou %1$d ferramentas</item>

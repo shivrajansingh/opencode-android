@@ -11,8 +11,8 @@ import java.text.Normalizer
 
 /**
  * A session, or one of two choices that aren't one yet: **Last Viewed Session** and **New
- * Session**. Real sessions are server-scoped (`<serverKey>:<sessionID>`). Widgets' Choose Session
- * and Ask OpenCode's session picker list these from the [SessionDirectory], never the network.
+ * Session**. Real sessions are server-scoped (`<serverKey>:<sessionID>`). Ask OpenCode's session
+ * picker lists these from the [SessionDirectory], never the network.
  */
 data class SessionEntity(
     val id: String,

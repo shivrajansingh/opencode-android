@@ -3,6 +3,7 @@ package ai.opencode.feature.settings
 import ai.opencode.core.haptics.HapticsClient
 import ai.opencode.core.sharing.SharedKeys
 import ai.opencode.core.sharing.SharedStore
+import ai.opencode.core.sharing.TranscriptVerbosity
 import ai.opencode.core.store.TestStore
 import ai.opencode.core.testing.TestIsolationRule
 import ai.opencode.core.ui.AppTheme
@@ -54,6 +55,22 @@ class ThemePaletteTests {
         assertFalse(shared.get(SharedKeys.returnKeySends))
         store.send(HomeSettingsFeature.Action.ReturnKeySendsChanged(true))
         assertTrue(shared.get(SharedKeys.returnKeySends))
+
+        assertFalse(shared.get(SharedKeys.showThinking))
+        store.send(HomeSettingsFeature.Action.ShowThinkingChanged(true))
+        assertTrue(shared.get(SharedKeys.showThinking))
+
+        assertEquals(TranscriptVerbosity.Low, shared.get(SharedKeys.transcriptVerbosity))
+        store.send(HomeSettingsFeature.Action.TranscriptVerbosityChanged(TranscriptVerbosity.High))
+        assertEquals(TranscriptVerbosity.High, shared.get(SharedKeys.transcriptVerbosity))
         store.finish()
+    }
+
+    @Test fun themesMatchingFindsAThemeByNameOrId() {
+        assertEquals(AppTheme.entries, themesMatching(" "))
+        assertEquals(listOf(AppTheme.Gruvbox), themesMatching("GRUV"))
+        assertEquals(listOf(AppTheme.RosePine), themesMatching("rose"))
+        assertEquals(listOf(AppTheme.TokyoNight), themesMatching("tokyonight"))
+        assertEquals(emptyList<AppTheme>(), themesMatching("no such theme"))
     }
 }

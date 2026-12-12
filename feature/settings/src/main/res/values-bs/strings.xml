@@ -7,6 +7,8 @@
 
     <!-- Appearance › Themes -->
     <string name="settings_themes_title">Teme</string>
+    <string name="settings_themes_search_placeholder">Pretraži teme</string>
+    <string name="settings_themes_no_matches">Nema odgovarajućih tema</string>
     <string name="settings_themes_preview_description">Pregled transkripta</string>
     <string name="settings_themes_preview_user_message">Pomozi mi poboljšati ekran sesije. Pokaži mi šta pronađeš i objasni promjene.</string>
     <string name="settings_themes_preview_reply">Pronašao sam problem s rasporedom u %1$s. Transkript i polje za poruku dijele dostupnu visinu, pa je tastatura dobar test za skučen prostor.</string>
@@ -51,29 +53,42 @@
 
     <!-- Notifications -->
     <string name="settings_notifications_title">Obavještenja</string>
-    <string name="settings_notifications_device_header">Ovaj %1$s</string>
-    <string name="settings_notifications_device_footer">Obavještenja idu preko posrednika koji ništa ne pohranjuje. Na ovaj uređaj (%1$s) stižu samo obavještenja za sesije pokrenute na njemu.</string>
-    <string name="settings_notifications_allow">Dozvoli obavještenja</string>
+    <string name="settings_notifications_notify_about">Obavještavaj o</string>
+    <string name="settings_notifications_level_all">Sve</string>
+    <string name="settings_notifications_level_attention">Samo kad zahtijeva pažnju</string>
+    <string name="settings_notifications_off_footer">Primaj obavještenja kad sesija završi, postavi pitanje ili zatraži dozvolu.</string>
+    <string name="settings_notifications_blocked_footer">Obavještenja za OpenCode su isključena u postavkama Androida.</string>
+    <string name="settings_notifications_unsupported_footer">Ovaj server ne podržava obavještenja. Ažuriraj OpenCode na svom računaru.</string>
     <string name="settings_notifications_open_android_settings">Otvori Android postavke</string>
-    <string name="settings_notifications_turn_on">Uključi obavještenja</string>
-    <string name="settings_notifications_server_header">Server</string>
-    <string name="settings_notifications_set_up_footer">Otvara sesiju s upitom da OpenCode instalira plugin. Pošalji upit, pa provjeri ponovo.</string>
-    <string name="settings_notifications_plugin_needed_footer">Serveru je potreban OpenCode plugin za obavještenja.</string>
-    <string name="settings_notifications_notify_plugin">Plugin za obavještenja</string>
-    <string name="settings_notifications_plugin_installed">Instaliran</string>
-    <string name="settings_notifications_plugin_not_running">Nije pokrenut</string>
-    <string name="settings_notifications_plugin_not_installed">Nije instaliran</string>
-    <string name="settings_notifications_plugin_check_failed">Provjera statusa nije uspjela</string>
-    <string name="settings_notifications_set_up">Podesi uz OpenCode</string>
-    <string name="settings_notifications_check_again">Provjeri ponovo</string>
 
     <!-- Sessions -->
     <string name="settings_sessions_title">Sesije</string>
     <string name="settings_sessions_composer_header">Polje za poruku</string>
     <string name="settings_sessions_return_key_sends">Enter šalje poruku</string>
+    <string name="settings_sessions_dictation">Diktiranje</string>
+    <string name="settings_sessions_transcript_header">Transkript</string>
+    <string name="settings_sessions_verbosity">Detaljnost</string>
+    <string name="settings_sessions_verbosity_low">Niska</string>
+    <string name="settings_sessions_verbosity_medium">Srednja</string>
+    <string name="settings_sessions_verbosity_high">Visoka</string>
+    <string name="settings_sessions_verbosity_low_summary">Pozivi alata se sažimaju u jedan red.</string>
+    <string name="settings_sessions_verbosity_medium_summary">Svaki poziv alata ima svoj red.</string>
+    <string name="settings_sessions_verbosity_high_summary">Shell komande, uređivanja i misli također prikazuju detalje.</string>
+    <string name="settings_sessions_show_thinking">Prikaži razmišljanje</string>
     <string name="settings_sessions_new_sessions_header">Nove sesije</string>
     <string name="settings_sessions_server_default">Podrazumijevano na serveru</string>
     <string name="settings_sessions_default_agent">Podrazumijevani agent</string>
+    <string name="settings_sessions_list_header">Lista sesija</string>
+    <string name="settings_sessions_group_by">Grupiši po</string>
+    <string name="settings_sessions_open_sessions">Otvorene sesije</string>
+    <string name="settings_sessions_open_sessions_footer">Opcija Otvorene sesije drži sesije koje otvoriš na vrhu liste dok ih ne zatvoriš.</string>
+    <string name="settings_sessions_servers_header">Prikaži sesije sa</string>
+    <string name="settings_sessions_servers_footer">Lista sesija prikazuje i sesije s tvojih ostalih servera. Otvaranjem neke od njih prebacuješ se na njen server.</string>
+    <plurals name="settings_sessions_servers_show_all">
+        <item quantity="one">Prikaži sve servere (%1$d)</item>
+        <item quantity="few">Prikaži sva %1$d servera</item>
+        <item quantity="other">Prikaži svih %1$d servera</item>
+    </plurals>
 
     <!-- Shared values -->
     <string name="settings_value_on">Uključeno</string>
@@ -128,6 +143,7 @@
     <!-- Voice › API Key -->
     <string name="settings_voice_account_title">Tvoj OpenAI račun</string>
     <string name="settings_voice_account_place">Na ovom telefonu</string>
+    <string name="settings_voice_account_place_tablet">Na ovom tabletu</string>
     <string name="settings_voice_account_key_footer">Pozivi koriste tvoj OpenAI račun umjesto servera.</string>
     <string name="settings_voice_account_use_for_calls">Koristi za pozive</string>
 

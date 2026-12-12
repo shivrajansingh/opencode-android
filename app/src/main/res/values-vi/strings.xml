@@ -10,20 +10,9 @@
     <string name="app_servers_title">Máy chủ</string>
     <string name="app_servers_back_description">Quay lại %1$s</string>
     <string name="app_server_fallback_name">máy chủ</string>
-    <string name="app_connection_intro_new">Tiếp tục các phiên lập trình trên %1$s của bạn.</string>
     <string name="app_connection_intro_returning">Tiếp tục từ chỗ đã dừng hoặc ghép cặp với máy tính khác.</string>
     <string name="app_connection_enter_manually">Nhập máy chủ thủ công</string>
     <string name="app_connection_scan_pairing_code">Quét mã ghép cặp</string>
-
-    <!-- Setup steps -->
-    <string name="app_setup_instructions">Trên máy tính, mở OpenCode rồi vào Cài đặt → Ghép cặp, hoặc chạy opencode pair --remote trong terminal. Sau đó dùng %1$s này để quét mã.</string>
-    <string name="app_setup_install_title">Bạn chưa có OpenCode?</string>
-    <string name="app_setup_other_ways_to_install">Cách cài đặt khác</string>
-    <string name="app_setup_terminal_title">Hoặc chạy lệnh này trong terminal</string>
-    <string name="app_setup_terminal_detail">Dùng được trên mọi mạng.</string>
-    <string name="app_setup_paste_prompt">Hoặc sao chép liên kết được in ra, rồi</string>
-    <string name="app_setup_paste">Dán</string>
-    <string name="app_setup_copy_command_description">Sao chép %1$s</string>
 
     <!-- Saved servers -->
     <string name="app_servers_connecting_description">Đang kết nối</string>
@@ -86,6 +75,12 @@
     <string name="app_error_title_pair">Không thể ghép cặp</string>
     <string name="app_error_title_load_sessions">Không thể tải phiên</string>
     <string name="app_error_title_connect">Không thể kết nối với %1$s</string>
+    <!-- Title of the onboarding's failure page when the computer didn't answer. %1$s is the computer's name. -->
+    <string name="app_resonance_title_connect">Không thể kết nối với %1$s</string>
+    <!-- Stands in for the computer's name in “Couldn’t Connect to Server” when it has none. -->
+    <string name="app_resonance_server_fallback_name">máy chủ</string>
+    <!-- Placeholder of the onboarding's server name field before anything is typed. -->
+    <string name="app_resonance_name_prompt">Tên</string>
     <string name="app_error_announcement">%1$s. %2$s</string>
 
     <!-- App messages (AppFeature) -->

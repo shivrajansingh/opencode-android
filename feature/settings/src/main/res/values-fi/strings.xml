@@ -7,6 +7,8 @@
 
     <!-- Appearance › Themes -->
     <string name="settings_themes_title">Teemat</string>
+    <string name="settings_themes_search_placeholder">Hae teemoja</string>
+    <string name="settings_themes_no_matches">Ei vastaavia teemoja</string>
     <string name="settings_themes_preview_description">Keskustelulokin esikatselu</string>
     <string name="settings_themes_preview_user_message">Auta parantamaan istuntonäkymää. Näytä, mitä löydät, ja selitä muutokset.</string>
     <string name="settings_themes_preview_reply">Löysin asetteluongelman tiedostosta %1$s. Keskusteluloki ja viestikenttä jakavat käytettävissä olevan korkeuden, joten näppäimistö on hyvä rasitustesti.</string>
@@ -50,29 +52,41 @@
 
     <!-- Notifications -->
     <string name="settings_notifications_title">Ilmoitukset</string>
-    <string name="settings_notifications_device_header">Tämä %1$s</string>
-    <string name="settings_notifications_device_footer">Ilmoitukset kulkevat välityspalvelun kautta, joka ei tallenna mitään. Vain tällä %1$s-laitteella aloitetut istunnot lähettävät sille ilmoituksia.</string>
-    <string name="settings_notifications_allow">Salli ilmoitukset</string>
+    <string name="settings_notifications_notify_about">Mistä ilmoitetaan</string>
+    <string name="settings_notifications_level_all">Kaikki</string>
+    <string name="settings_notifications_level_attention">Vain kun minua tarvitaan</string>
+    <string name="settings_notifications_off_footer">Saat ilmoituksen, kun istunto valmistuu, esittää kysymyksen tai tarvitsee luvan.</string>
+    <string name="settings_notifications_blocked_footer">OpenCoden ilmoitukset on poistettu käytöstä Androidin asetuksissa.</string>
+    <string name="settings_notifications_unsupported_footer">Tämä palvelin ei tue ilmoituksia. Päivitä OpenCode tietokoneellasi.</string>
     <string name="settings_notifications_open_android_settings">Avaa Android-asetukset</string>
-    <string name="settings_notifications_turn_on">Ota ilmoitukset käyttöön</string>
-    <string name="settings_notifications_server_header">Palvelin</string>
-    <string name="settings_notifications_set_up_footer">Avaa istunnon, jossa OpenCodea pyydetään asentamaan laajennus. Lähetä pyyntö ja tarkista uudelleen.</string>
-    <string name="settings_notifications_plugin_needed_footer">Palvelin tarvitsee OpenCode-ilmoituslaajennuksen.</string>
-    <string name="settings_notifications_notify_plugin">Ilmoituslaajennus</string>
-    <string name="settings_notifications_plugin_installed">Asennettu</string>
-    <string name="settings_notifications_plugin_not_running">Ei käynnissä</string>
-    <string name="settings_notifications_plugin_not_installed">Ei asennettu</string>
-    <string name="settings_notifications_plugin_check_failed">Tilan tarkistus epäonnistui</string>
-    <string name="settings_notifications_set_up">Ota käyttöön OpenCodella</string>
-    <string name="settings_notifications_check_again">Tarkista uudelleen</string>
 
     <!-- Sessions -->
     <string name="settings_sessions_title">Istunnot</string>
     <string name="settings_sessions_composer_header">Viestikenttä</string>
     <string name="settings_sessions_return_key_sends">Lähetä Enterillä</string>
+    <string name="settings_sessions_dictation">Sanelu</string>
+    <string name="settings_sessions_transcript_header">Keskusteluloki</string>
+    <string name="settings_sessions_verbosity">Yksityiskohtaisuus</string>
+    <string name="settings_sessions_verbosity_low">Matala</string>
+    <string name="settings_sessions_verbosity_medium">Keskitaso</string>
+    <string name="settings_sessions_verbosity_high">Korkea</string>
+    <string name="settings_sessions_verbosity_low_summary">Työkalukutsut tiivistyvät yhdelle riville.</string>
+    <string name="settings_sessions_verbosity_medium_summary">Jokainen työkalukutsu näkyy omalla rivillään.</string>
+    <string name="settings_sessions_verbosity_high_summary">Myös shell-komentojen, muokkausten ja ajatusten tiedot näkyvät.</string>
+    <string name="settings_sessions_show_thinking">Näytä pohdinta</string>
     <string name="settings_sessions_new_sessions_header">Uudet istunnot</string>
     <string name="settings_sessions_server_default">Palvelimen oletus</string>
     <string name="settings_sessions_default_agent">Oletusagentti</string>
+    <string name="settings_sessions_list_header">Istuntoluettelo</string>
+    <string name="settings_sessions_group_by">Ryhmittele</string>
+    <string name="settings_sessions_open_sessions">Avoimet istunnot</string>
+    <string name="settings_sessions_open_sessions_footer">Avoimet istunnot -asetus pitää avaamasi istunnot luettelon yläosassa, kunnes suljet ne.</string>
+    <string name="settings_sessions_servers_header">Näytä istunnot palvelimilta</string>
+    <string name="settings_sessions_servers_footer">Istuntoluettelossa näkyvät myös muiden palvelintesi istunnot. Istunnon avaaminen vaihtaa sen palvelimelle.</string>
+    <plurals name="settings_sessions_servers_show_all">
+        <item quantity="one">Näytä %1$d palvelin</item>
+        <item quantity="other">Näytä kaikki %1$d palvelinta</item>
+    </plurals>
 
     <!-- Shared values -->
     <string name="settings_value_on">Käytössä</string>
@@ -126,6 +140,7 @@
     <!-- Voice › API Key -->
     <string name="settings_voice_account_title">OpenAI-tilisi</string>
     <string name="settings_voice_account_place">Tässä puhelimessa</string>
+    <string name="settings_voice_account_place_tablet">Tässä tabletissa</string>
     <string name="settings_voice_account_key_footer">Puhelut käyttävät OpenAI-tiliäsi palvelimen sijaan.</string>
     <string name="settings_voice_account_use_for_calls">Käytä puheluissa</string>
 

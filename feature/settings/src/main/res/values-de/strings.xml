@@ -7,6 +7,8 @@
 
     <!-- Appearance › Themes -->
     <string name="settings_themes_title">Themen</string>
+    <string name="settings_themes_search_placeholder">Themen durchsuchen</string>
+    <string name="settings_themes_no_matches">Keine passenden Themen</string>
     <string name="settings_themes_preview_description">Transkriptvorschau</string>
     <string name="settings_themes_preview_user_message">Hilf mir, die Sitzungsansicht zu verbessern. Zeig mir, was du findest, und erkläre die Änderungen.</string>
     <string name="settings_themes_preview_reply">Ich habe das Layoutproblem in %1$s gefunden. Transkript und Nachrichteneingabe teilen sich die verfügbare Höhe. Die Tastatur ist daher ein guter Belastungstest.</string>
@@ -50,29 +52,41 @@
 
     <!-- Notifications -->
     <string name="settings_notifications_title">Benachrichtigungen</string>
-    <string name="settings_notifications_device_header">Dieses %1$s</string>
-    <string name="settings_notifications_device_footer">Benachrichtigungen laufen über einen Vermittlungsserver, der nichts speichert. Nur Sitzungen, die auf diesem %1$s gestartet wurden, senden ihm Benachrichtigungen.</string>
-    <string name="settings_notifications_allow">Benachrichtigungen erlauben</string>
+    <string name="settings_notifications_notify_about">Benachrichtigen über</string>
+    <string name="settings_notifications_level_all">Alles</string>
+    <string name="settings_notifications_level_attention">Nur wenn ich gebraucht werde</string>
+    <string name="settings_notifications_off_footer">Erhalte eine Benachrichtigung, wenn eine Sitzung abgeschlossen ist, eine Frage stellt oder eine Berechtigung benötigt.</string>
+    <string name="settings_notifications_blocked_footer">Benachrichtigungen für OpenCode sind in den Android-Einstellungen ausgeschaltet.</string>
+    <string name="settings_notifications_unsupported_footer">Dieser Server unterstützt keine Benachrichtigungen. Aktualisiere OpenCode auf deinem Computer.</string>
     <string name="settings_notifications_open_android_settings">Android-Einstellungen öffnen</string>
-    <string name="settings_notifications_turn_on">Benachrichtigungen aktivieren</string>
-    <string name="settings_notifications_server_header">Server</string>
-    <string name="settings_notifications_set_up_footer">Öffnet eine Sitzung mit einer Bitte an OpenCode, das Plugin zu installieren. Sende die Nachricht und prüfe dann erneut.</string>
-    <string name="settings_notifications_plugin_needed_footer">Der Server benötigt das notify-Plugin von OpenCode.</string>
-    <string name="settings_notifications_notify_plugin">Notify-Plugin</string>
-    <string name="settings_notifications_plugin_installed">Installiert</string>
-    <string name="settings_notifications_plugin_not_running">Läuft nicht</string>
-    <string name="settings_notifications_plugin_not_installed">Nicht installiert</string>
-    <string name="settings_notifications_plugin_check_failed">Status konnte nicht geprüft werden</string>
-    <string name="settings_notifications_set_up">Mit OpenCode einrichten</string>
-    <string name="settings_notifications_check_again">Erneut prüfen</string>
 
     <!-- Sessions -->
     <string name="settings_sessions_title">Sitzungen</string>
     <string name="settings_sessions_composer_header">Nachrichteneingabe</string>
     <string name="settings_sessions_return_key_sends">Mit Eingabetaste senden</string>
+    <string name="settings_sessions_dictation">Diktieren</string>
+    <string name="settings_sessions_transcript_header">Transkript</string>
+    <string name="settings_sessions_verbosity">Detailgrad</string>
+    <string name="settings_sessions_verbosity_low">Niedrig</string>
+    <string name="settings_sessions_verbosity_medium">Mittel</string>
+    <string name="settings_sessions_verbosity_high">Hoch</string>
+    <string name="settings_sessions_verbosity_low_summary">Tool-Aufrufe werden in einer Zeile zusammengefasst.</string>
+    <string name="settings_sessions_verbosity_medium_summary">Jeder Tool-Aufruf bekommt eine eigene Zeile.</string>
+    <string name="settings_sessions_verbosity_high_summary">Bei Shell-Befehlen, Bearbeitungen und Gedanken werden auch die Details angezeigt.</string>
+    <string name="settings_sessions_show_thinking">Gedankengänge anzeigen</string>
     <string name="settings_sessions_new_sessions_header">Neue Sitzungen</string>
     <string name="settings_sessions_server_default">Serverstandard</string>
     <string name="settings_sessions_default_agent">Standardagent</string>
+    <string name="settings_sessions_list_header">Sitzungsliste</string>
+    <string name="settings_sessions_group_by">Gruppieren nach</string>
+    <string name="settings_sessions_open_sessions">Offene Sitzungen</string>
+    <string name="settings_sessions_open_sessions_footer">Mit „Offene Sitzungen“ bleiben Sitzungen, die du öffnest, oben in der Liste, bis du sie schließt.</string>
+    <string name="settings_sessions_servers_header">Sitzungen anzeigen von</string>
+    <string name="settings_sessions_servers_footer">Die Sitzungsliste zeigt auch Sitzungen deiner anderen Server an. Beim Öffnen wird zum jeweiligen Server gewechselt.</string>
+    <plurals name="settings_sessions_servers_show_all">
+        <item quantity="one">%1$d Server anzeigen</item>
+        <item quantity="other">Alle %1$d Server anzeigen</item>
+    </plurals>
 
     <!-- Shared values -->
     <string name="settings_value_on">An</string>
@@ -126,6 +140,7 @@
     <!-- Voice › API Key -->
     <string name="settings_voice_account_title">Dein OpenAI-Konto</string>
     <string name="settings_voice_account_place">Auf diesem Handy</string>
+    <string name="settings_voice_account_place_tablet">Auf diesem Tablet</string>
     <string name="settings_voice_account_key_footer">Anrufe nutzen dein OpenAI-Konto statt eines Servers.</string>
     <string name="settings_voice_account_use_for_calls">Für Anrufe verwenden</string>
 

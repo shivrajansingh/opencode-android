@@ -3,8 +3,14 @@ package ai.opencode.feature.drawer
 import ai.opencode.core.R as CoreR
 import ai.opencode.core.motion.MotionRole
 import ai.opencode.core.motion.MotionPhase
+import ai.opencode.core.sharing.ExperimentalFeature
+import ai.opencode.core.sharing.SharedKeys
+import ai.opencode.core.sharing.shared
 import ai.opencode.core.ui.OpenCodeSurfaces
 import ai.opencode.core.ui.OpenCodeRadius
+import ai.opencode.feature.drawer.list.DrawerOtherServer
+import ai.opencode.feature.drawer.list.DrawerSessionListOptions
+import ai.opencode.server.ServerSharedKeys
 import androidx.activity.compose.BackHandler
 import androidx.activity.compose.PredictiveBackHandler
 import androidx.compose.foundation.shape.RoundedCornerShape
@@ -91,6 +97,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.SideEffect
+import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableFloatStateOf
 import androidx.compose.runtime.mutableIntStateOf
@@ -219,6 +226,11 @@ fun HomeDrawer(
             }
         }
     }
+    val sessionListStored by remember { shared(ExperimentalFeature.sessionList.key).flow }.collectAsState()
+    val sessionListOn = ExperimentalFeature.sessionList.isActive(sessionListStored)
+    val listsOneProject by store.observe { it.drawerProject != null }
+    BackHandler(enabled = sessionListOn && listsOneProject && isDrawerVisible) { store.send(HomeFeature.Action.DrawerProjectChanged(null)) }
+    BackHandler(enabled = isDrawerVisible && viewState.search.isSearching) { viewState.endSearch() }
     // The Archived page: back (system back, or once the selection has ended) returns to the list,
     // and a predictive back drag moves the page with the finger.
     val archivedTransition = rememberArchivedTransition(viewState.showsArchived, reducedMotion)
@@ -256,7 +268,23 @@ fun HomeDrawer(
         }
     }
 
+    val showsOpen by remember { shared(SharedKeys.sessionListShowsOpen).flow }.collectAsState()
+    val grouping by remember { shared(SharedKeys.sessionListGrouping).flow }.collectAsState()
+    val savedServers by remember { shared(ServerSharedKeys.savedServers).flow }.collectAsState()
+    val hiddenServerIDs by remember { shared(SharedKeys.sessionListHiddenServerIDs).flow }.collectAsState()
+    val cachedSnapshots by remember { shared(ServerSharedKeys.cachedHomeSnapshots).flow }.collectAsState()
+    val otherServers = remember(savedServers, hiddenServerIDs, cachedSnapshots, serverID) {
+        val listed = mutableListOf<DrawerOtherServer>()
+        for (server in savedServers) {
+            val id = server.persistenceID
+            if (id == serverID || id in hiddenServerIDs) continue
+            val cached = cachedSnapshots[id] ?: continue
+            listed += DrawerOtherServer(server, cached.snapshot)
+        }
+        listed
+    }
     val inputs = DrawerListInputs(
+        sessionList = if (sessionListOn) DrawerSessionListOptions(showsOpen, grouping, otherServers) else null,
         selectedSessionID = selectedSessionID,
         reducedMotion = reducedMotion,
         increasedContrast = highContrast,
@@ -272,6 +300,8 @@ fun HomeDrawer(
             openWhatsNew = viewState::openWhatsNew,
             hideWhatsNew = { store.send(HomeFeature.Action.WhatsNew(WhatsNewFeature.Action.HideTapped)) },
             openArchived = openArchived,
+            newSessionInProject = viewState::startNewSessionInProject,
+            selectOnServer = viewState::selectSessionOnServer,
         )
     }
 

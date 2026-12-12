@@ -169,6 +169,7 @@
     <string name="composer_autocomplete_skill">Навык</string>
     <string name="composer_autocomplete_subagent">Субагент</string>
     <string name="composer_autocomplete_command">Команда</string>
+    <string name="composer_autocomplete_btw">Задать попутный вопрос</string>
     <string name="composer_autocomplete_no_matches">Нет совпадений для «%1$s»</string>
     <string name="composer_autocomplete_skill_description">Навык, %1$s</string>
     <string name="composer_autocomplete_subagent_description">Субагент, %1$s</string>
@@ -193,8 +194,6 @@
     <!-- File attachments -->
     <string name="composer_file_uploading_description">Загрузка, %1$s</string>
     <!-- Diff preview -->
-    <string name="composer_diff_added_description">Добавлено: %1$s</string>
-    <string name="composer_diff_removed_description">Удалено: %1$s</string>
     <!-- Request dock -->
     <string name="composer_request_dismiss_failed">Не удалось закрыть запрос</string>
     <string name="composer_request_answer_failed">Не удалось отправить ответ</string>

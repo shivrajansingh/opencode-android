@@ -7,6 +7,8 @@
 
     <!-- Appearance › Themes -->
     <string name="settings_themes_title">ស្បែក</string>
+    <string name="settings_themes_search_placeholder">ស្វែងរកស្បែក</string>
+    <string name="settings_themes_no_matches">គ្មានស្បែកដែលត្រូវគ្នា</string>
     <string name="settings_themes_preview_description">ការមើលកំណត់ត្រាសន្ទនាជាមុន</string>
     <string name="settings_themes_preview_user_message">ជួយខ្ញុំកែលម្អអេក្រង់សម័យ។ បង្ហាញអ្វីដែលអ្នករកឃើញ និងពន្យល់ពីការផ្លាស់ប្តូរ។</string>
     <string name="settings_themes_preview_reply">ខ្ញុំបានរកឃើញបញ្ហាប្លង់នៅក្នុង %1$s។ កំណត់ត្រាសន្ទនា និងប្រអប់សរសេរចែកគ្នាប្រើកម្ពស់ដែលមាន ដូច្នេះការបើកក្តារចុចជួយសាកល្បងប្លង់ពេលទំហំចង្អៀត។</string>
@@ -49,29 +51,40 @@
 
     <!-- Notifications -->
     <string name="settings_notifications_title">ការជូនដំណឹង</string>
-    <string name="settings_notifications_device_header">%1$s នេះ</string>
-    <string name="settings_notifications_device_footer">ការជូនដំណឹងឆ្លងកាត់សេវាបញ្ជូនបន្តដែលមិនរក្សាទុកអ្វីទាំងអស់។ មានតែសម័យដែលចាប់ផ្តើមនៅលើ %1$s នេះប៉ុណ្ណោះដែលផ្ញើការជូនដំណឹងមកវា។</string>
-    <string name="settings_notifications_allow">អនុញ្ញាតការជូនដំណឹង</string>
+    <string name="settings_notifications_notify_about">ជូនដំណឹងអំពី</string>
+    <string name="settings_notifications_level_all">អ្វីគ្រប់យ៉ាង</string>
+    <string name="settings_notifications_level_attention">តែពេលត្រូវការខ្ញុំ</string>
+    <string name="settings_notifications_off_footer">ទទួលការជូនដំណឹងនៅពេលសម័យបញ្ចប់ សួរសំណួរ ឬត្រូវការការអនុញ្ញាត។</string>
+    <string name="settings_notifications_blocked_footer">ការជូនដំណឹងត្រូវបានបិទសម្រាប់ OpenCode នៅក្នុងការកំណត់ Android។</string>
+    <string name="settings_notifications_unsupported_footer">ម៉ាស៊ីនមេនេះមិនគាំទ្រការជូនដំណឹងទេ។ ធ្វើបច្ចុប្បន្នភាព OpenCode នៅលើកុំព្យូទ័ររបស់អ្នក។</string>
     <string name="settings_notifications_open_android_settings">បើកការកំណត់ Android</string>
-    <string name="settings_notifications_turn_on">បើកការជូនដំណឹង</string>
-    <string name="settings_notifications_server_header">ម៉ាស៊ីនមេ</string>
-    <string name="settings_notifications_set_up_footer">បើកសម័យដែលស្នើឱ្យ OpenCode ដំឡើងកម្មវិធីជំនួយ។ ផ្ញើសំណើ រួចពិនិត្យម្តងទៀត។</string>
-    <string name="settings_notifications_plugin_needed_footer">ម៉ាស៊ីនមេត្រូវការកម្មវិធីជំនួយជូនដំណឹងរបស់ OpenCode។</string>
-    <string name="settings_notifications_notify_plugin">កម្មវិធីជំនួយជូនដំណឹង</string>
-    <string name="settings_notifications_plugin_installed">បានដំឡើង</string>
-    <string name="settings_notifications_plugin_not_running">មិនកំពុងដំណើរការ</string>
-    <string name="settings_notifications_plugin_not_installed">មិនទាន់ដំឡើង</string>
-    <string name="settings_notifications_plugin_check_failed">មិនអាចពិនិត្យស្ថានភាពបាន</string>
-    <string name="settings_notifications_set_up">រៀបចំជាមួយ OpenCode</string>
-    <string name="settings_notifications_check_again">ពិនិត្យម្តងទៀត</string>
 
     <!-- Sessions -->
     <string name="settings_sessions_title">សម័យ</string>
     <string name="settings_sessions_composer_header">ប្រអប់សរសេរ</string>
     <string name="settings_sessions_return_key_sends">ចុចបញ្ចូលដើម្បីផ្ញើ</string>
+    <string name="settings_sessions_dictation">ការបញ្ចូលដោយសំឡេង</string>
+    <string name="settings_sessions_transcript_header">កំណត់ត្រាសន្ទនា</string>
+    <string name="settings_sessions_verbosity">កម្រិតលម្អិត</string>
+    <string name="settings_sessions_verbosity_low">ទាប</string>
+    <string name="settings_sessions_verbosity_medium">មធ្យម</string>
+    <string name="settings_sessions_verbosity_high">ខ្ពស់</string>
+    <string name="settings_sessions_verbosity_low_summary">ការប្រើឧបករណ៍ត្រូវបានបង្រួមចូលក្នុងមួយបន្ទាត់។</string>
+    <string name="settings_sessions_verbosity_medium_summary">ការប្រើឧបករណ៍នីមួយៗមានបន្ទាត់ផ្ទាល់ខ្លួន។</string>
+    <string name="settings_sessions_verbosity_high_summary">ពាក្យបញ្ជាសែល, ការកែសម្រួល និងគំនិត ក៏បង្ហាញព័ត៌មានលម្អិតដែរ។</string>
+    <string name="settings_sessions_show_thinking">បង្ហាញការគិត</string>
     <string name="settings_sessions_new_sessions_header">សម័យថ្មី។</string>
     <string name="settings_sessions_server_default">លំនាំដើមរបស់ម៉ាស៊ីនមេ</string>
     <string name="settings_sessions_default_agent">ភ្នាក់ងារលំនាំដើម</string>
+    <string name="settings_sessions_list_header">បញ្ជីសម័យ</string>
+    <string name="settings_sessions_group_by">ដាក់ជាក្រុមតាម</string>
+    <string name="settings_sessions_open_sessions">សម័យដែលបើក</string>
+    <string name="settings_sessions_open_sessions_footer">«សម័យដែលបើក» រក្សាសម័យដែលអ្នកបើកនៅផ្នែកខាងលើនៃបញ្ជី រហូតដល់អ្នកបិទវា។</string>
+    <string name="settings_sessions_servers_header">បង្ហាញសម័យពី</string>
+    <string name="settings_sessions_servers_footer">បញ្ជីសម័យក៏បង្ហាញសម័យពីម៉ាស៊ីនមេផ្សេងទៀតរបស់អ្នកដែរ។ ការបើកសម័យណាមួយនឹងប្តូរទៅម៉ាស៊ីនមេរបស់វា។</string>
+    <plurals name="settings_sessions_servers_show_all">
+        <item quantity="other">បង្ហាញម៉ាស៊ីនមេទាំង %1$d</item>
+    </plurals>
 
     <!-- Shared values -->
     <string name="settings_value_on">បើក</string>
@@ -124,6 +137,7 @@
     <!-- Voice › API Key -->
     <string name="settings_voice_account_title">គណនី OpenAI របស់អ្នក</string>
     <string name="settings_voice_account_place">លើទូរសព្ទនេះ</string>
+    <string name="settings_voice_account_place_tablet">លើថេប្លេតនេះ</string>
     <string name="settings_voice_account_key_footer">ការហៅប្រើគណនី OpenAI របស់អ្នកជំនួសម៉ាស៊ីនមេ។</string>
     <string name="settings_voice_account_use_for_calls">ប្រើសម្រាប់ការហៅ</string>
 

@@ -10,20 +10,9 @@
     <string name="app_servers_title">Palvelimet</string>
     <string name="app_servers_back_description">Takaisin: %1$s</string>
     <string name="app_server_fallback_name">palvelin</string>
-    <string name="app_connection_intro_new">Jatka koodausistuntoja %1$s-laitteellasi.</string>
     <string name="app_connection_intro_returning">Jatka siitä, mihin jäit, tai muodosta laitepari toisen tietokoneen kanssa.</string>
     <string name="app_connection_enter_manually">Anna palvelimen tiedot käsin</string>
     <string name="app_connection_scan_pairing_code">Skannaa pariliitoskoodi</string>
-
-    <!-- Setup steps -->
-    <string name="app_setup_instructions">Avaa tietokoneella OpenCode ja valitse Asetukset → Laiteparin muodostus tai suorita terminaalissa opencode pair --remote. Skannaa sitten koodi tällä %1$s-laitteella.</string>
-    <string name="app_setup_install_title">Eikö sinulla ole vielä OpenCodea?</string>
-    <string name="app_setup_other_ways_to_install">Muut asennustavat</string>
-    <string name="app_setup_terminal_title">Tai suorita tämä terminaalissa</string>
-    <string name="app_setup_terminal_detail">Toimii missä tahansa verkossa.</string>
-    <string name="app_setup_paste_prompt">Tai kopioi tulostettu linkki ja valitse</string>
-    <string name="app_setup_paste">Liitä</string>
-    <string name="app_setup_copy_command_description">Kopioi %1$s</string>
 
     <!-- Saved servers -->
     <string name="app_servers_connecting_description">Yhdistetään</string>
@@ -86,6 +75,12 @@
     <string name="app_error_title_pair">Laiteparin muodostus epäonnistui</string>
     <string name="app_error_title_load_sessions">Istuntojen lataus epäonnistui</string>
     <string name="app_error_title_connect">Yhdistäminen palvelimeen %1$s epäonnistui</string>
+    <!-- Title of the onboarding's failure page when the computer didn't answer. %1$s is the computer's name. -->
+    <string name="app_resonance_title_connect">Yhteys kohteeseen %1$s epäonnistui</string>
+    <!-- Stands in for the computer's name in “Couldn’t Connect to Server” when it has none. -->
+    <string name="app_resonance_server_fallback_name">Palvelin</string>
+    <!-- Placeholder of the onboarding's server name field before anything is typed. -->
+    <string name="app_resonance_name_prompt">Nimi</string>
     <string name="app_error_announcement">%1$s. %2$s</string>
 
     <!-- App messages (AppFeature) -->

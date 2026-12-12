@@ -1,54 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Onboarding: Welcome -->
-    <string name="settings_onboarding_get_started">Почати</string>
-    <string name="settings_onboarding_scan_pairing_code">Сканувати код сполучення</string>
-    <string name="settings_onboarding_other_ways_title">Інші способи підключення</string>
-    <string name="settings_onboarding_other_ways_terminal_header">Виконайте це в терміналі</string>
-    <string name="settings_onboarding_other_ways_terminal_footer">Команда покаже код для сканування або посилання для вставлення. Працює з будь-якої мережі.</string>
-    <string name="settings_onboarding_other_ways_paste_link">Вставити посилання для сполучення</string>
-    <string name="settings_onboarding_other_ways_enter_address">Ввести адресу сервера</string>
-    <string name="settings_onboarding_other_ways_install_header">Ще не маєте OpenCode?</string>
-    <string name="settings_onboarding_other_ways_install">Інші способи встановлення</string>
-    <string name="settings_onboarding_command_copy_description">Копіювати %1$s</string>
-
-    <!-- Onboarding: Welcome scene accessibility labels -->
-    <string name="settings_onboarding_scene_pairing_description">Код сполучення OpenCode на ноутбуці та камера телефона, що його сканує</string>
-    <string name="settings_onboarding_scene_story_description">Людина диктує завдання на телефоні, OpenCode виконує його на ноутбуці й робить знімок екрана, який надходить на телефон</string>
-
-    <!-- Onboarding: Welcome scene, mock website -->
-    <string name="settings_onboarding_site_docs">Документація</string>
-    <string name="settings_onboarding_site_headline">ШІ-агент для програмування\nз відкритим кодом.</string>
-    <string name="settings_onboarding_site_subhead">Claude, GPT і Gemini — у терміналі, на комп’ютері чи телефоні.</string>
-    <string name="settings_onboarding_site_platforms">macOS і Linux</string>
-    <string name="settings_onboarding_site_download_android">Завантажити для Android</string>
-    <string name="settings_onboarding_site_couch_ready">просто з дивана →</string>
-
-    <!-- Onboarding: Welcome scene, mock desktop app -->
-    <string name="settings_onboarding_desktop_new_session">Нова сесія</string>
-    <string name="settings_onboarding_tool_exploring">Дослідження</string>
-    <string name="settings_onboarding_tool_explored">Досліджено</string>
-    <string name="settings_onboarding_tool_explored_counts">1 читання, 1 пошук</string>
-    <string name="settings_onboarding_tool_browser">Веббраузер</string>
-    <string name="settings_onboarding_tool_edit">Редагувати</string>
-    <string name="settings_onboarding_tool_screenshot">Знімок екрана</string>
-    <string name="settings_onboarding_tool_running_commands">Виконання команд</string>
-    <string name="settings_onboarding_desktop_composer_placeholder">Запитайте будь-що, / — команди, @ — контекст…</string>
-    <string name="settings_onboarding_desktop_composer_follow_up_placeholder">Додайте уточнення, / — команди, @ — контекст…</string>
-    <string name="settings_onboarding_desktop_back_to_app">Назад до застосунку</string>
-    <string name="settings_onboarding_desktop_pairing_title">Сполучення</string>
-    <string name="settings_onboarding_desktop_pairing_subtitle">Підключіть інший пристрій до сервера OpenCode на цьому комп’ютері.</string>
-    <string name="settings_onboarding_desktop_pair_device">Сполучити пристрій</string>
-    <string name="settings_onboarding_desktop_pair_device_message">Відскануйте код у застосунку OpenCode на іншому пристрої або скопіюйте посилання.</string>
-    <string name="settings_onboarding_desktop_copy_link">Копіювати посилання</string>
-    <string name="settings_onboarding_desktop_pair_expires">Діє ще 4:52 · Новий код</string>
-
-    <!-- Onboarding: Welcome scene, mock phone app -->
-    <string name="settings_onboarding_phone_new_session">Нова сесія</string>
-    <string name="settings_onboarding_phone_tool_explored_read_search">Досліджено: 1 читання, 1 пошук</string>
-    <string name="settings_onboarding_phone_tool_explored_read">Досліджено: 1 читання</string>
-    <string name="settings_onboarding_phone_message_placeholder">Повідомлення</string>
-
     <!-- What’s New -->
     <string name="settings_whatsnew_developer_updates">Оновлення для розробників</string>
     <string name="settings_whatsnew_smaller_changes">Дрібні зміни</string>
@@ -56,28 +7,6 @@
     <string name="settings_whatsnew_options_description">Параметри розділу «Що нового»</string>
     <string name="settings_whatsnew_show_in_drawer">Показувати на бічній панелі</string>
     <string name="settings_whatsnew_new_state">Нове</string>
-
-    <!-- Onboarding: WelcomeCopy -->
-    <string name="settings_onboarding_headline">OpenCode\nбудь-де.</string>
-    <string name="settings_onboarding_headline_spoken">OpenCode будь-де.</string>
-    <string name="settings_onboarding_subhead">Запускайте завдання, відповідайте на запитання й переглядайте зміни не за робочим столом.</string>
-    <string name="settings_onboarding_instruction">На комп’ютері відкрийте OpenCode та перейдіть у Налаштування → Сполучення.</string>
-
-    <!-- Onboarding: WelcomeStory, the mock conversation (the reply's backticks mark code) -->
-    <string name="settings_onboarding_story_prompt">Додай кнопку завантаження для Android і покажи мені</string>
-    <string name="settings_onboarding_story_ship_it">Випускай</string>
-    <string name="settings_onboarding_story_reply">Готово: додано кнопку «Завантажити для Android» у `Hero.tsx` на головній сторінці.</string>
-    <string name="settings_onboarding_story_title">Завантажити для Android</string>
-
-    <!-- Onboarding: Welcome scene, mock desktop settings sidebar -->
-    <string name="settings_onboarding_desktop_nav_preferences">Уподобання</string>
-    <string name="settings_onboarding_desktop_nav_appearance">Зовнішній вигляд</string>
-    <string name="settings_onboarding_desktop_nav_notifications">Сповіщення</string>
-    <string name="settings_onboarding_desktop_nav_shortcuts">Клавіатурні скорочення</string>
-    <string name="settings_onboarding_desktop_nav_projects">Проєкти</string>
-    <string name="settings_onboarding_desktop_nav_worktrees">Робочі області</string>
-    <string name="settings_onboarding_desktop_nav_providers">Провайдери</string>
-    <string name="settings_onboarding_desktop_nav_models">Моделі</string>
 
     <!-- What’s New: WhatsNewActions -->
     <string name="settings_whatsnew_action_new_session">Нова сесія</string>
@@ -89,4 +18,57 @@
     <string name="settings_whatsnew_action_manage_servers">Керувати серверами</string>
     <string name="settings_whatsnew_action_open_page">Відкрити %1$s</string>
     <string name="settings_whatsnew_page_servers">Сервери</string>
+    <string name="settings_resonance_clipboard_empty">Буфер обміну порожній</string>
+    <string name="settings_resonance_link_problem">Введіть повне посилання для сполучення з Налаштування → Сполучення або opencode pair --remote.</string>
+    <string name="settings_resonance_title">Сполучення з комп’ютером</string>
+    <string name="settings_resonance_mode_label">Де працює OpenCode</string>
+    <string name="settings_resonance_mode_desktop">Десктоп</string>
+    <string name="settings_resonance_mode_cli">CLI</string>
+    <string name="settings_resonance_desktop_step_open">Відкрийте **OpenCode** на комп’ютері</string>
+    <string name="settings_resonance_desktop_step_settings">Перейдіть до **Налаштування → Сполучення**</string>
+    <string name="settings_resonance_desktop_step_pair">Натисніть **Сполучити пристрій**</string>
+    <string name="settings_resonance_cli_step_run">Виконайте в терміналі</string>
+    <string name="settings_resonance_cli_step_scan">Відскануйте показаний QR-код</string>
+    <string name="settings_resonance_step">%1$d, %2$s</string>
+    <string name="settings_resonance_copy_command">Копіювати %1$s</string>
+    <string name="settings_resonance_scan_code">Сканувати код</string>
+    <string name="settings_resonance_add_manually">Додати сервер вручну</string>
+    <string name="settings_resonance_scan_hint">Наведіть камеру на код на комп’ютері</string>
+    <string name="settings_resonance_paste_link">Вставити посилання</string>
+    <string name="settings_resonance_no_camera_title">Камера недоступна</string>
+    <string name="settings_resonance_camera_off_title">Доступ до камери вимкнено</string>
+    <string name="settings_resonance_camera_off_message">Дозвольте доступ до камери в налаштуваннях, щоб сканувати код сполучення, або вставте посилання.</string>
+    <string name="settings_resonance_no_camera_message">Скопіюйте посилання, яке виведе `opencode pair --remote` на комп’ютері, і вставте його сюди.</string>
+    <string name="settings_resonance_pairing">Сполучення…</string>
+    <string name="settings_resonance_connected">Підключено до\n%1$s</string>
+    <string name="settings_resonance_failure_title">Не вдалося сполучити</string>
+    <string name="settings_resonance_copy_error_report">Копіювати звіт про помилку</string>
+    <string name="settings_resonance_add_server">Додати сервер</string>
+    <string name="settings_resonance_link_header">Посилання для сполучення</string>
+    <string name="settings_resonance_link_hint">Скопіюйте з **Налаштування → Сполучення** у десктопному застосунку або виконайте `opencode pair --remote`.</string>
+    <string name="settings_resonance_name_header">Назва сервера (необов’язково)</string>
+    <string name="settings_resonance_name_label">Назва сервера</string>
+    <string name="settings_resonance_paste">Вставити</string>
+    <string name="settings_resonance_pasted">Вставлено</string>
+    <string name="settings_resonance_connect">Підключитися</string>
+    <string name="settings_resonance_address_header">Адреса сервера</string>
+    <string name="settings_resonance_password_header">Пароль (необов\'язково)</string>
+    <string name="settings_resonance_hide_password">Приховати пароль</string>
+    <string name="settings_resonance_show_password">Показати пароль</string>
+    <string name="settings_resonance_password_hint">Щоб побачити його, виконайте `opencode service get password` на комп’ютері сервера.</string>
+    <string name="settings_resonance_address_problem">Введіть коректну адресу сервера HTTP або HTTPS.</string>
+    <string name="settings_resonance_no_link_prompt">Немає посилання для сполучення?</string>
+    <string name="settings_resonance_enter_address">Ввести адресу сервера</string>
+    <string name="settings_resonance_have_link_prompt">Є посилання для сполучення?</string>
+    <string name="settings_resonance_use_link">Використати посилання для сполучення</string>
+    <string name="settings_resonance_username_header">Ім’я користувача</string>
+    <string name="settings_resonance_headers_header">Заголовки</string>
+    <string name="settings_resonance_header_name">Назва</string>
+    <string name="settings_resonance_header_name_description">Назва заголовка %1$d</string>
+    <string name="settings_resonance_header_value">Значення</string>
+    <string name="settings_resonance_header_value_description">Значення заголовка %1$d</string>
+    <string name="settings_resonance_header_remove_description">Видалити заголовок %1$d</string>
+    <string name="settings_resonance_header_add">Додати заголовок</string>
+    <string name="settings_resonance_headers_detail">Надсилаються з кожним запитом для проксі перед сервером, як-от Cloudflare Access.</string>
+    <string name="settings_resonance_pair">Сполучити</string>
 </resources>

@@ -7,6 +7,8 @@
 
     <!-- Appearance › Themes -->
     <string name="settings_themes_title">Teman</string>
+    <string name="settings_themes_search_placeholder">Sök efter teman</string>
+    <string name="settings_themes_no_matches">Inga matchande teman</string>
     <string name="settings_themes_preview_description">Förhandsgranskning av transkription</string>
     <string name="settings_themes_preview_user_message">Hjälp mig förbättra sessionsvyn. Visa vad du hittar och förklara ändringarna.</string>
     <string name="settings_themes_preview_reply">Jag hittade layoutproblemet i %1$s. Transkriptionen och meddelandefältet delar på den tillgängliga höjden, så tangentbordet är ett bra stresstest.</string>
@@ -50,29 +52,41 @@
 
     <!-- Notifications -->
     <string name="settings_notifications_title">Aviseringar</string>
-    <string name="settings_notifications_device_header">Denna %1$s</string>
-    <string name="settings_notifications_device_footer">Aviseringar går via en mellanserver som inte lagrar något. Bara sessioner som startats på denna %1$s skickar aviseringar hit.</string>
-    <string name="settings_notifications_allow">Tillåt aviseringar</string>
+    <string name="settings_notifications_notify_about">Avisera om</string>
+    <string name="settings_notifications_level_all">Allt</string>
+    <string name="settings_notifications_level_attention">Endast när jag behövs</string>
+    <string name="settings_notifications_off_footer">Få en avisering när en session blir klar, ställer en fråga eller behöver behörighet.</string>
+    <string name="settings_notifications_blocked_footer">Aviseringar är avstängda för OpenCode i Androids inställningar.</string>
+    <string name="settings_notifications_unsupported_footer">Den här servern stöder inte aviseringar. Uppdatera OpenCode på din dator.</string>
     <string name="settings_notifications_open_android_settings">Öppna Android-inställningar</string>
-    <string name="settings_notifications_turn_on">Slå på aviseringar</string>
-    <string name="settings_notifications_server_header">Server</string>
-    <string name="settings_notifications_set_up_footer">Öppnar en session med en begäran till OpenCode att installera insticksprogrammet. Skicka den och kontrollera igen.</string>
-    <string name="settings_notifications_plugin_needed_footer">Servern behöver OpenCodes insticksprogram för aviseringar.</string>
-    <string name="settings_notifications_notify_plugin">Insticksprogram för aviseringar</string>
-    <string name="settings_notifications_plugin_installed">Installerat</string>
-    <string name="settings_notifications_plugin_not_running">Körs inte</string>
-    <string name="settings_notifications_plugin_not_installed">Inte installerat</string>
-    <string name="settings_notifications_plugin_check_failed">Kunde inte kontrollera status</string>
-    <string name="settings_notifications_set_up">Konfigurera med OpenCode</string>
-    <string name="settings_notifications_check_again">Kontrollera igen</string>
 
     <!-- Sessions -->
     <string name="settings_sessions_title">Sessioner</string>
     <string name="settings_sessions_composer_header">Meddelandefält</string>
     <string name="settings_sessions_return_key_sends">Skicka med returtangenten</string>
+    <string name="settings_sessions_dictation">Diktering</string>
+    <string name="settings_sessions_transcript_header">Transkription</string>
+    <string name="settings_sessions_verbosity">Detaljnivå</string>
+    <string name="settings_sessions_verbosity_low">Låg</string>
+    <string name="settings_sessions_verbosity_medium">Medel</string>
+    <string name="settings_sessions_verbosity_high">Hög</string>
+    <string name="settings_sessions_verbosity_low_summary">Verktygsanrop fälls ihop till en rad.</string>
+    <string name="settings_sessions_verbosity_medium_summary">Varje verktygsanrop får en egen rad.</string>
+    <string name="settings_sessions_verbosity_high_summary">Skalkommandon, redigeringar och tankar visar också detaljer.</string>
+    <string name="settings_sessions_show_thinking">Visa tänkande</string>
     <string name="settings_sessions_new_sessions_header">Nya sessioner</string>
     <string name="settings_sessions_server_default">Serverns standard</string>
     <string name="settings_sessions_default_agent">Standardagent</string>
+    <string name="settings_sessions_list_header">Sessionslista</string>
+    <string name="settings_sessions_group_by">Gruppera efter</string>
+    <string name="settings_sessions_open_sessions">Öppna sessioner</string>
+    <string name="settings_sessions_open_sessions_footer">Öppna sessioner håller sessionerna du öppnar högst upp i listan tills du stänger dem.</string>
+    <string name="settings_sessions_servers_header">Visa sessioner från</string>
+    <string name="settings_sessions_servers_footer">Sessionslistan visar även sessioner från dina andra servrar. När du öppnar en byter du till dess server.</string>
+    <plurals name="settings_sessions_servers_show_all">
+        <item quantity="one">Visa %1$d server</item>
+        <item quantity="other">Visa alla %1$d servrar</item>
+    </plurals>
 
     <!-- Shared values -->
     <string name="settings_value_on">På</string>
@@ -126,6 +140,7 @@
     <!-- Voice › API Key -->
     <string name="settings_voice_account_title">Ditt OpenAI-konto</string>
     <string name="settings_voice_account_place">På den här telefonen</string>
+    <string name="settings_voice_account_place_tablet">På den här surfplattan</string>
     <string name="settings_voice_account_key_footer">Samtal använder ditt OpenAI-konto i stället för en server.</string>
     <string name="settings_voice_account_use_for_calls">Använd för samtal</string>
 

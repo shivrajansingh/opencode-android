@@ -49,7 +49,7 @@
     <string name="voice_call_history_options_description">Alternativer for historikk</string>
     <string name="voice_call_history_delete_all">Slett alle</string>
     <string name="voice_call_history_empty_title">Ingen talesamtaler ennå</string>
-    <string name="voice_call_history_empty_message">Samtaler lagres på denne telefonen, så du kan spille dem av igjen.</string>
+    <string name="voice_call_history_empty_message">Samtaler lagres lokalt på %1$s så du kan spille dem av igjen.</string>
     <string name="voice_call_history_delete_all_confirm_title">Slette alle talesamtaler?</string>
 
     <!-- Call replay -->
@@ -100,6 +100,7 @@
     <string name="voice_provider_state_needs_update">Oppdater OpenCode</string>
     <string name="voice_provider_state_offline">Frakoblet</string>
     <string name="voice_provider_place_phone">Denne telefonen</string>
+    <string name="voice_provider_place_tablet">Dette nettbrettet</string>
     <string name="voice_provider_brand_openai_account">OpenAI-kontoen din</string>
     <string name="voice_provider_name">%1$s på %2$s</string>
     <string name="voice_provider_subtitle">På %1$s</string>
@@ -114,6 +115,7 @@
 
     <!-- Call failure fixes and diagnosis -->
     <string name="voice_fix_set_up_on_phone">Sett opp på denne telefonen</string>
+    <string name="voice_fix_set_up_on_tablet">Sett opp på dette nettbrettet</string>
     <string name="voice_fix_choose_provider">Velg leverandør</string>
     <string name="voice_fix_update_opencode">Oppdater OpenCode</string>
     <string name="voice_diagnosis_needs_update">%1$s trenger en nyere versjon av OpenCode for talesamtaler.</string>
@@ -124,8 +126,8 @@
     <string name="voice_diagnosis_your_server_unreachable">Kunne ikke nå serveren din.</string>
     <string name="voice_diagnosis_failed">%1$s kunne ikke starte samtalen.</string>
     <string name="voice_diagnosis_your_server_failed">Serveren din kunne ikke starte samtalen.</string>
-    <string name="voice_diagnosis_key_rejected">OpenAI godtok ikke nøkkelen på denne telefonen.</string>
-    <string name="voice_diagnosis_missing_phone_key">Legg til API-nøkkelen din for %1$s for å ringe fra denne telefonen.</string>
+    <string name="voice_diagnosis_key_rejected">OpenAI godtok ikke nøkkelen som er lagret på %1$s.</string>
+    <string name="voice_diagnosis_missing_phone_key">Legg til API-nøkkelen din for %1$s, så kan du ringe fra %2$s.</string>
 
     <!-- Call errors -->
     <string name="voice_error_microphone_denied">Tillat mikrofontilgang i innstillingene for å snakke med sesjonen din.</string>

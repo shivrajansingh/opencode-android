@@ -46,7 +46,6 @@
     <string name="server_run_error_rate_limit">Sasniegts pieprasījumu biežuma limits</string>
     <string name="server_run_error_quota">Sasniegts lietošanas limits</string>
     <string name="server_run_error_auth">Nodrošinātājs noraidīja API atslēgu</string>
-    <string name="server_run_error_context_overflow">Sesija ir pārāk gara šim modelim</string>
     <string name="server_run_error_invalid_request">Nodrošinātājs noraidīja pieprasījumu</string>
     <string name="server_run_error_overloaded">Modelis ir pārslogots</string>
     <string name="server_run_error_internal">Nodrošinātāja pusē radās problēma</string>
@@ -56,6 +55,14 @@
     <string name="server_run_error_unavailable">Šis modelis nav pieejams</string>
     <string name="server_run_error_unsupported_operation">Šis modelis to nevar izdarīt</string>
     <string name="server_run_error_tool_execution">Rīka kļūdas dēļ izpilde apstājās</string>
+    <string name="server_run_error_free_limit">Šodienas bezmaksas ziņas ir izmantotas.</string>
+    <string name="server_run_error_free_limit_reset">Šodienas bezmaksas ziņas ir izmantotas. Tās atjaunosies %1$s.</string>
+    <string name="server_run_error_go_limit">Sasniegts tavs OpenCode Go lietošanas limits.</string>
+    <string name="server_run_error_go_limit_reset">Sasniegts tavs OpenCode Go lietošanas limits. Tas atiestatīsies %1$s.</string>
+    <string name="server_run_error_budget_limit">Sasniegts darbvietas budžets · maksas modeļi pauzēti līdz atiestatīšanai · bezmaksas modeļi joprojām darbojas</string>
+    <string name="server_run_error_budget_limit_reset">Sasniegts darbvietas budžets · maksas modeļi pauzēti līdz %1$s · bezmaksas modeļi joprojām darbojas</string>
+    <string name="server_run_error_model_budget_limit">Sasniegts modeļa budžets · šis modelis ir pauzēts līdz atiestatīšanai</string>
+    <string name="server_run_error_model_budget_limit_reset">Sasniegts modeļa budžets · šis modelis ir pauzēts līdz %1$s</string>
     <string name="server_run_error_other">Izpilde apstājās kļūdas dēļ</string>
     <string name="server_run_retry_in_seconds">%1$s · atkārtos pēc %2$d s</string>
     <string name="server_run_retry_now">%1$s · atkārto</string>
@@ -113,7 +120,6 @@
     <!-- LiveConnection.kt -->
     <string name="server_error_pairing_expired">Šis savienošanas kods ir beidzies vai jau izmantots. Palaid `opencode pair --remote` vēlreiz.</string>
     <string name="server_error_pairing_unsupported">Šis serveris neatbalsta savienošanas saites. Atjaunini OpenCode datorā vai ievadi serveri manuāli.</string>
-    <string name="server_error_notification_previews_need_https">Šifrētiem paziņojumu priekšskatījumiem vajadzīgs HTTPS savienojums ar serveri.</string>
 
     <!-- LiveEvents.kt, LiveTransport.kt, LiveFiles.kt, MediaReferenceFetch.kt, SharedEvents.kt -->
     <string name="server_error_invalid_url">Ievadi derīgu servera HTTP vai HTTPS URL.</string>
@@ -121,6 +127,7 @@
     <string name="server_error_http_status">Serveris atgrieza HTTP %1$d.</string>
     <string name="server_error_event_stream_http">Notikumu straume atgrieza HTTP %1$d.</string>
     <string name="server_error_event_stream_oversized_frame">Notikumu straume nosūtīja pārāk lielu kadru.</string>
+    <string name="server_error_response_too_large">Servera atbilde ir pārāk liela šai ierīcei.</string>
     <string name="server_error_event_stream_ended">Notikumu straume beidzās.</string>
     <string name="server_error_event_stream_server_failure">Notikumu straume ziņoja par servera kļūmi.</string>
     <string name="server_tool_failed">Instrumenta darbība neizdevās</string>
@@ -129,7 +136,6 @@
     <!-- LiveFamily.kt, LiveSessions.kt, OpenCodeReadCache.kt -->
     <string name="server_error_load_projects_and_sessions">Neizdevās ielādēt projektus un sesijas</string>
     <string name="server_error_load_session_family">Neizdevās ielādēt sesiju saimi</string>
-    <string name="server_error_update_session">Neizdevās atjaunināt sesiju</string>
     <string name="server_error_load_session_ancestry">Neizdevās ielādēt aktīvās sesijas priekštečus</string>
 
     <!-- LiveRequests.kt: a question settled elsewhere -->

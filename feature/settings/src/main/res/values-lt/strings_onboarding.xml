@@ -1,54 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Onboarding: Welcome -->
-    <string name="settings_onboarding_get_started">Pradėti</string>
-    <string name="settings_onboarding_scan_pairing_code">Nuskaityti susiejimo kodą</string>
-    <string name="settings_onboarding_other_ways_title">Kiti prisijungimo būdai</string>
-    <string name="settings_onboarding_other_ways_terminal_header">Vykdykite terminale</string>
-    <string name="settings_onboarding_other_ways_terminal_footer">Bus parodytas kodas nuskaityti arba nuoroda įklijuoti. Veikia bet kuriame tinkle.</string>
-    <string name="settings_onboarding_other_ways_paste_link">Įklijuoti susiejimo nuorodą</string>
-    <string name="settings_onboarding_other_ways_enter_address">Įvesti serverio adresą</string>
-    <string name="settings_onboarding_other_ways_install_header">Dar neturite OpenCode?</string>
-    <string name="settings_onboarding_other_ways_install">Kiti diegimo būdai</string>
-    <string name="settings_onboarding_command_copy_description">Kopijuoti %1$s</string>
-
-    <!-- Onboarding: Welcome scene accessibility labels -->
-    <string name="settings_onboarding_scene_pairing_description">OpenCode susiejimo kodas nešiojamajame kompiuteryje ir jį nuskaitanti telefono kamera</string>
-    <string name="settings_onboarding_scene_story_description">Žmogus telefonu diktuoja užduotį, OpenCode ją atlieka nešiojamajame kompiuteryje ir padaro ekrano kopiją, kuri grįžta į telefoną</string>
-
-    <!-- Onboarding: Welcome scene, mock website -->
-    <string name="settings_onboarding_site_docs">Dokumentacija</string>
-    <string name="settings_onboarding_site_headline">Atvirojo kodo\nDI programavimo agentas.</string>
-    <string name="settings_onboarding_site_subhead">Claude, GPT ir Gemini — terminale, kompiuteryje ar telefone.</string>
-    <string name="settings_onboarding_site_platforms">macOS ir Linux</string>
-    <string name="settings_onboarding_site_download_android">Atsisiųsti Android versiją</string>
-    <string name="settings_onboarding_site_couch_ready">patogiai nuo sofos →</string>
-
-    <!-- Onboarding: Welcome scene, mock desktop app -->
-    <string name="settings_onboarding_desktop_new_session">Naujas seansas</string>
-    <string name="settings_onboarding_tool_exploring">Tyrinėjant</string>
-    <string name="settings_onboarding_tool_explored">Ištyrinėta</string>
-    <string name="settings_onboarding_tool_explored_counts">1 skaitymas, 1 paieška</string>
-    <string name="settings_onboarding_tool_browser">Naršyklė</string>
-    <string name="settings_onboarding_tool_edit">Redaguoti</string>
-    <string name="settings_onboarding_tool_screenshot">Ekrano kopija</string>
-    <string name="settings_onboarding_tool_running_commands">Vykdomos komandos</string>
-    <string name="settings_onboarding_desktop_composer_placeholder">Klauskite bet ko, / — komandos, @ — kontekstas…</string>
-    <string name="settings_onboarding_desktop_composer_follow_up_placeholder">Papildykite, / — komandos, @ — kontekstas…</string>
-    <string name="settings_onboarding_desktop_back_to_app">Grįžti į programą</string>
-    <string name="settings_onboarding_desktop_pairing_title">Susiejimas</string>
-    <string name="settings_onboarding_desktop_pairing_subtitle">Prijunkite kitą įrenginį prie šio kompiuterio OpenCode serverio.</string>
-    <string name="settings_onboarding_desktop_pair_device">Susieti įrenginį</string>
-    <string name="settings_onboarding_desktop_pair_device_message">Nuskaitykite kodą OpenCode programa kitame įrenginyje arba nukopijuokite nuorodą.</string>
-    <string name="settings_onboarding_desktop_copy_link">Nukopijuoti nuorodą</string>
-    <string name="settings_onboarding_desktop_pair_expires">Galioja dar 4:52 · Naujas kodas</string>
-
-    <!-- Onboarding: Welcome scene, mock phone app -->
-    <string name="settings_onboarding_phone_new_session">Naujas seansas</string>
-    <string name="settings_onboarding_phone_tool_explored_read_search">Ištyrinėta: 1 skaitymas, 1 paieška</string>
-    <string name="settings_onboarding_phone_tool_explored_read">Ištyrinėta: 1 skaitymas</string>
-    <string name="settings_onboarding_phone_message_placeholder">Žinutė</string>
-
     <!-- What’s New -->
     <string name="settings_whatsnew_developer_updates">Atnaujinimai kūrėjams</string>
     <string name="settings_whatsnew_smaller_changes">Smulkesni pakeitimai</string>
@@ -56,28 +7,6 @@
     <string name="settings_whatsnew_options_description">Skilties „Kas naujo“ parinktys</string>
     <string name="settings_whatsnew_show_in_drawer">Rodyti šoniniame skydelyje</string>
     <string name="settings_whatsnew_new_state">Nauja</string>
-
-    <!-- Onboarding: WelcomeCopy -->
-    <string name="settings_onboarding_headline">OpenCode\nbet kur.</string>
-    <string name="settings_onboarding_headline_spoken">OpenCode bet kur.</string>
-    <string name="settings_onboarding_subhead">Pradėkite užduotis, atsakykite į klausimus ir peržiūrėkite pakeitimus nebūdami prie kompiuterio.</string>
-    <string name="settings_onboarding_instruction">Kompiuteryje atidarykite OpenCode ir eikite į Nustatymai → Susiejimas.</string>
-
-    <!-- Onboarding: WelcomeStory, the mock conversation (the reply's backticks mark code) -->
-    <string name="settings_onboarding_story_prompt">Pridėk Android versijos atsisiuntimo mygtuką ir parodyk</string>
-    <string name="settings_onboarding_story_ship_it">Publikuok</string>
-    <string name="settings_onboarding_story_reply">Atlikta: pagrindinio puslapio faile `Hero.tsx` pridėtas mygtukas „Atsisiųsti Android versiją“.</string>
-    <string name="settings_onboarding_story_title">Atsisiųsti Android versiją</string>
-
-    <!-- Onboarding: Welcome scene, mock desktop settings sidebar -->
-    <string name="settings_onboarding_desktop_nav_preferences">Nuostatos</string>
-    <string name="settings_onboarding_desktop_nav_appearance">Išvaizda</string>
-    <string name="settings_onboarding_desktop_nav_notifications">Pranešimai</string>
-    <string name="settings_onboarding_desktop_nav_shortcuts">Spartieji klavišai</string>
-    <string name="settings_onboarding_desktop_nav_projects">Projektai</string>
-    <string name="settings_onboarding_desktop_nav_worktrees">Darbo sritys</string>
-    <string name="settings_onboarding_desktop_nav_providers">Teikėjai</string>
-    <string name="settings_onboarding_desktop_nav_models">Modeliai</string>
 
     <!-- What’s New: WhatsNewActions -->
     <string name="settings_whatsnew_action_new_session">Naujas seansas</string>
@@ -89,4 +18,57 @@
     <string name="settings_whatsnew_action_manage_servers">Tvarkyti serverius</string>
     <string name="settings_whatsnew_action_open_page">Atidaryti %1$s</string>
     <string name="settings_whatsnew_page_servers">Serveriai</string>
+    <string name="settings_resonance_clipboard_empty">Jūsų mainų sritis tuščia</string>
+    <string name="settings_resonance_link_problem">Įveskite visą susiejimo nuorodą iš Nustatymai → Susiejimas arba opencode pair --remote.</string>
+    <string name="settings_resonance_title">Susieti su kompiuteriu</string>
+    <string name="settings_resonance_mode_label">Kur veikia OpenCode</string>
+    <string name="settings_resonance_mode_desktop">Darbalaukis</string>
+    <string name="settings_resonance_mode_cli">CLI</string>
+    <string name="settings_resonance_desktop_step_open">Atidarykite **OpenCode** savo kompiuteryje</string>
+    <string name="settings_resonance_desktop_step_settings">Eikite į **Nustatymai → Susiejimas**</string>
+    <string name="settings_resonance_desktop_step_pair">Spustelėkite **Susieti įrenginį**</string>
+    <string name="settings_resonance_cli_step_run">Paleiskite terminale</string>
+    <string name="settings_resonance_cli_step_scan">Nuskaitykite parodytą QR kodą</string>
+    <string name="settings_resonance_step">%1$d, %2$s</string>
+    <string name="settings_resonance_copy_command">Kopijuoti %1$s</string>
+    <string name="settings_resonance_scan_code">Nuskaityti kodą</string>
+    <string name="settings_resonance_add_manually">Pridėti serverį rankiniu būdu</string>
+    <string name="settings_resonance_scan_hint">Nukreipkite į kodą kompiuteryje</string>
+    <string name="settings_resonance_paste_link">Įklijuoti nuorodą</string>
+    <string name="settings_resonance_no_camera_title">Kamera nepasiekiama</string>
+    <string name="settings_resonance_camera_off_title">Prieiga prie kameros išjungta</string>
+    <string name="settings_resonance_camera_off_message">Leiskite prieigą prie kameros nustatymuose, kad galėtumėte nuskaityti susiejimo kodą, arba įklijuokite nuorodą.</string>
+    <string name="settings_resonance_no_camera_message">Nukopijuokite nuorodą, kurią kompiuteryje parodo `opencode pair --remote`, tada įklijuokite ją čia.</string>
+    <string name="settings_resonance_pairing">Siejama…</string>
+    <string name="settings_resonance_connected">Prisijungta prie\n%1$s</string>
+    <string name="settings_resonance_failure_title">Nepavyko susieti</string>
+    <string name="settings_resonance_copy_error_report">Kopijuoti klaidos ataskaitą</string>
+    <string name="settings_resonance_add_server">Pridėti serverį</string>
+    <string name="settings_resonance_link_header">Susiejimo nuoroda</string>
+    <string name="settings_resonance_link_hint">Nukopijuokite iš **Nustatymai → Susiejimas** darbalaukio programoje arba paleiskite `opencode pair --remote`.</string>
+    <string name="settings_resonance_name_header">Serverio pavadinimas (neprivaloma)</string>
+    <string name="settings_resonance_name_label">Serverio pavadinimas</string>
+    <string name="settings_resonance_paste">Įklijuoti</string>
+    <string name="settings_resonance_pasted">Įklijuota</string>
+    <string name="settings_resonance_connect">Prisijunkite</string>
+    <string name="settings_resonance_address_header">Serverio adresas</string>
+    <string name="settings_resonance_password_header">Slaptažodis (neprivaloma)</string>
+    <string name="settings_resonance_hide_password">Slėpti slaptažodį</string>
+    <string name="settings_resonance_show_password">Rodyti slaptažodį</string>
+    <string name="settings_resonance_password_hint">Norėdami jį pamatyti, serverio kompiuteryje paleiskite `opencode service get password`.</string>
+    <string name="settings_resonance_address_problem">Įveskite tinkamą HTTP arba HTTPS serverio adresą.</string>
+    <string name="settings_resonance_no_link_prompt">Neturite susiejimo nuorodos?</string>
+    <string name="settings_resonance_enter_address">Įvesti serverio adresą</string>
+    <string name="settings_resonance_have_link_prompt">Turite susiejimo nuorodą?</string>
+    <string name="settings_resonance_use_link">Naudoti susiejimo nuorodą</string>
+    <string name="settings_resonance_username_header">Naudotojo vardas</string>
+    <string name="settings_resonance_headers_header">Antraštės</string>
+    <string name="settings_resonance_header_name">Pavadinimas</string>
+    <string name="settings_resonance_header_name_description">Antraštės %1$d pavadinimas</string>
+    <string name="settings_resonance_header_value">Reikšmė</string>
+    <string name="settings_resonance_header_value_description">Antraštės %1$d reikšmė</string>
+    <string name="settings_resonance_header_remove_description">Pašalinti antraštę %1$d</string>
+    <string name="settings_resonance_header_add">Pridėti antraštę</string>
+    <string name="settings_resonance_headers_detail">Siunčiamos su kiekviena užklausa tarpiniam serveriui, pvz., Cloudflare Access.</string>
+    <string name="settings_resonance_pair">Susieti</string>
 </resources>

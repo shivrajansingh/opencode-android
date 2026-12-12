@@ -27,7 +27,7 @@
     <string name="settings_whatsnew_entry_pair_from_anywhere_title">যেকোনো জায়গা থেকে পেয়ার করুন</string>
     <string name="settings_whatsnew_entry_pair_from_anywhere_summary">একই Wi-Fi বা Tailscale ছাড়াই যেকোনো নেটওয়ার্ক থেকে সংযোগ করতে কম্পিউটারে opencode pair --remote চালান।</string>
     <string name="settings_whatsnew_entry_pair_from_anywhere_detail_1">দেখানো কোড স্ক্যান করুন, বা দেওয়া লিঙ্ক পেস্ট করুন।</string>
-    <string name="settings_whatsnew_entry_pair_from_anywhere_example">opencode pair --remote চালিয়ে ফোনে সার্ভার যোগ করুন</string>
+    <string name="settings_whatsnew_entry_pair_from_anywhere_example">opencode pair --remote চালান, তারপর আপনার %1$s-এ সার্ভার যোগ করুন</string>
 
     <!-- 2026-10-08-04-drawer-peek -->
     <string name="settings_whatsnew_entry_drawer_peek_title">সেশন কখন সক্রিয় ছিল</string>
@@ -65,18 +65,11 @@
     <string name="settings_whatsnew_entry_math_and_diagrams_example">বার্তা কীভাবে পাঠানো হয়, তার একটি ফ্লোচার্ট চাইতে পারেন</string>
     <string name="settings_whatsnew_entry_math_and_diagrams_prompt">বার্তা কীভাবে পাঠানো হয়, তার একটি ফ্লোচার্ট আঁকো</string>
 
-    <!-- 2026-10-09-04-always-notify -->
-    <string name="settings_whatsnew_entry_always_notify_title">শেষ হলে বিজ্ঞপ্তি</string>
-    <string name="settings_whatsnew_entry_always_notify_summary">এখান থেকে শুরু করা সেশনের কাজ শেষ হলে কী হয়েছে তার সংক্ষিপ্তসারসহ বিজ্ঞপ্তি পাবেন।</string>
-    <string name="settings_whatsnew_entry_always_notify_detail_1">কম্পিউটার থেকে শুরু করা কাজসহ প্রতিটি জবাবের খবর পেতে সেশনের প্যানেলে সর্বদা বিজ্ঞপ্তি দিন চালু করুন।</string>
-    <string name="settings_whatsnew_entry_always_notify_detail_2">সেশন খুলতে তার বিজ্ঞপ্তিতে ট্যাপ করুন।</string>
-    <string name="settings_whatsnew_entry_always_notify_example">একটি বার্তা পাঠিয়ে ফোন লক করুন</string>
-
     <!-- 2026-10-09-05-server-switcher -->
     <string name="settings_whatsnew_entry_server_switcher_title">সার্ভার বদলান</string>
     <string name="settings_whatsnew_entry_server_switcher_summary">বর্তমান সার্ভারের নামই ড্রয়ারের শিরোনাম। অন্য সার্ভারে যেতে বা নতুন সার্ভার যোগ করতে তাতে ট্যাপ করুন।</string>
     <string name="settings_whatsnew_entry_server_switcher_detail_1">সেটিংসে সংযোগের অবস্থা স্পন্দন দিয়ে দেখানো হয়, আর সার্ভারের নামের পাশে থাকে ডেটা যাতায়াতের সময়।</string>
-    <string name="settings_whatsnew_entry_server_switcher_detail_2">সার্ভারের নাম বদলান; নামটি শুধু এই ফোনেই ব্যবহৃত হবে।</string>
+    <string name="settings_whatsnew_entry_server_switcher_detail_2">সার্ভারের নাম পরিবর্তন করুন; নামটি শুধু এই %1$s-এ ব্যবহার হয়।</string>
     <string name="settings_whatsnew_entry_server_switcher_example">ড্রয়ার খুলে সার্ভারের নামে ট্যাপ করুন, তারপর আপনার অন্য কম্পিউটার যোগ করুন</string>
 
     <!-- 2026-10-10-01-share-opened-files -->
@@ -178,13 +171,6 @@
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_3">‘OpenCode-এ চালিয়ে যান’ চাপলে সেশন খুলবে, আর শেয়ার করা বিষয়টি বার্তার ঘরে থাকবে।</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_4">পাঠানো না গেলে ‘পরে পাঠান’ বেছে নিন। পরের বার অ্যাপ খুললে তা পাঠানো হবে।</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_example">OpenCode-এ একটি স্ক্রিনশট শেয়ার করুন, প্রশ্ন লিখুন, তারপর ‘পাঠান’ চাপুন</string>
-
-    <!-- 2026-10-12-08-app-icon-badge -->
-    <string name="settings_whatsnew_entry_app_icon_badge_title">অ্যাপ আইকনে ব্যাজ</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_summary">কতটি সেশন অপঠিত বা আপনার অপেক্ষায় আছে, অ্যাপ আইকনে সেই সংখ্যা দেখায়—‘আপডেট দেখুন’-এর মতোই।</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_detail_1">মিউট করা সেশন গোনা হয় না।</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_detail_2">এর জন্য বিজ্ঞপ্তি চালু থাকতে হবে।</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_example">কোনো সেশনে প্রশ্নের উত্তর না দিয়ে হোম স্ক্রিনে যান</string>
 
     <!-- 2026-10-12-09-drawer-keeps-keyboard -->
     <string name="settings_whatsnew_entry_drawer_keeps_keyboard_title">ড্রয়ারের সঙ্গে সরে কীবোর্ড</string>
@@ -607,7 +593,7 @@
 
     <!-- 2026-10-23-04-voice-server-picker -->
     <string name="settings_whatsnew_entry_voice_server_picker_title">ভয়েস সার্ভার বেছে নিন</string>
-    <string name="settings_whatsnew_entry_voice_server_picker_summary">সেটিংস › কণ্ঠস্বর › ভয়েস প্রদানকারী থেকে বেছে নিন কোন সেভ করা সার্ভার দিয়ে কল হবে, অথবা এই ফোনে আপনার নিজের OpenAI অ্যাকাউন্ট ব্যবহার করুন।</string>
+    <string name="settings_whatsnew_entry_voice_server_picker_summary">সেটিংস › কণ্ঠস্বর › ভয়েস প্রদানকারী থেকে বেছে নিন আপনার কল কোন সেভ করা সার্ভার দিয়ে যাবে, নাকি এই %1$s-এ আপনার নিজের OpenAI অ্যাকাউন্ট দিয়ে।</string>
 
     <!-- 2026-10-24-01-living-orb-floats -->
     <string name="settings_whatsnew_entry_living_orb_floats_title">জীবন্ত গোলক এখন সবখানে ভাসে</string>
@@ -710,10 +696,6 @@
     <string name="settings_whatsnew_entry_first_pairing_ready_session_title">প্রথম সেশন তৈরি</string>
     <string name="settings_whatsnew_entry_first_pairing_ready_session_summary">প্রথম কম্পিউটার পেয়ার করলে এখন তার সর্বশেষ প্রকল্পে নতুন সেশন খোলে, সঙ্গে থাকে চেষ্টা করার মতো কয়েকটি প্রশ্ন। এক ট্যাপেই সংযোগ নিশ্চিত হয়। নতুন করে ইনস্টল করলে ‘নতুন কী আছে’ আগে থেকেই পঠিত থাকে।</string>
 
-    <!-- 2026-10-28-02-welcome-preview -->
-    <string name="settings_whatsnew_entry_welcome_preview_title">স্বাগতম পর্দার পূর্বরূপ</string>
-    <string name="settings_whatsnew_entry_welcome_preview_summary">প্রথমবারের নতুন স্বাগতম পর্দায় দেখা যায়, ল্যাপটপে OpenCode কাজ করছে আর ফোন থেকে তাকে দিকনির্দেশ দেওয়া হচ্ছে। তারপর এক ধাপেই পেয়ার হয়। দেখতে সেটিংস › পরীক্ষামূলক › ড্রয়ার-এ স্বাগতম পর্দার পূর্বরূপ চালু করে স্বাগতম পর্দা দেখান-এ ট্যাপ করুন। বন্ধ করলে আগের পর্দায় ফিরবেন।</string>
-
     <!-- 2026-10-29-01-composer-text-selection -->
     <string name="settings_whatsnew_entry_composer_text_selection_title">কম্পোজারে পাঠ্য নির্বাচন করুন</string>
     <string name="settings_whatsnew_entry_composer_text_selection_summary">খসড়ায় নির্বাচনের হ্যান্ডল বা বড় করে দেখার কাচ টানলে আর কিবোর্ড বন্ধ হয় না বা কম্পোজার ওপর-নিচে সরে না।</string>
@@ -730,17 +712,9 @@
     <string name="settings_whatsnew_entry_wisp_orb_title">ভয়েস গোলক এখন Wisp</string>
     <string name="settings_whatsnew_entry_wisp_orb_summary">কলের গোলক এখন Wisp-এর চেহারায়: জ্বলজ্বলে বিন্দুর ওপর কাচের লেন্স, যেখানে দুজনের কণ্ঠেই আলো জ্বলে। সংযোগ, শোনা, কাজ করা, কথা বলা ও আপনার অপেক্ষায় থাকার সময় Wisp-এর আলাদা ভাব ফুটে ওঠে। এখন এটিই একমাত্র গোলকের ধরন, তাই পুরোনো ধরন ও গোলকের সেটিংস সরানো হয়েছে।</string>
 
-    <!-- 2026-10-31-01-encrypted-notification-previews -->
-    <string name="settings_whatsnew_entry_encrypted_notification_previews_title">এনক্রিপ্ট করা বিজ্ঞপ্তির পূর্বরূপ</string>
-    <string name="settings_whatsnew_entry_encrypted_notification_previews_summary">আপডেট করা বিজ্ঞপ্তি প্লাগইন ও HTTPS সংযোগ থাকলে সার্ভার এই ডিভাইসের জন্য শিরোনাম ও বার্তা এনক্রিপ্ট করে। পূর্বরূপ খোলা না গেলে বিজ্ঞপ্তিতে শুধু ‘নতুন কার্যকলাপ’ দেখায়।</string>
-
     <!-- 2026-10-31-02-move-session-folder-gone -->
     <string name="settings_whatsnew_entry_move_session_folder_gone_title">ফোল্ডার না থাকলেও সেশন থাকে</string>
     <string name="settings_whatsnew_entry_move_session_folder_gone_summary">কোনো সেশনের ফোল্ডার না থাকলে, যেমন ওয়ার্কস্পেস মুছে ফেলা হলে, বার্তা পাঠানো ব্যর্থ হলে সেটিকে প্রকল্পের ফোল্ডারে সরিয়ে আবার পাঠানোর সুযোগ দেয়।</string>
-
-    <!-- 2026-10-31-03-notification-plugin-setup -->
-    <string name="settings_whatsnew_entry_notification_plugin_setup_title">OpenCode দিয়ে বিজ্ঞপ্তি সেট আপ করুন</string>
-    <string name="settings_whatsnew_entry_notification_plugin_setup_summary">সেটিংস → বিজ্ঞপ্তি-তে OpenCode দিয়ে সেট আপ করুন-এ ট্যাপ করে প্রয়োজনীয় বিজ্ঞপ্তি প্লাগইন ইনস্টল করার প্রম্পটটি পর্যালোচনা করুন।</string>
 
     <!-- 2026-11-01-01-call-card-takes-over -->
     <string name="settings_whatsnew_entry_call_card_takes_over_title">কলের কার্ড এখন নিচের অংশ জুড়ে</string>
@@ -868,14 +842,14 @@
     <string name="settings_whatsnew_entry_server_addresses_title">আরও স্থিতিশীল সার্ভার সংযোগ</string>
     <string name="settings_whatsnew_entry_server_addresses_summary">OpenCode সার্ভারের সব ঠিকানায় একসঙ্গে চেষ্টা করে, যেটি আগে সাড়া দেয় সেটি ব্যবহার করে। তাই বাড়ি থেকে বেরোলে VPN বন্ধ করে আবার চালু না করেই সংযোগ ফিরে আসে।</string>
     <string name="settings_whatsnew_entry_server_addresses_detail_1">বাড়ির নেটওয়ার্কে কাজ করা ঠিকানাটি এখন আর অন্য সব জায়গায় আগে চেষ্টা করা হয় না।</string>
-    <string name="settings_whatsnew_entry_server_addresses_detail_2">ক্ষণিকের সংযোগ বিচ্ছেদ, ফোন আনলক বা দ্রুত সেটিংস নামালে আর হঠাৎ ব্যানার দেখায় না। কয়েক সেকেন্ড পর ‘আবার সংযোগ হচ্ছে’ দেখায়, আর প্রায় ১২ সেকেন্ড পর ‘অফলাইন’; ফোনে নেটওয়ার্ক না থাকলে ৪ সেকেন্ড পর।</string>
+    <string name="settings_whatsnew_entry_server_addresses_detail_2">সংযোগ সাময়িকভাবে বিচ্ছিন্ন হলে, আপনার %1$s আনলক করলে বা কুইক সেটিংস নিচে টানলে আর হঠাৎ ব্যানার দেখাবে না। কয়েক সেকেন্ড পর ‘আবার সংযোগ করা হচ্ছে’ এবং প্রায় ১২ সেকেন্ড পর ‘অফলাইন’ দেখাবে, অথবা আপনার %1$s-এ নেটওয়ার্ক না থাকলে ৪ সেকেন্ড পর।</string>
     <string name="settings_whatsnew_entry_server_addresses_example">Tailscale দিয়ে পেয়ার করা সার্ভারে সেশন খোলা রেখে Wi-Fi বন্ধ করুন, তারপরও কাজ চালিয়ে যান</string>
 
     <!-- 2026-11-07-01-server-voice -->
     <string name="settings_whatsnew_entry_server_voice_title">সার্ভারের কী দিয়ে কল</string>
-    <string name="settings_whatsnew_entry_server_voice_summary">সার্ভারের ভয়েস সুবিধা এখন সবার জন্য চালু, কোনো সুইচ নেই। কলে আপনার OpenCode সার্ভারের কী ব্যবহার করা যায়, তাই এই ফোনে আলাদা OpenAI কী লাগে না।</string>
-    <string name="settings_whatsnew_entry_server_voice_detail_1">স্বয়ংক্রিয় নির্বাচন চালু থাকলে কল প্রথমে বর্তমান সার্ভার, তারপর এই ফোনের OpenAI কী, তারপর প্রস্তুত থাকা অন্য কোনো সেভ করা সার্ভার ব্যবহার করে।</string>
-    <string name="settings_whatsnew_entry_server_voice_detail_2">এই ফোন ও সার্ভার দুটোতেই OpenAI কী থাকলে কলে এখন সার্ভারের কী ব্যবহার হয়। ফোনের কী ব্যবহার করতে কণ্ঠস্বর প্রদানকারী থেকে আপনার OpenAI অ্যাকাউন্ট খুলে ‘কলের জন্য ব্যবহার করুন’ ট্যাপ করুন।</string>
+    <string name="settings_whatsnew_entry_server_voice_summary">সার্ভার ভয়েস এখন কোনো সুইচ ছাড়াই সবার জন্য চালু। কলগুলোতে আপনার OpenCode সার্ভারের কী ব্যবহার করা যাবে, তাই এই %1$s-এ নিজস্ব OpenAI কী লাগবে না।</string>
+    <string name="settings_whatsnew_entry_server_voice_detail_1">‘স্বয়ংক্রিয়ভাবে নির্বাচন করুন’ চালু থাকলে কল প্রথমে আপনার বর্তমান সার্ভার, এরপর এই %1$s-এ থাকা আপনার OpenAI কী, আর তারপর প্রস্তুত থাকা অন্য কোনো সেভ করা সার্ভার ব্যবহার করে।</string>
+    <string name="settings_whatsnew_entry_server_voice_detail_2">এই %1$s ও আপনার সার্ভার দুটোতেই OpenAI কী থাকলে, কল এখন সার্ভারেরটি ব্যবহার করে। নিজেরটি ব্যবহার চালিয়ে যেতে, ভয়েস প্রদানকারী-তে ‘আপনার OpenAI অ্যাকাউন্ট’ খুলুন এবং ‘কলে ব্যবহার করুন’ ট্যাপ করুন।</string>
     <string name="settings_whatsnew_entry_server_voice_detail_3">Gemini-এর কী থাকা সার্ভারে Gemini Live-ও এখন প্রদানকারী হিসেবে আছে।</string>
     <string name="settings_whatsnew_entry_server_voice_detail_4">কল শুরু না হলে কারণ জানায় এবং সমাধানের বোতাম দেখায়।</string>
     <string name="settings_whatsnew_entry_server_voice_example">সেটিংস › কণ্ঠস্বর খুলে কণ্ঠস্বর প্রদানকারী ট্যাপ করুন</string>
@@ -935,4 +909,8 @@
     <!-- 2026-11-19-01-background-scripts -->
     <string name="settings_whatsnew_entry_background_scripts_title">ব্যাকগ্রাউন্ডের কাজে স্ক্রিপ্ট</string>
     <string name="settings_whatsnew_entry_background_scripts_summary">এজেন্ট যে স্ক্রিপ্টগুলো ব্যাকগ্রাউন্ডে চালায়, সেগুলো সাবএজেন্ট ও শেলের পাশে দেখা যায়। সাবএজেন্টের ছবি, ভিডিও বা স্ক্রিপ্টের কাজ চললে সেটিও তালিকায় থাকে। তালিকা থেকেই স্ক্রিপ্ট বা সাবএজেন্ট থামাতে পারেন।</string>
+
+    <!-- 2026-12-01-01-resonance-onboarding -->
+    <string name="settings_whatsnew_entry_resonance_onboarding_title">নতুন পেয়ারিং স্ক্রিন</string>
+    <string name="settings_whatsnew_entry_resonance_onboarding_summary">নতুন ফোন সেট আপ করা এখন “আপনার কম্পিউটারের সাথে পেয়ার করুন” দিয়ে শুরু হয়: ডেস্কটপ অ্যাপ বা CLI-এর ধাপ, তারপর কোড স্ক্যান করুন, লিঙ্ক পেস্ট করুন বা নিজে হাতে সার্ভার যোগ করুন—এমন এক পটভূমির ওপর, যা আপনার আঙুলের স্পর্শে সাড়া দেয়।</string>
 </resources>

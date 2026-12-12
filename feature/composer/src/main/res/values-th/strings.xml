@@ -160,6 +160,7 @@
     <string name="composer_autocomplete_skill">ทักษะ</string>
     <string name="composer_autocomplete_subagent">ตัวแทนย่อย</string>
     <string name="composer_autocomplete_command">คำสั่ง</string>
+    <string name="composer_autocomplete_btw">ถามคำถามเสริม</string>
     <string name="composer_autocomplete_no_matches">ไม่มีผลลัพธ์สำหรับ “%1$s”</string>
     <string name="composer_autocomplete_skill_description">ทักษะ, %1$s</string>
     <string name="composer_autocomplete_subagent_description">ตัวแทนย่อย, %1$s</string>
@@ -184,8 +185,6 @@
     <!-- File attachments -->
     <string name="composer_file_uploading_description">กำลังอัปโหลด, %1$s</string>
     <!-- Diff preview -->
-    <string name="composer_diff_added_description">เพิ่ม: %1$s</string>
-    <string name="composer_diff_removed_description">ลบ: %1$s</string>
     <!-- Request dock -->
     <string name="composer_request_dismiss_failed">ปิดคำขอไม่ได้</string>
     <string name="composer_request_answer_failed">ส่งคำตอบไม่ได้</string>

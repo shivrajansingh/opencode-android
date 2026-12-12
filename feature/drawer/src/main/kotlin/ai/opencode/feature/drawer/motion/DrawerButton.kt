@@ -58,6 +58,7 @@ private fun isDarkTheme(): Boolean = OpenCodeTheme.colors.isDark
 /**
  * The session header's drawer button: a plain top-app-bar icon that opens the drawer.
  *
+ * @param sidebarShown Whether the docked sidebar shows, when there is one: the button toggles it.
  * @param size The button's face.
  */
 @Composable
@@ -65,9 +66,16 @@ fun DrawerButton(
     badge: DrawerBadge?,
     onOpenSessions: () -> Unit,
     modifier: Modifier = Modifier,
+    sidebarShown: Boolean? = null,
     size: Dp = OpenCodeMinTapTarget,
 ) {
-    val openSessionsDescription = stringResource(R.string.drawer_button_open_sessions_description)
+    val description = stringResource(
+        when (sidebarShown) {
+            true -> R.string.drawer_button_hide_sidebar_description
+            false -> R.string.drawer_button_show_sidebar_description
+            null -> R.string.drawer_button_open_sessions_description
+        },
+    )
     val attentionState = stringResource(R.string.drawer_button_attention_state)
     val unreadState = stringResource(R.string.drawer_button_unread_state)
     Box(modifier.size(size), contentAlignment = Alignment.CenterStart) {
@@ -82,7 +90,7 @@ fun DrawerButton(
                     .size(size)
                     .clickable(role = Role.Button, onClickLabel = null, onClick = onOpenSessions)
                     .semantics {
-                        contentDescription = openSessionsDescription
+                        contentDescription = description
                         stateDescription = when (badge) {
                             DrawerBadge.Attention -> attentionState
                             DrawerBadge.Unread -> unreadState

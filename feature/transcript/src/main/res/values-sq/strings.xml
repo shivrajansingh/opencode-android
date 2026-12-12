@@ -102,6 +102,7 @@
 
     <!-- Message menus -->
     <string name="transcript_message_select">Zgjidh</string>
+    <string name="transcript_goal_label">Objektivi</string>
     <string name="transcript_pending_send_now">Dërgo tani</string>
     <string name="transcript_pending_move_to_queue">Vendos në radhë</string>
     <string name="transcript_message_revert_to_here">Rikthe mesazhin</string>
@@ -132,6 +133,12 @@
     <string name="transcript_tool_search">kërko %1$s</string>
     <string name="transcript_tool_search_quoted">kërko “%1$s”</string>
     <string name="transcript_tool_group_updates">Përditësime</string>
+    <string name="transcript_thought">Mendim</string>
+    <string name="transcript_thinking">Duke menduar</string>
+    <plurals name="transcript_thought_count">
+        <item quantity="one">%1$d mendim</item>
+        <item quantity="other">%1$d mendime</item>
+    </plurals>
     <plurals name="transcript_tool_group_used">
         <item quantity="one">U përdor %1$d mjet</item>
         <item quantity="other">U përdorën %1$d mjete</item>

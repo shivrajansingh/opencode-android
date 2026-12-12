@@ -48,6 +48,12 @@
     <!-- Section headers, shortcut rows and list footer -->
     <string name="drawer_section_pinned">Pripete</string>
     <string name="drawer_section_recents">Nedavne</string>
+    <string name="drawer_section_open">Odprte</string>
+    <string name="drawer_section_today">Danes</string>
+    <string name="drawer_section_older">Starejše</string>
+    <string name="drawer_show_all">Prikaži vse</string>
+    <string name="drawer_all_projects">Vsi projekti</string>
+    <string name="drawer_new_session_in_project">Nova seja v %1$s</string>
     <plurals name="drawer_catch_up_session_count">
         <item quantity="one">%1$d seja</item>
         <item quantity="two">%1$d seji</item>
@@ -89,6 +95,8 @@
 
     <!-- Drawer button -->
     <string name="drawer_button_open_sessions_description">Odpri seje</string>
+    <string name="drawer_button_hide_sidebar_description">Skrij stransko vrstico</string>
+    <string name="drawer_button_show_sidebar_description">Pokaži stransko vrstico</string>
     <string name="drawer_button_attention_state">Seja potrebuje tvoj vnos</string>
     <string name="drawer_button_unread_state">Neprebrane seje</string>
 
@@ -137,8 +145,6 @@
     <string name="drawer_row_unsent_sending_state">Pošiljanje</string>
 
     <!-- Errors -->
-    <string name="drawer_notifications_request_error">Za dovoljenje ni bilo mogoče zaprositi. Poskusite znova.</string>
-    <string name="drawer_notifications_open_settings_error">Nastavitev ni bilo mogoče odpreti. Odprite nastavitve Androida in izberite Obvestila → OpenCode.</string>
     <string name="drawer_delete_session_error">Seje »%1$s« ni bilo mogoče izbrisati.</string>
     <plurals name="drawer_delete_sessions_error">
         <item quantity="one">%1$d seje ni bilo mogoče izbrisati.</item>
@@ -189,4 +195,9 @@
     <!-- Appearance settings transcript preview -->
     <string name="drawer_appearance_preview_user_text">Pomagaj mi izboljšati zaslon seje. Pokaži mi, kaj najdeš, in pojasni spremembe.</string>
     <string name="drawer_appearance_preview_assistant_text">V datoteki `SessionView.swift` sem našel težavo s postavitvijo. Prepis in urejevalnik sporočil si delita razpoložljivo višino, zato je tipkovnica dober preizkus postavitve.</string>
+    <string name="drawer_appearance_preview_changes_heading">Kaj bi spremenil</string>
+    <string name="drawer_appearance_preview_change_composer">Ohrani urejevalnik sporočil nad tipkovnico.</string>
+    <string name="drawer_appearance_preview_change_scroll">Zadrži položaj drsenja, ko prihaja besedilo.</string>
+    <string name="drawer_appearance_preview_change_tools">Naj bo **napredek orodij** hitro pregleden.</string>
+    <string name="drawer_notifications_change_error">Obvestil ni bilo mogoče spremeniti. Poskusi znova.</string>
 </resources>

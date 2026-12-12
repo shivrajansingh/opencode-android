@@ -195,4 +195,11 @@
     <string name="media_mermaid_type_radar">Radarový graf</string>
     <string name="media_mermaid_type_treemap">Stromová mapa</string>
     <string name="media_viewer_page_counter">%1$d / %2$d</string>
+    <string name="media_diff_added_description">Pridané: %1$s</string>
+    <string name="media_diff_removed_description">Odstránené: %1$s</string>
+
+    <!-- MCP App: a view an MCP server's tool draws under its call in the transcript. %1$s is the MCP server's name -->
+    <string name="media_mcp_app_title">Aplikácia %1$s</string>
+    <string name="media_mcp_app_loading">Načítava sa aplikácia</string>
+    <string name="media_mcp_app_failed">Nepodarilo sa zobraziť aplikáciu %1$s</string>
 </resources>

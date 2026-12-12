@@ -7,6 +7,8 @@
 
     <!-- Appearance › Themes -->
     <string name="settings_themes_title">ຫົວຂໍ້</string>
+    <string name="settings_themes_search_placeholder">ຄົ້ນຫາຫົວຂໍ້</string>
+    <string name="settings_themes_no_matches">ບໍ່ມີຫົວຂໍ້ທີ່ກົງກັນ</string>
     <string name="settings_themes_preview_description">ຕົວຢ່າງບົດຖອດສຽງ</string>
     <string name="settings_themes_preview_user_message">ຊ່ວຍປັບປຸງໜ້າເຊດຊັນໃຫ້ແດ່. ສະແດງສິ່ງທີ່ພົບ ແລະ ອະທິບາຍການປ່ຽນແປງ.</string>
     <string name="settings_themes_preview_reply">ຂ້ອຍພົບບັນຫາການຈັດວາງໃນ %1$s. ບົດຖອດສຽງ ແລະ ຊ່ອງຂຽນຂໍ້ຄວາມແບ່ງຄວາມສູງທີ່ມີຢູ່ຮ່ວມກັນ, ຈຶ່ງໃຊ້ແປ້ນພິມທົດສອບເວລາພື້ນທີ່ຈຳກັດໄດ້ດີ.</string>
@@ -49,29 +51,40 @@
 
     <!-- Notifications -->
     <string name="settings_notifications_title">ການແຈ້ງເຕືອນ</string>
-    <string name="settings_notifications_device_header">%1$s ນີ້</string>
-    <string name="settings_notifications_device_footer">ການແຈ້ງເຕືອນຜ່ານຕົວສົ່ງຕໍ່ທີ່ບໍ່ເກັບຂໍ້ມູນໃດໆ. ມີພຽງເຊດຊັນທີ່ເລີ່ມໃນ %1$s ນີ້ທີ່ຈະແຈ້ງເຕືອນມາ.</string>
-    <string name="settings_notifications_allow">ອະນຸຍາດການແຈ້ງເຕືອນ</string>
+    <string name="settings_notifications_notify_about">ແຈ້ງເຕືອນກ່ຽວກັບ</string>
+    <string name="settings_notifications_level_all">ທຸກຢ່າງ</string>
+    <string name="settings_notifications_level_attention">ສະເພາະເມື່ອຕ້ອງການຂ້ອຍ</string>
+    <string name="settings_notifications_off_footer">ຮັບການແຈ້ງເຕືອນເມື່ອເຊດຊັນສຳເລັດ, ຖາມຄຳຖາມ ຫຼື ຕ້ອງການການອະນຸຍາດ.</string>
+    <string name="settings_notifications_blocked_footer">ການແຈ້ງເຕືອນສຳລັບ OpenCode ຖືກປິດໄວ້ໃນການຕັ້ງຄ່າ Android.</string>
+    <string name="settings_notifications_unsupported_footer">ເຊີບເວີນີ້ບໍ່ຮອງຮັບການແຈ້ງເຕືອນ. ອັບເດດ OpenCode ໃນຄອມພິວເຕີຂອງເຈົ້າ.</string>
     <string name="settings_notifications_open_android_settings">ເປີດການຕັ້ງຄ່າ Android</string>
-    <string name="settings_notifications_turn_on">ເປີດການແຈ້ງເຕືອນ</string>
-    <string name="settings_notifications_server_header">ເຊີບເວີ</string>
-    <string name="settings_notifications_set_up_footer">ເປີດເຊດຊັນເພື່ອຂໍໃຫ້ OpenCode ຕິດຕັ້ງປລັກອິນ. ສົ່ງຂໍ້ຄວາມແລ້ວກວດອີກຄັ້ງ.</string>
-    <string name="settings_notifications_plugin_needed_footer">ເຊີບເວີຕ້ອງມີປລັກອິນແຈ້ງເຕືອນຂອງ OpenCode.</string>
-    <string name="settings_notifications_notify_plugin">ປລັກອິນແຈ້ງເຕືອນ</string>
-    <string name="settings_notifications_plugin_installed">ຕິດຕັ້ງແລ້ວ</string>
-    <string name="settings_notifications_plugin_not_running">ບໍ່ໄດ້ເຮັດວຽກ</string>
-    <string name="settings_notifications_plugin_not_installed">ຍັງບໍ່ຕິດຕັ້ງ</string>
-    <string name="settings_notifications_plugin_check_failed">ກວດສະຖານະບໍ່ໄດ້</string>
-    <string name="settings_notifications_set_up">ຕັ້ງຄ່າດ້ວຍ OpenCode</string>
-    <string name="settings_notifications_check_again">ກວດອີກຄັ້ງ</string>
 
     <!-- Sessions -->
     <string name="settings_sessions_title">ເຊດຊັນ</string>
     <string name="settings_sessions_composer_header">ຊ່ອງຂຽນຂໍ້ຄວາມ</string>
     <string name="settings_sessions_return_key_sends">ກົດປຸ່ມຂຶ້ນແຖວໃໝ່ເພື່ອສົ່ງ</string>
+    <string name="settings_sessions_dictation">ການປ້ອນດ້ວຍສຽງ</string>
+    <string name="settings_sessions_transcript_header">ບົດຖອດສຽງ</string>
+    <string name="settings_sessions_verbosity">ລະດັບລາຍລະອຽດ</string>
+    <string name="settings_sessions_verbosity_low">ຕ່ຳ</string>
+    <string name="settings_sessions_verbosity_medium">ປານກາງ</string>
+    <string name="settings_sessions_verbosity_high">ສູງ</string>
+    <string name="settings_sessions_verbosity_low_summary">ການເອີ້ນໃຊ້ເຄື່ອງມືຈະຫຍໍ້ເປັນແຖວດຽວ.</string>
+    <string name="settings_sessions_verbosity_medium_summary">ການເອີ້ນໃຊ້ເຄື່ອງມືແຕ່ລະຄັ້ງຈະມີແຖວຂອງຕົນເອງ.</string>
+    <string name="settings_sessions_verbosity_high_summary">ຄຳສັ່ງ shell, ການແກ້ໄຂ ແລະຄວາມຄິດຈະສະແດງລາຍລະອຽດນຳ.</string>
+    <string name="settings_sessions_show_thinking">ສະແດງການຄິດ</string>
     <string name="settings_sessions_new_sessions_header">ເຊດຊັນໃໝ່</string>
     <string name="settings_sessions_server_default">ຄ່າເລີ່ມຕົ້ນຂອງເຊີບເວີ</string>
     <string name="settings_sessions_default_agent">ຕົວແທນເລີ່ມຕົ້ນ</string>
+    <string name="settings_sessions_list_header">ລາຍການເຊດຊັນ</string>
+    <string name="settings_sessions_group_by">ຈັດກຸ່ມຕາມ</string>
+    <string name="settings_sessions_open_sessions">ເຊດຊັນທີ່ເປີດຢູ່</string>
+    <string name="settings_sessions_open_sessions_footer">ເຊດຊັນທີ່ເປີດຢູ່ ຈະເກັບເຊດຊັນທີ່ເຈົ້າເປີດໄວ້ຢູ່ເທິງສຸດຂອງລາຍການ ຈົນກວ່າເຈົ້າຈະປິດມັນ.</string>
+    <string name="settings_sessions_servers_header">ສະແດງເຊດຊັນຈາກ</string>
+    <string name="settings_sessions_servers_footer">ລາຍການເຊດຊັນຍັງສະແດງເຊດຊັນຈາກເຊີບເວີອື່ນໆຂອງເຈົ້າ. ການເປີດເຊດຊັນໃດໜຶ່ງຈະສະຫຼັບໄປທີ່ເຊີບເວີຂອງມັນ.</string>
+    <plurals name="settings_sessions_servers_show_all">
+        <item quantity="other">ສະແດງທັງໝົດ %1$d ເຊີບເວີ</item>
+    </plurals>
 
     <!-- Shared values -->
     <string name="settings_value_on">ເປີດ</string>
@@ -124,6 +137,7 @@
     <!-- Voice › API Key -->
     <string name="settings_voice_account_title">ບັນຊີ OpenAI ຂອງເຈົ້າ</string>
     <string name="settings_voice_account_place">ໃນໂທລະສັບນີ້</string>
+    <string name="settings_voice_account_place_tablet">ໃນແທັບເລັດນີ້</string>
     <string name="settings_voice_account_key_footer">ການໂທໃຊ້ບັນຊີ OpenAI ຂອງເຈົ້າແທນເຊີບເວີ.</string>
     <string name="settings_voice_account_use_for_calls">ໃຊ້ສຳລັບການໂທ</string>
 

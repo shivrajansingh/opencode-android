@@ -40,7 +40,6 @@
     <string name="server_run_error_rate_limit">Հարցումների հաճախության սահմանաչափը լրացել է</string>
     <string name="server_run_error_quota">Օգտագործման սահմանաչափը լրացել է</string>
     <string name="server_run_error_auth">Մատակարարը մերժել է իր բանալին</string>
-    <string name="server_run_error_context_overflow">Նիստը չափազանց երկար է այս մոդելի համար</string>
     <string name="server_run_error_invalid_request">Մատակարարը մերժել է հարցումը</string>
     <string name="server_run_error_overloaded">Մոդելը գերբեռնված է</string>
     <string name="server_run_error_internal">Մատակարարի մոտ խնդիր է առաջացել</string>
@@ -50,6 +49,14 @@
     <string name="server_run_error_unavailable">Այս մոդելը հասանելի չէ</string>
     <string name="server_run_error_unsupported_operation">Այս մոդելը չի կարող դա անել</string>
     <string name="server_run_error_tool_execution">Գործիքը ձախողվել է, և աշխատանքը դադարել է</string>
+    <string name="server_run_error_free_limit">Դուք սպառել եք այսօրվա անվճար հաղորդագրությունները։</string>
+    <string name="server_run_error_free_limit_reset">Դուք սպառել եք այսօրվա անվճար հաղորդագրությունները։ Դրանք վերակայվում են %1$s-ին։</string>
+    <string name="server_run_error_go_limit">OpenCode Go-ի ձեր օգտագործման սահմանաչափը լրացել է։</string>
+    <string name="server_run_error_go_limit_reset">OpenCode Go-ի ձեր օգտագործման սահմանաչափը լրացել է։ Այն վերակայվում է %1$s-ին։</string>
+    <string name="server_run_error_budget_limit">Աշխատանքային տարածքի բյուջեն սպառված է · վճարովի մոդելները դադարեցված են մինչև վերակայվելը · անվճար մոդելները դեռ աշխատում են</string>
+    <string name="server_run_error_budget_limit_reset">Աշխատանքային տարածքի բյուջեն սպառված է · վճարովի մոդելները դադարեցված են մինչև %1$s · անվճար մոդելները դեռ աշխատում են</string>
+    <string name="server_run_error_model_budget_limit">Մոդելի բյուջեն սպառված է · այս մոդելը դադարեցված է մինչև վերակայվելը</string>
+    <string name="server_run_error_model_budget_limit_reset">Մոդելի բյուջեն սպառված է · այս մոդելը դադարեցված է մինչև %1$s</string>
     <string name="server_run_error_other">Աշխատանքը դադարել է սխալի պատճառով</string>
     <string name="server_run_retry_in_seconds">%1$s · կրկին փորձում է %2$d վ անց</string>
     <string name="server_run_retry_now">%1$s · կրկին փորձում</string>
@@ -107,7 +114,6 @@
     <!-- LiveConnection.kt -->
     <string name="server_error_pairing_expired">Զույգագրման այս կոդը ժամկետանց է կամ արդեն օգտագործվել է։ Կրկին գործարկեք `opencode pair --remote`։</string>
     <string name="server_error_pairing_unsupported">Այս սերվերը չի աջակցում զույգագրման հղումներին։ Թարմացրեք OpenCode-ը համակարգչում կամ ձեռքով մուտքագրեք սերվերը։</string>
-    <string name="server_error_notification_previews_need_https">Ծանուցումների գաղտնագրված նախադիտումների համար պետք է HTTPS կապ սերվերի հետ։</string>
 
     <!-- LiveEvents.kt, LiveTransport.kt, LiveFiles.kt, MediaReferenceFetch.kt, SharedEvents.kt -->
     <string name="server_error_invalid_url">Մուտքագրեք սերվերի վավեր HTTP կամ HTTPS URL։</string>
@@ -115,6 +121,7 @@
     <string name="server_error_http_status">Սերվերը վերադարձրեց HTTP %1$d։</string>
     <string name="server_error_event_stream_http">Իրադարձությունների հոսքը վերադարձրեց HTTP %1$d։</string>
     <string name="server_error_event_stream_oversized_frame">Իրադարձությունների հոսքն ուղարկեց չափազանց մեծ տվյալների բլոկ։</string>
+    <string name="server_error_response_too_large">Սերվերի պատասխանը չափազանց մեծ է այս սարքի համար։</string>
     <string name="server_error_event_stream_ended">Իրադարձությունների հոսքն ավարտվեց։</string>
     <string name="server_error_event_stream_server_failure">Իրադարձությունների հոսքը հաղորդեց սերվերի խափանման մասին։</string>
     <string name="server_tool_failed">Գործիքի աշխատանքը ձախողվեց</string>
@@ -123,7 +130,6 @@
     <!-- LiveFamily.kt, LiveSessions.kt, OpenCodeReadCache.kt -->
     <string name="server_error_load_projects_and_sessions">Չհաջողվեց բեռնել նախագծերն ու նիստերը</string>
     <string name="server_error_load_session_family">Չհաջողվեց բեռնել փոխկապակցված նիստերը</string>
-    <string name="server_error_update_session">Չհաջողվեց թարմացնել նիստը</string>
     <string name="server_error_load_session_ancestry">Չհաջողվեց բեռնել ակտիվ նիստի վերադաս նիստերը</string>
 
     <!-- LiveRequests.kt: a question settled elsewhere -->

@@ -46,7 +46,6 @@
     <string name="server_run_error_rate_limit">Limite de requêtes atteinte</string>
     <string name="server_run_error_quota">Limite d’utilisation atteinte</string>
     <string name="server_run_error_auth">Le fournisseur a rejeté sa clé</string>
-    <string name="server_run_error_context_overflow">Session trop longue pour ce modèle</string>
     <string name="server_run_error_invalid_request">Le fournisseur a rejeté la demande</string>
     <string name="server_run_error_overloaded">Le modèle est surchargé</string>
     <string name="server_run_error_internal">Le fournisseur a rencontré un problème</string>
@@ -56,6 +55,14 @@
     <string name="server_run_error_unavailable">Ce modèle n’est pas disponible</string>
     <string name="server_run_error_unsupported_operation">Ce modèle ne peut pas faire cela</string>
     <string name="server_run_error_tool_execution">L’échec d’un outil a arrêté l’exécution</string>
+    <string name="server_run_error_free_limit">Vous avez utilisé vos messages gratuits du jour.</string>
+    <string name="server_run_error_free_limit_reset">Vous avez utilisé vos messages gratuits du jour. Réinitialisation à %1$s.</string>
+    <string name="server_run_error_go_limit">Vous avez atteint votre limite d’utilisation OpenCode Go.</string>
+    <string name="server_run_error_go_limit_reset">Vous avez atteint votre limite d’utilisation OpenCode Go. Réinitialisation à %1$s.</string>
+    <string name="server_run_error_budget_limit">Budget de l’espace de travail atteint · modèles payants en pause jusqu’à la réinitialisation · les modèles gratuits fonctionnent toujours</string>
+    <string name="server_run_error_budget_limit_reset">Budget de l’espace de travail atteint · modèles payants en pause jusqu’à %1$s · les modèles gratuits fonctionnent toujours</string>
+    <string name="server_run_error_model_budget_limit">Budget du modèle atteint · ce modèle est en pause jusqu’à la réinitialisation</string>
+    <string name="server_run_error_model_budget_limit_reset">Budget du modèle atteint · ce modèle est en pause jusqu’à %1$s</string>
     <string name="server_run_error_other">L’exécution s’est arrêtée sur une erreur</string>
     <string name="server_run_retry_in_seconds">%1$s · nouvelle tentative dans %2$d s</string>
     <string name="server_run_retry_now">%1$s · nouvelle tentative</string>
@@ -113,7 +120,6 @@
     <!-- LiveConnection.kt -->
     <string name="server_error_pairing_expired">Ce code de couplage a expiré ou a déjà été utilisé. Relancez `opencode pair --remote`.</string>
     <string name="server_error_pairing_unsupported">Ce serveur ne prend pas en charge les liens de couplage. Mettez à jour OpenCode sur votre ordinateur ou ajoutez le serveur manuellement.</string>
-    <string name="server_error_notification_previews_need_https">Les aperçus de notifications chiffrés nécessitent une connexion HTTPS au serveur.</string>
 
     <!-- LiveEvents.kt, LiveTransport.kt, LiveFiles.kt, MediaReferenceFetch.kt, SharedEvents.kt -->
     <string name="server_error_invalid_url">Entrez une URL de serveur HTTP ou HTTPS valide.</string>
@@ -121,6 +127,7 @@
     <string name="server_error_http_status">Le serveur a renvoyé le code HTTP %1$d.</string>
     <string name="server_error_event_stream_http">Le flux d’événements a renvoyé le code HTTP %1$d.</string>
     <string name="server_error_event_stream_oversized_frame">Le flux d’événements a envoyé une trame trop volumineuse.</string>
+    <string name="server_error_response_too_large">La réponse du serveur est trop volumineuse pour cet appareil.</string>
     <string name="server_error_event_stream_ended">Le flux d’événements s’est terminé.</string>
     <string name="server_error_event_stream_server_failure">Le flux d’événements a signalé une défaillance du serveur.</string>
     <string name="server_tool_failed">Échec de l’outil</string>
@@ -129,7 +136,6 @@
     <!-- LiveFamily.kt, LiveSessions.kt, OpenCodeReadCache.kt -->
     <string name="server_error_load_projects_and_sessions">Impossible de charger les projets et les sessions</string>
     <string name="server_error_load_session_family">Impossible de charger la famille de sessions</string>
-    <string name="server_error_update_session">Impossible de mettre à jour la session</string>
     <string name="server_error_load_session_ancestry">Impossible de charger les sessions parentes de la session active</string>
 
     <!-- LiveRequests.kt: a question settled elsewhere -->

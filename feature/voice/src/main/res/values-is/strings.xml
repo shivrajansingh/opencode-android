@@ -49,7 +49,7 @@
     <string name="voice_call_history_options_description">Valkostir ferils</string>
     <string name="voice_call_history_delete_all">Eyða öllu</string>
     <string name="voice_call_history_empty_title">Engin raddsímtöl enn</string>
-    <string name="voice_call_history_empty_message">Símtöl eru vistuð á þessum síma svo þú getir hlustað á þau aftur.</string>
+    <string name="voice_call_history_empty_message">Þessi %1$s vistar símtöl svo þú getir spilað þau aftur.</string>
     <string name="voice_call_history_delete_all_confirm_title">Eyða öllum raddsímtölum?</string>
 
     <!-- Call replay -->
@@ -100,6 +100,7 @@
     <string name="voice_provider_state_needs_update">Uppfæra OpenCode</string>
     <string name="voice_provider_state_offline">Ótengdur</string>
     <string name="voice_provider_place_phone">Þessi sími</string>
+    <string name="voice_provider_place_tablet">Þessi spjaldtölva</string>
     <string name="voice_provider_brand_openai_account">OpenAI reikningurinn þinn</string>
     <string name="voice_provider_name">%1$s á %2$s</string>
     <string name="voice_provider_subtitle">Á %1$s</string>
@@ -114,6 +115,7 @@
 
     <!-- Call failure fixes and diagnosis -->
     <string name="voice_fix_set_up_on_phone">Setja upp á þessum síma</string>
+    <string name="voice_fix_set_up_on_tablet">Setja upp á þessari spjaldtölvu</string>
     <string name="voice_fix_choose_provider">Veldu þjónustuveitu</string>
     <string name="voice_fix_update_opencode">Uppfæra OpenCode</string>
     <string name="voice_diagnosis_needs_update">%1$s þarf nýrri útgáfu af OpenCode fyrir raddsímtöl.</string>
@@ -124,8 +126,8 @@
     <string name="voice_diagnosis_your_server_unreachable">Ekki náðist samband við netþjóninn þinn.</string>
     <string name="voice_diagnosis_failed">%1$s gat ekki hafið símtalið.</string>
     <string name="voice_diagnosis_your_server_failed">Netþjónninn þinn gat ekki hafið símtalið.</string>
-    <string name="voice_diagnosis_key_rejected">OpenAI samþykkti ekki lykilinn á þessum síma.</string>
-    <string name="voice_diagnosis_missing_phone_key">Bættu við %1$s API lyklinum þínum til að hringja úr þessum síma.</string>
+    <string name="voice_diagnosis_key_rejected">OpenAI samþykkti ekki lykilinn sem þessi %1$s geymir.</string>
+    <string name="voice_diagnosis_missing_phone_key">Bættu við %1$s API lyklinum þínum svo þessi %2$s geti hringt.</string>
 
     <!-- Call errors -->
     <string name="voice_error_microphone_denied">Leyfðu aðgang að hljóðnema í stillingum til að tala við setuna þína.</string>

@@ -3,6 +3,7 @@ package ai.opencode.server
 import ai.opencode.server.model.OpenCodeJSONValue
 import ai.opencode.server.model.OpenCodePendingInput
 import ai.opencode.server.model.OpenCodeProject
+import ai.opencode.server.model.OpenCodeGoal
 import ai.opencode.server.model.OpenCodeJob
 import ai.opencode.server.model.OpenCodeShell
 
@@ -58,6 +59,9 @@ sealed interface OpenCodeServerEvent {
     /** `experimental.job.updated`: a job started, moved to the background, or ended. Ephemeral; reconnects re-list running jobs. */
     data class JobUpdated(val job: OpenCodeJob) : OpenCodeServerEvent
 
+    /** `rpc.opencode.goal.changed`: the session's goal was set, changed, or cleared (null). Ephemeral; reconnects read it again. */
+    data class GoalChanged(val sessionID: String, val goal: OpenCodeGoal?) : OpenCodeServerEvent
+
     /** A project's name, repository, or icon metadata changed on the server. */
     data class ProjectUpdated(val project: OpenCodeProject) : OpenCodeServerEvent
 
@@ -66,6 +70,15 @@ sealed interface OpenCodeServerEvent {
 
     /** `agent.updated`: the server's agents changed. */
     data object AgentsChanged : OpenCodeServerEvent
+
+    /** `command.updated`: the server's slash commands changed. */
+    data object CommandsChanged : OpenCodeServerEvent
+
+    /** `skill.updated`: the server's skills changed. */
+    data object SkillsChanged : OpenCodeServerEvent
+
+    /** `mcp.status.changed` or `integration.updated`: an MCP server's status or the server's sign-ins changed. */
+    data object CapabilitiesChanged : OpenCodeServerEvent
 
     /** The single session this event is scoped to, when its ordering depends only on that session's pending deltas. */
     val targetSessionID: String?
@@ -84,7 +97,9 @@ sealed interface OpenCodeServerEvent {
             is MessageInvalidated -> sessionID
             is RevertChanged -> sessionID
             is ShellStarted -> shell.sessionID
-            Connected, is SessionCreated, is AttentionChanged, is ShellEnded, is JobUpdated, is ProjectUpdated, ModelsChanged, AgentsChanged -> null
+            is GoalChanged -> sessionID
+            Connected, is SessionCreated, is AttentionChanged, is ShellEnded, is JobUpdated, is ProjectUpdated,
+            ModelsChanged, AgentsChanged, CommandsChanged, SkillsChanged, CapabilitiesChanged -> null
         }
 }
 
@@ -104,8 +119,15 @@ sealed interface OpenCodeLiveContentEvent {
     ) : OpenCodeLiveContentEvent
     data class TextEnded(override val messageID: String, val ordinal: Int, val text: String) : OpenCodeLiveContentEvent
     data class ReasoningStarted(override val messageID: String, val ordinal: Int) : OpenCodeLiveContentEvent
-    data class ReasoningDelta(override val messageID: String, val ordinal: Int) : OpenCodeLiveContentEvent
-    data class ReasoningEnded(override val messageID: String, val ordinal: Int) : OpenCodeLiveContentEvent
+    /** [delta] is set only while Show Thinking is on. [accumulatedText] is as [TextDelta.accumulatedText]. */
+    data class ReasoningDelta(
+        override val messageID: String,
+        val ordinal: Int,
+        val delta: String? = null,
+        val accumulatedText: String? = null,
+    ) : OpenCodeLiveContentEvent
+    /** [text] is set only while Show Thinking is on. */
+    data class ReasoningEnded(override val messageID: String, val ordinal: Int, val text: String? = null) : OpenCodeLiveContentEvent
     data class ToolInputStarted(override val messageID: String, val toolID: String, val name: String) : OpenCodeLiveContentEvent
     data class ToolInputDelta(override val messageID: String, val toolID: String, val delta: String) : OpenCodeLiveContentEvent
     data class ToolInputEnded(override val messageID: String, val toolID: String, val text: String) : OpenCodeLiveContentEvent
@@ -150,7 +172,9 @@ sealed interface OpenCodeLiveContentEvent {
             is ToolProgress -> "$messageID-tool-$toolID"
             is ToolSucceeded -> "$messageID-tool-$toolID"
             is ToolFailed -> "$messageID-tool-$toolID"
-            is StepStarted, is StepStreamed, is StepEnded, is ReasoningStarted, is ReasoningDelta, is ReasoningEnded -> null
+            is ReasoningDelta -> if (delta != null) "$messageID-reasoning-$ordinal" else null
+            is ReasoningEnded -> if (text != null) "$messageID-reasoning-$ordinal" else null
+            is StepStarted, is StepStreamed, is StepEnded, is ReasoningStarted -> null
         }
 
     val projectsRows: Boolean get() = transcriptItemID != null
@@ -160,7 +184,9 @@ sealed interface OpenCodeLiveContentEvent {
         this is TextDelta && next is TextDelta && accumulatedText == null && next.accumulatedText == null &&
             messageID == next.messageID && ordinal == next.ordinal ->
             TextDelta(messageID, ordinal, delta + next.delta)
-        this is ReasoningDelta && next is ReasoningDelta && messageID == next.messageID && ordinal == next.ordinal -> this
+        this is ReasoningDelta && next is ReasoningDelta && accumulatedText == null && next.accumulatedText == null &&
+            messageID == next.messageID && ordinal == next.ordinal ->
+            ReasoningDelta(messageID, ordinal, delta?.plus(next.delta.orEmpty()))
         this is ToolInputDelta && next is ToolInputDelta && messageID == next.messageID && toolID == next.toolID ->
             ToolInputDelta(messageID, toolID, delta + next.delta)
         else -> null

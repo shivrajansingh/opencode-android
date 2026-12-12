@@ -102,17 +102,14 @@ class EventBatcher(
                     if (id !in discarded) liveText.getOrPut(id) { PartText(sessionID, fromStart = true) }
                     event
                 }
+                is OpenCodeLiveContentEvent.ReasoningStarted -> {
+                    val id = "${event.messageID}-reasoning-${event.ordinal}"
+                    if (id !in discarded) liveText.getOrPut(id) { PartText(sessionID, fromStart = true) }
+                    event
+                }
                 is OpenCodeLiveContentEvent.TextDelta -> {
                     val id = "${event.messageID}-text-${event.ordinal}"
-                    if (id in discarded) continue
-                    val part = liveText.getOrPut(id) { PartText(sessionID, fromStart = false) }
-                    part.bytes += utf8Length(event.delta)
-                    if ((shed && !part.fromStart) || (!focused && part.bytes > OFFSCREEN_PART_BYTE_LIMIT)) {
-                        discard(id)
-                        continue
-                    }
-                    part.text.append(event.delta)
-                    if (shed) continue
+                    val part = accumulate(id, event.delta, sessionID, focused, shed) ?: continue
                     if (!part.fromStart && !focused) event else {
                         val text = part.text.toString()
                         if (focused) hooks.prepareMarkdown(id, text, true)
@@ -126,7 +123,23 @@ class EventBatcher(
                     if (focused) hooks.prepareMarkdown(id, event.text, false)
                     event
                 }
-                is OpenCodeLiveContentEvent.ReasoningDelta, is OpenCodeLiveContentEvent.ToolInputDelta -> if (shed) continue else event
+                is OpenCodeLiveContentEvent.ReasoningDelta -> {
+                    val delta = event.delta
+                    if (delta == null) {
+                        if (shed) continue else event
+                    } else {
+                        val id = "${event.messageID}-reasoning-${event.ordinal}"
+                        val part = accumulate(id, delta, sessionID, focused, shed) ?: continue
+                        if (part.fromStart) event.copy(accumulatedText = part.text.toString()) else event
+                    }
+                }
+                is OpenCodeLiveContentEvent.ReasoningEnded -> {
+                    val id = "${event.messageID}-reasoning-${event.ordinal}"
+                    liveText.remove(id)
+                    discarded.remove(id)
+                    event
+                }
+                is OpenCodeLiveContentEvent.ToolInputDelta -> if (shed) continue else event
                 else -> event
             }
             kept += prepared
@@ -141,6 +154,19 @@ class EventBatcher(
             if (kept.isEmpty()) shedBatches += 1
         }
         return kept
+    }
+
+    /** Adds [delta] to part [id]'s text on this connection. Null when the delta is dropped. */
+    private fun accumulate(id: String, delta: String, sessionID: String, focused: Boolean, shed: Boolean): PartText? {
+        if (id in discarded) return null
+        val part = liveText.getOrPut(id) { PartText(sessionID, fromStart = false) }
+        part.bytes += utf8Length(delta)
+        if ((shed && !part.fromStart) || (!focused && part.bytes > OFFSCREEN_PART_BYTE_LIMIT)) {
+            discard(id)
+            return null
+        }
+        part.text.append(delta)
+        return if (shed) null else part
     }
 
     private fun discard(id: String) {

@@ -46,6 +46,12 @@
     <!-- Section headers, shortcut rows and list footer -->
     <string name="drawer_section_pinned">ჩამაგრებული</string>
     <string name="drawer_section_recents">ბოლო</string>
+    <string name="drawer_section_open">ღია</string>
+    <string name="drawer_section_today">დღეს</string>
+    <string name="drawer_section_older">ძველი</string>
+    <string name="drawer_show_all">ყველას ჩვენება</string>
+    <string name="drawer_all_projects">ყველა პროექტი</string>
+    <string name="drawer_new_session_in_project">ახალი სესია პროექტში %1$s</string>
     <plurals name="drawer_catch_up_session_count">
         <item quantity="one">%1$d სესია</item>
         <item quantity="other">%1$d სესია</item>
@@ -81,6 +87,8 @@
 
     <!-- Drawer button -->
     <string name="drawer_button_open_sessions_description">სესიების გახსნა</string>
+    <string name="drawer_button_hide_sidebar_description">გვერდითი პანელის დამალვა</string>
+    <string name="drawer_button_show_sidebar_description">გვერდითი პანელის ჩვენება</string>
     <string name="drawer_button_attention_state">სესიას თქვენი პასუხი სჭირდება</string>
     <string name="drawer_button_unread_state">წაუკითხავი სესიები</string>
 
@@ -129,8 +137,6 @@
     <string name="drawer_row_unsent_sending_state">იგზავნება</string>
 
     <!-- Errors -->
-    <string name="drawer_notifications_request_error">ნებართვის მოთხოვნა ვერ მოხერხდა. ხელახლა სცადეთ.</string>
-    <string name="drawer_notifications_open_settings_error">პარამეტრები ვერ გაიხსნა. გახსენით Android-ის პარამეტრები და აირჩიეთ შეტყობინებები → OpenCode.</string>
     <string name="drawer_delete_session_error">„%1$s“ ვერ წაიშალა</string>
     <plurals name="drawer_delete_sessions_error">
         <item quantity="one">%1$d სესიის წაშლა ვერ მოხერხდა</item>
@@ -169,4 +175,9 @@
     <!-- Appearance settings transcript preview -->
     <string name="drawer_appearance_preview_user_text">დამეხმარე სესიის ეკრანის გაუმჯობესებაში. მაჩვენე, რას იპოვი და ამიხსენი ცვლილებები.</string>
     <string name="drawer_appearance_preview_assistant_text">`SessionView.swift`-ში განლაგების პრობლემა ვიპოვე. ტრანსკრიპტი და შეტყობინების რედაქტორი ხელმისაწვდომ სიმაღლეს ინაწილებენ, ამიტომ კლავიატურით კარგად მოწმდება, როგორ მუშაობს განლაგება შეზღუდულ სივრცეში.</string>
+    <string name="drawer_appearance_preview_changes_heading">რას შევცვლიდი</string>
+    <string name="drawer_appearance_preview_change_composer">რედაქტორს კლავიატურის ზემოთ დავტოვებდი.</string>
+    <string name="drawer_appearance_preview_change_scroll">ტექსტის გამოჩენისას გადახვევის პოზიციას შევინარჩუნებდი.</string>
+    <string name="drawer_appearance_preview_change_tools">**ხელსაწყოს პროგრესს** თვალსაჩინოს გავხდიდი.</string>
+    <string name="drawer_notifications_change_error">შეტყობინებების შეცვლა ვერ მოხერხდა. ხელახლა სცადეთ.</string>
 </resources>

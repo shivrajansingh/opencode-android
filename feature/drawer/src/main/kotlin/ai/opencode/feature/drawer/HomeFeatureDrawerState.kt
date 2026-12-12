@@ -1,5 +1,7 @@
 package ai.opencode.feature.drawer
 
+import ai.opencode.core.experiments.ExperimentalFeatures
+import ai.opencode.core.sharing.ExperimentalFeature
 import ai.opencode.feature.session.*
 import ai.opencode.core.dependencies.dependency
 import ai.opencode.core.sharing.SharedKey
@@ -55,6 +57,17 @@ private fun <T> HomeFeature.State.writingThrough(
 /** `$pinnedSessionKeys.withLock { … }`. */
 internal fun HomeFeature.State.updatingPinnedSessionKeys(transform: (List<String>) -> List<String>): HomeFeature.State =
     writingThrough(SharedKeys.pinnedSessionKeys, pinnedSessionKeys, transform) { copy(pinnedSessionKeys = it) }
+
+internal fun HomeFeature.State.updatingOpenSessionKeys(transform: (List<String>) -> List<String>): HomeFeature.State =
+    writingThrough(SharedKeys.openSessionKeys, openSessionKeys, transform) { copy(openSessionKeys = it) }
+
+/** Session List Options: an opened session joins the top of Open; one already there keeps its place. */
+internal fun HomeFeature.State.notingSessionOpened(session: OpenCodeSession): HomeFeature.State {
+    if (session.parentID != null || !dependency(ExperimentalFeatures)(ExperimentalFeature.sessionList)) return this
+    if (!shared(SharedKeys.sessionListShowsOpen).value) return this
+    val key = sessionKey(session.id)
+    return updatingOpenSessionKeys { if (key in it) it else listOf(key) + it }
+}
 
 /** `$lastViewedSessionIDs.withLock { … }`. */
 internal fun HomeFeature.State.updatingLastViewedSessionIDs(transform: (Map<String, String>) -> Map<String, String>): HomeFeature.State =
@@ -623,6 +636,7 @@ fun HomeFeature.State.purgingSession(sessionID: String): HomeFeature.State {
     dependency(ComposerPersistence).removeSession(serverID, sessionID)
     val key = sessionKey(sessionID)
     s = s.updatingPinnedSessionKeys { keys -> keys.filterNot { it == key } }
+        .updatingOpenSessionKeys { keys -> keys.filterNot { it == key } }
         .updatingSessionReadDates { it - key }
         .clearingSeenWatermark(sessionID)
         .updatingManuallyUnreadSessionKeys { it - key }

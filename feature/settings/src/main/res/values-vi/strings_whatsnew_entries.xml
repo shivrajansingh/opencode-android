@@ -27,7 +27,7 @@
     <string name="settings_whatsnew_entry_pair_from_anywhere_title">Ghép cặp từ mọi nơi</string>
     <string name="settings_whatsnew_entry_pair_from_anywhere_summary">Chạy opencode pair --remote trên máy tính để kết nối từ bất kỳ mạng nào, không cần chung Wi-Fi hay dùng Tailscale.</string>
     <string name="settings_whatsnew_entry_pair_from_anywhere_detail_1">Quét mã hoặc dán liên kết mà lệnh hiển thị.</string>
-    <string name="settings_whatsnew_entry_pair_from_anywhere_example">Chạy opencode pair --remote rồi thêm máy chủ trên điện thoại</string>
+    <string name="settings_whatsnew_entry_pair_from_anywhere_example">Chạy opencode pair --remote, sau đó thêm máy chủ trên %1$s của bạn</string>
 
     <!-- 2026-10-08-04-drawer-peek -->
     <string name="settings_whatsnew_entry_drawer_peek_title">Lần hoạt động gần nhất</string>
@@ -51,11 +51,11 @@
 
     <!-- 2026-10-09-01-working-orb -->
     <string name="settings_whatsnew_entry_working_orb_title">Quả cầu trạng thái</string>
-    <string name="settings_whatsnew_entry_working_orb_summary">Quả cầu cạnh Đang làm việc và trên thẻ chất phụ cho biết tác nhân đang làm gì, rồi biến thành nút sao chép khi xong.</string>
+    <string name="settings_whatsnew_entry_working_orb_summary">Quả cầu cạnh Đang làm việc và trên thẻ tác nhân phụ cho biết tác nhân đang làm gì, rồi biến thành nút sao chép khi xong.</string>
 
     <!-- 2026-10-09-02-shell-glyph -->
-    <string name="settings_whatsnew_entry_shell_glyph_title">Hoạt động vỏ bọc</string>
-    <string name="settings_whatsnew_entry_shell_glyph_summary">Dấu nhắc &gt;_ của vỏ bọc đang chạy có hiệu ứng chuyển động mỗi khi có kết quả mới.</string>
+    <string name="settings_whatsnew_entry_shell_glyph_title">Hoạt động shell</string>
+    <string name="settings_whatsnew_entry_shell_glyph_summary">Dấu nhắc &gt;_ của shell đang chạy có hiệu ứng chuyển động mỗi khi có kết quả mới.</string>
 
     <!-- 2026-10-09-03-math-and-diagrams -->
     <string name="settings_whatsnew_entry_math_and_diagrams_title">Công thức và sơ đồ</string>
@@ -65,18 +65,11 @@
     <string name="settings_whatsnew_entry_math_and_diagrams_example">Yêu cầu vẽ lưu đồ mô tả cách gửi tin nhắn</string>
     <string name="settings_whatsnew_entry_math_and_diagrams_prompt">Vẽ lưu đồ mô tả cách gửi tin nhắn</string>
 
-    <!-- 2026-10-09-04-always-notify -->
-    <string name="settings_whatsnew_entry_always_notify_title">Thông báo khi xong</string>
-    <string name="settings_whatsnew_entry_always_notify_summary">Nhận thông báo khi phiên bạn bắt đầu tại đây hoàn tất, kèm tóm tắt ngắn về kết quả.</string>
-    <string name="settings_whatsnew_entry_always_notify_detail_1">Bật Luôn thông báo trong bảng tùy chọn của phiên để nhận thông báo cho mọi phản hồi, kể cả khi bắt đầu từ máy tính.</string>
-    <string name="settings_whatsnew_entry_always_notify_detail_2">Chạm thông báo để mở phiên tương ứng.</string>
-    <string name="settings_whatsnew_entry_always_notify_example">Gửi tin nhắn rồi khóa điện thoại</string>
-
     <!-- 2026-10-09-05-server-switcher -->
     <string name="settings_whatsnew_entry_server_switcher_title">Chuyển máy chủ</string>
     <string name="settings_whatsnew_entry_server_switcher_summary">Tên máy chủ đang kết nối là tiêu đề ngăn điều hướng. Chạm vào để chuyển máy chủ hoặc thêm máy chủ mới.</string>
     <string name="settings_whatsnew_entry_server_switcher_detail_1">Cài đặt hiển thị kết nối bằng nhịp đập trực tiếp, kèm độ trễ khứ hồi cạnh tên máy chủ.</string>
-    <string name="settings_whatsnew_entry_server_switcher_detail_2">Đổi tên máy chủ; tên này chỉ dùng trên điện thoại này.</string>
+    <string name="settings_whatsnew_entry_server_switcher_detail_2">Đổi tên máy chủ; chỉ %1$s này dùng tên đó.</string>
     <string name="settings_whatsnew_entry_server_switcher_example">Mở ngăn điều hướng, chạm tên máy chủ rồi thêm máy tính khác của bạn</string>
 
     <!-- 2026-10-10-01-share-opened-files -->
@@ -178,13 +171,6 @@
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_3">Tiếp tục trong OpenCode sẽ mở phiên với nội dung bạn chia sẻ trong ô tin nhắn.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_4">Nếu chưa gửi được, Gửi sau sẽ gửi nội dung khi bạn mở ứng dụng lần tới.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_example">Chia sẻ ảnh chụp màn hình tới OpenCode, nhập câu hỏi rồi chạm Gửi</string>
-
-    <!-- 2026-10-12-08-app-icon-badge -->
-    <string name="settings_whatsnew_entry_app_icon_badge_title">Số trên biểu tượng ứng dụng</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_summary">Biểu tượng ứng dụng hiển thị số phiên chưa đọc hoặc đang chờ bạn, giống số trong Xem cập nhật.</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_detail_1">Không tính các phiên đã tắt thông báo.</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_detail_2">Cần bật thông báo để dùng tính năng này.</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_example">Để một phiên chờ bạn trả lời câu hỏi, rồi về màn hình chính</string>
 
     <!-- 2026-10-12-09-drawer-keeps-keyboard -->
     <string name="settings_whatsnew_entry_drawer_keeps_keyboard_title">Bàn phím trượt cùng ngăn điều hướng</string>
@@ -345,8 +331,8 @@
     <string name="settings_whatsnew_entry_outage_reconnect_delay_summary">Các phiên cập nhật sớm hơn khi máy chủ hoạt động trở lại sau sự cố.</string>
 
     <!-- 2026-10-17-01-every-running-subagent -->
-    <string name="settings_whatsnew_entry_every_running_subagent_title">Đếm đủ chất phụ đang chạy</string>
-    <string name="settings_whatsnew_entry_every_running_subagent_summary">Số chất phụ phía trên ô soạn thảo tính cả chất phụ lồng trong chất phụ khác và các phiên có hơn 100 chất phụ, khớp với TUI.</string>
+    <string name="settings_whatsnew_entry_every_running_subagent_title">Đếm đủ tác nhân phụ đang chạy</string>
+    <string name="settings_whatsnew_entry_every_running_subagent_summary">Số tác nhân phụ phía trên ô soạn thảo tính cả tác nhân phụ lồng trong tác nhân phụ khác và các phiên có hơn 100 tác nhân phụ, khớp với TUI.</string>
 
     <!-- 2026-10-17-02-session-view-refined-standard -->
     <string name="settings_whatsnew_entry_session_view_refined_standard_title">Chữ trong phản hồi rõ hơn</string>
@@ -390,7 +376,7 @@
 
     <!-- 2026-10-19-02-optical-insets -->
     <string name="settings_whatsnew_entry_optical_insets_title">Nút điều khiển căn đều hơn</string>
-    <string name="settings_whatsnew_entry_optical_insets_summary">Dấu + và mic trong ô soạn thảo, biểu tượng trên nhãn tác vụ nền và hàng đợi, cùng biểu tượng Phiên mới ở thanh bên nay trông cân giữa hai đầu bo tròn của nền kính. Biểu tượng vỏ bọc nay là hình tròn như quả cầu chất phụ, không còn con trỏ nhấp nháy. Cả hai hiện cạnh nhau khi cùng chạy.</string>
+    <string name="settings_whatsnew_entry_optical_insets_summary">Dấu + và mic trong ô soạn thảo, biểu tượng trên nhãn tác vụ nền và hàng đợi, cùng biểu tượng Phiên mới ở thanh bên nay trông cân giữa hai đầu bo tròn của nền kính. Biểu tượng shell nay là hình tròn như quả cầu tác nhân phụ, không còn con trỏ nhấp nháy. Cả hai hiện cạnh nhau khi cùng chạy.</string>
 
     <!-- 2026-10-19-03-smart-dictation-audio -->
     <string name="settings_whatsnew_entry_smart_dictation_audio_title">Nhập giọng nói mượt hơn khi nghe nhạc</string>
@@ -398,7 +384,7 @@
 
     <!-- 2026-10-19-04-interrupted-hand -->
     <string name="settings_whatsnew_entry_interrupted_hand_title">Biểu tượng tay khi bị gián đoạn</string>
-    <string name="settings_whatsnew_entry_interrupted_hand_summary">Lượt chạy và vỏ bọc bị gián đoạn nay có biểu tượng bàn tay giơ lên. Vỏ bọc bạn dừng cũng hiện Bị gián đoạn thay vì Đã dừng.</string>
+    <string name="settings_whatsnew_entry_interrupted_hand_summary">Lượt chạy và shell bị gián đoạn nay có biểu tượng bàn tay giơ lên. Shell bạn dừng cũng hiện Bị gián đoạn thay vì Đã dừng.</string>
 
     <!-- 2026-10-19-05-autocomplete-fast-scroll -->
     <string name="settings_whatsnew_entry_autocomplete_fast_scroll_title">Tự động hoàn thành nhanh hơn</string>
@@ -473,7 +459,7 @@
 
     <!-- 2026-10-20-10-subagent-capsule-press -->
     <string name="settings_whatsnew_entry_subagent_capsule_press_title">Thanh hoạt động giữ bo tròn</string>
-    <string name="settings_whatsnew_entry_subagent_capsule_press_summary">Thanh chất phụ và vỏ bọc vẫn giữ hai đầu bo tròn khi bạn nhấn.</string>
+    <string name="settings_whatsnew_entry_subagent_capsule_press_summary">Thanh tác nhân phụ và shell vẫn giữ hai đầu bo tròn khi bạn nhấn.</string>
 
     <!-- 2026-10-20-11-advanced-settings-open -->
     <string name="settings_whatsnew_entry_advanced_settings_open_title">Cài đặt trình độ cao đơn giản hơn</string>
@@ -550,7 +536,7 @@
     <!-- 2026-10-21-08-session-id-links -->
     <string name="settings_whatsnew_entry_session_id_links_title">Liên kết phiên</string>
     <string name="settings_whatsnew_entry_session_id_links_summary">ID phiên trong phản hồi hiển thị thành tiêu đề phiên đó. Chạm để mở phiên.</string>
-    <string name="settings_whatsnew_entry_session_id_links_detail_1">Chạm ID của chất phụ để mở phiên đó bên trên phiên hiện tại; chọn Quay lại để trở về.</string>
+    <string name="settings_whatsnew_entry_session_id_links_detail_1">Chạm ID của tác nhân phụ để mở phiên đó bên trên phiên hiện tại; chọn Quay lại để trở về.</string>
     <string name="settings_whatsnew_entry_session_id_links_detail_2">Nhấn giữ để sao chép ID.</string>
     <string name="settings_whatsnew_entry_session_id_links_detail_3">ID mà máy chủ này không nhận ra sẽ hiển thị rút gọn.</string>
     <string name="settings_whatsnew_entry_session_id_links_example">Yêu cầu tác nhân nêu tên một phiên khác theo ID, rồi chạm vào tiêu đề.</string>
@@ -607,7 +593,7 @@
 
     <!-- 2026-10-23-04-voice-server-picker -->
     <string name="settings_whatsnew_entry_voice_server_picker_title">Chọn máy chủ giọng nói</string>
-    <string name="settings_whatsnew_entry_voice_server_picker_summary">Trong Cài đặt › Giọng nói › Nhà cung cấp giọng nói, chọn máy chủ đã lưu để thực hiện cuộc gọi, hoặc dùng tài khoản OpenAI riêng trên điện thoại này.</string>
+    <string name="settings_whatsnew_entry_voice_server_picker_summary">Trong Cài đặt › Giọng nói › Nhà cung cấp giọng nói, chọn máy chủ đã lưu dùng cho cuộc gọi hoặc tài khoản OpenAI của riêng bạn trên %1$s này.</string>
 
     <!-- 2026-10-24-01-living-orb-floats -->
     <string name="settings_whatsnew_entry_living_orb_floats_title">Quả cầu sống động nổi ở mọi nơi</string>
@@ -710,10 +696,6 @@
     <string name="settings_whatsnew_entry_first_pairing_ready_session_title">Phiên đầu tiên sẵn sàng</string>
     <string name="settings_whatsnew_entry_first_pairing_ready_session_summary">Ghép cặp máy tính đầu tiên giờ sẽ mở phiên mới trong dự án gần nhất, kèm vài câu hỏi để thử và một lần chạm để xác nhận đã kết nối. Khi mới cài ứng dụng, mục Có gì mới cũng được đánh dấu đã đọc.</string>
 
-    <!-- 2026-10-28-02-welcome-preview -->
-    <string name="settings_whatsnew_entry_welcome_preview_title">Xem trước màn chào mừng</string>
-    <string name="settings_whatsnew_entry_welcome_preview_summary">Màn chào mừng mới khi mở lần đầu cho thấy OpenCode làm việc trên máy tính xách tay và được điều hướng bằng điện thoại, rồi ghép cặp chỉ trong một bước. Bật Xem trước màn chào mừng trong Cài đặt › Thực nghiệm › Ngăn điều hướng rồi chạm Hiện màn chào mừng để xem; đóng lại sẽ đưa bạn về màn trước.</string>
-
     <!-- 2026-10-29-01-composer-text-selection -->
     <string name="settings_whatsnew_entry_composer_text_selection_title">Chọn văn bản trong ô soạn thảo</string>
     <string name="settings_whatsnew_entry_composer_text_selection_summary">Kéo tay nắm vùng chọn hoặc kính lúp trong bản nháp không còn làm ẩn bàn phím hay kéo ô soạn thảo lên xuống.</string>
@@ -730,17 +712,9 @@
     <string name="settings_whatsnew_entry_wisp_orb_title">Quả cầu giọng nói giờ là Wisp</string>
     <string name="settings_whatsnew_entry_wisp_orb_summary">Quả cầu cuộc gọi giờ mang diện mạo Wisp: một thấu kính phủ lên các chấm sáng được thắp lên bởi giọng nói của cả hai bên, cùng các trạng thái Wisp khi kết nối, lắng nghe, làm việc, nói và chờ bạn. Đây là kiểu quả cầu duy nhất, nên các kiểu cũ và cài đặt Quả cầu đã được bỏ.</string>
 
-    <!-- 2026-10-31-01-encrypted-notification-previews -->
-    <string name="settings_whatsnew_entry_encrypted_notification_previews_title">Bản xem trước thông báo được mã hóa</string>
-    <string name="settings_whatsnew_entry_encrypted_notification_previews_summary">Với plugin thông báo đã cập nhật và kết nối HTTPS, máy chủ sẽ mã hóa tiêu đề và tin nhắn riêng cho thiết bị này. Nếu không mở được bản xem trước, thông báo chỉ hiện “Hoạt động mới”.</string>
-
     <!-- 2026-10-31-02-move-session-folder-gone -->
     <string name="settings_whatsnew_entry_move_session_folder_gone_title">Phiên vẫn còn khi thư mục đã mất</string>
     <string name="settings_whatsnew_entry_move_session_folder_gone_summary">Khi thư mục của phiên không còn, chẳng hạn không gian làm việc đã bị xóa, lần gửi thất bại sẽ đề xuất chuyển phiên sang thư mục dự án rồi gửi lại.</string>
-
-    <!-- 2026-10-31-03-notification-plugin-setup -->
-    <string name="settings_whatsnew_entry_notification_plugin_setup_title">Thiết lập thông báo với OpenCode</string>
-    <string name="settings_whatsnew_entry_notification_plugin_setup_summary">Trong Cài đặt → Thông báo, chạm Thiết lập với OpenCode để xem lại lời nhắc cài plugin thông báo còn thiếu.</string>
 
     <!-- 2026-11-01-01-call-card-takes-over -->
     <string name="settings_whatsnew_entry_call_card_takes_over_title">Thẻ cuộc gọi chiếm phần cuối màn hình</string>
@@ -868,14 +842,14 @@
     <string name="settings_whatsnew_entry_server_addresses_title">Kết nối máy chủ ổn định hơn</string>
     <string name="settings_whatsnew_entry_server_addresses_summary">OpenCode thử đồng thời mọi địa chỉ của máy chủ và dùng địa chỉ phản hồi đầu tiên, nên có thể kết nối lại khi bạn rời nhà mà không cần tắt rồi bật VPN.</string>
     <string name="settings_whatsnew_entry_server_addresses_detail_1">Địa chỉ từng hoạt động trên mạng nhà bạn không còn được ưu tiên thử ở mọi nơi khác.</string>
-    <string name="settings_whatsnew_entry_server_addresses_detail_2">Mất kết nối thoáng qua, mở khóa điện thoại hay kéo bảng Cài đặt nhanh xuống không còn làm nháy thông báo. Đang kết nối lại hiện sau vài giây, còn Ngoại tuyến hiện sau khoảng 12 giây, hoặc 4 giây nếu điện thoại không có mạng.</string>
+    <string name="settings_whatsnew_entry_server_addresses_detail_2">Mất kết nối thoáng qua, mở khóa %1$s của bạn hoặc kéo Cài đặt nhanh xuống không còn nháy biểu ngữ nữa. Trạng thái Đang kết nối lại hiện sau vài giây, còn Ngoại tuyến sau khoảng 12 giây, hoặc 4 giây khi %1$s của bạn không có mạng.</string>
     <string name="settings_whatsnew_entry_server_addresses_example">Khi đang mở phiên trên máy chủ đã ghép cặp qua Tailscale, hãy tắt Wi-Fi và tiếp tục làm việc</string>
 
     <!-- 2026-11-07-01-server-voice -->
     <string name="settings_whatsnew_entry_server_voice_title">Gọi bằng khóa trên máy chủ</string>
-    <string name="settings_whatsnew_entry_server_voice_summary">Giọng nói qua máy chủ nay được bật cho mọi người, không còn công tắc. Cuộc gọi có thể dùng khóa trên máy chủ OpenCode, nên điện thoại này không cần khóa OpenAI riêng.</string>
-    <string name="settings_whatsnew_entry_server_voice_detail_1">Khi bật Tự động chọn, cuộc gọi ưu tiên máy chủ bạn đang dùng, rồi đến khóa OpenAI trên điện thoại này, sau đó là máy chủ đã lưu khác đang sẵn sàng.</string>
-    <string name="settings_whatsnew_entry_server_voice_detail_2">Nếu cả điện thoại này và máy chủ đều có khóa OpenAI, cuộc gọi nay sẽ dùng khóa của máy chủ. Để tiếp tục dùng khóa trên điện thoại, mở Tài khoản OpenAI của bạn trong Nhà cung cấp giọng nói và chạm Dùng cho cuộc gọi.</string>
+    <string name="settings_whatsnew_entry_server_voice_summary">Giọng nói qua máy chủ hiện đã bật cho mọi người, không cần công tắc. Cuộc gọi có thể dùng khóa từ máy chủ OpenCode của bạn, nên %1$s này không cần khóa OpenAI riêng.</string>
+    <string name="settings_whatsnew_entry_server_voice_detail_1">Khi bật Chọn tự động, cuộc gọi sẽ dùng máy chủ hiện tại, sau đó đến khóa OpenAI của bạn trên %1$s này, rồi đến máy chủ đã lưu khác đang sẵn sàng.</string>
+    <string name="settings_whatsnew_entry_server_voice_detail_2">Nếu cả %1$s này và máy chủ của bạn đều có khóa OpenAI, cuộc gọi giờ sẽ dùng khóa của máy chủ. Để tiếp tục dùng khóa của bạn, hãy mở Tài khoản OpenAI của bạn trong Nhà cung cấp giọng nói rồi chạm Dùng cho cuộc gọi.</string>
     <string name="settings_whatsnew_entry_server_voice_detail_3">Gemini Live nay cũng là một nhà cung cấp trên các máy chủ có khóa Gemini.</string>
     <string name="settings_whatsnew_entry_server_voice_detail_4">Nếu không thể bắt đầu cuộc gọi, ứng dụng sẽ nêu lý do và hiện nút để khắc phục.</string>
     <string name="settings_whatsnew_entry_server_voice_example">Mở Cài đặt › Giọng nói và chạm Nhà cung cấp giọng nói</string>
@@ -934,5 +908,9 @@
 
     <!-- 2026-11-19-01-background-scripts -->
     <string name="settings_whatsnew_entry_background_scripts_title">Script trong tác vụ nền</string>
-    <string name="settings_whatsnew_entry_background_scripts_summary">Script được tác nhân chuyển sang chạy nền sẽ hiện cạnh chất phụ và shell. Chất phụ vẫn nằm trong danh sách khi hình ảnh, video hoặc script của nó còn đang chạy. Bạn có thể dừng script hoặc chất phụ ngay từ danh sách.</string>
+    <string name="settings_whatsnew_entry_background_scripts_summary">Script được tác nhân chuyển sang chạy nền sẽ hiện cạnh tác nhân phụ và shell. Tác nhân phụ vẫn nằm trong danh sách khi hình ảnh, video hoặc script của nó còn đang chạy. Bạn có thể dừng script hoặc tác nhân phụ ngay từ danh sách.</string>
+
+    <!-- 2026-12-01-01-resonance-onboarding -->
+    <string name="settings_whatsnew_entry_resonance_onboarding_title">Màn hình ghép cặp mới</string>
+    <string name="settings_whatsnew_entry_resonance_onboarding_summary">Thiết lập điện thoại mới giờ bắt đầu bằng Ghép cặp với máy tính của bạn: các bước cho ứng dụng desktop hoặc CLI, sau đó quét mã, dán liên kết hoặc thêm máy chủ thủ công, trên lớp nền phản hồi theo ngón tay bạn.</string>
 </resources>

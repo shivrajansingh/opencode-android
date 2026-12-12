@@ -100,6 +100,7 @@
 
     <!-- Message menus -->
     <string name="transcript_message_select">เลือก</string>
+    <string name="transcript_goal_label">เป้าหมาย</string>
     <string name="transcript_pending_send_now">ส่งตอนนี้</string>
     <string name="transcript_pending_move_to_queue">ย้ายไปเข้าคิว</string>
     <string name="transcript_message_revert_to_here">รีเซ็ตไปยังจุดนี้</string>
@@ -130,6 +131,11 @@
     <string name="transcript_tool_search">ค้นหา %1$s</string>
     <string name="transcript_tool_search_quoted">ค้นหา “%1$s”</string>
     <string name="transcript_tool_group_updates">การอัปเดต</string>
+    <string name="transcript_thought">ความคิด</string>
+    <string name="transcript_thinking">กำลังคิด</string>
+    <plurals name="transcript_thought_count">
+        <item quantity="other">%1$d ความคิด</item>
+    </plurals>
     <plurals name="transcript_tool_group_used">
         <item quantity="other">ใช้เครื่องมือ %1$d รายการ</item>
     </plurals>

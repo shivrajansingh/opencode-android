@@ -163,6 +163,7 @@
     <string name="composer_autocomplete_skill">Вештина</string>
     <string name="composer_autocomplete_subagent">Субагенс</string>
     <string name="composer_autocomplete_command">Наредба</string>
+    <string name="composer_autocomplete_btw">Постави споредно прашање</string>
     <string name="composer_autocomplete_no_matches">Нема совпаѓања за „%1$s“</string>
     <string name="composer_autocomplete_skill_description">Вештина, %1$s</string>
     <string name="composer_autocomplete_subagent_description">Субагенс, %1$s</string>
@@ -187,8 +188,6 @@
     <!-- File attachments -->
     <string name="composer_file_uploading_description">Се поставува, %1$s</string>
     <!-- Diff preview -->
-    <string name="composer_diff_added_description">Додадено: %1$s</string>
-    <string name="composer_diff_removed_description">Отстранет: %1$s</string>
     <!-- Request dock -->
     <string name="composer_request_dismiss_failed">Не успеа отфрлањето на барањето</string>
     <string name="composer_request_answer_failed">Не успеа испраќањето на одговорот</string>

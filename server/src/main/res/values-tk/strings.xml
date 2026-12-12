@@ -40,7 +40,6 @@
     <string name="server_run_error_rate_limit">Talap ýygylygynyň çägine ýetildi</string>
     <string name="server_run_error_quota">Ulanyş çägine ýetildi</string>
     <string name="server_run_error_auth">Üpjün ediji açaryny ret etdi</string>
-    <string name="server_run_error_context_overflow">Sessiýa bu model üçin gaty uzyn</string>
     <string name="server_run_error_invalid_request">Üpjün ediji talaby ret etdi</string>
     <string name="server_run_error_overloaded">Modeliň ýüki aşa köp</string>
     <string name="server_run_error_internal">Üpjün edijide mesele ýüze çykdy</string>
@@ -50,6 +49,14 @@
     <string name="server_run_error_unavailable">Bu model elýeterli däl</string>
     <string name="server_run_error_unsupported_operation">Bu model muny edip bilmeýär</string>
     <string name="server_run_error_tool_execution">Gural şowsuz boldy we iş togtady</string>
+    <string name="server_run_error_free_limit">Bu günki mugt habarlaryňyzy ulanyp gutardyňyz.</string>
+    <string name="server_run_error_free_limit_reset">Bu günki mugt habarlaryňyzy ulanyp gutardyňyz. Täzelenýän wagty: %1$s.</string>
+    <string name="server_run_error_go_limit">OpenCode Go ulanyş çägiňize ýetdiňiz.</string>
+    <string name="server_run_error_go_limit_reset">OpenCode Go ulanyş çägiňize ýetdiňiz. Täzelenýän wagty: %1$s.</string>
+    <string name="server_run_error_budget_limit">Workspace býudjetine ýetildi · tölegli modeller täzelenýänçä sägindirildi · mugt modeller henizem işleýär</string>
+    <string name="server_run_error_budget_limit_reset">Workspace býudjetine ýetildi · tölegli modeller täzelenýänçä (%1$s) sägindirildi · mugt modeller henizem işleýär</string>
+    <string name="server_run_error_model_budget_limit">Model býudjetine ýetildi · bu model täzelenýänçä sägindirildi</string>
+    <string name="server_run_error_model_budget_limit_reset">Model býudjetine ýetildi · bu model täzelenýänçä (%1$s) sägindirildi</string>
     <string name="server_run_error_other">Ýalňyşlyk sebäpli iş togtady</string>
     <string name="server_run_retry_in_seconds">%1$s · %2$d s soň gaýtadan synanyşylar</string>
     <string name="server_run_retry_now">%1$s · gaýtadan synanyşmak</string>
@@ -107,7 +114,6 @@
     <!-- LiveConnection.kt -->
     <string name="server_error_pairing_expired">Bu jübütleme kodunyň möhleti gutardy ýa-da ol eýýäm ulanyldy. `opencode pair --remote` buýrugyny täzeden işlediň.</string>
     <string name="server_error_pairing_unsupported">Bu serwer jübütleme baglanyşyklaryny goldamaýar. Kompýuteriňizdäki OpenCode programmasyny täzeläň ýa-da serweri el bilen giriziň.</string>
-    <string name="server_error_notification_previews_need_https">Şifrlenen bildiriş deslapky synlary üçin HTTPS serwer baglanyşygy gerek.</string>
 
     <!-- LiveEvents.kt, LiveTransport.kt, LiveFiles.kt, MediaReferenceFetch.kt, SharedEvents.kt -->
     <string name="server_error_invalid_url">Dogry HTTP ýa-da HTTPS serwer URL salgysyny giriziň.</string>
@@ -115,6 +121,7 @@
     <string name="server_error_http_status">Serwer HTTP %1$d gaýtardy.</string>
     <string name="server_error_event_stream_http">Wakalar akymy HTTP %1$d gaýtardy.</string>
     <string name="server_error_event_stream_oversized_frame">Wakalar akymy aşa uly maglumat bölegini iberdi.</string>
+    <string name="server_error_response_too_large">Serweriň jogaby bu enjam üçin gaty uly.</string>
     <string name="server_error_event_stream_ended">Wakalar akymy tamamlandy.</string>
     <string name="server_error_event_stream_server_failure">Wakalar akymy serwer näsazlygyny habar berdi.</string>
     <string name="server_tool_failed">Gural şowsuz boldy</string>
@@ -123,7 +130,6 @@
     <!-- LiveFamily.kt, LiveSessions.kt, OpenCodeReadCache.kt -->
     <string name="server_error_load_projects_and_sessions">Taslamalary we sessiýalary ýükläp bolmady</string>
     <string name="server_error_load_session_family">Sessiýa toparyny ýükläp bolmady</string>
-    <string name="server_error_update_session">Sessiýany täzeläp bolmady</string>
     <string name="server_error_load_session_ancestry">Işjeň sessiýanyň gelip çykyş zynjyryny ýükläp bolmady</string>
 
     <!-- LiveRequests.kt: a question settled elsewhere -->

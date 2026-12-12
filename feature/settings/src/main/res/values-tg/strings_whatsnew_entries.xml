@@ -27,7 +27,7 @@
     <string name="settings_whatsnew_entry_pair_from_anywhere_title">Аз ҳар ҷо ҷуфт кунед</string>
     <string name="settings_whatsnew_entry_pair_from_anywhere_summary">Дар компютер opencode pair --remote ро иҷро кунед, то аз ҳар шабака, бе Wi-Fi-и муштарак ё Tailscale пайваст шавед.</string>
     <string name="settings_whatsnew_entry_pair_from_anywhere_detail_1">Рамзи нишоншударо скан кунед ё истиноди баровардашударо часбонед.</string>
-    <string name="settings_whatsnew_entry_pair_from_anywhere_example">opencode pair --remote ро иҷро кунед, сипас серверро дар телефон илова кунед</string>
+    <string name="settings_whatsnew_entry_pair_from_anywhere_example">Фармони «opencode pair --remote»-ро иҷро кунед, сипас серверро дар %1$s-и худ илова кунед</string>
 
     <!-- 2026-10-08-04-drawer-peek -->
     <string name="settings_whatsnew_entry_drawer_peek_title">Вақти фаъоли сессияҳо</string>
@@ -65,18 +65,11 @@
     <string name="settings_whatsnew_entry_math_and_diagrams_example">Нақшаи ҷараёни фиристодани паёмро дархост кунед</string>
     <string name="settings_whatsnew_entry_math_and_diagrams_prompt">Нақшаи ҷараёни фиристодани паёмро кашед</string>
 
-    <!-- 2026-10-09-04-always-notify -->
-    <string name="settings_whatsnew_entry_always_notify_title">Огоҳӣ пас аз анҷом</string>
-    <string name="settings_whatsnew_entry_always_notify_summary">Вақте сессияи дар ин ҷо оғозкардаатон корро анҷом медиҳад, огоҳӣ бо хулосаи кӯтоҳи натиҷа мегиред.</string>
-    <string name="settings_whatsnew_entry_always_notify_detail_1">Дар панели сессия «Ҳамеша огоҳ кунед»-ро фаъол кунед, то аз ҳар ҷавоб, ҳатто ба дархостҳои аз компютер оғозшуда, огоҳ шавед.</string>
-    <string name="settings_whatsnew_entry_always_notify_detail_2">Барои кушодани сессия огоҳии онро ламс кунед.</string>
-    <string name="settings_whatsnew_entry_always_notify_example">Паём фиристед, сипас телефонро қулф кунед</string>
-
     <!-- 2026-10-09-05-server-switcher -->
     <string name="settings_whatsnew_entry_server_switcher_title">Иваз кардани сервер</string>
     <string name="settings_whatsnew_entry_server_switcher_summary">Номи сервери ҷорӣ сарлавҳаи менюи паҳлуист. Онро ламс кунед, то ба сервери дигар гузаред ё сервер илова кунед.</string>
     <string name="settings_whatsnew_entry_server_switcher_detail_1">Дар танзимотҳо пайвастшавӣ бо набзи зинда ва вақти рафтуомади дархост дар паҳлуи номи сервер нишон дода мешавад.</string>
-    <string name="settings_whatsnew_entry_server_switcher_detail_2">Номи серверро иваз кунед; ин ном танҳо дар ҳамин телефон истифода мешавад.</string>
+    <string name="settings_whatsnew_entry_server_switcher_detail_2">Номи серверро иваз кунед; ин ном танҳо дар ҳамин %1$s истифода мешавад.</string>
     <string name="settings_whatsnew_entry_server_switcher_example">Менюи паҳлуиро кушоед, номи серверро ламс кунед ва компютери дигаратонро илова кунед</string>
 
     <!-- 2026-10-10-01-share-opened-files -->
@@ -178,13 +171,6 @@
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_3">«Давом додан дар OpenCode» сессияро мекушояд ва чизи мубодилакардаатонро дар майдони паём мегузорад.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_4">Агар фиристода нашавад, «Баъдтар фиристед» онро ҳангоми боз кушодани барнома мефиристад.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_example">Акси экранро ба OpenCode мубодила кунед, саволе нависед ва «Фиристодан»-ро ламс кунед</string>
-
-    <!-- 2026-10-12-08-app-icon-badge -->
-    <string name="settings_whatsnew_entry_app_icon_badge_title">Ҳисобкунак дар нишонаи барнома</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_summary">Нишонаи барнома шумораи сессияҳои нохонда ё мунтазири шуморо нишон медиҳад — ҳамон ададе, ки дар «Бохабар шудан» аст.</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_detail_1">Сессияҳои бе огоҳӣ ҳисоб намешаванд.</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_detail_2">Огоҳиҳо бояд фаъол бошанд.</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_example">Сессияро мунтазири ҷавоби савол гузоред ва ба экрани асосӣ равед</string>
 
     <!-- 2026-10-12-09-drawer-keeps-keyboard -->
     <string name="settings_whatsnew_entry_drawer_keeps_keyboard_title">Клавиатура бо менюи паҳлуӣ мелағжад</string>
@@ -607,7 +593,7 @@
 
     <!-- 2026-10-23-04-voice-server-picker -->
     <string name="settings_whatsnew_entry_voice_server_picker_title">Сервери овозро интихоб кунед</string>
-    <string name="settings_whatsnew_entry_voice_server_picker_summary">Дар Танзимотҳо › Овоз › Таъминкунандаи овоз интихоб кунед, ки зангҳо тавассути кадом сервери захирашуда ё ҳисоби шахсии OpenAI дар ин телефон гузаранд.</string>
+    <string name="settings_whatsnew_entry_voice_server_picker_summary">Дар Танзимотҳо › Овоз › Таъминкунандаи овоз интихоб кунед, ки зангҳои шумо тавассути кадом сервери захирашуда гузаранд, ё ҳисоби OpenAI-и худро дар ин %1$s истифода баред.</string>
 
     <!-- 2026-10-24-01-living-orb-floats -->
     <string name="settings_whatsnew_entry_living_orb_floats_title">Нишонаи гирди зинда дар ҳама ҷо</string>
@@ -710,10 +696,6 @@
     <string name="settings_whatsnew_entry_first_pairing_ready_session_title">Сессияи аввали омода</string>
     <string name="settings_whatsnew_entry_first_pairing_ready_session_summary">Ҷуфт кардани компютери аввал акнун дар лоиҳаи охирини он сессияи навро бо чанд саволи намунавӣ мекушояд. Бо як ламс пайвастшавиро тасдиқ мекунед. Пас аз насби нав «Чӣ нав аст» низ аллакай хондашуда ҳисоб мешавад.</string>
 
-    <!-- 2026-10-28-02-welcome-preview -->
-    <string name="settings_whatsnew_entry_welcome_preview_title">Пешнамоиши хушомадгӯӣ</string>
-    <string name="settings_whatsnew_entry_welcome_preview_summary">Хушомадгӯии нави оғози аввал кори OpenCode-ро дар ноутбук бо идора аз телефон нишон медиҳад, сипас дар як қадам ҷуфт мекунад. Дар Танзимотҳо › Озмоишӣ › Менюи паҳлуӣ «Пешнамоиши хушомадгӯӣ»-ро фаъол карда, «Намоиши хушомадгӯӣ»-ро ламс кунед. Бо бастани он ба ҷои пешина бармегардед.</string>
-
     <!-- 2026-10-29-01-composer-text-selection -->
     <string name="settings_whatsnew_entry_composer_text_selection_title">Интихоби матн дар майдони паём</string>
     <string name="settings_whatsnew_entry_composer_text_selection_summary">Кашидани дастакҳои интихоби матн ё заррабин дар пешнавис дигар клавиатураро намепӯшонад ва майдони паёмро боло ё поён намекашад.</string>
@@ -730,17 +712,9 @@
     <string name="settings_whatsnew_entry_wisp_orb_title">Нишонаи гирди овозӣ акнун Wisp аст</string>
     <string name="settings_whatsnew_entry_wisp_orb_summary">Нишонаи гирди занг акнун намуди Wisp дорад: линзаи шишагӣ болои нуқтаҳои дурахшон, ки бо ҳар ду овоз равшан мешаванд. Ҳолатҳои Wisp пайвастшавӣ, гӯш кардан, кор, сухан гуфтан ва интизори шуморо нишон медиҳанд. Танҳо ҳамин услуб мондааст, бинобар ин услубҳои пешина ва танзимоти нишонаи гирд бардошта шуданд.</string>
 
-    <!-- 2026-10-31-01-encrypted-notification-previews -->
-    <string name="settings_whatsnew_entry_encrypted_notification_previews_title">Пешнамоишҳои рамзгузоришудаи огоҳиҳо</string>
-    <string name="settings_whatsnew_entry_encrypted_notification_previews_summary">Бо плагини навшудаи огоҳиҳо ва пайвастшавии HTTPS сервер сарлавҳа ва паёмро барои ин дастгоҳ рамзгузорӣ мекунад. Агар пешнамоиш кушода нашавад, огоҳӣ танҳо «Фаъолияти нав» мегӯяд.</string>
-
     <!-- 2026-10-31-02-move-session-folder-gone -->
     <string name="settings_whatsnew_entry_move_session_folder_gone_title">Сессияҳо бе папка ҳам мемонанд</string>
     <string name="settings_whatsnew_entry_move_session_folder_gone_summary">Агар папкаи сессия дигар набошад, масалан фазои корӣ нест шуда бошад, пас аз фиристодани ноком барнома кӯчонидани сессияро ба папкаи лоиҳааш пешниҳод карда, паёмро дубора мефиристад.</string>
-
-    <!-- 2026-10-31-03-notification-plugin-setup -->
-    <string name="settings_whatsnew_entry_notification_plugin_setup_title">Танзими огоҳиҳо бо OpenCode</string>
-    <string name="settings_whatsnew_entry_notification_plugin_setup_summary">Дар Танзимотҳо → Огоҳиҳо «Бо OpenCode танзим кунед»-ро ламс кунед, то промпти насби плагини мавҷуднабудаи огоҳиҳоро баррасӣ кунед.</string>
 
     <!-- 2026-11-01-01-call-card-takes-over -->
     <string name="settings_whatsnew_entry_call_card_takes_over_title">Корти занг қисми поёнро мегирад</string>
@@ -868,14 +842,14 @@
     <string name="settings_whatsnew_entry_server_addresses_title">Пайвастшавии устувортар ба сервер</string>
     <string name="settings_whatsnew_entry_server_addresses_summary">OpenCode ҳамаи суроғаҳои серверро якбора месанҷад ва онеро истифода мебарад, ки аввал ҷавоб медиҳад. Ҳамин тавр, ҳангоми аз хона баромадан бе хомӯшу фаъол кардани VPN дубора пайваст мешавад.</string>
     <string name="settings_whatsnew_entry_server_addresses_detail_1">Суроғае, ки дар шабакаи хонагии шумо кор мекард, дигар дар ҳама ҷой аввал санҷида намешавад.</string>
-    <string name="settings_whatsnew_entry_server_addresses_detail_2">Қатъи кӯтоҳи пайвастшавӣ, кушодани қулфи телефон ё поён кашидани танзимоти зуд дигар баннерро як лаҳза нишон намедиҳад. «Аз нав пайваст мешавад» пас аз чанд сония ва «Офлайн» тақрибан пас аз 12 сония пайдо мешавад; агар телефон шабака надошта бошад, пас аз 4 сония.</string>
+    <string name="settings_whatsnew_entry_server_addresses_detail_2">Ҳангоми қатъшавии кӯтоҳ, аз қулф кушодани %1$s-и шумо ё поён кашидани Танзимоти зуд дигар баннер якбора пайдо намешавад. «Аз нав пайваст шуда истодааст» пас аз чанд сония ва «Офлайн» тақрибан пас аз 12 сония — ё агар дар %1$s-и шумо шабака набошад, пас аз 4 сония пайдо мешавад.</string>
     <string name="settings_whatsnew_entry_server_addresses_example">Дар сервери тавассути Tailscale ҷуфтшуда сессияро кушода, Wi-Fi-ро хомӯш кунед ва корро идома диҳед</string>
 
     <!-- 2026-11-07-01-server-voice -->
     <string name="settings_whatsnew_entry_server_voice_title">Зангҳо бо калидҳои сервери шумо</string>
-    <string name="settings_whatsnew_entry_server_voice_summary">«Овози сервер» акнун барои ҳама фаъол аст ва калид надорад. Зангҳо метавонанд калидҳои сервери OpenCode-и шуморо истифода баранд, то ба ин телефон калиди алоҳидаи OpenAI лозим нашавад.</string>
-    <string name="settings_whatsnew_entry_server_voice_detail_1">Бо фаъол будани «Интихоби худкор», зангҳо аввал сервери ҷориро, баъд калиди OpenAI-и ин телефонро ва сипас сервери дигари захирашудаву омодаро истифода мебаранд.</string>
-    <string name="settings_whatsnew_entry_server_voice_detail_2">Агар ҳам ин телефон ва ҳам сервери шумо калиди OpenAI дошта бошанд, зангҳо акнун калиди серверро истифода мебаранд. Барои истифодаи калиди худ, дар «Таъминкунандаи овоз» бахши «Ҳисоби OpenAI-и шумо»-ро кушоед ва «Барои зангҳо истифода баред»-ро ламс кунед.</string>
+    <string name="settings_whatsnew_entry_server_voice_summary">Овози сервер ҳоло барои ҳама бе ягон тугмача фаъол аст. Зангҳо метавонанд калидҳои сервери OpenCode-и шуморо истифода баранд, бинобар ин ба ин %1$s калиди OpenAI-и худаш лозим нест.</string>
+    <string name="settings_whatsnew_entry_server_voice_detail_1">Вақте «Интихоби худкор» фаъол аст, зангҳо аввал сервери ҷориро, сипас калиди OpenAI-и шуморо дар ин %1$s ва баъд сервери захирашудаи дигареро, ки омода аст, истифода мебаранд.</string>
+    <string name="settings_whatsnew_entry_server_voice_detail_2">Агар ҳам ин %1$s ва ҳам сервери шумо калиди OpenAI дошта бошанд, зангҳо ҳоло калиди серверро истифода мебаранд. Барои идома додани истифодаи калиди худ, дар Таъминкунандаи овоз «Ҳисоби OpenAI-и шумо»-ро кушоед ва «Барои зангҳо истифода баред»-ро ламс кунед.</string>
     <string name="settings_whatsnew_entry_server_voice_detail_3">Gemini Live ҳам акнун дар серверҳои дорои калиди Gemini ҳамчун таъминкунанда дастрас аст.</string>
     <string name="settings_whatsnew_entry_server_voice_detail_4">Агар занг оғоз нашавад, сабабаш ва тугмаи ҳалли мушкил нишон дода мешаванд.</string>
     <string name="settings_whatsnew_entry_server_voice_example">Танзимотҳо › Овоз-ро кушоед ва «Таъминкунандаи овоз»-ро ламс кунед</string>
@@ -935,4 +909,8 @@
     <!-- 2026-11-19-01-background-scripts -->
     <string name="settings_whatsnew_entry_background_scripts_title">Скриптҳо дар корҳои пасзамина</string>
     <string name="settings_whatsnew_entry_background_scripts_summary">Скриптҳое, ки агент ба пасзамина мегузаронад, дар паҳлуи зер-агентҳо ва Shell-ҳо нишон дода мешаванд. Зер-агент то анҷоми коркарди тасвирҳо, видеоҳо ё иҷрои скриптҳояш дар рӯйхат мемонад. Ҳар кадомро аз рӯйхат қатъ кунед.</string>
+
+    <!-- 2026-12-01-01-resonance-onboarding -->
+    <string name="settings_whatsnew_entry_resonance_onboarding_title">Экранҳои нави ҷуфткунӣ</string>
+    <string name="settings_whatsnew_entry_resonance_onboarding_summary">Танзими телефони нав ҳоло аз «Бо компютери худ ҷуфт кунед» оғоз мешавад: қадамҳо барои барномаи десктоп ё CLI, сипас скан кардани рамз, часбондани пайванд ё дастӣ илова кардани сервер — дар рӯи майдоне, ки ба ламси ангушти шумо посух медиҳад.</string>
 </resources>

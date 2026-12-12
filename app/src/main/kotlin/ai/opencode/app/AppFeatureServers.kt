@@ -9,7 +9,7 @@ import ai.opencode.core.store.Reduced
 import ai.opencode.feature.system.SessionDirectory
 import ai.opencode.feature.composer.ComposerPersistence
 import ai.opencode.feature.system.SystemIntegrationClient
-import ai.opencode.feature.system.notifications.AppIconBadgeClient
+import ai.opencode.feature.system.notifications.PushSetting
 import ai.opencode.feature.system.notifications.SessionNotificationsClient
 import ai.opencode.feature.system.share.ShareInboxClient
 import ai.opencode.server.OpenCodeServer
@@ -35,10 +35,12 @@ internal fun AppFeature.selectServer(
     state: AppFeature.State,
     preservingPending: Boolean = false,
     keepingHome: Boolean = false,
+    pairing: PairingArrival? = null,
 ): Reduced<AppFeature.State, AppFeature.Action> = connect(
     state.copy(isScanningPairingCode = false, isEditingServer = false, editingSavedServer = null).load(server),
     preservingPending = preservingPending,
     keepingHome = keepingHome,
+    pairing = pairing,
 )
 
 /** The form opens over Home; Home stays until the edit connects. */
@@ -46,11 +48,6 @@ internal fun editServer(server: OpenCodeServer, state: AppFeature.State): AppFea
     val saved = state.knownServers.firstOrNull { it.persistenceID == server.persistenceID } ?: server
     return state.copy(editingSavedServer = saved, manualEntryDraft = null, isEditingServer = true).load(saved)
 }
-
-/** The server in use isn't offered for removal; switch away first. */
-internal fun confirmRemoval(server: OpenCodeServer, state: AppFeature.State): Effect<AppFeature.Action> =
-    if (state.home?.server?.persistenceID == server.persistenceID) Effect.none()
-    else Effect.send(AppFeature.Action.ServerDeleted(server))
 
 /** Pairing's own screen: scan a code, or paste the link `opencode pair` prints. */
 internal fun beginScanningPairingCode(state: AppFeature.State): AppFeature.State =
@@ -108,8 +105,11 @@ internal fun cancelConnection(
     ),
 )
 
+/** Removing the server in use leaves Home for the saved servers, or the welcome screen when none is left. */
 internal fun serverDeleted(state: AppFeature.State, server: OpenCodeServer): Reduced<AppFeature.State, AppFeature.Action> {
     var next = state
+    val wasInUse = next.homeServer?.persistenceID == server.persistenceID
+    if (wasInUse) next = next.withoutHome()
     if (next.returnServer?.persistenceID == server.persistenceID) next = next.copy(returnServer = null)
     val wasEditingServer = next.editingSavedServer?.persistenceID == server.persistenceID
     if (wasEditingServer) next = next.copy(editingSavedServer = null, isEditingServer = false)
@@ -119,18 +119,21 @@ internal fun serverDeleted(state: AppFeature.State, server: OpenCodeServer): Red
     discardStagedFiles(next.pendingShares.filter { it.handoff.serverID == server.persistenceID })
     next = next.copy(pendingShares = next.pendingShares.filterNot { it.handoff.serverID == server.persistenceID })
     dependency(ShareInboxClient).removeTargets(server.persistenceID)
-    val forgotten = forgetIdentity(server.persistenceID, next)
-    next = forgotten.state
-    if (wasEditingServer || next.connectingServerID == server.id) {
+    val sessionNotifications = dependency(SessionNotificationsClient)
+    val forgotten = Effect.concatenate(
+        Effect.run<AppFeature.Action> { sessionNotifications.setSetting(server, PushSetting(isOn = false)) },
+        forgetIdentity(server.persistenceID, next).effect,
+    )
+    if (wasInUse || wasEditingServer || next.connectingServerID == server.id) {
         val cancelled = cancelConnection(next)
-        return Reduced(cancelled.state, Effect.merge(cancelled.effect, forgotten.effect))
+        return Reduced(cancelled.state, Effect.merge(cancelled.effect, forgotten))
     }
-    return forgotten
+    return Reduced(next, forgotten)
 }
 
 /**
- * Forgets what the system, notifications, the icon's badge and the composer keep for a server
- * identity that is no longer saved.
+ * Forgets what the system, notifications and the composer keep for a server identity that is no
+ * longer saved.
  */
 internal fun forgetIdentity(persistenceID: String, state: AppFeature.State): Reduced<AppFeature.State, AppFeature.Action> {
     dependency(ComposerPersistence).removeServer(persistenceID)
@@ -138,12 +141,5 @@ internal fun forgetIdentity(persistenceID: String, state: AppFeature.State): Red
     if (transcripts.value.entries.any { it.serverID == persistenceID }) transcripts.update { it.removeEntries(persistenceID) }
     dependency(SystemIntegrationClient).removeServer(SessionDirectory.serverKey(persistenceID))
     val sessionNotifications = dependency(SessionNotificationsClient)
-    val appIconBadge = dependency(AppIconBadgeClient)
-    return Reduced(
-        state,
-        Effect.run {
-            sessionNotifications.forget(persistenceID)
-            appIconBadge.forget(persistenceID)
-        },
-    )
+    return Reduced(state, Effect.run { sessionNotifications.forget(persistenceID) })
 }

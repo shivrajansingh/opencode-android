@@ -7,6 +7,8 @@
 
     <!-- Appearance › Themes -->
     <string name="settings_themes_title">테마</string>
+    <string name="settings_themes_search_placeholder">테마 검색</string>
+    <string name="settings_themes_no_matches">일치하는 테마 없음</string>
     <string name="settings_themes_preview_description">대화 기록 미리보기</string>
     <string name="settings_themes_preview_user_message">세션 화면을 개선해 줘. 발견한 문제와 변경 사항을 설명해 줘.</string>
     <string name="settings_themes_preview_reply">%1$s에서 레이아웃 문제를 찾았어요. 대화 기록과 입력창이 화면 높이를 나눠 쓰므로, 키보드를 띄워 보면 문제를 확인하기 좋아요.</string>
@@ -49,29 +51,40 @@
 
     <!-- Notifications -->
     <string name="settings_notifications_title">알림</string>
-    <string name="settings_notifications_device_header">이 %1$s</string>
-    <string name="settings_notifications_device_footer">알림은 아무것도 저장하지 않는 중계 서버를 거쳐요. 이 %1$s에서 시작한 세션만 이 기기로 알림을 보내요.</string>
-    <string name="settings_notifications_allow">알림 허용</string>
+    <string name="settings_notifications_notify_about">알림 항목</string>
+    <string name="settings_notifications_level_all">모든 것</string>
+    <string name="settings_notifications_level_attention">확인이 필요할 때만</string>
+    <string name="settings_notifications_off_footer">세션이 완료되거나, 질문이 있거나, 권한이 필요할 때 알림을 받아요.</string>
+    <string name="settings_notifications_blocked_footer">Android 설정에서 OpenCode 알림이 꺼져 있어요.</string>
+    <string name="settings_notifications_unsupported_footer">이 서버는 알림을 지원하지 않아요. 컴퓨터에서 OpenCode를 업데이트해 주세요.</string>
     <string name="settings_notifications_open_android_settings">Android 설정 열기</string>
-    <string name="settings_notifications_turn_on">알림 켜기</string>
-    <string name="settings_notifications_server_header">서버</string>
-    <string name="settings_notifications_set_up_footer">OpenCode에 플러그인 설치를 요청하는 세션을 열어요. 요청을 보낸 뒤 다시 확인해 주세요.</string>
-    <string name="settings_notifications_plugin_needed_footer">서버에 OpenCode notify 플러그인이 필요해요.</string>
-    <string name="settings_notifications_notify_plugin">알림 플러그인</string>
-    <string name="settings_notifications_plugin_installed">설치됨</string>
-    <string name="settings_notifications_plugin_not_running">실행 중 아님</string>
-    <string name="settings_notifications_plugin_not_installed">설치 안 됨</string>
-    <string name="settings_notifications_plugin_check_failed">상태를 확인할 수 없어요</string>
-    <string name="settings_notifications_set_up">OpenCode로 설정</string>
-    <string name="settings_notifications_check_again">다시 확인</string>
 
     <!-- Sessions -->
     <string name="settings_sessions_title">세션</string>
     <string name="settings_sessions_composer_header">입력창</string>
     <string name="settings_sessions_return_key_sends">엔터 키로 보내기</string>
+    <string name="settings_sessions_dictation">음성 입력</string>
+    <string name="settings_sessions_transcript_header">대화 기록</string>
+    <string name="settings_sessions_verbosity">상세 수준</string>
+    <string name="settings_sessions_verbosity_low">낮음</string>
+    <string name="settings_sessions_verbosity_medium">보통</string>
+    <string name="settings_sessions_verbosity_high">높음</string>
+    <string name="settings_sessions_verbosity_low_summary">도구 호출이 한 줄로 접혀요.</string>
+    <string name="settings_sessions_verbosity_medium_summary">각 도구 호출이 한 줄씩 표시돼요.</string>
+    <string name="settings_sessions_verbosity_high_summary">셸 명령어, 편집, 생각의 세부 정보도 표시돼요.</string>
+    <string name="settings_sessions_show_thinking">생각 과정 표시</string>
     <string name="settings_sessions_new_sessions_header">새 세션</string>
     <string name="settings_sessions_server_default">서버 기본값</string>
     <string name="settings_sessions_default_agent">기본 에이전트</string>
+    <string name="settings_sessions_list_header">세션 목록</string>
+    <string name="settings_sessions_group_by">그룹화 기준</string>
+    <string name="settings_sessions_open_sessions">열린 세션</string>
+    <string name="settings_sessions_open_sessions_footer">열린 세션은 내가 연 세션을 닫을 때까지 목록 맨 위에 유지해요.</string>
+    <string name="settings_sessions_servers_header">세션을 표시할 서버</string>
+    <string name="settings_sessions_servers_footer">세션 목록에 다른 서버의 세션도 표시돼요. 세션을 열면 해당 서버로 전환돼요.</string>
+    <plurals name="settings_sessions_servers_show_all">
+        <item quantity="other">서버 %1$d개 모두 표시</item>
+    </plurals>
 
     <!-- Shared values -->
     <string name="settings_value_on">켜기</string>
@@ -124,6 +137,7 @@
     <!-- Voice › API Key -->
     <string name="settings_voice_account_title">내 OpenAI 계정</string>
     <string name="settings_voice_account_place">이 휴대폰에서</string>
+    <string name="settings_voice_account_place_tablet">이 태블릿에서</string>
     <string name="settings_voice_account_key_footer">통화에 서버 대신 내 OpenAI 계정을 사용해요.</string>
     <string name="settings_voice_account_use_for_calls">통화에 사용</string>
 

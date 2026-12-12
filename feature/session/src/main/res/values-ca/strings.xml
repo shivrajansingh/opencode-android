@@ -8,6 +8,26 @@
     <string name="session_background_work_expanded_description">Desplegat</string>
     <string name="session_background_work_open_subagent_label">Obre la sessió del subagent</string>
     <string name="session_background_work_show_shell_label">Mostra la sortida de l\'intèrpret d\'ordres</string>
+    <!-- Goal capsule and panel -->
+    <string name="session_goal_show_label">Mostra l\'objectiu</string>
+    <string name="session_goal_following">Seguint l\'objectiu</string>
+    <string name="session_goal_paused">Objectiu en pausa</string>
+    <string name="session_goal_reached">Objectiu assolit</string>
+    <string name="session_goal_pause">Pausa</string>
+    <string name="session_goal_resume">Reprèn</string>
+    <string name="session_goal_clear">Neteja</string>
+    <string name="session_goal_command_failed">No s\'ha pogut actualitzar l\'objectiu</string>
+    <string name="session_btw_show_label">Mostra les preguntes a part</string>
+    <string name="session_btw_summary">Preguntes a part</string>
+    <string name="session_btw_summary_answering">Responent una pregunta a part</string>
+    <string name="session_btw_summary_unread">Nova resposta a una pregunta a part</string>
+    <string name="session_btw_summary_failed">No s\'ha pogut respondre una pregunta a part</string>
+    <string name="session_btw_show_answer">Mostra la resposta</string>
+    <string name="session_btw_answering">Responent</string>
+    <string name="session_btw_failed">No s\'ha pogut respondre aquesta pregunta</string>
+    <string name="session_btw_empty">El model ha respost sense cap text.</string>
+    <string name="session_btw_copy">Copia la resposta</string>
+    <string name="session_btw_forget">Oblida aquesta pregunta</string>
     <!-- The session's images and videos, paged in the full-screen viewer -->
     <string name="session_visual_attached_image">Imatge adjunta</string>
     <string name="session_visual_tool_image">Imatge de l\'eina</string>
@@ -71,9 +91,6 @@
     <string name="session_sheet_cost">Cost</string>
     <string name="session_sheet_media">Multimèdia</string>
     <string name="session_sheet_media_value">Fitxers i enllaços</string>
-    <string name="session_always_notify">Notifica sempre</string>
-    <string name="session_always_notify_message_phone">Notifica en aquest mòbil quan s\'acabi una resposta, encara que no l\'hagis demanat des d\'aquí.</string>
-    <string name="session_always_notify_message_tablet">Notifica en aquesta tauleta quan s\'acabi una resposta, encara que no l\'hagis demanat des d\'aquí.</string>
     <string name="session_delete_session">Suprimeix la sessió</string>
     <string name="session_rename_placeholder">Títol</string>
     <string name="session_auto_rename">Canvia el nom automàticament</string>
@@ -266,9 +283,6 @@
     <string name="session_sheet_fork_failed_title">No s\'ha pogut bifurcar la sessió</string>
     <string name="session_sheet_save_export_failed">No s\'ha pogut desar l\'exportació</string>
     <string name="session_sheet_export_failed_title">No s\'ha pogut exportar la sessió</string>
-    <string name="session_sheet_notifications_off_message">Activa primer les notificacions a Configuració.</string>
-    <string name="session_sheet_always_notify_on_failed_title">No s\'ha pogut activar «Notifica sempre»</string>
-    <string name="session_sheet_always_notify_off_failed_title">No s\'ha pogut desactivar «Notifica sempre»</string>
 
     <!-- Attachments -->
     <string name="session_attachment_files_unsupported">El servidor no admet fitxers</string>

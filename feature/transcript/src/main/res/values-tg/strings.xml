@@ -102,6 +102,7 @@
 
     <!-- Message menus -->
     <string name="transcript_message_select">Интихоб кунед</string>
+    <string name="transcript_goal_label">Ҳадаф</string>
     <string name="transcript_pending_send_now">Ҳозир фиристед</string>
     <string name="transcript_pending_move_to_queue">Ба навбат гузаронед</string>
     <string name="transcript_message_revert_to_here">Баргардонидани паём</string>
@@ -132,6 +133,12 @@
     <string name="transcript_tool_search">ҷустуҷӯи %1$s</string>
     <string name="transcript_tool_search_quoted">ҷустуҷӯи «%1$s»</string>
     <string name="transcript_tool_group_updates">Навсозиҳо</string>
+    <string name="transcript_thought">Андеша</string>
+    <string name="transcript_thinking">Андешаронӣ</string>
+    <plurals name="transcript_thought_count">
+        <item quantity="one">%1$d андеша</item>
+        <item quantity="other">%1$d андеша</item>
+    </plurals>
     <plurals name="transcript_tool_group_used">
         <item quantity="one">%1$d абзор истифода шуд</item>
         <item quantity="other">%1$d абзор истифода шуд</item>

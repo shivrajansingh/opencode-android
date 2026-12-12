@@ -111,9 +111,8 @@ import kotlinx.coroutines.delay
  *
  * During Catch Up the same card, with the same composed session ([content] is movable content),
  * insets into [CatchUpStack] above [chrome], and morphs back out onto the session or the open
- * drawer (`SessionDrawerController.updateCatchUp`). A window at least
- * [SidebarMetrics.minimumWindowWidth] wide shows [drawer] as a sidebar beside the card instead
- * ([sidebarShown] non-null), and only Catch Up's card swipes remain.
+ * drawer (`SessionDrawerController.updateCatchUp`). A window large enough for [SidebarMetrics]
+ * shows [drawer] as a sidebar beside the card instead ([sidebarShown] non-null), and only Catch Up's card swipes remain.
  *
  * @param isPresented whether the phone's drawer is open (Home's `isSessionDrawerPresented`);
  *   [onPresentationChanged] writes a drag's or tap's decision back.

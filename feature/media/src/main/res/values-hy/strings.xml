@@ -193,4 +193,11 @@
     <string name="media_mermaid_type_radar">Ռադարային դիագրամ</string>
     <string name="media_mermaid_type_treemap">Ծառաձև քարտեզ</string>
     <string name="media_viewer_page_counter">%1$d / %2$d</string>
+    <string name="media_diff_added_description">Ավելացված է՝ %1$s</string>
+    <string name="media_diff_removed_description">Հեռացված է՝ %1$s</string>
+
+    <!-- MCP App: a view an MCP server's tool draws under its call in the transcript. %1$s is the MCP server's name -->
+    <string name="media_mcp_app_title">%1$s հավելված</string>
+    <string name="media_mcp_app_loading">Հավելվածը բեռնվում է</string>
+    <string name="media_mcp_app_failed">Չհաջողվեց ցուցադրել %1$s հավելվածը</string>
 </resources>

@@ -27,7 +27,7 @@
     <string name="settings_whatsnew_entry_pair_from_anywhere_title">จับคู่ได้จากทุกที่</string>
     <string name="settings_whatsnew_entry_pair_from_anywhere_summary">เรียกใช้ opencode pair --remote บนคอมพิวเตอร์เพื่อเชื่อมต่อจากทุกเครือข่าย ไม่ต้องใช้ Wi-Fi เดียวกันหรือ Tailscale</string>
     <string name="settings_whatsnew_entry_pair_from_anywhere_detail_1">สแกนรหัสที่แสดง หรือวางลิงก์ที่ได้</string>
-    <string name="settings_whatsnew_entry_pair_from_anywhere_example">เรียกใช้ opencode pair --remote แล้วเพิ่มเซิร์ฟเวอร์บนมือถือ</string>
+    <string name="settings_whatsnew_entry_pair_from_anywhere_example">เรียกใช้ opencode pair --remote แล้วเพิ่มเซิร์ฟเวอร์บน%1$sของคุณ</string>
 
     <!-- 2026-10-08-04-drawer-peek -->
     <string name="settings_whatsnew_entry_drawer_peek_title">เวลาที่เซสชันทำงานล่าสุด</string>
@@ -65,18 +65,11 @@
     <string name="settings_whatsnew_entry_math_and_diagrams_example">ลองขอผังงานแสดงขั้นตอนการส่งข้อความ</string>
     <string name="settings_whatsnew_entry_math_and_diagrams_prompt">วาดผังงานแสดงขั้นตอนการส่งข้อความ</string>
 
-    <!-- 2026-10-09-04-always-notify -->
-    <string name="settings_whatsnew_entry_always_notify_title">แจ้งเตือนเมื่อเสร็จ</string>
-    <string name="settings_whatsnew_entry_always_notify_summary">รับการแจ้งเตือนเมื่อเซสชันที่คุณเริ่มจากที่นี่ทำงานเสร็จ พร้อมสรุปสั้น ๆ ว่าทำอะไรไปบ้าง</string>
-    <string name="settings_whatsnew_entry_always_notify_detail_1">เปิดแจ้งเตือนเสมอในแผงเซสชัน เพื่อรับการแจ้งเตือนทุกคำตอบ แม้จะเริ่มจากคอมพิวเตอร์</string>
-    <string name="settings_whatsnew_entry_always_notify_detail_2">แตะการแจ้งเตือนเพื่อเปิดเซสชันนั้น</string>
-    <string name="settings_whatsnew_entry_always_notify_example">ส่งข้อความ แล้วล็อกมือถือ</string>
-
     <!-- 2026-10-09-05-server-switcher -->
     <string name="settings_whatsnew_entry_server_switcher_title">สลับเซิร์ฟเวอร์</string>
     <string name="settings_whatsnew_entry_server_switcher_summary">ชื่อเซิร์ฟเวอร์ที่ใช้อยู่แสดงเป็นหัวข้อแถบด้านข้าง แตะเพื่อสลับไปเซิร์ฟเวอร์อื่นหรือเพิ่มเซิร์ฟเวอร์</string>
     <string name="settings_whatsnew_entry_server_switcher_detail_1">การตั้งค่าแสดงการเชื่อมต่อเป็นจังหวะชีพจรแบบสด พร้อมเวลารับส่งไปกลับข้างชื่อเซิร์ฟเวอร์</string>
-    <string name="settings_whatsnew_entry_server_switcher_detail_2">เปลี่ยนชื่อเซิร์ฟเวอร์ได้ โดยชื่อนี้จะใช้บนมือถือเครื่องนี้เท่านั้น</string>
+    <string name="settings_whatsnew_entry_server_switcher_detail_2">เปลี่ยนชื่อเซิร์ฟเวอร์ได้ โดยชื่อนี้จะใช้เฉพาะบน%1$sเครื่องนี้เท่านั้น</string>
     <string name="settings_whatsnew_entry_server_switcher_example">เปิดแถบด้านข้าง แตะชื่อเซิร์ฟเวอร์ แล้วเพิ่มคอมพิวเตอร์อีกเครื่อง</string>
 
     <!-- 2026-10-10-01-share-opened-files -->
@@ -178,13 +171,6 @@
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_3">ดำเนินการต่อใน OpenCode จะเปิดเซสชันพร้อมสิ่งที่คุณแชร์ในช่องข้อความ</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_4">หากส่งไม่ได้ ส่งภายหลังจะส่งให้เมื่อคุณเปิดแอปครั้งถัดไป</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_example">แชร์ภาพหน้าจอไปยัง OpenCode พิมพ์คำถาม แล้วแตะส่ง</string>
-
-    <!-- 2026-10-12-08-app-icon-badge -->
-    <string name="settings_whatsnew_entry_app_icon_badge_title">ตัวเลขบนไอคอนแอป</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_summary">ไอคอนแอปแสดงจำนวนเซสชันที่ยังไม่อ่านหรือรอคุณอยู่ เป็นจำนวนเดียวกับในติดตามอัปเดต</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_detail_1">ไม่นับเซสชันที่ปิดเสียงแล้ว</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_detail_2">ต้องเปิดการแจ้งเตือนก่อน</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_example">ปล่อยให้เซสชันรอคำตอบจากคุณ แล้วไปที่หน้าจอหลัก</string>
 
     <!-- 2026-10-12-09-drawer-keeps-keyboard -->
     <string name="settings_whatsnew_entry_drawer_keeps_keyboard_title">คีย์บอร์ดเลื่อนตามแถบด้านข้าง</string>
@@ -607,7 +593,7 @@
 
     <!-- 2026-10-23-04-voice-server-picker -->
     <string name="settings_whatsnew_entry_voice_server_picker_title">เลือกเซิร์ฟเวอร์เสียง</string>
-    <string name="settings_whatsnew_entry_voice_server_picker_summary">ใน การตั้งค่า › เสียง › ผู้ให้บริการเสียง เลือกให้การโทรผ่านเซิร์ฟเวอร์ที่บันทึกไว้ หรือใช้บัญชี OpenAI ของคุณบนมือถือเครื่องนี้</string>
+    <string name="settings_whatsnew_entry_voice_server_picker_summary">ในการตั้งค่า › เสียง › ผู้ให้บริการเสียง เลือกได้ว่าจะให้การโทรผ่านเซิร์ฟเวอร์ที่บันทึกไว้เครื่องไหน หรือใช้บัญชี OpenAI ของคุณเองบน%1$sเครื่องนี้</string>
 
     <!-- 2026-10-24-01-living-orb-floats -->
     <string name="settings_whatsnew_entry_living_orb_floats_title">ลูกแก้วมีชีวิตลอยได้ทุกหน้า</string>
@@ -710,10 +696,6 @@
     <string name="settings_whatsnew_entry_first_pairing_ready_session_title">เซสชันแรกพร้อมใช้</string>
     <string name="settings_whatsnew_entry_first_pairing_ready_session_summary">เมื่อจับคู่คอมพิวเตอร์เครื่องแรก จะเปิดเซสชันใหม่ในโปรเจกต์ล่าสุดของเครื่องนั้น พร้อมคำถามให้ลอง และแตะเพื่อยืนยันว่าเชื่อมต่อแล้ว เมื่อติดตั้งใหม่ มีอะไรใหม่จะถูกทำเครื่องหมายว่าอ่านแล้วด้วย</string>
 
-    <!-- 2026-10-28-02-welcome-preview -->
-    <string name="settings_whatsnew_entry_welcome_preview_title">ดูตัวอย่างหน้าต้อนรับ</string>
-    <string name="settings_whatsnew_entry_welcome_preview_summary">หน้าต้อนรับครั้งแรกแบบใหม่แสดง OpenCode ทำงานบนแล็ปท็อปโดยมีมือถือคอยชี้นำ แล้วจับคู่ได้ในขั้นตอนเดียว เปิดดูตัวอย่างหน้าต้อนรับใน การตั้งค่า › การทดลอง › แถบด้านข้าง แล้วแตะแสดงหน้าต้อนรับเพื่อดู ปิดแล้วจะกลับมาที่เดิม</string>
-
     <!-- 2026-10-29-01-composer-text-selection -->
     <string name="settings_whatsnew_entry_composer_text_selection_title">เลือกข้อความในช่องเขียนข้อความ</string>
     <string name="settings_whatsnew_entry_composer_text_selection_summary">การลากจุดจับข้อความที่เลือกหรือแว่นขยายในฉบับร่างจะไม่ซ่อนแป้นพิมพ์หรือดึงช่องเขียนข้อความขึ้นลงอีกต่อไป</string>
@@ -730,17 +712,9 @@
     <string name="settings_whatsnew_entry_wisp_orb_title">ลูกแก้วเสียงเปลี่ยนเป็น Wisp แล้ว</string>
     <string name="settings_whatsnew_entry_wisp_orb_summary">ลูกแก้วการโทรใช้รูปลักษณ์ของ Wisp แล้ว: เลนส์แก้วเหนือจุดเรืองแสงที่สว่างตามเสียงของทั้งสองฝ่าย พร้อมอารมณ์ของ Wisp ขณะเชื่อมต่อ ฟัง ทำงาน พูด และรอคุณ นี่เป็นรูปแบบลูกแก้วเพียงแบบเดียว จึงนำรูปแบบเก่าและการตั้งค่าลูกแก้วออกแล้ว</string>
 
-    <!-- 2026-10-31-01-encrypted-notification-previews -->
-    <string name="settings_whatsnew_entry_encrypted_notification_previews_title">เข้ารหัสตัวอย่างการแจ้งเตือน</string>
-    <string name="settings_whatsnew_entry_encrypted_notification_previews_summary">เมื่อใช้ปลั๊กอินการแจ้งเตือนที่อัปเดตแล้วและเชื่อมต่อผ่าน HTTPS เซิร์ฟเวอร์จะเข้ารหัสชื่อและข้อความสำหรับอุปกรณ์นี้ หากเปิดตัวอย่างไม่ได้ การแจ้งเตือนจะแสดงเพียง “มีกิจกรรมใหม่”</string>
-
     <!-- 2026-10-31-02-move-session-folder-gone -->
     <string name="settings_whatsnew_entry_move_session_folder_gone_title">โฟลเดอร์หาย เซสชันยังอยู่</string>
     <string name="settings_whatsnew_entry_move_session_folder_gone_summary">เมื่อโฟลเดอร์ของเซสชันหายไป เช่น พื้นที่ทำงานถูกลบ หากส่งไม่สำเร็จ แอปจะเสนอให้ย้ายเซสชันไปยังโฟลเดอร์ของโปรเจกต์แล้วส่งอีกครั้ง</string>
-
-    <!-- 2026-10-31-03-notification-plugin-setup -->
-    <string name="settings_whatsnew_entry_notification_plugin_setup_title">ตั้งค่าการแจ้งเตือนด้วย OpenCode</string>
-    <string name="settings_whatsnew_entry_notification_plugin_setup_summary">ใน การตั้งค่า → การแจ้งเตือน แตะตั้งค่าด้วย OpenCode เพื่อตรวจสอบพรอมต์ที่จะติดตั้งปลั๊กอินการแจ้งเตือนที่ยังไม่มี</string>
 
     <!-- 2026-11-01-01-call-card-takes-over -->
     <string name="settings_whatsnew_entry_call_card_takes_over_title">การ์ดการโทรเต็มพื้นที่ด้านล่าง</string>
@@ -868,14 +842,14 @@
     <string name="settings_whatsnew_entry_server_addresses_title">เชื่อมต่อเซิร์ฟเวอร์ได้เสถียรขึ้น</string>
     <string name="settings_whatsnew_entry_server_addresses_summary">OpenCode จะลองทุกที่อยู่ของเซิร์ฟเวอร์พร้อมกัน แล้วใช้ที่อยู่ที่ตอบก่อน จึงเชื่อมต่อใหม่ได้เมื่อคุณออกจากบ้าน โดยไม่ต้องปิดแล้วเปิด VPN</string>
     <string name="settings_whatsnew_entry_server_addresses_detail_1">ที่อยู่ที่เคยใช้ได้บนเครือข่ายที่บ้านจะไม่ถูกลองก่อนเสมอเมื่ออยู่ที่อื่นอีกแล้ว</string>
-    <string name="settings_whatsnew_entry_server_addresses_detail_2">การหลุดชั่วครู่ ปลดล็อกมือถือ หรือดึงแผงการตั้งค่าด่วนลงมา จะไม่ทำให้แบนเนอร์กะพริบอีก สถานะกำลังเชื่อมต่อใหม่จะแสดงหลังผ่านไปไม่กี่วินาที และออฟไลน์หลังประมาณ 12 วินาที หรือ 4 วินาทีหากมือถือไม่มีเครือข่าย</string>
+    <string name="settings_whatsnew_entry_server_addresses_detail_2">การเชื่อมต่อหลุดชั่วครู่ การปลดล็อก%1$sของคุณ หรือการดึงการตั้งค่าด่วนลงมา จะไม่แสดงแบนเนอร์กะพริบขึ้นมาอีก สถานะ “กำลังเชื่อมต่อใหม่” จะแสดงหลังผ่านไปไม่กี่วินาที และ “ออฟไลน์” หลังประมาณ 12 วินาที หรือ 4 วินาทีเมื่อ%1$sของคุณไม่มีเครือข่าย</string>
     <string name="settings_whatsnew_entry_server_addresses_example">เปิดเซสชันบนเซิร์ฟเวอร์ที่จับคู่ผ่าน Tailscale แล้วปิด Wi-Fi และทำงานต่อได้เลย</string>
 
     <!-- 2026-11-07-01-server-voice -->
     <string name="settings_whatsnew_entry_server_voice_title">โทรด้วยคีย์ของเซิร์ฟเวอร์</string>
-    <string name="settings_whatsnew_entry_server_voice_summary">การโทรผ่านเซิร์ฟเวอร์เปิดให้ทุกคนใช้แล้วโดยไม่มีสวิตช์ การโทรใช้คีย์ของเซิร์ฟเวอร์ OpenCode ได้ มือถือเครื่องนี้จึงไม่ต้องมีคีย์ OpenAI ของตัวเอง</string>
-    <string name="settings_whatsnew_entry_server_voice_detail_1">เมื่อเปิดเลือกอัตโนมัติ การโทรจะใช้เซิร์ฟเวอร์ที่คุณใช้อยู่ก่อน ตามด้วยคีย์ OpenAI บนมือถือเครื่องนี้ แล้วจึงใช้เซิร์ฟเวอร์อื่นที่บันทึกไว้และพร้อมใช้งาน</string>
-    <string name="settings_whatsnew_entry_server_voice_detail_2">หากทั้งมือถือและเซิร์ฟเวอร์มีคีย์ OpenAI ตอนนี้การโทรจะใช้คีย์ของเซิร์ฟเวอร์ หากต้องการใช้คีย์บนมือถือต่อ ให้เปิดบัญชี OpenAI ของคุณในผู้ให้บริการเสียง แล้วแตะใช้สำหรับการโทร</string>
+    <string name="settings_whatsnew_entry_server_voice_summary">เสียงผ่านเซิร์ฟเวอร์เปิดใช้งานให้ทุกคนแล้วโดยไม่ต้องมีสวิตช์ การโทรใช้คีย์จากเซิร์ฟเวอร์ OpenCode ของคุณได้ %1$sเครื่องนี้จึงไม่ต้องมีคีย์ OpenAI ของตัวเอง</string>
+    <string name="settings_whatsnew_entry_server_voice_detail_1">เมื่อเปิด “เลือกอัตโนมัติ” การโทรจะใช้เซิร์ฟเวอร์ที่คุณใช้อยู่ก่อน จากนั้นใช้คีย์ OpenAI ของคุณบน%1$sเครื่องนี้ แล้วตามด้วยเซิร์ฟเวอร์อื่นที่บันทึกไว้และพร้อมใช้งาน</string>
+    <string name="settings_whatsnew_entry_server_voice_detail_2">หากทั้ง%1$sเครื่องนี้และเซิร์ฟเวอร์ของคุณมีคีย์ OpenAI ตอนนี้การโทรจะใช้ของเซิร์ฟเวอร์ หากต้องการใช้ของคุณต่อไป ให้เปิด “บัญชี OpenAI ของคุณ” ในผู้ให้บริการเสียง แล้วแตะ “ใช้สำหรับการโทร”</string>
     <string name="settings_whatsnew_entry_server_voice_detail_3">ตอนนี้เลือก Gemini Live เป็นผู้ให้บริการได้ด้วย บนเซิร์ฟเวอร์ที่มีคีย์สำหรับ Gemini</string>
     <string name="settings_whatsnew_entry_server_voice_detail_4">หากเริ่มโทรไม่ได้ จะแจ้งสาเหตุและแสดงปุ่มสำหรับแก้ไข</string>
     <string name="settings_whatsnew_entry_server_voice_example">เปิดการตั้งค่า › เสียง แล้วแตะผู้ให้บริการเสียง</string>
@@ -935,4 +909,8 @@
     <!-- 2026-11-19-01-background-scripts -->
     <string name="settings_whatsnew_entry_background_scripts_title">สคริปต์ในงานเบื้องหลัง</string>
     <string name="settings_whatsnew_entry_background_scripts_summary">สคริปต์ที่เอเจนต์ย้ายไปทำงานเบื้องหลังจะแสดงข้างตัวแทนย่อยและเชลล์ ตัวแทนย่อยจะยังอยู่ในรายการขณะที่งานรูปภาพ วิดีโอ หรือสคริปต์ของตัวเองยังทำงานอยู่ หยุดสคริปต์หรือตัวแทนย่อยได้จากรายการ</string>
+
+    <!-- 2026-12-01-01-resonance-onboarding -->
+    <string name="settings_whatsnew_entry_resonance_onboarding_title">หน้าจอจับคู่แบบใหม่</string>
+    <string name="settings_whatsnew_entry_resonance_onboarding_summary">ตอนนี้การตั้งค่ามือถือเครื่องใหม่จะเริ่มที่ “จับคู่กับคอมพิวเตอร์ของคุณ” มีขั้นตอนสำหรับแอปเดสก์ท็อปหรือ CLI จากนั้นสแกนรหัส วางลิงก์ หรือเพิ่มเซิร์ฟเวอร์เอง บนพื้นหลังที่ตอบสนองตามนิ้วของคุณ</string>
 </resources>

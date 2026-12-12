@@ -45,6 +45,12 @@
     <!-- Section headers, shortcut rows and list footer -->
     <string name="drawer_section_pinned">បានខ្ទាស់</string>
     <string name="drawer_section_recents">ថ្មីៗ</string>
+    <string name="drawer_section_open">កំពុងបើក</string>
+    <string name="drawer_section_today">ថ្ងៃនេះ</string>
+    <string name="drawer_section_older">ចាស់ជាង</string>
+    <string name="drawer_show_all">បង្ហាញទាំងអស់</string>
+    <string name="drawer_all_projects">គម្រោងទាំងអស់</string>
+    <string name="drawer_new_session_in_project">សម័យថ្មីក្នុង %1$s</string>
     <plurals name="drawer_catch_up_session_count">
         <item quantity="other">%1$d សម័យ</item>
     </plurals>
@@ -77,6 +83,8 @@
 
     <!-- Drawer button -->
     <string name="drawer_button_open_sessions_description">បើកសម័យ</string>
+    <string name="drawer_button_hide_sidebar_description">លាក់ផ្ទាំងចំហៀង</string>
+    <string name="drawer_button_show_sidebar_description">បង្ហាញផ្ទាំងចំហៀង</string>
     <string name="drawer_button_attention_state">មានសម័យត្រូវការការឆ្លើយតបពីអ្នក</string>
     <string name="drawer_button_unread_state">សម័យមិនទាន់អាន</string>
 
@@ -125,8 +133,6 @@
     <string name="drawer_row_unsent_sending_state">កំពុងផ្ញើ</string>
 
     <!-- Errors -->
-    <string name="drawer_notifications_request_error">មិនអាចស្នើសុំការអនុញ្ញាតបាន។ សូមព្យាយាមម្តងទៀត។</string>
-    <string name="drawer_notifications_open_settings_error">មិនអាចបើកការកំណត់បាន។ សូមបើកការកំណត់ Android ហើយជ្រើសរើស ការជូនដំណឹង → OpenCode។</string>
     <string name="drawer_delete_session_error">មិនអាចលុប “%1$s” បាន</string>
     <plurals name="drawer_delete_sessions_error">
         <item quantity="other">មិនអាចលុបសម័យ %1$d បាន</item>
@@ -159,4 +165,9 @@
     <!-- Appearance settings transcript preview -->
     <string name="drawer_appearance_preview_user_text">ជួយខ្ញុំកែលម្អអេក្រង់សម័យ។ បង្ហាញអ្វីដែលអ្នករកឃើញ និងពន្យល់ពីការផ្លាស់ប្តូរ។</string>
     <string name="drawer_appearance_preview_assistant_text">ខ្ញុំរកឃើញបញ្ហាប្លង់ក្នុង `SessionView.swift`។ កំណត់ត្រាសន្ទនា និងប្រអប់សរសេរចែកគ្នាប្រើកម្ពស់ដែលមាន ដូច្នេះការបើកក្តារចុចជួយសាកល្បងប្លង់ពេលទំហំមានកំណត់។</string>
+    <string name="drawer_appearance_preview_changes_heading">អ្វីដែលខ្ញុំនឹងកែប្រែ</string>
+    <string name="drawer_appearance_preview_change_composer">រក្សាប្រអប់សរសេរនៅពីលើក្តារចុច។</string>
+    <string name="drawer_appearance_preview_change_scroll">រក្សាទីតាំងរំកិលពេលអត្ថបទចូលមក។</string>
+    <string name="drawer_appearance_preview_change_tools">ធ្វើឱ្យ**ដំណើរការឧបករណ៍**ងាយមើល។</string>
+    <string name="drawer_notifications_change_error">មិនអាចផ្លាស់ប្តូរការជូនដំណឹងបានទេ។ សូមព្យាយាមម្តងទៀត។</string>
 </resources>

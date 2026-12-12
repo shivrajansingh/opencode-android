@@ -1,28 +1,28 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <!-- RunNotices.kt: background shell and subagent notices -->
-    <string name="server_notice_source_shell">Vỏ bọc</string>
-    <string name="server_notice_source_subagent">Chất phụ</string>
+    <string name="server_notice_source_shell">Shell</string>
+    <string name="server_notice_source_subagent">Tác nhân phụ</string>
     <string name="server_notice_heading_finished">%1$s đã hoàn tất</string>
     <string name="server_notice_heading_failed">%1$s thất bại</string>
     <string name="server_notice_heading_interrupted">%1$s bị gián đoạn</string>
     <plurals name="server_notice_count_shell_finished">
-        <item quantity="other">%1$d vỏ bọc đã hoàn tất</item>
+        <item quantity="other">%1$d shell đã hoàn tất</item>
     </plurals>
     <plurals name="server_notice_count_shell_failed">
-        <item quantity="other">%1$d vỏ bọc thất bại</item>
+        <item quantity="other">%1$d shell thất bại</item>
     </plurals>
     <plurals name="server_notice_count_shell_interrupted">
-        <item quantity="other">%1$d vỏ bọc bị gián đoạn</item>
+        <item quantity="other">%1$d shell bị gián đoạn</item>
     </plurals>
     <plurals name="server_notice_count_subagent_finished">
-        <item quantity="other">%1$d chất phụ đã hoàn tất</item>
+        <item quantity="other">%1$d tác nhân phụ đã hoàn tất</item>
     </plurals>
     <plurals name="server_notice_count_subagent_failed">
-        <item quantity="other">%1$d chất phụ thất bại</item>
+        <item quantity="other">%1$d tác nhân phụ thất bại</item>
     </plurals>
     <plurals name="server_notice_count_subagent_interrupted">
-        <item quantity="other">%1$d chất phụ bị gián đoạn</item>
+        <item quantity="other">%1$d tác nhân phụ bị gián đoạn</item>
     </plurals>
 
     <!-- RunNotices.kt: a run that ended early -->
@@ -34,7 +34,6 @@
     <string name="server_run_error_rate_limit">Đã đạt giới hạn tần suất</string>
     <string name="server_run_error_quota">Đã đạt giới hạn sử dụng</string>
     <string name="server_run_error_auth">Nhà cung cấp đã từ chối khóa API</string>
-    <string name="server_run_error_context_overflow">Phiên quá dài với mô hình này</string>
     <string name="server_run_error_invalid_request">Nhà cung cấp đã từ chối yêu cầu</string>
     <string name="server_run_error_overloaded">Mô hình đang quá tải</string>
     <string name="server_run_error_internal">Nhà cung cấp gặp sự cố</string>
@@ -44,6 +43,14 @@
     <string name="server_run_error_unavailable">Mô hình này không có sẵn</string>
     <string name="server_run_error_unsupported_operation">Mô hình này không làm được việc đó</string>
     <string name="server_run_error_tool_execution">Một công cụ bị lỗi khiến lượt chạy dừng lại</string>
+    <string name="server_run_error_free_limit">Bạn đã dùng hết tin nhắn miễn phí hôm nay.</string>
+    <string name="server_run_error_free_limit_reset">Bạn đã dùng hết tin nhắn miễn phí hôm nay. Đặt lại vào %1$s.</string>
+    <string name="server_run_error_go_limit">Bạn đã đạt giới hạn sử dụng OpenCode Go.</string>
+    <string name="server_run_error_go_limit_reset">Bạn đã đạt giới hạn sử dụng OpenCode Go. Đặt lại vào %1$s.</string>
+    <string name="server_run_error_budget_limit">Đã đạt ngân sách không gian làm việc · mô hình trả phí tạm dừng đến khi được đặt lại · mô hình miễn phí vẫn hoạt động</string>
+    <string name="server_run_error_budget_limit_reset">Đã đạt ngân sách không gian làm việc · mô hình trả phí tạm dừng đến %1$s · mô hình miễn phí vẫn hoạt động</string>
+    <string name="server_run_error_model_budget_limit">Đã đạt ngân sách mô hình · mô hình này tạm dừng đến khi được đặt lại</string>
+    <string name="server_run_error_model_budget_limit_reset">Đã đạt ngân sách mô hình · mô hình này tạm dừng đến %1$s</string>
     <string name="server_run_error_other">Lượt chạy đã dừng do lỗi</string>
     <string name="server_run_retry_in_seconds">%1$s · thử lại sau %2$d giây</string>
     <string name="server_run_retry_now">%1$s · thử lại</string>
@@ -61,8 +68,8 @@
     <string name="server_session_title_untitled">Phiên chưa đặt tên</string>
 
     <!-- OpenCodeToolCall.kt, LiveTranscript.kt -->
-    <string name="server_tool_shell">Vỏ bọc</string>
-    <string name="server_tool_shell_killed">Vỏ bọc đã bị buộc dừng</string>
+    <string name="server_tool_shell">Shell</string>
+    <string name="server_tool_shell_killed">Shell đã bị buộc dừng</string>
     <string name="server_tool_shell_exit_code">Lệnh đã thoát với mã %1$d</string>
     <string name="server_notice_session_update">Cập nhật phiên</string>
 
@@ -101,7 +108,6 @@
     <!-- LiveConnection.kt -->
     <string name="server_error_pairing_expired">Mã ghép cặp này đã hết hạn hoặc đã được dùng. Chạy lại `opencode pair --remote`.</string>
     <string name="server_error_pairing_unsupported">Máy chủ này không hỗ trợ liên kết ghép cặp. Hãy cập nhật OpenCode trên máy tính hoặc nhập máy chủ thủ công.</string>
-    <string name="server_error_notification_previews_need_https">Bản xem trước thông báo được mã hóa cần kết nối HTTPS tới máy chủ.</string>
 
     <!-- LiveEvents.kt, LiveTransport.kt, LiveFiles.kt, MediaReferenceFetch.kt, SharedEvents.kt -->
     <string name="server_error_invalid_url">Nhập URL máy chủ HTTP hoặc HTTPS hợp lệ.</string>
@@ -109,6 +115,7 @@
     <string name="server_error_http_status">Máy chủ trả về HTTP %1$d.</string>
     <string name="server_error_event_stream_http">Luồng sự kiện trả về HTTP %1$d.</string>
     <string name="server_error_event_stream_oversized_frame">Luồng sự kiện đã gửi một khung dữ liệu quá lớn.</string>
+    <string name="server_error_response_too_large">Phản hồi của máy chủ quá lớn đối với thiết bị này.</string>
     <string name="server_error_event_stream_ended">Luồng sự kiện đã kết thúc.</string>
     <string name="server_error_event_stream_server_failure">Luồng sự kiện đã báo lỗi máy chủ.</string>
     <string name="server_tool_failed">Công cụ thất bại</string>
@@ -117,7 +124,6 @@
     <!-- LiveFamily.kt, LiveSessions.kt, OpenCodeReadCache.kt -->
     <string name="server_error_load_projects_and_sessions">Không thể tải dự án và phiên</string>
     <string name="server_error_load_session_family">Không thể tải nhóm phiên liên quan</string>
-    <string name="server_error_update_session">Không thể cập nhật phiên</string>
     <string name="server_error_load_session_ancestry">Không thể tải các phiên cha của phiên đang hoạt động</string>
 
     <!-- LiveRequests.kt: a question settled elsewhere -->

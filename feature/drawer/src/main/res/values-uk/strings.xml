@@ -48,6 +48,12 @@
     <!-- Section headers, shortcut rows and list footer -->
     <string name="drawer_section_pinned">Закріплені</string>
     <string name="drawer_section_recents">Нещодавні</string>
+    <string name="drawer_section_open">Відкриті</string>
+    <string name="drawer_section_today">Сьогодні</string>
+    <string name="drawer_section_older">Раніше</string>
+    <string name="drawer_show_all">Показати всі</string>
+    <string name="drawer_all_projects">Усі проєкти</string>
+    <string name="drawer_new_session_in_project">Нова сесія в %1$s</string>
     <plurals name="drawer_catch_up_session_count">
         <item quantity="one">%1$d сесія</item>
         <item quantity="few">%1$d сесії</item>
@@ -89,6 +95,8 @@
 
     <!-- Drawer button -->
     <string name="drawer_button_open_sessions_description">Відкрити сесії</string>
+    <string name="drawer_button_hide_sidebar_description">Приховати бічну панель</string>
+    <string name="drawer_button_show_sidebar_description">Показати бічну панель</string>
     <string name="drawer_button_attention_state">У сесії потрібна ваша відповідь</string>
     <string name="drawer_button_unread_state">Непрочитані сесії</string>
 
@@ -137,8 +145,6 @@
     <string name="drawer_row_unsent_sending_state">Надсилання</string>
 
     <!-- Errors -->
-    <string name="drawer_notifications_request_error">Не вдалося запитати дозвіл. Спробуйте ще раз.</string>
-    <string name="drawer_notifications_open_settings_error">Не вдалося відкрити налаштування. Відкрийте налаштування Android і виберіть Сповіщення → OpenCode.</string>
     <string name="drawer_delete_session_error">Не вдалося видалити «%1$s»</string>
     <plurals name="drawer_delete_sessions_error">
         <item quantity="one">Не вдалося видалити %1$d сесію</item>
@@ -189,4 +195,9 @@
     <!-- Appearance settings transcript preview -->
     <string name="drawer_appearance_preview_user_text">Допоможи покращити екран сесії. Покажи, що знайдеш, і поясни зміни.</string>
     <string name="drawer_appearance_preview_assistant_text">Проблема з компонуванням знайшлася в `SessionView.swift`. Розшифровка й редактор повідомлень ділять доступну висоту, тож клавіатура добре допомагає перевірити поведінку за браку місця.</string>
+    <string name="drawer_appearance_preview_changes_heading">Що б я змінив</string>
+    <string name="drawer_appearance_preview_change_composer">Тримати редактор над клавіатурою.</string>
+    <string name="drawer_appearance_preview_change_scroll">Зберігати позицію прокрутки, поки надходить текст.</string>
+    <string name="drawer_appearance_preview_change_tools">Зробити **перебіг роботи інструментів** зручним для перегляду.</string>
+    <string name="drawer_notifications_change_error">Не вдалося змінити налаштування сповіщень. Спробуйте ще раз.</string>
 </resources>

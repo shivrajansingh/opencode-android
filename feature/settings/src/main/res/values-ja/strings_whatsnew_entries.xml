@@ -27,7 +27,7 @@
     <string name="settings_whatsnew_entry_pair_from_anywhere_title">どこからでもペアリング</string>
     <string name="settings_whatsnew_entry_pair_from_anywhere_summary">パソコンでopencode pair --remoteを実行すれば、同じWi-FiやTailscaleを使わず、どのネットワークからでも接続できます。</string>
     <string name="settings_whatsnew_entry_pair_from_anywhere_detail_1">表示されたコードをスキャンするか、出力されたリンクを貼り付けます。</string>
-    <string name="settings_whatsnew_entry_pair_from_anywhere_example">opencode pair --remoteを実行し、スマホでサーバーを追加</string>
+    <string name="settings_whatsnew_entry_pair_from_anywhere_example">opencode pair --remote を実行し、%1$sでサーバーを追加</string>
 
     <!-- 2026-10-08-04-drawer-peek -->
     <string name="settings_whatsnew_entry_drawer_peek_title">セッションの最終活動時刻</string>
@@ -65,18 +65,11 @@
     <string name="settings_whatsnew_entry_math_and_diagrams_example">メッセージ送信の流れをフローチャートにするよう頼む</string>
     <string name="settings_whatsnew_entry_math_and_diagrams_prompt">メッセージ送信の流れをフローチャートにして</string>
 
-    <!-- 2026-10-09-04-always-notify -->
-    <string name="settings_whatsnew_entry_always_notify_title">完了時に通知</string>
-    <string name="settings_whatsnew_entry_always_notify_summary">このアプリで開始したセッションの作業が終わると、結果の短い要約とともに通知が届きます。</string>
-    <string name="settings_whatsnew_entry_always_notify_detail_1">セッションの設定パネルで「常に通知」をオンにすると、パソコンから開始したものも含め、すべての応答が通知されます。</string>
-    <string name="settings_whatsnew_entry_always_notify_detail_2">通知をタップすると、そのセッションが開きます。</string>
-    <string name="settings_whatsnew_entry_always_notify_example">メッセージを送信してスマホをロック</string>
-
     <!-- 2026-10-09-05-server-switcher -->
     <string name="settings_whatsnew_entry_server_switcher_title">サーバーを切り替え</string>
     <string name="settings_whatsnew_entry_server_switcher_summary">接続中のサーバー名がドロワーのタイトルに表示されます。タップして別のサーバーに切り替えたり、追加したりできます。</string>
     <string name="settings_whatsnew_entry_server_switcher_detail_1">設定では接続状態がリアルタイムの波形で表示され、サーバー名の横に往復の通信時間が表示されます。</string>
-    <string name="settings_whatsnew_entry_server_switcher_detail_2">サーバー名を変更できます。変更した名前はこのスマホでのみ使われます。</string>
+    <string name="settings_whatsnew_entry_server_switcher_detail_2">サーバー名を変更できます。その名前はこの%1$sでのみ使われます。</string>
     <string name="settings_whatsnew_entry_server_switcher_example">ドロワーを開き、サーバー名をタップして別のパソコンを追加</string>
 
     <!-- 2026-10-10-01-share-opened-files -->
@@ -178,13 +171,6 @@
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_3">「OpenCodeで続行」でセッションを開くと、共有した内容がメッセージ欄に入ります。</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_4">送信できない場合は「後で送信」を選ぶと、次にアプリを開いたときに送信します。</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_example">スクリーンショットをOpenCodeに共有し、質問を入力して「送信」をタップ</string>
-
-    <!-- 2026-10-12-08-app-icon-badge -->
-    <string name="settings_whatsnew_entry_app_icon_badge_title">アプリアイコンのバッジ</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_summary">未読や回答待ちのセッション数をアプリアイコンに表示します。「未読を確認」と同じ件数です。</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_detail_1">ミュート中のセッションは数えません。</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_detail_2">通知をオンにする必要があります。</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_example">セッションを質問への回答待ちにして、ホーム画面に戻る</string>
 
     <!-- 2026-10-12-09-drawer-keeps-keyboard -->
     <string name="settings_whatsnew_entry_drawer_keeps_keyboard_title">ドロワーと一緒に動くキーボード</string>
@@ -607,7 +593,7 @@
 
     <!-- 2026-10-23-04-voice-server-picker -->
     <string name="settings_whatsnew_entry_voice_server_picker_title">音声サーバーを選択</string>
-    <string name="settings_whatsnew_entry_voice_server_picker_summary">設定 › 声 › 音声プロバイダーで、通話に使う保存済みサーバー、またはこのスマホの自分のOpenAIアカウントを選べます。</string>
+    <string name="settings_whatsnew_entry_voice_server_picker_summary">「設定 › 声 › 音声プロバイダー」で、通話に使う保存済みサーバーか、この%1$sの自分のOpenAIアカウントを選択できます。</string>
 
     <!-- 2026-10-24-01-living-orb-floats -->
     <string name="settings_whatsnew_entry_living_orb_floats_title">どの画面にも浮かぶオーブ</string>
@@ -710,10 +696,6 @@
     <string name="settings_whatsnew_entry_first_pairing_ready_session_title">最初のセッションをすぐに開始</string>
     <string name="settings_whatsnew_entry_first_pairing_ready_session_summary">初めてパソコンをペアリングすると、最近使ったプロジェクトで新しいセッションが開き、試せる質問が表示されます。タップで接続を確認できます。新規インストール時は「新着情報」も既読で始まります。</string>
 
-    <!-- 2026-10-28-02-welcome-preview -->
-    <string name="settings_whatsnew_entry_welcome_preview_title">ようこそ画面のプレビュー</string>
-    <string name="settings_whatsnew_entry_welcome_preview_summary">新しい初回案内では、ノートパソコンで動くOpenCodeをスマホから操作する様子を紹介し、そのままワンステップでペアリングできます。設定 › 実験的 › ドロワーで「ようこそ画面のプレビュー」をオンにし、「ようこそ画面を表示」をタップすると確認できます。閉じると元の画面に戻ります。</string>
-
     <!-- 2026-10-29-01-composer-text-selection -->
     <string name="settings_whatsnew_entry_composer_text_selection_title">入力欄でテキストを選択</string>
     <string name="settings_whatsnew_entry_composer_text_selection_summary">下書きの選択ハンドルや拡大鏡をドラッグしても、キーボードが閉じたり、入力欄が上下に動いたりしなくなりました。</string>
@@ -730,17 +712,9 @@
     <string name="settings_whatsnew_entry_wisp_orb_title">音声オーブがWispに</string>
     <string name="settings_whatsnew_entry_wisp_orb_summary">通話のオーブがWispのデザインになりました。ガラスのレンズの下にある光の粒が双方の声に反応し、接続中・聞き取り中・作業中・発話中・入力待ちをWispの表情で伝えます。スタイルはこれに統一され、以前のスタイルとオーブ設定はなくなりました。</string>
 
-    <!-- 2026-10-31-01-encrypted-notification-previews -->
-    <string name="settings_whatsnew_entry_encrypted_notification_previews_title">通知プレビューの暗号化</string>
-    <string name="settings_whatsnew_entry_encrypted_notification_previews_summary">更新された通知プラグインとHTTPS接続を使うと、サーバーがこの端末向けにタイトルとメッセージを暗号化します。プレビューを開けない場合、通知には「新しいアクティビティ」とだけ表示されます。</string>
-
     <!-- 2026-10-31-02-move-session-folder-gone -->
     <string name="settings_whatsnew_entry_move_session_folder_gone_title">フォルダがなくてもセッションを継続</string>
     <string name="settings_whatsnew_entry_move_session_folder_gone_summary">ワークスペースの削除などでセッションのフォルダがなくなった場合、送信に失敗するとプロジェクトのフォルダへの移動が提案され、再送信できます。</string>
-
-    <!-- 2026-10-31-03-notification-plugin-setup -->
-    <string name="settings_whatsnew_entry_notification_plugin_setup_title">OpenCodeで通知を設定</string>
-    <string name="settings_whatsnew_entry_notification_plugin_setup_summary">設定 → 通知で「OpenCodeで設定」をタップすると、未導入の通知プラグインをインストールするプロンプトを確認できます。</string>
 
     <!-- 2026-11-01-01-call-card-takes-over -->
     <string name="settings_whatsnew_entry_call_card_takes_over_title">通話カードを画面下部いっぱいに</string>
@@ -868,14 +842,14 @@
     <string name="settings_whatsnew_entry_server_addresses_title">サーバー接続を安定化</string>
     <string name="settings_whatsnew_entry_server_addresses_summary">OpenCodeはサーバーの全アドレスに同時に接続を試み、最初に応答したものを使います。外出時もVPNをオフ・オンせずに再接続できます。</string>
     <string name="settings_whatsnew_entry_server_addresses_detail_1">自宅のネットワークで使えたアドレスを、外出先でも優先して試すことはなくなりました。</string>
-    <string name="settings_whatsnew_entry_server_addresses_detail_2">短い切断、スマホのロック解除、クイック設定を開く操作でバナーが一瞬表示されることはなくなりました。数秒後に「再接続中」、約12秒後に「オフライン」と表示します。スマホがネットワーク未接続なら約4秒後です。</string>
+    <string name="settings_whatsnew_entry_server_addresses_detail_2">一時的な切断や%1$sのロック解除、クイック設定を引き下げたときにバナーが一瞬表示されることはなくなりました。「再接続中」は数秒後、「オフライン」は約12秒後（%1$sがネットワーク未接続の場合は4秒後）に表示されます。</string>
     <string name="settings_whatsnew_entry_server_addresses_example">Tailscaleでペアリングしたサーバーのセッションを開き、Wi-Fiをオフにして作業を続けてみよう</string>
 
     <!-- 2026-11-07-01-server-voice -->
     <string name="settings_whatsnew_entry_server_voice_title">サーバーのキーで通話</string>
-    <string name="settings_whatsnew_entry_server_voice_summary">サーバー経由の音声通話が全員に有効になり、切り替えスイッチはなくなりました。OpenCodeサーバーのキーを使えるので、このスマホにOpenAIキーを用意する必要はありません。</string>
-    <string name="settings_whatsnew_entry_server_voice_detail_1">「自動で選択」がオンの場合、接続中のサーバー、このスマホのOpenAIキー、利用可能な別の保存済みサーバーの順に使います。</string>
-    <string name="settings_whatsnew_entry_server_voice_detail_2">スマホとサーバーの両方にOpenAIキーがある場合、サーバーのキーを使うようになりました。スマホのキーを使い続けるには、「音声プロバイダー」で「自分のOpenAIアカウント」を開き、「通話に使用」をタップしてください。</string>
+    <string name="settings_whatsnew_entry_server_voice_summary">サーバー音声が全員で常時オンになりました（切り替えスイッチ不要）。通話にOpenCodeサーバーのキーを使えるため、この%1$sにOpenAIキーを設定する必要はありません。</string>
+    <string name="settings_whatsnew_entry_server_voice_detail_1">「自動選択」がオンの場合、通話は接続中のサーバー、この%1$sのOpenAIキー、準備完了の他の保存済みサーバーの順で使われます。</string>
+    <string name="settings_whatsnew_entry_server_voice_detail_2">この%1$sとサーバーの両方にOpenAIキーがある場合、通話はサーバーのキーを使うようになりました。自分のキーを使い続けるには、「音声プロバイダー」で「自分のOpenAIアカウント」を開き、「通話に使用」をタップしてください。</string>
     <string name="settings_whatsnew_entry_server_voice_detail_3">Geminiのキーがあるサーバーでは、Gemini Liveもプロバイダーとして使えるようになりました。</string>
     <string name="settings_whatsnew_entry_server_voice_detail_4">通話を開始できない場合は、理由と解決用のボタンを表示します。</string>
     <string name="settings_whatsnew_entry_server_voice_example">「設定 › 音声」を開き、「音声プロバイダー」をタップしてみよう</string>
@@ -935,4 +909,8 @@
     <!-- 2026-11-19-01-background-scripts -->
     <string name="settings_whatsnew_entry_background_scripts_title">バックグラウンド作業にスクリプトを表示</string>
     <string name="settings_whatsnew_entry_background_scripts_summary">エージェントがバックグラウンドに移したスクリプトが、サブエージェントやシェルと並んで表示されます。サブエージェントも、画像や動画の処理、スクリプトの実行が続いている間は一覧に残ります。どちらも一覧から停止できます。</string>
+
+    <!-- 2026-12-01-01-resonance-onboarding -->
+    <string name="settings_whatsnew_entry_resonance_onboarding_title">新しいペアリング画面</string>
+    <string name="settings_whatsnew_entry_resonance_onboarding_summary">新しいスマホのセットアップは「コンピューターとペアリング」から始まります。指の動きに反応する背景の上で、デスクトップアプリやCLIの手順に沿って、コードのスキャン、リンクの貼り付け、または手動でのサーバー追加ができます。</string>
 </resources>

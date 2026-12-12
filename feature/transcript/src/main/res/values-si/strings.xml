@@ -102,6 +102,7 @@
 
     <!-- Message menus -->
     <string name="transcript_message_select">තෝරන්න</string>
+    <string name="transcript_goal_label">ඉලක්කය</string>
     <string name="transcript_pending_send_now">දැන් යවන්න</string>
     <string name="transcript_pending_move_to_queue">පෝලිමට ගෙන යන්න</string>
     <string name="transcript_message_revert_to_here">පණිවිඩය ප්‍රතිවර්තනය කරන්න</string>
@@ -132,6 +133,12 @@
     <string name="transcript_tool_search">%1$s සොයන්න</string>
     <string name="transcript_tool_search_quoted">“%1$s” සොයන්න</string>
     <string name="transcript_tool_group_updates">යාවත්කාලීන</string>
+    <string name="transcript_thought">සිතුවිල්ල</string>
+    <string name="transcript_thinking">කල්පනා කරනවා</string>
+    <plurals name="transcript_thought_count">
+        <item quantity="one">සිතුවිලි %1$d</item>
+        <item quantity="other">සිතුවිලි %1$d</item>
+    </plurals>
     <plurals name="transcript_tool_group_used">
         <item quantity="one">මෙවලම් %1$dක් භාවිත කළා</item>
         <item quantity="other">මෙවලම් %1$dක් භාවිත කළා</item>

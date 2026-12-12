@@ -30,6 +30,7 @@ import ai.opencode.feature.voice.VoiceSettingsPage
 import ai.opencode.feature.system.SystemAction
 import ai.opencode.feature.system.liveactivity.DictationCommand
 import ai.opencode.feature.system.liveactivity.VoiceCallCommand
+import ai.opencode.feature.settings.NotificationsStatus
 import ai.opencode.feature.system.notifications.NotificationPermission
 import ai.opencode.feature.system.share.ReceivedShare
 import ai.opencode.feature.settings.HomeSettingsFeature
@@ -38,14 +39,12 @@ import ai.opencode.feature.voice.VoiceSharedKeys
 import ai.opencode.feature.voice.VoiceEngine
 import ai.opencode.feature.settings.SettingsFeature
 import ai.opencode.feature.settings.SettingsPage
-import ai.opencode.feature.settings.onboarding.WelcomeFeature
 import ai.opencode.feature.settings.whatsnew.WhatsNewFeature
 import ai.opencode.server.OpenCodeClientError
 import ai.opencode.server.OpenCodeServer
 import ai.opencode.server.OpenCodeServerEvent
 import ai.opencode.server.model.OpenCodeHomeSnapshot
 import ai.opencode.server.model.OpenCodeModelRef
-import ai.opencode.server.model.OpenCodeNotifyPluginStatus
 import ai.opencode.server.model.OpenCodeProject
 import ai.opencode.server.model.OpenCodeSession
 import ai.opencode.server.model.OpenCodeTranscriptItem
@@ -77,7 +76,7 @@ class HomeFeature : Reducer<HomeFeature.State, HomeFeature.Action> {
      */
     data class State(
         val connection: HomeConnectionFeature.State,
-        val notificationState: HomeNotificationsFeature.Status = HomeNotificationsFeature.Status(),
+        val notificationState: NotificationsStatus = NotificationsStatus(),
         /** The Inbox Sidebar's archives in flight and its last archive error. */
         val inboxSidebarStatus: InboxSidebarFeature.Status = InboxSidebarFeature.Status(),
         /** The server being connected to from the drawer, while this Home stays up until that server's Home replaces it. */
@@ -132,6 +131,13 @@ class HomeFeature : Reducer<HomeFeature.State, HomeFeature.Action> {
         val runChangesDuringRefresh: Map<String, Boolean> = emptyMap(),
         /** Mirror of `SharedKeys.pinnedSessionKeys`. */
         val pinnedSessionKeys: List<String> = emptyList(),
+        /** Mirror of `SharedKeys.openSessionKeys`. */
+        val openSessionKeys: List<String> = emptyList(),
+        /** Session List Options: the one project the drawer lists, after its Show All. */
+        val drawerProject: OpenCodeProject? = null,
+        /** The other saved server [drawerProject] belongs to; null for this server's. */
+        val drawerProjectServer: OpenCodeServer? = null,
+        val otherServerReads: Map<String, Instant> = emptyMap(),
         /** Mirror of `SharedKeys.lastViewedSessionIDs`. */
         val lastViewedSessionIDs: Map<String, String> = emptyMap(),
         /** Mirror of `SharedKeys.sessionReadDates`. */
@@ -178,11 +184,6 @@ class HomeFeature : Reducer<HomeFeature.State, HomeFeature.Action> {
          * Settings' root.
          */
         val settingsVoicePage: VoiceSettingsPage? = null,
-        /**
-         * Settings › Experimental › Show Welcome (Welcome Preview): the first-run welcome over the
-         * paired app, closed back to it with nothing unpaired.
-         */
-        val welcome: WelcomeFeature.State? = null,
         /** The run the Session Live Activity follows (Experimental), from an accepted send until it settles or another send takes over. */
         val sessionActivity: SessionLiveActivity.Tracked? = null,
         val sessionDetail: SessionFeature.State? = null,
@@ -434,10 +435,7 @@ class HomeFeature : Reducer<HomeFeature.State, HomeFeature.Action> {
         val snapshotFailures: Int get() = connection.snapshotFailures
         val lastKnownActivityDeadline: Instant? get() = connection.lastKnownActivityDeadline
 
-        val notificationPermission: NotificationPermission? get() = notificationState.notificationPermission
-        val isRequestingNotifications: Boolean get() = notificationState.isRequestingNotifications
-        val notificationSetupError: String? get() = notificationState.notificationSetupError
-        val notifyPlugin: HomeNotificationsFeature.NotifyPluginCheck? get() = notificationState.notifyPlugin
+        val notificationPermission: NotificationPermission? get() = notificationState.permission
 
         /** Slack-style catch-up: unread and waiting sessions as a card stack. */
         val catchUp: CatchUpFeature.Stack? get() = catchUpState.stack
@@ -464,7 +462,6 @@ class HomeFeature : Reducer<HomeFeature.State, HomeFeature.Action> {
         val presentsOverHome: Boolean
             get() = catchUp != null ||
                 isSettingsShown ||
-                welcome != null ||
                 pendingDeletion != null ||
                 selectedTranscriptFetch != null ||
                 pendingSubagentPush != null ||
@@ -568,6 +565,7 @@ class HomeFeature : Reducer<HomeFeature.State, HomeFeature.Action> {
                     activeSessionParents = snapshot.activeSessionParents ?: emptyMap(),
                     sessionPages = SessionPages(older = SessionPageCursor(next = snapshot.nextCursor)),
                     pinnedSessionKeys = shared(SharedKeys.pinnedSessionKeys).value,
+                    openSessionKeys = shared(SharedKeys.openSessionKeys).value,
                     lastViewedSessionIDs = shared(SharedKeys.lastViewedSessionIDs).value,
                     sessionReadDates = shared(SharedKeys.sessionReadDates).value,
                     sessionSeenWatermarks = shared(SharedKeys.sessionSeenWatermarks).value,
@@ -624,6 +622,8 @@ class HomeFeature : Reducer<HomeFeature.State, HomeFeature.Action> {
     sealed interface DelegateAction {
         /** Connects to another saved server. */
         data class ServerSwitchTapped(val server: OpenCodeServer) : DelegateAction
+        /** Session List Options: a session of another saved server, which opens once that server connects. */
+        data class SessionOnServerTapped(val server: OpenCodeServer, val sessionID: String) : DelegateAction
         /** Renames a saved server in place, without reconnecting (Home also takes the name). */
         data class ServerRenamed(val server: OpenCodeServer, val name: String) : DelegateAction
         /** Opens a saved server's address, credentials and headers for editing. */
@@ -647,8 +647,6 @@ class HomeFeature : Reducer<HomeFeature.State, HomeFeature.Action> {
         data class Settings(val action: HomeSettingsFeature.Action) : Action
         /** The presented Settings ([State.settings]); its delegates are handled in `HomeFeatureSettings.kt`. */
         data class SettingsScreen(val action: PresentationAction<SettingsFeature.Action>) : Action
-        /** Show Welcome over Home ([State.welcome]); its pairing requests go to the app. */
-        data class Welcome(val action: PresentationAction<WelcomeFeature.Action>) : Action
         data class SearchChanged(val text: String) : Action
         /** The view popped (or pushed) Settings. */
         data class SettingsShownChanged(val isShown: Boolean) : Action
@@ -674,15 +672,7 @@ class HomeFeature : Reducer<HomeFeature.State, HomeFeature.Action> {
         data class ServerEvent(val event: OpenCodeServerEvent) : Action
         /** Handled by `AppFeature`. */
         data class Delegate(val action: DelegateAction) : Action
-        data object NotificationSettingsRequested : Action
-        data class NotificationPermissionLoaded(val permission: NotificationPermission) : Action
-        data object EnableNotificationsTapped : Action
-        data class NotificationPermissionRequested(val permission: NotificationPermission) : Action
-        data class NotificationSettingsOpened(val opened: Boolean) : Action
-        data object NotifyPluginCheckRequested : Action
-        data class NotifyPluginChecked(val status: OpenCodeNotifyPluginStatus?) : Action
-        /** Opens a draft whose prompt asks OpenCode to install the plugin. */
-        data object NotifyPluginSetUpTapped : Action
+        data class Notifications(val action: HomeNotificationsFeature.Action) : Action
         data object SettingsTapped : Action
 
         /** The drawer's call button: a call on the session behind the drawer. */
@@ -704,6 +694,14 @@ class HomeFeature : Reducer<HomeFeature.State, HomeFeature.Action> {
         /** The unsent outbox changed: the list's unsent sessions are read again. */
         data object UnsentDraftsChanged : Action
         data class TogglePin(val sessionID: String) : Action
+        /** Session List Options: the close button of a row in Open. */
+        data class OpenSessionClosed(val sessionID: String, val server: OpenCodeServer) : Action
+        /** Session List Options: a project's Show All, or back to every project (null). */
+        data class DrawerProjectChanged(val project: OpenCodeProject?, val server: OpenCodeServer? = null) : Action
+        /** Session List Options: another saved server's sessions, read for the list. */
+        data class OtherServerSnapshotLoaded(val server: OpenCodeServer, val snapshot: OpenCodeHomeSnapshot) : Action
+        /** Session List Options: + on a project's header. */
+        data class NewSessionInProjectTapped(val directory: String) : Action
         data class ToggleMute(val sessionID: String) : Action
         data class ToggleHidden(val sessionID: String) : Action
         data class MovePinUp(val sessionID: String) : Action
@@ -784,6 +782,7 @@ class HomeFeature : Reducer<HomeFeature.State, HomeFeature.Action> {
     /** Cancellation identities, shared with `HomeConnectionFeature`. */
     sealed interface CancelID {
         data object Events : CancelID
+        data object OtherServers : CancelID
         data object Refresh : CancelID
         data object ActiveAncestry : CancelID
         data object Attention : CancelID
@@ -813,17 +812,6 @@ class HomeFeature : Reducer<HomeFeature.State, HomeFeature.Action> {
     override fun reduce(state: State, action: Action): Reduced<State, Action> = body.reduce(state, action)
 
     companion object {
-        /** Asks the user's own OpenCode to install the plugin; they review it before sending. */
-        val notifyPluginSetUpPrompt: String =
-            "Set up OpenCode iOS notifications on this server. Run `opencode plugin add " +
-                "${OpenCodeNotifyPluginStatus.PACKAGE_ENTRY}`, which installs the plugin and adds it to my global OpenCode " +
-                "config. If that command isn't available, add \"${OpenCodeNotifyPluginStatus.PACKAGE_ENTRY}\" to the \"plugins\" " +
-                "array of ~/.config/opencode/opencode.json (or opencode.jsonc, whichever exists), keeping every other entry " +
-                "and any comments. If the config lists \"${OpenCodeNotifyPluginStatus.LEGACY_PACKAGE_ENTRY}\", remove that entry. " +
-                "Don't restart the server: OpenCode reloads config changes on its own. Then confirm a plugin with ID " +
-                "\"${OpenCodeNotifyPluginStatus.PLUGIN_ID}\" is active (`opencode api get /api/plugin`). If it's listed but not " +
-                "active, tell me why (the server log says) before changing anything else. Tell me if anything went wrong."
-
         /** Mark All as Read receipts in flight at once. */
         const val receiptConcurrency = CatchUpFeature.receiptConcurrency
 
@@ -856,6 +844,8 @@ class HomeFeature : Reducer<HomeFeature.State, HomeFeature.Action> {
 
         /** How many uncached rows to warm after each snapshot. */
         const val prefetchCount = 3
+        /** Session List Options: how long another server's sessions stay unread again. */
+        const val otherServersFreshSeconds = 30L
 
         /** Bounds the in-memory transcripts. */
         const val transcriptMemoryLimit = 8

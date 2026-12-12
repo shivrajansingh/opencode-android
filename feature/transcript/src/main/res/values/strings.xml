@@ -102,6 +102,7 @@
 
     <!-- Message menus -->
     <string name="transcript_message_select">Select</string>
+    <string name="transcript_goal_label">Goal</string>
     <string name="transcript_pending_send_now">Send Now</string>
     <string name="transcript_pending_move_to_queue">Move to Queue</string>
     <string name="transcript_message_revert_to_here">Revert to Here</string>
@@ -132,6 +133,12 @@
     <string name="transcript_tool_search">search %1$s</string>
     <string name="transcript_tool_search_quoted">search “%1$s”</string>
     <string name="transcript_tool_group_updates">Updates</string>
+    <string name="transcript_thought">Thought</string>
+    <string name="transcript_thinking">Thinking</string>
+    <plurals name="transcript_thought_count">
+        <item quantity="one">%1$d thought</item>
+        <item quantity="other">%1$d thoughts</item>
+    </plurals>
     <plurals name="transcript_tool_group_used">
         <item quantity="one">Used %1$d tool</item>
         <item quantity="other">Used %1$d tools</item>

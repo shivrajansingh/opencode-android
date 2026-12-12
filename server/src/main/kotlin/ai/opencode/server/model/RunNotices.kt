@@ -8,6 +8,11 @@ import ai.opencode.server.R
 import androidx.annotation.StringRes
 import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable
+import kotlinx.serialization.SerializationException
+import kotlinx.serialization.json.Json
+import kotlinx.serialization.json.JsonElement
+import kotlinx.serialization.json.JsonObject
+import kotlinx.serialization.json.JsonPrimitive
 import java.time.Instant
 import kotlin.math.ceil
 
@@ -106,6 +111,8 @@ data class OpenCodeRunError(
     val status: Int? = null,
     /** Recorded on the run's `idle` message: nothing replied before it failed. */
     val beforeReply: Boolean = false,
+    /** When a usage limit or budget comes back, if the server said. */
+    @Serializable(with = InstantSerializer::class) val resetAt: Instant? = null,
 ) {
     enum class Action(@StringRes private val titleRes: Int) {
         /** Sends “Continue”, so the agent picks up where the run stopped. */
@@ -121,17 +128,38 @@ data class OpenCodeRunError(
     /** A stop the reader asked for (Stop, or a denied request) is no failure. */
     val isStop: Boolean get() = type == "aborted" || type == "permission.rejected"
 
-    /** The line the transcript shows. */
-    val line: String
+    /** One of OpenCode Console's usage limits, which have their own lines. */
+    val isUsageLimit: Boolean
+        get() = type == "provider.free-limit" || type == "provider.go-limit" ||
+            type == "provider.budget-limit" || type == "provider.model-budget-limit"
+
+    /** The line the transcript shows: the server's own words, or a usage limit with [resetTime], [resetAt] as a clock reads it. */
+    fun line(resetTime: String? = null): String = when (type) {
+        "aborted" -> localized(R.string.server_run_error_aborted)
+        "permission.rejected" -> localized(R.string.server_run_error_permission_rejected)
+        "provider.free-limit" ->
+            if (resetTime == null) localized(R.string.server_run_error_free_limit)
+            else localized(R.string.server_run_error_free_limit_reset, resetTime)
+        "provider.go-limit" ->
+            if (resetTime == null) localized(R.string.server_run_error_go_limit)
+            else localized(R.string.server_run_error_go_limit_reset, resetTime)
+        "provider.budget-limit" ->
+            if (resetTime == null) localized(R.string.server_run_error_budget_limit)
+            else localized(R.string.server_run_error_budget_limit_reset, resetTime)
+        "provider.model-budget-limit" ->
+            if (resetTime == null) localized(R.string.server_run_error_model_budget_limit)
+            else localized(R.string.server_run_error_model_budget_limit_reset, resetTime)
+        else -> unwrapErrorMessage(message).ifBlank { kindLine }
+    }
+
+    /** What kind of failure it was: the retry line, and an error that came without a message. */
+    internal val kindLine: String
         get() = when (type) {
-            "aborted" -> localized(R.string.server_run_error_aborted)
-            "permission.rejected" -> localized(R.string.server_run_error_permission_rejected)
             "provider.content-filter" -> localized(R.string.server_run_error_content_filter)
             "provider.rate-limit" -> localized(R.string.server_run_error_rate_limit)
             "provider.quota" -> localized(R.string.server_run_error_quota)
             "provider.auth" -> localized(R.string.server_run_error_auth)
-            "provider.invalid-request" ->
-                if (isContextOverflow) localized(R.string.server_run_error_context_overflow) else localized(R.string.server_run_error_invalid_request)
+            "provider.invalid-request" -> localized(R.string.server_run_error_invalid_request)
             "provider.internal" -> if (isOverloaded) localized(R.string.server_run_error_overloaded) else localized(R.string.server_run_error_internal)
             "provider.transport" -> localized(R.string.server_run_error_transport)
             "provider.timeout" -> localized(R.string.server_run_error_timeout)
@@ -148,7 +176,9 @@ data class OpenCodeRunError(
             "aborted", "permission.rejected" -> null
             "provider.content-filter" -> Action.Edit
             "provider.invalid-request" -> if (isContextOverflow) Action.Compact else Action.Edit
-            "provider.quota", "provider.auth", "provider.no-route", "provider.unknown", "provider.unsupported-operation" -> Action.SwitchModel
+            "provider.quota", "provider.auth", "provider.no-route", "provider.unknown", "provider.unsupported-operation",
+            "provider.free-limit", "provider.go-limit", "provider.budget-limit", "provider.model-budget-limit",
+            "provider.chatgpt-limit", "provider.chatgpt-workspace-limit" -> Action.SwitchModel
             else -> Action.TryAgain
         }
 
@@ -182,6 +212,45 @@ data class OpenCodeRunError(
     private val isOverloaded: Boolean get() = status == 529 || message.lowercase().contains("overloaded")
 }
 
+/** A provider's JSON error body as the words inside it (desktop `unwrapErrorMessage`). */
+internal fun unwrapErrorMessage(message: String): String {
+    val text = message.replace(Regex("^Error:\\s*"), "").trim()
+    var json = parsedJson(text)
+    if (json == null) {
+        val start = text.indexOf('{')
+        val end = text.lastIndexOf('}')
+        if (start != -1 && end > start) json = parsedJson(text.substring(start, end + 1))
+    }
+    val envelope = json as? JsonObject ?: return message
+    val error = envelope["error"]
+    val details = error as? JsonObject
+    val type = details?.text("type")
+    val detail = details?.text("message")
+    if (type != null && detail != null) return "$type: $detail"
+    if (detail != null) return detail
+    if (type != null) return type
+    details?.text("code")?.let { return it }
+    envelope.text("message")?.let { return it }
+    return (error as? JsonPrimitive)?.takeIf { it.isString }?.content?.ifEmpty { null } ?: message
+}
+
+/** A JSON string that itself holds JSON is unwrapped once. */
+private fun parsedJson(text: String): JsonElement? {
+    val first = parsedOrNull(text)
+    if (first is JsonPrimitive && first.isString) return parsedOrNull(first.content.trim())
+    return first
+}
+
+private fun parsedOrNull(text: String): JsonElement? =
+    try {
+        Json.parseToJsonElement(text)
+    } catch (_: SerializationException) {
+        null
+    }
+
+private fun JsonObject.text(key: String): String? =
+    (this[key] as? JsonPrimitive)?.takeIf { it.isString }?.content?.ifEmpty { null }
+
 /** The server's automatic retry after a failed step (`Assistant.retry`). */
 @Serializable
 data class OpenCodeRunRetry(
@@ -192,6 +261,6 @@ data class OpenCodeRunRetry(
     /** “Rate limit reached · retrying in 4 s”, then “… · retrying”. */
     fun title(now: Instant): String {
         val seconds = ceil((at.toEpochMilli() - now.toEpochMilli()) / 1000.0).toInt()
-        return if (seconds > 0) localized(R.string.server_run_retry_in_seconds, error.line, seconds) else localized(R.string.server_run_retry_now, error.line)
+        return if (seconds > 0) localized(R.string.server_run_retry_in_seconds, error.kindLine, seconds) else localized(R.string.server_run_retry_now, error.kindLine)
     }
 }

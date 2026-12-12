@@ -49,14 +49,16 @@ enum class PairingArrival {
 /**
  * The pairing's Home just loaded. Anything the person asked for on the way in ([asked]: a share,
  * notification or system action) wins over where the pairing would take them; the handshake
- * plays either way.
+ * plays either way, unless [handshake] is false because the onboarding plays its own.
  * The install's first computer opens a ready session in its latest project
  * (`HomeFeature.Action.FirstComputerPaired`); any other new computer opens the drawer.
  */
-internal fun landPairing(arrival: PairingArrival?, server: OpenCodeServer, asked: Boolean): Effect<AppFeature.Action> {
+internal fun landPairing(arrival: PairingArrival?, server: OpenCodeServer, asked: Boolean, handshake: Boolean = true): Effect<AppFeature.Action> {
     if (arrival == null) return Effect.none()
-    dependency(HapticsClient).play(Haptic.success)
-    dependency(AccessibilityAnnouncer).announce(localized(R.string.app_pairing_connected_announcement, server.friendlyName), false)
+    if (handshake) {
+        dependency(HapticsClient).play(Haptic.success)
+        dependency(AccessibilityAnnouncer).announce(localized(R.string.app_pairing_connected_announcement, server.friendlyName), false)
+    }
     if (asked) return Effect.none()
     return when (arrival) {
         PairingArrival.firstComputer -> Effect.send(AppFeature.Action.Home(HomeFeature.Action.FirstComputerPaired))
@@ -140,7 +142,14 @@ internal fun redeem(link: OpenCodePairingLink, state: AppFeature.State): Reduced
     val normalized = link.normalizedForRedemption
     val generation = state.connectionGeneration + 1
     val attempt = AppFeature.ConnectionAttempt(id = generation, server = normalized.server)
-    val next = state.copy(
+    var recorded = state
+    if (state.resonance.isShowing) {
+        recorded = state.copy(
+            resonance = state.resonance.copy(retryLink = normalized, manualAttempt = false),
+            resonanceRetryArrival = null,
+        )
+    }
+    val next = recorded.copy(
         pendingNotification = null,
         connection = AppFeature.State.Connection.Pairing,
         connectionGeneration = generation,

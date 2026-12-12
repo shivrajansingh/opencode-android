@@ -10,20 +10,9 @@
     <string name="app_servers_title">伺服器</string>
     <string name="app_servers_back_description">返回 %1$s</string>
     <string name="app_server_fallback_name">伺服器</string>
-    <string name="app_connection_intro_new">用你的 %1$s 繼續編寫程式。</string>
     <string name="app_connection_intro_returning">接續上次的工作，或配對另一台電腦。</string>
     <string name="app_connection_enter_manually">手動輸入伺服器</string>
     <string name="app_connection_scan_pairing_code">掃描配對碼</string>
-
-    <!-- Setup steps -->
-    <string name="app_setup_instructions">在電腦上開啟 OpenCode，前往設定 → 配對，或在終端機執行 opencode pair --remote。接著用這台 %1$s 掃描配對碼。</string>
-    <string name="app_setup_install_title">還沒有 OpenCode 嗎？</string>
-    <string name="app_setup_other_ways_to_install">其他安裝方式</string>
-    <string name="app_setup_terminal_title">或在終端機執行此命令</string>
-    <string name="app_setup_terminal_detail">任何網路都能使用。</string>
-    <string name="app_setup_paste_prompt">或複製顯示的連結，然後</string>
-    <string name="app_setup_paste">貼上</string>
-    <string name="app_setup_copy_command_description">複製 %1$s</string>
 
     <!-- Saved servers -->
     <string name="app_servers_connecting_description">連線中</string>
@@ -86,6 +75,12 @@
     <string name="app_error_title_pair">無法配對</string>
     <string name="app_error_title_load_sessions">無法載入工作階段</string>
     <string name="app_error_title_connect">無法連線至 %1$s</string>
+    <!-- Title of the onboarding's failure page when the computer didn't answer. %1$s is the computer's name. -->
+    <string name="app_resonance_title_connect">無法連線至 %1$s</string>
+    <!-- Stands in for the computer's name in “Couldn’t Connect to Server” when it has none. -->
+    <string name="app_resonance_server_fallback_name">伺服器</string>
+    <!-- Placeholder of the onboarding's server name field before anything is typed. -->
+    <string name="app_resonance_name_prompt">名稱</string>
     <string name="app_error_announcement">%1$s。%2$s</string>
 
     <!-- App messages (AppFeature) -->

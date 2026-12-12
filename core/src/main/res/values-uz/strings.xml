@@ -9,18 +9,23 @@
 
     <!-- Text field -->
     <string name="core_text_field_invalid_input_description">Kiritilgan ma’lumot yaroqsiz</string>
+    <!-- Session list grouping -->
+    <string name="core_session_list_grouping_none_title">Yo‘q</string>
+    <string name="core_session_list_grouping_date_title">Sana</string>
+    <string name="core_session_list_grouping_project_title">Loyiha</string>
     <!-- Experimental features -->
     <string name="core_experiment_agent_selection_title">Agent tanlash</string>
     <string name="core_experiment_hide_models_title">Ishlatilmaydigan modellarni yashirish</string>
+    <string name="core_experiment_auto_accept_permissions_title">Ruxsatlarni avtomatik qabul qilish</string>
     <string name="core_experiment_background_call_intent_title">Fondagi qo‘ng‘iroq yorlig‘i</string>
     <string name="core_experiment_voice_session_delegator_title">OpenCode sessiya topshiruvchisi</string>
     <string name="core_experiment_share_screen_with_agents_title">Ekranni agentlar bilan ulashish</string>
     <string name="core_experiment_inbox_sidebar_title">Kiruvchi xabarlar yon paneli</string>
+    <string name="core_experiment_session_list_title">Sessiyalar ro‘yxati parametrlari</string>
     <string name="core_experiment_session_live_activity_title">Sessiyaning jonli yangilanishlari</string>
     <string name="core_experiment_sound_effects_title">Ovoz effektlari</string>
     <string name="core_experiment_server_address_links_title">Havolalarni server manzili bo‘yicha ochish</string>
     <string name="core_experiment_in_app_browser_title">Ilova ichidagi brauzer</string>
-    <string name="core_experiment_welcome_preview_title">Kutib olish ekranini oldindan ko‘rish</string>
     <string name="core_experiment_since_you_left_title">Siz yo‘qligingizda</string>
     <string name="core_experiment_session_switcher_title">Sessiyalarni almashtirish</string>
     <string name="core_experiment_server_title_switch_title">Sarlavha orqali almashtirish</string>

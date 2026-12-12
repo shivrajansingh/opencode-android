@@ -7,6 +7,8 @@
 
     <!-- Appearance › Themes -->
     <string name="settings_themes_title">Tema</string>
+    <string name="settings_themes_search_placeholder">Cari tema</string>
+    <string name="settings_themes_no_matches">Tiada tema sepadan</string>
     <string name="settings_themes_preview_description">Pratonton transkrip</string>
     <string name="settings_themes_preview_user_message">Bantu saya menambah baik skrin sesi. Tunjukkan apa yang anda temui dan jelaskan perubahannya.</string>
     <string name="settings_themes_preview_reply">Saya menemui isu susun atur dalam %1$s. Transkrip dan ruang karang berkongsi ketinggian yang tersedia, jadi papan kekunci berguna untuk menguji had susun atur.</string>
@@ -49,29 +51,40 @@
 
     <!-- Notifications -->
     <string name="settings_notifications_title">Notifikasi</string>
-    <string name="settings_notifications_device_header">%1$s ini</string>
-    <string name="settings_notifications_device_footer">Notifikasi melalui pelayan perantara yang tidak menyimpan apa-apa. Hanya sesi yang dimulakan pada %1$s ini akan menghantar notifikasi kepadanya.</string>
-    <string name="settings_notifications_allow">Benarkan notifikasi</string>
+    <string name="settings_notifications_notify_about">Beritahu tentang</string>
+    <string name="settings_notifications_level_all">Semuanya</string>
+    <string name="settings_notifications_level_attention">Hanya apabila perlukan saya</string>
+    <string name="settings_notifications_off_footer">Terima notifikasi apabila sesi selesai, bertanya soalan atau memerlukan kebenaran.</string>
+    <string name="settings_notifications_blocked_footer">Notifikasi dimatikan untuk OpenCode dalam tetapan Android.</string>
+    <string name="settings_notifications_unsupported_footer">Pelayan ini tidak menyokong notifikasi. Kemas kini OpenCode pada komputer anda.</string>
     <string name="settings_notifications_open_android_settings">Buka tetapan Android</string>
-    <string name="settings_notifications_turn_on">Hidupkan notifikasi</string>
-    <string name="settings_notifications_server_header">Pelayan</string>
-    <string name="settings_notifications_set_up_footer">Membuka sesi yang meminta OpenCode memasang plugin. Hantar permintaan itu, kemudian semak semula.</string>
-    <string name="settings_notifications_plugin_needed_footer">Pelayan memerlukan plugin notify OpenCode.</string>
-    <string name="settings_notifications_notify_plugin">Plugin Notify</string>
-    <string name="settings_notifications_plugin_installed">Dipasang</string>
-    <string name="settings_notifications_plugin_not_running">Tidak berjalan</string>
-    <string name="settings_notifications_plugin_not_installed">Belum dipasang</string>
-    <string name="settings_notifications_plugin_check_failed">Tidak dapat menyemak status</string>
-    <string name="settings_notifications_set_up">Sediakan dengan OpenCode</string>
-    <string name="settings_notifications_check_again">Semak semula</string>
 
     <!-- Sessions -->
     <string name="settings_sessions_title">Sesi</string>
     <string name="settings_sessions_composer_header">Ruang karang</string>
     <string name="settings_sessions_return_key_sends">Kekunci Enter menghantar</string>
+    <string name="settings_sessions_dictation">Imlak</string>
+    <string name="settings_sessions_transcript_header">Transkrip</string>
+    <string name="settings_sessions_verbosity">Tahap perincian</string>
+    <string name="settings_sessions_verbosity_low">Rendah</string>
+    <string name="settings_sessions_verbosity_medium">Sederhana</string>
+    <string name="settings_sessions_verbosity_high">Tinggi</string>
+    <string name="settings_sessions_verbosity_low_summary">Panggilan alat digabungkan menjadi satu baris.</string>
+    <string name="settings_sessions_verbosity_medium_summary">Setiap panggilan alat mempunyai baris sendiri.</string>
+    <string name="settings_sessions_verbosity_high_summary">Arahan shell, suntingan dan pemikiran juga memaparkan butirannya.</string>
+    <string name="settings_sessions_show_thinking">Tunjukkan proses berfikir</string>
     <string name="settings_sessions_new_sessions_header">Sesi baharu</string>
     <string name="settings_sessions_server_default">Lalai pelayan</string>
     <string name="settings_sessions_default_agent">Ejen lalai</string>
+    <string name="settings_sessions_list_header">Senarai sesi</string>
+    <string name="settings_sessions_group_by">Kumpulkan mengikut</string>
+    <string name="settings_sessions_open_sessions">Sesi terbuka</string>
+    <string name="settings_sessions_open_sessions_footer">Sesi terbuka mengekalkan sesi yang anda buka di bahagian atas senarai sehingga anda menutupnya.</string>
+    <string name="settings_sessions_servers_header">Tunjukkan sesi dari</string>
+    <string name="settings_sessions_servers_footer">Senarai sesi juga menunjukkan sesi dari pelayan anda yang lain. Membuka satu sesi akan beralih ke pelayannya.</string>
+    <plurals name="settings_sessions_servers_show_all">
+        <item quantity="other">Tunjuk semua %1$d pelayan</item>
+    </plurals>
 
     <!-- Shared values -->
     <string name="settings_value_on">Dihidupkan</string>
@@ -124,6 +137,7 @@
     <!-- Voice › API Key -->
     <string name="settings_voice_account_title">Akaun OpenAI anda</string>
     <string name="settings_voice_account_place">Pada telefon ini</string>
+    <string name="settings_voice_account_place_tablet">Pada tablet ini</string>
     <string name="settings_voice_account_key_footer">Panggilan menggunakan akaun OpenAI anda dan bukannya pelayan.</string>
     <string name="settings_voice_account_use_for_calls">Gunakan untuk panggilan</string>
 

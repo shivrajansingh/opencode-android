@@ -87,6 +87,7 @@ import androidx.compose.foundation.layout.statusBarsIgnoringVisibility
 import androidx.compose.foundation.layout.union
 import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.layout.windowInsetsPadding
+import androidx.compose.foundation.layout.wrapContentWidth
 import ai.opencode.core.ui.OpenCodeAlertDialog
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
@@ -103,6 +104,7 @@ import androidx.compose.runtime.mutableFloatStateOf
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
@@ -171,6 +173,8 @@ fun SessionView(
 ) {
     val scrollEdgeBridge = rememberSaveable(saver = SessionScrollEdgeBridge.Saver) { SessionScrollEdgeBridge() }
     val backgroundWorkAnchor = rememberBackgroundWorkAnchor()
+    val goalAnchor = rememberBackgroundWorkAnchor()
+    val sideQuestionsAnchor = rememberBackgroundWorkAnchor()
     // What the composer shares with the screen around it (the capsule's place, jump to latest, the + menu).
     // The pill a session opens with (a cold launch's reconnect) is there from its first frame, as
     // iOS's is, rather than rising in over the last row a frame later.
@@ -190,6 +194,8 @@ fun SessionView(
     // Saved with the composer's height (the bridge), so a recreated activity's first frame has the transcript's top inset.
     var headerHeight by rememberSaveable { mutableFloatStateOf(SessionHeaderStyle.DEFAULT_HEADER_HEIGHT) }
     var showsBackgroundWork by remember { mutableStateOf(false) }
+    var showsGoal by remember { mutableStateOf(false) }
+    var showsSideQuestions by remember { mutableStateOf(false) }
 
     val headerEnvironment = SessionHeaderStyle.Environment(
         increaseContrast = colors.highContrast,
@@ -210,6 +216,24 @@ fun SessionView(
     }
     val isCovered by store.observe { it.isCovered }
     val isTranscriptCovered by store.observe { it.isTranscriptCovered }
+    val goal by store.observe { it.goal }
+    val isSendingGoalCommand by store.observe { it.isSendingGoalCommand }
+    val sideQuestions by store.observe { it.sideQuestions }
+    // A sideways drag on a capsule scrolls the pill row, unless a panel stands on it.
+    val pillDrag = composerHost.pillScroll.drag(isEnabled = !showsBackgroundWork && !showsGoal && !showsSideQuestions)
+    val pillScope = rememberCoroutineScope()
+    val pillReduceMotion = rememberReduceMotion()
+    // One panel at a time, and its capsule comes all the way into the row.
+    val showPanel: (BackgroundWorkAnchor) -> Unit = { anchor ->
+        showsBackgroundWork = anchor === backgroundWorkAnchor
+        showsGoal = anchor === goalAnchor
+        showsSideQuestions = anchor === sideQuestionsAnchor
+        composerHost.pillScroll.reveal(anchor, pillScope, pillReduceMotion)
+    }
+    // A tap on another capsule while a panel is open closes that panel and opens the capsule's.
+    val openOtherCapsule: (open: BackgroundWorkAnchor, point: Offset) -> Unit = { open, point ->
+        listOf(backgroundWorkAnchor, goalAnchor, sideQuestionsAnchor).firstOrNull { it !== open && it.bounds?.contains(point) == true }?.let(showPanel)
+    }
     // iOS `floatingCallCoverage(sessionLifecycle)`: what the Living Orb's card covers gives way.
     if (!isInertPreview) {
         SessionFloatingCallCoverage(store, callStore, composerHost, attachmentMenu)
@@ -224,6 +248,8 @@ fun SessionView(
         // Closing the + menu mustn't bring the keyboard back.
         attachmentMenu.attachmentMenuRestoresFocus = false
         showsBackgroundWork = false
+        showsGoal = false
+        showsSideQuestions = false
         attachmentMenu.closeAttachmentMenu()
         composerHost.modelPanels?.closeModelPanels()
     }
@@ -248,6 +274,8 @@ fun SessionView(
 
     SideEffect {
         composerHost.backgroundWorkAnchor = backgroundWorkAnchor
+        composerHost.goalAnchor = goalAnchor
+        composerHost.sideQuestionsAnchor = sideQuestionsAnchor
         composerHost.isCatchUpCard = onCatchUpOpen != null
         composerHost.connection = listContext.connection
         composerHost.onConnectionAction = onConnectionAction
@@ -288,10 +316,11 @@ fun SessionView(
             waitingSessionIDs = work.waitingSessionIDs,
             probe = work.probe,
             isPresented = showsBackgroundWork,
-            onPresentedChange = { showsBackgroundWork = it },
+            onPresentedChange = { if (it) showPanel(backgroundWorkAnchor) else showsBackgroundWork = false },
+            capsuleModifier = pillDrag,
             onOpenSubagent = { store.send(Action.SubagentTapped(it)) },
             onOpenShell = { store.send(Action.ShellOutputTapped(it)) },
-            isCovered = composerHost.composerPanelCovers,
+            isCovered = composerHost.composerPanelCovers || composerHost.pillsGiveWay,
             isPaused = isTranscriptCovered,
             inCall = work.inCall,
             transcript = scrollEdgeBridge.borrowedDrag,
@@ -301,6 +330,7 @@ fun SessionView(
                 composerHost.dismissComposerKeyboard()
                 attachmentMenu.closeAttachmentMenu()
             },
+            onTapElsewhere = { openOtherCapsule(backgroundWorkAnchor, it) },
             // TalkBack reads the header, then the transcript, then the background-work capsule, then
             // the composer, as VoiceOver reads iOS's top overlay first and the rest top to bottom: the
             // header draws over the transcript, so it came after it (QA P-06). The group is the
@@ -312,6 +342,45 @@ fun SessionView(
                 .semantics { isTraversalGroup = true }
                 .then(if (showsSessionMedia) Modifier.clearAndSetSemantics {} else Modifier),
         ) {
+            GoalPresentation(
+                anchor = goalAnchor,
+                sessionID = work.sessionID,
+                goal = goal,
+                isSending = isSendingGoalCommand,
+                isPresented = showsGoal,
+                onPresentedChange = { if (it) showPanel(goalAnchor) else showsGoal = false },
+                onCommand = { store.send(Action.GoalCommandTapped(it)) },
+                capsuleModifier = pillDrag,
+                isCovered = composerHost.composerPanelCovers || composerHost.pillsGiveWay,
+                isPaused = isTranscriptCovered,
+                inCall = work.inCall,
+                transcript = scrollEdgeBridge.borrowedDrag,
+                onToggle = {
+                    composerHost.dismissComposerKeyboard()
+                    attachmentMenu.closeAttachmentMenu()
+                },
+                onTapElsewhere = { openOtherCapsule(goalAnchor, it) },
+            ) {
+            SideQuestionPresentation(
+                anchor = sideQuestionsAnchor,
+                sessionID = work.sessionID,
+                questions = sideQuestions,
+                isPresented = showsSideQuestions,
+                onPresentedChange = { if (it) showPanel(sideQuestionsAnchor) else showsSideQuestions = false },
+                onRead = { store.send(Action.SideQuestionRead(it)) },
+                onRetry = { store.send(Action.SideQuestionRetryTapped(it)) },
+                onCopy = { store.send(Action.SideQuestionCopyTapped(it)) },
+                onForget = { store.send(Action.SideQuestionForgetTapped(it)) },
+                capsuleModifier = pillDrag,
+                isCovered = composerHost.composerPanelCovers || composerHost.pillsGiveWay,
+                isPaused = isTranscriptCovered,
+                inCall = work.inCall,
+                transcript = scrollEdgeBridge.borrowedDrag,
+                onToggle = {
+                    composerHost.dismissComposerKeyboard()
+                    attachmentMenu.closeAttachmentMenu()
+                },
+            ) {
             Box(Modifier.fillMaxSize().background(colors.canvas)) {
                 ComposedAfterComposer {
                     // Read while measuring, after the header has laid out: the first frame rests the
@@ -386,7 +455,8 @@ fun SessionView(
                             val placeable = measurable.measure(constraints.copy(maxHeight = room))
                             layout(placeable.width, placeable.height) { placeable.place(0, 0) }
                         }
-                        // The readable column (iOS `readableColumn()`): 720 wide at most.
+                        // The readable column (iOS `readableColumn()`): 720 wide at most, centred.
+                        .wrapContentWidth()
                         .widthIn(max = TranscriptMetrics.readableColumnWidth)
                         // iOS `ComposerKeyboardStepHold`: the composer glides after a docked IME's unanimated step.
                         .composerKeyboardStepHold()
@@ -413,6 +483,8 @@ fun SessionView(
                     SessionModelPickerOverlays(store, headerHeight)
                     QuoteCommentOverlay(store, Modifier.matchParentSize())
                 }
+            }
+            }
             }
         }
         if (!isInertPreview) {
@@ -679,7 +751,7 @@ private fun SessionAttachmentMenu(
         host.closeAttachmentMenu = { menu.closeAttachmentMenu() }
     }
     // Not focusable, the menu gets neither Back nor a hardware Escape: both close it here.
-    BackHandler(enabled = isOpen) { menu.closeAttachmentMenu() }
+    if (isOpen) BackHandler { menu.closeAttachmentMenu() }
     EscapeHandler(enabled = isOpen) { menu.closeAttachmentMenu() }
     if (showsCamera) {
         SessionAttachmentCamera(importer, onDismiss = { showsCamera = false }, onAdded = host::focusComposer)
@@ -1015,7 +1087,7 @@ private fun SessionSheets(store: StoreOf<State, Action>, listContext: SessionLis
         }
         State.ActivePicker.model -> SessionModelPicker(store)
         State.ActivePicker.project -> {
-            val project by store.observe { ProjectSheetModel(it.projects, it.draftProject, it.projectFilter) }
+            val project by store.observe { ProjectSheetModel(it.filteredProjects, it.draftProject, it.projectFilter) }
             val folderBrowser = store.rememberOptionalScope<FolderBrowserFeature.State, FolderBrowserFeature.Action>(
                 { it.folderBrowser },
                 { Action.FolderBrowser(PresentationAction.Presented(it)) },

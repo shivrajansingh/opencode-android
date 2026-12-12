@@ -67,6 +67,7 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.safeDrawing
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
@@ -138,6 +139,7 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.Constraints
 import androidx.compose.ui.unit.Density
+import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.unit.Velocity
 import androidx.compose.ui.unit.dp
@@ -172,6 +174,9 @@ import kotlinx.coroutines.launch
 class BackgroundWorkAnchor {
     /** Root coordinates in px; null while the capsule's place isn't laid out. */
     internal var bounds by mutableStateOf<Rect?>(null)
+
+    /** The pill row the place stands in (root px): a panel wider than its capsule stays between its ends. */
+    internal var row by mutableStateOf<Rect?>(null)
 
     /** The capsule's place as laid out now (read at draw time, after this frame's layout). */
     internal var coordinates: androidx.compose.ui.layout.LayoutCoordinates? = null
@@ -208,7 +213,9 @@ private class BackgroundActivityAnchorNode(var anchor: BackgroundWorkAnchor) : M
     override fun onGloballyPositioned(coordinates: LayoutCoordinates) {
         marked = coordinates
         anchor.coordinates = coordinates
-        anchor.bounds = coordinates.boundsInRoot()
+        // Not clipped: a capsule scrolled part of the way out of the pill row keeps its size.
+        anchor.bounds = Rect(coordinates.positionInRoot(), coordinates.size.toSize())
+        anchor.row = coordinates.parentLayoutCoordinates?.boundsInRoot()
     }
 
     override fun onDetach() = release()
@@ -220,6 +227,7 @@ private class BackgroundActivityAnchorNode(var anchor: BackgroundWorkAnchor) : M
         if (anchor.coordinates !== mine) return
         anchor.coordinates = null
         anchor.bounds = null
+        anchor.row = null
     }
 }
 
@@ -241,9 +249,9 @@ object BackgroundWorkSummary {
     }
 }
 
-private const val PILL_GLYPH_GAP = 5f
+internal const val PILL_GLYPH_GAP = 5f
 
-private val countsStyle: TextStyle
+internal val countsStyle: TextStyle
     get() = OpenCodeTextStyles.subheadline.copy(fontWeight = FontWeight.Medium, fontFeatureSettings = "tnum")
 
 // MARK: Capsule
@@ -278,6 +286,18 @@ fun BackgroundWorkCapsuleLabel(
     sizingOnly: Boolean = false,
     leading: @Composable () -> Unit,
 ) {
+    CapsuleLabel(modifier, glyphWidth(agents, shells), leading) {
+        if (sizingOnly) {
+            Text(BackgroundWorkSummary.summary(agents, shells, scripts), style = countsStyle, maxLines = 1, softWrap = false)
+        } else {
+            BackgroundWorkCounts(agents, shells, Modifier.offset(y = BackgroundWorkTunables.countNudge.dp), scripts)
+        }
+    }
+}
+
+/** A capsule's glyph and words, laid out like a composer pill's. */
+@Composable
+internal fun CapsuleLabel(modifier: Modifier, glyphWidth: Float, leading: @Composable () -> Unit, label: @Composable () -> Unit) {
     Row(
         // The glyph's ink as far from the surface's leading edge as from its top and bottom,
         // concentric with the capsule's end.
@@ -287,12 +307,8 @@ fun BackgroundWorkCapsuleLabel(
         horizontalArrangement = Arrangement.spacedBy(PILL_GLYPH_GAP.dp),
         verticalAlignment = Alignment.CenterVertically,
     ) {
-        Box(Modifier.width(glyphWidth(agents, shells).dp).clearAndSetSemantics { }, contentAlignment = Alignment.CenterStart) { leading() }
-        if (sizingOnly) {
-            Text(BackgroundWorkSummary.summary(agents, shells, scripts), style = countsStyle, maxLines = 1, softWrap = false)
-        } else {
-            BackgroundWorkCounts(agents, shells, Modifier.offset(y = BackgroundWorkTunables.countNudge.dp), scripts)
-        }
+        Box(Modifier.width(glyphWidth.dp).clearAndSetSemantics { }, contentAlignment = Alignment.CenterStart) { leading() }
+        label()
     }
 }
 
@@ -425,12 +441,13 @@ private fun RowGlyph(symbol: SFSymbol) {
 // MARK: Presentation
 
 /** What the panel last showed. When the work ends, the capsule and its rows leave the session at once; the panel closes over what it had. */
-private class Retained {
+private class Retained<T> {
     var capsule: Rect? = null
-    var agents: List<OpenCodeSession> = emptyList()
-    var shells: List<OpenCodeShell> = emptyList()
-    var scripts: List<BackgroundScript> = emptyList()
+    var row: Rect? = null
+    var value: T? = null
 }
+
+private data class BackgroundWork(val agents: List<OpenCodeSession>, val shells: List<OpenCodeShell>, val scripts: List<BackgroundScript>)
 
 /**
  * The background-work capsule and its panel. Wraps [content] (the session screen) and draws the
@@ -449,6 +466,7 @@ private class Retained {
  * @param isPaused the session is covered (a pushed page, Settings): the glyphs hold still and stop probing.
  * @param inCall a voice call starts: the panel closes.
  * @param onToggle before the capsule toggles the panel (the composer gives up focus).
+ * @param onTapElsewhere where (root px) a tap outside the open panel closed it.
  * @param onOpenSubagent a subagent row tapped (`.subagentTapped(id)`); the panel closes first.
  * @param onOpenShell a shell row tapped (`.shellOutputTapped(id)`); the panel closes first.
  */
@@ -465,6 +483,7 @@ fun BackgroundWorkPresentation(
     onOpenSubagent: (String) -> Unit,
     onOpenShell: (String) -> Unit,
     modifier: Modifier = Modifier,
+    capsuleModifier: Modifier = Modifier,
     scripts: List<BackgroundScript> = emptyList(),
     onStopScript: (String) -> Unit = {},
     onStopSubagent: (String) -> Unit = {},
@@ -475,9 +494,115 @@ fun BackgroundWorkPresentation(
     inCall: Boolean = false,
     transcript: TranscriptBorrowedDrag? = null,
     onToggle: () -> Unit = {},
+    onTapElsewhere: (Offset) -> Unit = {},
     content: @Composable () -> Unit,
 ) {
     val hasWork = agents.isNotEmpty() || shells.isNotEmpty() || scripts.isNotEmpty()
+    CapsulePresentation(
+        anchor = anchor,
+        sessionID = sessionID,
+        value = if (hasWork) BackgroundWork(agents, shells, scripts) else null,
+        isPresented = isPresented,
+        onPresentedChange = onPresentedChange,
+        summary = { BackgroundWorkSummary.summary(it.agents, it.shells, it.scripts) },
+        showLabel = stringResource(R.string.session_background_work_show_label),
+        capsuleTag = "background-activity",
+        panelTag = "background-work-panel",
+        capsule = { work ->
+            BackgroundWorkCapsuleLabel(work.agents.size, work.shells.size, Modifier.clearAndSetSemantics { }, scripts = work.scripts.size) {
+                BackgroundWorkGlyph(work.agents, work.shells, waitingSessionIDs, probe, isPaused = isPaused, scripts = work.scripts)
+            }
+        },
+        panel = { work ->
+            BackgroundWorkPanel(
+                agents = work.agents,
+                waitingSessionIDs = waitingSessionIDs,
+                shells = work.shells,
+                scripts = work.scripts,
+                stoppingIDs = stoppingIDs,
+                onStopScript = { id -> if (canAct) onStopScript(id) },
+                onStopSubagent = { id -> if (canAct) onStopSubagent(id) },
+                onStopShell = { id -> if (canAct) onStopShell(id) },
+                scrollState = scrollState,
+                isLive = isShowing && !isPaused,
+                // Open, a row arriving or leaving moves the panel's top.
+                animatesSize = isOpen,
+                focusRequest = focusRequest,
+                onOpenSubagent = { id ->
+                    if (canAct) {
+                        dismiss()
+                        onOpenSubagent(id)
+                    }
+                },
+                onOpenShell = { id ->
+                    if (canAct) {
+                        dismiss()
+                        onOpenShell(id)
+                    }
+                },
+            )
+        },
+        modifier = modifier,
+        capsuleModifier = capsuleModifier,
+        isCovered = isCovered,
+        inCall = inCall,
+        transcript = transcript,
+        onToggle = onToggle,
+        onTapElsewhere = onTapElsewhere,
+        content = content,
+    )
+}
+
+/** What [CapsulePresentation] hands its panel's content. */
+internal class CapsulePanelScope(
+    /** The panel's scroll position: a pull down from its top closes the panel. */
+    val scrollState: ScrollState,
+    /** Open or closing, not parked out of sight. */
+    val isShowing: Boolean,
+    /** Open, not closing. */
+    val isOpen: Boolean,
+    /** Open and uncovered: its controls count. */
+    val canAct: Boolean,
+    /** Landed open, TalkBack moves into the panel. */
+    val focusRequest: AccessibilityFocusRequest?,
+    /** The tallest the panel may stand. */
+    val maxHeight: Dp,
+    val dismiss: () -> Unit,
+)
+
+/**
+ * A capsule above the composer and the panel that opens out of it: background work's, and the
+ * goal's. Wraps [content] (the session screen) and draws [capsule] in the place marked with
+ * [backgroundActivityAnchor], and [panel] just above it.
+ *
+ * @param value what the capsule shows; null leaves no capsule, and closes the panel over what it last showed.
+ * @param summary the capsule's content description.
+ * @param showLabel what a tap on the capsule does, for TalkBack.
+ * @param capsuleModifier the capsule's own gestures: a sideways drag scrolls the pill row.
+ */
+@Composable
+internal fun <T : Any> CapsulePresentation(
+    anchor: BackgroundWorkAnchor,
+    sessionID: String?,
+    value: T?,
+    isPresented: Boolean,
+    onPresentedChange: (Boolean) -> Unit,
+    summary: (T) -> String,
+    showLabel: String,
+    capsuleTag: String,
+    panelTag: String,
+    capsule: @Composable (T) -> Unit,
+    panel: @Composable CapsulePanelScope.(T) -> Unit,
+    modifier: Modifier = Modifier,
+    capsuleModifier: Modifier = Modifier,
+    isCovered: Boolean = false,
+    inCall: Boolean = false,
+    transcript: TranscriptBorrowedDrag? = null,
+    onToggle: () -> Unit = {},
+    onTapElsewhere: (Offset) -> Unit = {},
+    content: @Composable () -> Unit,
+) {
+    val hasWork = value != null
     val reduceMotion = rememberReduceMotion()
     val density = LocalDensity.current
     val isRtl = LocalLayoutDirection.current == LayoutDirection.Rtl
@@ -487,7 +612,7 @@ fun BackgroundWorkPresentation(
     var stage by remember { mutableStateOf(BackgroundWorkStage.closed) }
     // Landed open: accessibility meets the panel.
     var settled by remember { mutableStateOf(false) }
-    val retained = remember { Retained() }
+    val retained = remember { Retained<T>() }
     // The session whose work the panel shows.
     var panelSession by remember { mutableStateOf<String?>(null) }
     // Each open, close, or reset starts a new motion; a superseded one's completion must not settle or close the panel mid-flight.
@@ -543,9 +668,8 @@ fun BackgroundWorkPresentation(
             capsuleAlpha.snapTo(if (latestHasWork) 1f else 0f)
         }
         retained.capsule = null
-        retained.agents = emptyList()
-        retained.shells = emptyList()
-        retained.scripts = emptyList()
+        retained.row = null
+        retained.value = null
         panelSession = null
     }
 
@@ -599,7 +723,7 @@ fun BackgroundWorkPresentation(
         scope.launch {
             try {
                 progress.animateTo(0f, BackgroundWorkMotion.present(opening = false, reduceMotion = reduceMotion), velocity) {
-                    if (!landed && value * left <= landsAt) {
+                    if (!landed && this.value * left <= landsAt) {
                         landed = true
                         scope.launch { landing.animateTo(0f, BackgroundWorkMotion.land(), BackgroundWorkMotion.landKick * density.density) }
                     }
@@ -707,22 +831,21 @@ fun BackgroundWorkPresentation(
         val capsule = live ?: if (stage == BackgroundWorkStage.closed && !capsuleMounted) null else retained.capsule
         if (capsule == null) return@Box
 
-        // The rows the work has, or once it has ended, the rows it last had.
-        if (hasWork) {
-            retained.agents = agents
-            retained.shells = shells
-            retained.scripts = scripts
-        }
-        val rowAgents = retained.agents
-        val rowShells = retained.shells
-        val rowScripts = retained.scripts
+        // What the work is, or once it has ended, what it last was.
+        if (value != null) retained.value = value
+        val shown = retained.value ?: return@Box
 
         // A tap anywhere else closes the panel, and goes no further.
         if (isPanel) {
             Box(
                 Modifier
                     .fillMaxSize()
-                    .pointerInput(Unit) { detectTapGestures { onPresentedChange(false) } }
+                    .pointerInput(Unit) {
+                        detectTapGestures {
+                            onPresentedChange(false)
+                            onTapElsewhere(it + origin)
+                        }
+                    }
                     .clearAndSetSemantics { },
             )
         }
@@ -731,21 +854,23 @@ fun BackgroundWorkPresentation(
         // Like the pills beside it, the capsule hides under a panel grown out of the composer.
         val hidden = isCovered
         val hiddenAlpha by animateFloatAsState(if (hidden) 0f else 1f, Motion.reducedFadeSpec(), label = "hidden")
-        val summary = BackgroundWorkSummary.summary(rowAgents, rowShells, rowScripts)
-        val showWorkLabel = stringResource(R.string.session_background_work_show_label)
+        val summary = summary(shown)
         val stateLabel = stringResource(
             if (isPresented) R.string.session_background_work_expanded_description else R.string.session_background_work_collapsed_description,
         )
         val surfaceColor = OpenCodeSurfaces.color
         val borderColor = OpenCodeTheme.colors.border
 
-        // The panel: just above the capsule, their leading edges in line. Its rows stay composed
+        // The panel: just above the capsule, their leading edges in line unless the pill row
+        // ends first. Its rows stay composed
         // (held still, out of sight and touch) while it is closed, so opening never composes them
         // in its first frame.
         val rowsOpen = stage != BackgroundWorkStage.closed
         val safeTop = WindowInsets.safeDrawing.getTop(density) / density.density - origin.y / density.density
         val widthDp = overlayWidth / density.density
-        val margin = if (isRtl) widthDp - pill.right else pill.left
+        anchor.row?.let { retained.row = Rect((it.left - origin.x) / density.density, 0f, (it.right - origin.x) / density.density, 0f) }
+        val row = retained.row ?: pill
+        val margin = if (isRtl) widthDp - row.right else row.left
         val maxWidth = max(pill.width, min(BackgroundWorkMotion.panelMaxWidth, widthDp - 2 * margin))
         val minWidth = min(maxWidth, max(pill.width, BackgroundWorkMotion.panelMinWidth))
         val panelBottom = pill.top - BackgroundWorkMotion.panelGap
@@ -759,6 +884,16 @@ fun BackgroundWorkPresentation(
             Size((pill.width * d).roundToInt().toFloat(), (pill.height * d).roundToInt().toFloat()),
         )
         val restBottom = (panelBottom * d).roundToInt().toFloat()
+        val rowLeft = (row.left * d).roundToInt().toFloat()
+        val rowRight = (row.right * d).roundToInt().toFloat()
+        // Where a panel this wide rests its left edge (px): a capsule further along the row keeps the panel inside it.
+        fun panelLeft(width: Float): Float =
+            if (isRtl) max(pillPx.right, min(rowRight, rowLeft + width)) - width else min(pillPx.left, max(rowLeft, rowRight - width))
+        // The point along the panel's width that stays put as it narrows, so it ends on the capsule.
+        fun pivot(width: Float): Float {
+            val wider = width - pillPx.width
+            return if (wider < 1f) (if (isRtl) 1f else 0f) else ((pillPx.left - panelLeft(width)) / wider).coerceIn(0f, 1f)
+        }
         // While the panel is up, the capsule and the panel share one surface and one border.
         // Reduce Motion fades the panel in its place, as a popover of its own.
         val merges = rowsOpen && !reduceMotion
@@ -772,6 +907,7 @@ fun BackgroundWorkPresentation(
         )
         fun outline(size: Size, merge: PanelMerge): MergedOutline = MergedOutline(
             pill = pillPx,
+            panelLeft = panelLeft(size.width) + pivot(size.width) * size.width * (1f - merge.scale),
             top = restBottom - size.height + merge.slide,
             width = size.width * merge.scale,
             height = size.height * merge.scale,
@@ -828,14 +964,14 @@ fun BackgroundWorkPresentation(
                 .then(
                     // A capsule fading with the work, or gone, takes no touch.
                     if (!hidden && capsuleShown) {
-                        Modifier
+                        capsuleModifier
                             // A vertical drag on the capsule scrolls the transcript.
                             .passesDragsToTranscript(transcript)
-                            .clickable(onClickLabel = showWorkLabel) {
+                            .clickable(onClickLabel = showLabel) {
                                 onToggle()
                                 onPresentedChange(!isPresented)
                             }
-                            .testTag("background-activity")
+                            .testTag(capsuleTag)
                             .semantics {
                                 contentDescription = summary
                                 stateDescription = stateLabel
@@ -846,9 +982,7 @@ fun BackgroundWorkPresentation(
                 ),
             contentAlignment = Alignment.CenterStart,
         ) {
-            BackgroundWorkCapsuleLabel(rowAgents.size, rowShells.size, Modifier.clearAndSetSemantics { }, scripts = rowScripts.size) {
-                BackgroundWorkGlyph(rowAgents, rowShells, waitingSessionIDs, probe, isPaused = isPaused, scripts = rowScripts)
-            }
+            capsule(shown)
         }
 
         Box(
@@ -858,7 +992,7 @@ fun BackgroundWorkPresentation(
                         Constraints(minWidth = (minWidth * d).roundToInt(), maxWidth = (maxWidth * d).roundToInt(), maxHeight = (maxHeight * d).roundToInt()),
                     )
                     layout(0, 0) {
-                        val x = if (isRtl) (pill.right * d).roundToInt() - placeable.width else (pill.left * d).roundToInt()
+                        val x = panelLeft(placeable.width.toFloat()).roundToInt()
                         // Closed, far outside the screen: it takes no touch and draws nothing.
                         if (rowsOpen) placeable.place(x, (panelBottom * d).roundToInt() - placeable.height) else placeable.place(-100_000, 0)
                     }
@@ -874,7 +1008,7 @@ fun BackgroundWorkPresentation(
                         translationY = merge.slide + landing.value
                         scaleX = merge.scale
                         scaleY = merge.scale
-                        transformOrigin = TransformOrigin(if (isRtl) 1f else 0f, 0f)
+                        transformOrigin = TransformOrigin(pivot(size.width), 0f)
                         shape = PanelClipShape(outline(size, merge), merge)
                         clip = true
                     }
@@ -911,37 +1045,18 @@ fun BackgroundWorkPresentation(
                 )
                 .nestedScroll(panelDrag)
                 .pointerInput(Unit) { detectTapGestures { } }
-                .then(if (settled && !hidden) Modifier.testTag("background-work-panel") else Modifier.clearAndSetSemantics { }),
+                .then(if (settled && !hidden) Modifier.testTag(panelTag) else Modifier.clearAndSetSemantics { }),
             propagateMinConstraints = true,
         ) {
-            BackgroundWorkPanel(
-                agents = rowAgents,
-                waitingSessionIDs = waitingSessionIDs,
-                shells = rowShells,
-                scripts = rowScripts,
-                stoppingIDs = stoppingIDs,
-                onStopScript = { id -> if (canAct) onStopScript(id) },
-                onStopSubagent = { id -> if (canAct) onStopSubagent(id) },
-                onStopShell = { id -> if (canAct) onStopShell(id) },
+            CapsulePanelScope(
                 scrollState = scrollState,
-                isLive = rowsOpen && !isPaused,
-                // Open, a row arriving or leaving moves the panel's top.
-                animatesSize = isPanel,
-                // Landed open, TalkBack moves into the panel.
+                isShowing = rowsOpen,
+                isOpen = isPanel,
+                canAct = canAct,
                 focusRequest = rememberAccessibilityFocusRequest(if (settled && !hidden) motion else null),
-                onOpenSubagent = { id ->
-                    if (canAct) {
-                        onPresentedChange(false)
-                        onOpenSubagent(id)
-                    }
-                },
-                onOpenShell = { id ->
-                    if (canAct) {
-                        onPresentedChange(false)
-                        onOpenShell(id)
-                    }
-                },
-            )
+                maxHeight = maxHeight.dp,
+                dismiss = { onPresentedChange(false) },
+            ).panel(shown)
         }
 
         // The one border around both, over the rows.
@@ -1007,6 +1122,7 @@ private class PanelMerge(size: Size, gap: Float, capsuleWidth: Float, drag: Floa
  */
 private class MergedOutline(
     private val pill: Rect,
+    panelLeft: Float,
     private val top: Float,
     width: Float,
     height: Float,
@@ -1028,57 +1144,66 @@ private class MergedOutline(
 
     private val capsuleRadius = min(pillRadius, min(pill.width, pill.height) / 2)
     private val bottom = if (merged) pill.top else top + height
-    private val right = if (merged) max(pill.right, pill.left + width) else pill.left + width
+    private val left = if (merged) min(pill.left, panelLeft) else panelLeft
+    private val right = if (merged) max(pill.right, panelLeft + width) else panelLeft + width
 
-    /** The panel above the capsule, and how much wider it is. */
+    /** The panel above the capsule, and how much wider it is on each side. */
     private val rise = bottom - top
-    private val step = right - pill.right
+    private val stepNear = pill.left - left
+    private val stepFar = right - pill.right
 
     private val apart = min(radius, min(width, height) / 2)
     private val capsulePinch = capsuleRadius * pinch
     private val crown = lerp(capsuleRadius, radius, (rise / (2 * radius)).coerceIn(0f, 1f))
 
-    /** The panel's corners: near is the side in line with the capsule's leading edge. */
-    val bottomNear: Float = if (merged) min(radius * pinch, rise / 2) else apart
-    private val stepCorner = min(radius, step / 2)
-    private val closingCorner = min(radius * pinch, step + capsulePinch)
-    val bottomFar: Float = if (merged) min(rise / 2, max(stepCorner, closingCorner)) else apart
+    /** The panel's corners: near is its left. Over a step the corner stays; in line with the capsule's side it closes. */
+    val bottomNear: Float = if (!merged) apart else if (stepNear > 0f) stepped(stepNear, radius) else min(radius * pinch, rise / 2)
+    val bottomFar: Float = if (merged) stepped(stepFar, radius) else apart
     val topNear: Float = if (!merged) apart else if (bottomNear > 0f) min(crown, rise - bottomNear) else crown
     val topFar: Float = if (!merged) apart else if (bottomFar > 0f) min(crown, rise - bottomFar) else crown
 
-    private val filletRadius =
-        if (merged) max(0f, min(fillet * rounding, min(step - bottomFar, pill.height - capsuleRadius))) else 0f
+    private val filletNear = filleted(stepNear, bottomNear, fillet)
+    private val filletFar = filleted(stepFar, bottomFar, fillet)
 
     /** The line where the two edges met, fading as they become one: its opacity and ends. */
     val seam: Float = pinch
-    val seamStart: Float = pill.left + max(bottomNear, capsulePinch)
+    val seamStart: Float = max(left + bottomNear, pill.left + capsulePinch)
     val seamEnd: Float = pill.right - capsulePinch
+
+    private fun stepped(step: Float, radius: Float): Float =
+        min(rise / 2, max(min(radius, step / 2), min(radius * pinch, step + capsulePinch)))
+
+    private fun filleted(step: Float, corner: Float, fillet: Float): Float =
+        if (merged) max(0f, min(fillet * rounding, min(step - corner, pill.height - capsuleRadius))) else 0f
 
     fun addTo(path: Path) {
         path.rewind()
         if (!merged) {
             path.addRoundRect(RoundRect(pill, CornerRadius(capsuleRadius)))
-            if (hasPanel) path.addRoundRect(RoundRect(pill.left, top, right, bottom, CornerRadius(apart)))
+            if (hasPanel) path.addRoundRect(RoundRect(left, top, right, bottom, CornerRadius(apart)))
             return
         }
-        val near = pill.left
-        path.moveTo(near + topNear, top)
+        path.moveTo(left + topNear, top)
         path.corner(right - topFar, top + topFar, topFar, 270f)
-        if (step > 0f || bottomFar > 0f) {
+        if (stepFar > 0f || bottomFar > 0f) {
             path.corner(right - bottomFar, pill.top - bottomFar, bottomFar, 0f)
-            if (filletRadius > 0f) {
-                path.corner(pill.right + filletRadius, pill.top + filletRadius, filletRadius, 270f, -90f)
+            if (filletFar > 0f) {
+                path.corner(pill.right + filletFar, pill.top + filletFar, filletFar, 270f, -90f)
             } else {
                 path.corner(pill.right - capsulePinch, pill.top + capsulePinch, capsulePinch, 270f)
             }
         }
         path.corner(pill.right - capsuleRadius, pill.bottom - capsuleRadius, capsuleRadius, 0f)
-        path.corner(near + capsuleRadius, pill.bottom - capsuleRadius, capsuleRadius, 90f)
-        if (capsulePinch > 0f || bottomNear > 0f) {
-            path.corner(near + capsulePinch, pill.top + capsulePinch, capsulePinch, 180f)
-            path.corner(near + bottomNear, pill.top - bottomNear, bottomNear, 90f)
+        path.corner(pill.left + capsuleRadius, pill.bottom - capsuleRadius, capsuleRadius, 90f)
+        if (stepNear > 0f || capsulePinch > 0f || bottomNear > 0f) {
+            if (filletNear > 0f) {
+                path.corner(pill.left - filletNear, pill.top + filletNear, filletNear, 0f, -90f)
+            } else {
+                path.corner(pill.left + capsulePinch, pill.top + capsulePinch, capsulePinch, 180f)
+            }
+            path.corner(left + bottomNear, pill.top - bottomNear, bottomNear, 90f)
         }
-        path.corner(near + topNear, top + topNear, topNear, 180f)
+        path.corner(left + topNear, top + topNear, topNear, 180f)
         path.close()
     }
 
@@ -1160,7 +1285,7 @@ fun BackgroundWorkPanel(
 ) {
     val firstID = agents.firstOrNull()?.id ?: scripts.firstOrNull()?.id ?: shells.firstOrNull()?.id
     val resize = if (animatesSize) Modifier.animateContentSize(BackgroundWorkMotion.resize(), Alignment.BottomStart) else Modifier
-    Column(modifier.then(resize).width(IntrinsicSize.Max).verticalScroll(scrollState).padding(BackgroundWorkRowMetrics.listPadding.dp)) {
+    Column(modifier.then(resize).width(IntrinsicSize.Max).widthIn(max = BackgroundWorkMotion.panelMaxWidth.dp).verticalScroll(scrollState).padding(BackgroundWorkRowMetrics.listPadding.dp)) {
         for (agent in agents) {
             key("subagent", agent.id) {
                 BackgroundWorkRow(
@@ -1290,10 +1415,10 @@ private fun BackgroundWorkRow(
             }
         }
         if (onStop != null) {
-            BackgroundWorkStop(
+            PanelRowButton(
                 label = stopLabel,
-                onStop = onStop,
-                isStopping = isStopping,
+                onClick = onStop,
+                isBusy = isStopping,
                 // The row's semantics carry Open's custom Stop action; a script row's own Stop stays its button.
                 modifier = if (onTap != null) Modifier.clearAndSetSemantics { } else Modifier,
             )
@@ -1301,14 +1426,22 @@ private fun BackgroundWorkRow(
     }
 }
 
+/** A panel row's small trailing button: Stop, a side question's Forget and Copy, and the goal's controls. */
 @Composable
-private fun BackgroundWorkStop(label: String?, onStop: () -> Unit, isStopping: Boolean, modifier: Modifier = Modifier) {
+internal fun PanelRowButton(
+    label: String?,
+    onClick: () -> Unit,
+    modifier: Modifier = Modifier,
+    isBusy: Boolean = false,
+    enabled: Boolean = true,
+    symbol: SFSymbol = SFSymbol.Xmark,
+) {
     val interactions = remember { MutableInteractionSource() }
     Box(
         modifier
             .heightIn(max = BackgroundWorkRowMetrics.rowHeight.dp)
             .width(BackgroundWorkRowMetrics.stopSlot.dp)
-            .clickable(interactionSource = interactions, indication = null, enabled = !isStopping, role = Role.Button, onClickLabel = label, onClick = onStop)
+            .clickable(interactionSource = interactions, indication = null, enabled = enabled && !isBusy, role = Role.Button, onClickLabel = label, onClick = onClick)
             .openCodeTapTarget(accessibility = false),
         contentAlignment = Alignment.Center,
     ) {
@@ -1319,10 +1452,10 @@ private fun BackgroundWorkStop(label: String?, onStop: () -> Unit, isStopping: B
                 .indication(interactions, LocalIndication.current),
             contentAlignment = Alignment.Center,
         ) {
-            if (isStopping) {
+            if (isBusy) {
                 CircularProgressIndicator(Modifier.size(12.dp), color = OpenCodeTheme.colors.secondaryText, strokeWidth = 1.5.dp)
             } else {
-                OpenCodeIcon(SFSymbol.Xmark, contentDescription = null, size = 16.dp, tint = OpenCodeTheme.colors.secondaryText)
+                OpenCodeIcon(symbol, contentDescription = null, size = 16.dp, tint = OpenCodeTheme.colors.secondaryText)
             }
         }
     }

@@ -49,7 +49,7 @@
     <string name="voice_call_history_options_description">ইতিহাসের বিকল্প</string>
     <string name="voice_call_history_delete_all">সব মুছে দিন</string>
     <string name="voice_call_history_empty_title">এখনও কোনো ভয়েস কল নেই</string>
-    <string name="voice_call_history_empty_message">কল এই ফোনে সেভ করা হয়, যাতে আবার শুনতে পারেন।</string>
+    <string name="voice_call_history_empty_message">কলগুলো এই %1$s-এ সেভ করা হয়, যাতে আপনি সেগুলো আবার শুনতে পারেন।</string>
     <string name="voice_call_history_delete_all_confirm_title">সব ভয়েস কল মুছবেন?</string>
 
     <!-- Call replay -->
@@ -100,6 +100,7 @@
     <string name="voice_provider_state_needs_update">OpenCode আপডেট করুন</string>
     <string name="voice_provider_state_offline">অফলাইন</string>
     <string name="voice_provider_place_phone">এই ফোন</string>
+    <string name="voice_provider_place_tablet">এই ট্যাবলেট</string>
     <string name="voice_provider_brand_openai_account">আপনার OpenAI অ্যাকাউন্ট</string>
     <string name="voice_provider_name">%2$s-এ %1$s</string>
     <string name="voice_provider_subtitle">%1$s-এ</string>
@@ -114,6 +115,7 @@
 
     <!-- Call failure fixes and diagnosis -->
     <string name="voice_fix_set_up_on_phone">এই ফোনে সেট আপ করুন</string>
+    <string name="voice_fix_set_up_on_tablet">এই ট্যাবলেটে সেট আপ করুন</string>
     <string name="voice_fix_choose_provider">প্রদানকারী নির্বাচন করুন</string>
     <string name="voice_fix_update_opencode">OpenCode আপডেট করুন</string>
     <string name="voice_diagnosis_needs_update">ভয়েস কলের জন্য %1$s-এ OpenCode-এর নতুন সংস্করণ দরকার।</string>
@@ -124,8 +126,8 @@
     <string name="voice_diagnosis_your_server_unreachable">আপনার সার্ভারের সঙ্গে সংযোগ করা যায়নি।</string>
     <string name="voice_diagnosis_failed">%1$s কল শুরু করতে পারেনি।</string>
     <string name="voice_diagnosis_your_server_failed">আপনার সার্ভার কল শুরু করতে পারেনি।</string>
-    <string name="voice_diagnosis_key_rejected">OpenAI এই ফোনের কী গ্রহণ করেনি।</string>
-    <string name="voice_diagnosis_missing_phone_key">এই ফোন থেকে কল করতে আপনার %1$s API কী যোগ করুন।</string>
+    <string name="voice_diagnosis_key_rejected">OpenAI এই %1$s-এ থাকা কী গ্রহণ করেনি।</string>
+    <string name="voice_diagnosis_missing_phone_key">এই %2$s থেকে কল করতে আপনার %1$s API কী যোগ করুন।</string>
 
     <!-- Call errors -->
     <string name="voice_error_microphone_denied">আপনার সেশনে কথা বলতে সেটিংসে মাইক্রোফোন ব্যবহারের অনুমতি দিন।</string>

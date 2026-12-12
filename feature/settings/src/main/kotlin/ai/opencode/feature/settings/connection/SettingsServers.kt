@@ -249,18 +249,15 @@ private fun SettingsServerRow(
                         onEdit()
                     },
                 )
-                // The server in use can't be removed; switch away first.
-                if (!isCurrent) {
-                    val red = OpenCodeTheme.colors.destructive
-                    DropdownMenuItem(
-                        text = { Text(stringResource(R.string.settings_servers_remove_menu), color = red) },
-                        leadingIcon = { OpenCodeIcon(SFSymbol.Trash, contentDescription = null, tint = red) },
-                        onClick = {
-                            menuShown = false
-                            onRemove()
-                        },
-                    )
-                }
+                val red = OpenCodeTheme.colors.destructive
+                DropdownMenuItem(
+                    text = { Text(stringResource(R.string.settings_servers_remove_menu), color = red) },
+                    leadingIcon = { OpenCodeIcon(SFSymbol.Trash, contentDescription = null, tint = red) },
+                    onClick = {
+                        menuShown = false
+                        onRemove()
+                    },
+                )
             }
         }
     }

@@ -1,5 +1,6 @@
 package ai.opencode.feature.transcript.rows
 
+import ai.opencode.core.sharing.TranscriptVerbosity
 import ai.opencode.core.strings.localized
 import ai.opencode.core.strings.localizedPlural
 import ai.opencode.feature.transcript.R
@@ -27,6 +28,7 @@ data class InlineToolRow(
         /** Consecutive settled reads: “Read .config, README.md, …”. */
         data class Reads(val calls: List<OpenCodeToolCall>) : Kind
         data class Notice(val text: String, val isError: Boolean) : Kind
+        data class Thought(val text: String, val inProgress: Boolean = false) : Kind
     }
 
     val name: String
@@ -34,6 +36,7 @@ data class InlineToolRow(
             is Kind.Tool -> kind.call.displayName
             is Kind.Reads -> localized(R.string.transcript_tool_read)
             is Kind.Notice -> TranscriptNoticeKind.headingOfNotice(kind.text)
+            is Kind.Thought -> localized(if (kind.inProgress) R.string.transcript_thinking else R.string.transcript_thought)
         }
 
     val detail: String?
@@ -41,6 +44,7 @@ data class InlineToolRow(
             is Kind.Tool -> detail(kind.call)
             is Kind.Reads -> kind.calls.mapNotNull(::detail).joinToString(", ").nonEmpty
             is Kind.Notice -> kind.text.split(" · ").drop(1).joinToString(" · ").nonEmpty
+            is Kind.Thought -> if (kind.inProgress) summaryTitle(kind.text) else thoughtTitle(kind.text)
         }
 
     /** Only commands are mono. */
@@ -49,19 +53,131 @@ data class InlineToolRow(
     val isFailed: Boolean
         get() = when (kind) {
             is Kind.Tool -> kind.call.status == OpenCodeToolCall.Status.Error && kind.call.decline == null
-            is Kind.Reads -> false
+            is Kind.Reads, is Kind.Thought -> false
             is Kind.Notice -> kind.isError
         }
 
     val isRunning: Boolean
-        get() = (kind as? Kind.Tool)?.call?.status.let { it == OpenCodeToolCall.Status.Running || it == OpenCodeToolCall.Status.Streaming }
+        get() = when (kind) {
+            is Kind.Tool -> kind.call.status == OpenCodeToolCall.Status.Running || kind.call.status == OpenCodeToolCall.Status.Streaming
+            is Kind.Thought -> kind.inProgress
+            is Kind.Reads -> kind.calls.any { it.status != OpenCodeToolCall.Status.Completed }
+            is Kind.Notice -> false
+        }
 
     val isDenied: Boolean get() = (kind as? Kind.Tool)?.call?.decline != null
 
+    /** How many times in a row a Code Mode script made this call, when more than once. */
+    val repeatCount: Int?
+        get() = ((kind as? Kind.Tool)?.call?.metadata?.get(REPEAT_COUNT) as? OpenCodeJSONValue.Number)?.value?.toInt()
+
+    /** Whether the row starts with its detail open at [verbosity]: shell output, file changes and thoughts at High. */
+    fun startsOpen(verbosity: TranscriptVerbosity): Boolean {
+        if (verbosity != TranscriptVerbosity.High) return false
+        return when (kind) {
+            is Kind.Tool -> {
+                val call = kind.call
+                if (call.isShell) call.output.isNotEmpty() || call.error != null
+                else call.isEdit && (call.fileChanges.any { it.patch != null } || call.input.obj?.get("oldString") != null || call.name == "write" || call.error != null)
+            }
+            is Kind.Thought -> true
+            is Kind.Reads, is Kind.Notice -> false
+        }
+    }
+
     companion object {
+        private const val REPEAT_COUNT = "repeatCount"
+
+        private const val FLATTEN_LIMIT = 10
+
         /**
-         * The group's rows in order. Reads merge only while they run back to back and settled
-         * cleanly, so a failed or running read keeps its own row.
+         * A Code Mode script as the tools it called. An edit that changed a file becomes that file's
+         * Edit where the call was, and changes no call accounts for follow the calls. A script still
+         * being written, with no calls, or with more than [FLATTEN_LIMIT] different ones stays one
+         * Execute item.
+         */
+        fun flattened(items: List<OpenCodeTranscriptItem>): List<OpenCodeTranscriptItem> {
+            val result = mutableListOf<OpenCodeTranscriptItem>()
+            for (item in items) {
+                val script = (item as? OpenCodeTranscriptItem.Tool)?.call
+                val calls = if (script == null) emptyList() else scriptCalls(script)
+                if (script == null || calls.isEmpty() || calls.size > FLATTEN_LIMIT) {
+                    result += item
+                    continue
+                }
+                val failed = script.status == OpenCodeToolCall.Status.Error || script.metadata["error"] == OpenCodeJSONValue.Bool(true)
+                val error = if (failed) script.error ?: script.output.joinToString("\n").trim().nonEmpty else null
+                val lastFailed = calls.last().status == OpenCodeToolCall.Status.Error
+                val files = script.fileChanges
+                val placed = BooleanArray(files.size)
+                for ((index, call) in calls.withIndex()) {
+                    val id = "${item.id}:call:$index"
+                    if (files.isNotEmpty() && call.isEdit && call.status == OpenCodeToolCall.Status.Completed) {
+                        val match = files.indices.firstOrNull { !placed[it] && samePath(files[it].path, call.inputPath) } ?: continue
+                        placed[match] = true
+                        result += OpenCodeTranscriptItem.Tool(id, script.change(files[match]))
+                        continue
+                    }
+                    val shown = if (index == calls.lastIndex && lastFailed) call.copy(error = error) else call
+                    result += OpenCodeTranscriptItem.Tool(id, shown)
+                }
+                for ((index, file) in files.withIndex()) {
+                    if (!placed[index]) result += OpenCodeTranscriptItem.Tool("${item.id}:file:$index", script.change(file))
+                }
+                if (error != null && !lastFailed) {
+                    val thrown = script.inner("execute", OpenCodeToolCall.Status.Error, OpenCodeJSONValue.Object(emptyMap())).copy(error = error)
+                    result += OpenCodeTranscriptItem.Tool("${item.id}:error", thrown)
+                }
+            }
+            return result
+        }
+
+        private fun OpenCodeToolCall.change(file: OpenCodeToolCall.FileChange): OpenCodeToolCall =
+            inner(
+                "edit",
+                OpenCodeToolCall.Status.Completed,
+                OpenCodeJSONValue.Object(mapOf("path" to OpenCodeJSONValue.Str(file.path))),
+                mapOf("files" to OpenCodeJSONValue.Array(listOf(OpenCodeJSONValue.Object(listOfNotNull(
+                    "file" to OpenCodeJSONValue.Str(file.path),
+                    file.patch?.let { "patch" to OpenCodeJSONValue.Str(it) },
+                ).toMap())))),
+            )
+
+        private fun samePath(file: String, input: String?): Boolean =
+            input != null && (file == input || file.endsWith("/$input") || input.endsWith("/$file"))
+
+        private fun scriptCalls(script: OpenCodeToolCall): List<OpenCodeToolCall> {
+            if (script.name != "execute" || script.status == OpenCodeToolCall.Status.Streaming) return emptyList()
+            val values = (script.metadata["toolCalls"] as? OpenCodeJSONValue.Array)?.values ?: return emptyList()
+            val calls = mutableListOf<OpenCodeToolCall>()
+            var repeats = 1
+            for (value in values) {
+                val name = value.obj?.get("tool")?.string ?: continue
+                val status = OpenCodeToolCall.Status.tool(value.obj?.get("status")?.string)
+                val input = value.obj?.get("input") as? OpenCodeJSONValue.Object ?: OpenCodeJSONValue.Object(emptyMap())
+                val last = calls.lastOrNull()
+                if (last != null && last.name == name && last.input == input) {
+                    repeats += 1
+                    val merged = if (last.status == OpenCodeToolCall.Status.Running) last.status else status
+                    calls[calls.lastIndex] = last.copy(status = merged, metadata = mapOf(REPEAT_COUNT to OpenCodeJSONValue.Number(repeats.toDouble())))
+                    continue
+                }
+                repeats = 1
+                calls += script.inner(name, status, input)
+            }
+            return calls
+        }
+
+        private fun OpenCodeToolCall.inner(
+            name: String,
+            status: OpenCodeToolCall.Status,
+            input: OpenCodeJSONValue,
+            metadata: Map<String, OpenCodeJSONValue> = emptyMap(),
+        ) = copy(name = name, status = status, input = input, output = emptyList(), error = null, errorType = null, metadata = metadata, images = null, videos = null)
+
+        /**
+         * The group's rows in order. Back-to-back reads merge, so only a failed read keeps its
+         * own row.
          */
         fun rows(items: List<OpenCodeTranscriptItem>): List<InlineToolRow> {
             val rows = mutableListOf<InlineToolRow>()
@@ -85,14 +201,33 @@ data class InlineToolRow(
                     }
                     is OpenCodeTranscriptItem.Notice ->
                         rows += InlineToolRow(item.id, listOf(item.id), Kind.Notice(item.text, item.isError))
+                    is OpenCodeTranscriptItem.Reasoning ->
+                        rows += InlineToolRow(item.id, listOf(item.id), Kind.Thought(item.text, item.inProgress))
                     else -> continue
                 }
             }
             return rows
         }
 
+        /** A reasoning summary's leading `**Title**` line, or the thought's first line. */
+        fun thoughtTitle(text: String): String? = summaryTitle(text) ?: text.lineSequence().firstOrNull()?.trim()?.nonEmpty
+
+        /** The thought without the summary title its row already shows, and nothing while that title is arriving. */
+        fun thoughtBody(text: String, inProgress: Boolean = false): String {
+            if (inProgress && text.startsWith("**") && '\n' !in text) return ""
+            if (summaryTitle(text) == null) return text
+            return text.substringAfter('\n', "").trim().ifEmpty { text }
+        }
+
+        private fun summaryTitle(text: String): String? {
+            val line = text.lineSequence().firstOrNull()?.trim() ?: return null
+            if (!line.startsWith("**") || !line.endsWith("**") || line.length <= 4) return null
+            val title = line.substring(2, line.length - 2).trim()
+            return if (title.isEmpty() || title.contains("**")) null else title
+        }
+
         private fun isMergeableRead(call: OpenCodeToolCall): Boolean =
-            call.name == "read" && call.status == OpenCodeToolCall.Status.Completed && call.decline == null
+            call.name == "read" && call.status != OpenCodeToolCall.Status.Error
 
         /**
          * A row's one-line detail. Code Mode's `execute` names the tools its script called (or the
@@ -138,10 +273,14 @@ data class InlineToolGroupHeader(
     val failed: Int,
     /** The existing quiet cue: failed notices, or Denied. */
     val cue: String?,
+    /** A lone thought's title. */
+    val detail: String? = null,
+    val isRunning: Boolean = false,
 ) {
     val spoken: String
         get() {
             var spoken = title
+            if (detail != null) spoken = localized(R.string.transcript_spoken_pair, spoken, detail)
             if (failed > 0) spoken = localized(R.string.transcript_spoken_pair, spoken, localized(R.string.transcript_tool_group_failed_count, failed))
             if (cue != null) spoken = localized(R.string.transcript_spoken_pair, spoken, cue)
             return spoken
@@ -149,6 +288,10 @@ data class InlineToolGroupHeader(
 
     companion object {
         operator fun invoke(items: List<OpenCodeTranscriptItem>): InlineToolGroupHeader {
+            if (items.singleOrNull() is OpenCodeTranscriptItem.Reasoning) {
+                val row = InlineToolRow.rows(items)[0]
+                return InlineToolGroupHeader(row.name, 0, null, row.detail, row.isRunning)
+            }
             val (label, cue) = ToolGroupLabel.of(items)
             val failed = items.count { item ->
                 val call = (item as? OpenCodeTranscriptItem.Tool)?.call ?: return@count false
@@ -167,6 +310,10 @@ object ToolGroupLabel {
      */
     fun of(tools: List<OpenCodeTranscriptItem>): Pair<String, String?> {
         val toolCount = tools.count { it is OpenCodeTranscriptItem.Tool }
+        val thoughtCount = tools.count { it is OpenCodeTranscriptItem.Reasoning }
+        if (toolCount == 0 && thoughtCount > 0) {
+            return localizedPlural(R.plurals.transcript_thought_count, thoughtCount, thoughtCount) to failedNotices(tools)
+        }
         if (toolCount == 0) {
             val notices = tools.filterIsInstance<OpenCodeTranscriptItem.Notice>()
                 .map { TranscriptNoticeKind.headingOfNotice(it.text) to it.kind }

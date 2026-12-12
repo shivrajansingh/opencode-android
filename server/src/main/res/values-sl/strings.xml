@@ -52,7 +52,6 @@
     <string name="server_run_error_rate_limit">Dosežena je omejitev pogostosti zahtev</string>
     <string name="server_run_error_quota">Dosežena je omejitev uporabe</string>
     <string name="server_run_error_auth">Ponudnik je zavrnil ključ API</string>
-    <string name="server_run_error_context_overflow">Seja je predolga za ta model</string>
     <string name="server_run_error_invalid_request">Ponudnik je zavrnil zahtevo</string>
     <string name="server_run_error_overloaded">Model je preobremenjen</string>
     <string name="server_run_error_internal">Pri ponudniku je prišlo do težave</string>
@@ -62,6 +61,14 @@
     <string name="server_run_error_unavailable">Ta model ni na voljo</string>
     <string name="server_run_error_unsupported_operation">Ta model tega ne zmore</string>
     <string name="server_run_error_tool_execution">Orodje ni uspelo, izvajanje se je ustavilo</string>
+    <string name="server_run_error_free_limit">Porabili ste današnja brezplačna sporočila.</string>
+    <string name="server_run_error_free_limit_reset">Porabili ste današnja brezplačna sporočila. Ponastavijo se ob %1$s.</string>
+    <string name="server_run_error_go_limit">Dosegli ste omejitev uporabe za OpenCode Go.</string>
+    <string name="server_run_error_go_limit_reset">Dosegli ste omejitev uporabe za OpenCode Go. Ponastavi se ob %1$s.</string>
+    <string name="server_run_error_budget_limit">Dosežen je proračun delovnega prostora · plačljivi modeli so začasno ustavljeni do ponastavitve · brezplačni modeli še vedno delujejo</string>
+    <string name="server_run_error_budget_limit_reset">Dosežen je proračun delovnega prostora · plačljivi modeli so začasno ustavljeni do %1$s · brezplačni modeli še vedno delujejo</string>
+    <string name="server_run_error_model_budget_limit">Dosežen je proračun modela · ta model je začasno ustavljen do ponastavitve</string>
+    <string name="server_run_error_model_budget_limit_reset">Dosežen je proračun modela · ta model je začasno ustavljen do %1$s</string>
     <string name="server_run_error_other">Izvajanje se je ustavilo zaradi napake</string>
     <string name="server_run_retry_in_seconds">%1$s · ponovni poskus čez %2$d s</string>
     <string name="server_run_retry_now">%1$s · ponovni poskus</string>
@@ -119,7 +126,6 @@
     <!-- LiveConnection.kt -->
     <string name="server_error_pairing_expired">Ta koda za seznanjanje je potekla ali je že uporabljena. Znova zaženite `opencode pair --remote`.</string>
     <string name="server_error_pairing_unsupported">Ta strežnik ne podpira povezav za seznanjanje. Posodobite OpenCode v računalniku ali ročno vnesite strežnik.</string>
-    <string name="server_error_notification_previews_need_https">Šifrirani predogledi obvestil zahtevajo povezavo HTTPS s strežnikom.</string>
 
     <!-- LiveEvents.kt, LiveTransport.kt, LiveFiles.kt, MediaReferenceFetch.kt, SharedEvents.kt -->
     <string name="server_error_invalid_url">Vnesite veljaven URL strežnika HTTP ali HTTPS.</string>
@@ -127,6 +133,7 @@
     <string name="server_error_http_status">Strežnik je vrnil HTTP %1$d.</string>
     <string name="server_error_event_stream_http">Tok dogodkov je vrnil HTTP %1$d.</string>
     <string name="server_error_event_stream_oversized_frame">Tok dogodkov je poslal prevelik okvir.</string>
+    <string name="server_error_response_too_large">Odziv strežnika je prevelik za to napravo.</string>
     <string name="server_error_event_stream_ended">Tok dogodkov se je končal.</string>
     <string name="server_error_event_stream_server_failure">Tok dogodkov je sporočil napako strežnika.</string>
     <string name="server_tool_failed">Izvajanje orodja ni uspelo</string>
@@ -135,7 +142,6 @@
     <!-- LiveFamily.kt, LiveSessions.kt, OpenCodeReadCache.kt -->
     <string name="server_error_load_projects_and_sessions">Projektov in sej ni bilo mogoče naložiti</string>
     <string name="server_error_load_session_family">Družine sej ni bilo mogoče naložiti</string>
-    <string name="server_error_update_session">Seje ni bilo mogoče posodobiti</string>
     <string name="server_error_load_session_ancestry">Predhodnih sej aktivne seje ni bilo mogoče naložiti</string>
 
     <!-- LiveRequests.kt: a question settled elsewhere -->

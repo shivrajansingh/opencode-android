@@ -46,6 +46,12 @@
     <!-- Section headers, shortcut rows and list footer -->
     <string name="drawer_section_pinned">Бэхэлсэн</string>
     <string name="drawer_section_recents">Сүүлийн</string>
+    <string name="drawer_section_open">Нээлттэй</string>
+    <string name="drawer_section_today">Өнөөдөр</string>
+    <string name="drawer_section_older">Хуучин</string>
+    <string name="drawer_show_all">Бүгдийг харуулах</string>
+    <string name="drawer_all_projects">Бүх төсөл</string>
+    <string name="drawer_new_session_in_project">%1$s дотор шинэ сесс</string>
     <plurals name="drawer_catch_up_session_count">
         <item quantity="one">%1$d сесс</item>
         <item quantity="other">%1$d сесс</item>
@@ -81,6 +87,8 @@
 
     <!-- Drawer button -->
     <string name="drawer_button_open_sessions_description">Сессүүдийг нээх</string>
+    <string name="drawer_button_hide_sidebar_description">Хажуугийн цэсийг нуух</string>
+    <string name="drawer_button_show_sidebar_description">Хажуугийн цэсийг харуулах</string>
     <string name="drawer_button_attention_state">Нэг сессэд таны оролцоо хэрэгтэй</string>
     <string name="drawer_button_unread_state">Уншаагүй сессүүд</string>
 
@@ -129,8 +137,6 @@
     <string name="drawer_row_unsent_sending_state">Илгээж байна</string>
 
     <!-- Errors -->
-    <string name="drawer_notifications_request_error">Зөвшөөрөл хүсэж чадсангүй. Дахин оролдоно уу.</string>
-    <string name="drawer_notifications_open_settings_error">Тохиргоог нээж чадсангүй. Android тохиргоог нээгээд Мэдэгдэл → OpenCode-г сонгоно уу.</string>
     <string name="drawer_delete_session_error">“%1$s”-г устгаж чадсангүй</string>
     <plurals name="drawer_delete_sessions_error">
         <item quantity="one">%1$d сессийг устгаж чадсангүй</item>
@@ -169,4 +175,9 @@
     <!-- Appearance settings transcript preview -->
     <string name="drawer_appearance_preview_user_text">Сессийн дэлгэцийг сайжруулахад туслаач. Олсон зүйлсээ харуулаад өөрчлөлтүүдийг тайлбарлаарай.</string>
     <string name="drawer_appearance_preview_assistant_text">`SessionView.swift` дотроос байрлалын алдааг оллоо. Ярианы бичвэр болон мессеж бичих хэсэг боломжит өндрийг хуваан ашигладаг тул гар нээж шалгах нь зай багатай үед хэрхэн ажиллахыг туршихад тустай.</string>
+    <string name="drawer_appearance_preview_changes_heading">Миний өөрчлөх зүйлс</string>
+    <string name="drawer_appearance_preview_change_composer">Бичих хэсгийг гарын дээр байлгах.</string>
+    <string name="drawer_appearance_preview_change_scroll">Текст орж ирэхэд гүйлгэлтийн байрлалыг хадгалах.</string>
+    <string name="drawer_appearance_preview_change_tools">**Хэрэгслийн явцыг** харахад хялбар болгох.</string>
+    <string name="drawer_notifications_change_error">Мэдэгдлийг өөрчилж чадсангүй. Дахин оролдоно уу.</string>
 </resources>

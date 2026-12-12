@@ -68,13 +68,6 @@ class ExperimentalFeatureTests {
         }
     }
 
-    /** Welcome Preview moved to Developer › Playgrounds; it's not in the pane. */
-    @Test
-    fun welcomePreviewLeftExperimental() {
-        assertEquals(listOf(ExperimentalFeature.welcomePreview), ExperimentalFeature.allCases.filter { it.group == null })
-        assertFalse(ExperimentalGroup.entries.flatMap { it.features }.contains(ExperimentalFeature.welcomePreview))
-    }
-
     @Test
     fun everyExperimentHasACopyForSettings() {
         for (feature in ExperimentalFeature.allCases) {
@@ -92,7 +85,7 @@ class ExperimentalFeatureTests {
             ExperimentalGroup.entries.flatMap { it.features }.toSet(),
         )
         assertEquals(
-            listOf(ExperimentalFeature.hideModels),
+            listOf(ExperimentalFeature.hideModels, ExperimentalFeature.autoAcceptPermissions),
             ExperimentalGroup.composer.features,
         )
         assertEquals(
@@ -104,8 +97,8 @@ class ExperimentalFeatureTests {
         )
         assertEquals(
             listOf(
-                ExperimentalFeature.inboxSidebar, ExperimentalFeature.sessionLiveActivity, ExperimentalFeature.soundEffects,
-                ExperimentalFeature.serverAddressLinks,
+                ExperimentalFeature.inboxSidebar, ExperimentalFeature.sessionList, ExperimentalFeature.sessionLiveActivity,
+                ExperimentalFeature.soundEffects, ExperimentalFeature.serverAddressLinks,
             ),
             ExperimentalGroup.drawer.features,
         )

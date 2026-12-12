@@ -27,7 +27,7 @@
     <string name="settings_whatsnew_entry_pair_from_anywhere_title">Savienot pārī no jebkuras vietas</string>
     <string name="settings_whatsnew_entry_pair_from_anywhere_summary">Datorā palaid opencode pair --remote, lai pieslēgtos no jebkura tīkla bez kopīga Wi-Fi vai Tailscale.</string>
     <string name="settings_whatsnew_entry_pair_from_anywhere_detail_1">Skenē parādīto kodu vai ielīmē izvadīto saiti.</string>
-    <string name="settings_whatsnew_entry_pair_from_anywhere_example">Palaid opencode pair --remote un pievieno serveri tālrunī</string>
+    <string name="settings_whatsnew_entry_pair_from_anywhere_example">Palaid opencode pair --remote, pēc tam pievieno serveri, lai tavs %1$s ar to savienotos</string>
 
     <!-- 2026-10-08-04-drawer-peek -->
     <string name="settings_whatsnew_entry_drawer_peek_title">Kad sesijas bija aktīvas</string>
@@ -65,18 +65,11 @@
     <string name="settings_whatsnew_entry_math_and_diagrams_example">Palūdz ziņas nosūtīšanas plūsmas diagrammu</string>
     <string name="settings_whatsnew_entry_math_and_diagrams_prompt">Uzzīmē ziņas nosūtīšanas plūsmas diagrammu</string>
 
-    <!-- 2026-10-09-04-always-notify -->
-    <string name="settings_whatsnew_entry_always_notify_title">Paziņot, kad pabeigts</string>
-    <string name="settings_whatsnew_entry_always_notify_summary">Saņem paziņojumu ar īsu paveiktā kopsavilkumu, kad šeit sāktā sesija pabeidz darbu.</string>
-    <string name="settings_whatsnew_entry_always_notify_detail_1">Sesijas panelī ieslēdz Vienmēr paziņot, lai saņemtu paziņojumu par katru atbildi, arī datorā sāktajām.</string>
-    <string name="settings_whatsnew_entry_always_notify_detail_2">Pieskaries paziņojumam, lai atvērtu tā sesiju.</string>
-    <string name="settings_whatsnew_entry_always_notify_example">Nosūti ziņu un bloķē tālruni</string>
-
     <!-- 2026-10-09-05-server-switcher -->
     <string name="settings_whatsnew_entry_server_switcher_title">Pārslēgt serverus</string>
     <string name="settings_whatsnew_entry_server_switcher_summary">Pašreizējā servera nosaukums ir sānu paneļa virsraksts. Pieskaries tam, lai pārslēgtos uz citu serveri vai pievienotu jaunu.</string>
     <string name="settings_whatsnew_entry_server_switcher_detail_1">Iestatījumos savienojumu attēlo pulsējošs indikators, bet blakus servera nosaukumam redzams turp-atpakaļ laiks.</string>
-    <string name="settings_whatsnew_entry_server_switcher_detail_2">Pārdēvē serveri; jaunais nosaukums būs tikai šajā tālrunī.</string>
+    <string name="settings_whatsnew_entry_server_switcher_detail_2">Pārdēvē serveri; šo nosaukumu izmanto tikai šis %1$s.</string>
     <string name="settings_whatsnew_entry_server_switcher_example">Atver sānu paneli, pieskaries servera nosaukumam un pievieno otru datoru</string>
 
     <!-- 2026-10-10-01-share-opened-files -->
@@ -178,13 +171,6 @@
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_3">“Turpināt OpenCode” atver sesiju ar kopīgoto saturu ziņas laukā.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_4">Ja neizdodas nosūtīt, “Sūtīt vēlāk” nosūtīs nākamreiz, kad atvērsi lietotni.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_example">Kopīgo ekrānuzņēmumu ar OpenCode, ieraksti jautājumu un pieskaries “Sūtīt”</string>
-
-    <!-- 2026-10-12-08-app-icon-badge -->
-    <string name="settings_whatsnew_entry_app_icon_badge_title">Skaitītājs uz lietotnes ikonas</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_summary">Lietotnes ikona rāda nelasīto un tavu rīcību gaidošo sesiju skaitu — tāpat kā jaunumu pārskatā.</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_detail_1">Apklusinātās sesijas netiek skaitītas.</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_detail_2">Jābūt ieslēgtiem paziņojumiem.</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_example">Atstāj sesijā neatbildētu jautājumu un pārej uz sākuma ekrānu</string>
 
     <!-- 2026-10-12-09-drawer-keeps-keyboard -->
     <string name="settings_whatsnew_entry_drawer_keeps_keyboard_title">Tastatūra slīd līdzi sānu panelim</string>
@@ -607,7 +593,7 @@
 
     <!-- 2026-10-23-04-voice-server-picker -->
     <string name="settings_whatsnew_entry_voice_server_picker_title">Izvēlēties balss serveri</string>
-    <string name="settings_whatsnew_entry_voice_server_picker_summary">Sadaļā Iestatījumi › Balss › Balss pakalpojumu sniedzējs izvēlies, caur kuru saglabāto serveri veikt zvanus, vai izmanto savu OpenAI kontu šajā tālrunī.</string>
+    <string name="settings_whatsnew_entry_voice_server_picker_summary">Sadaļā Iestatījumi › Balss › Balss pakalpojumu sniedzējs izvēlies saglabāto serveri, caur kuru notiek zvani, vai savu OpenAI kontu, ko glabā šis %1$s.</string>
 
     <!-- 2026-10-24-01-living-orb-floats -->
     <string name="settings_whatsnew_entry_living_orb_floats_title">Dzīvā lodīte peld visos ekrānos</string>
@@ -710,10 +696,6 @@
     <string name="settings_whatsnew_entry_first_pairing_ready_session_title">Gatava pirmā sesija</string>
     <string name="settings_whatsnew_entry_first_pairing_ready_session_summary">Savienojot pārī pirmo datoru, tagad atveras jauna sesija tā pēdējā izmantotajā projektā ar dažiem izmēģināmiem jautājumiem, un pieskāriens apstiprina savienojumu. Jaunā instalācijā sadaļa Kas jauns jau ir atzīmēta kā lasīta.</string>
 
-    <!-- 2026-10-28-02-welcome-preview -->
-    <string name="settings_whatsnew_entry_welcome_preview_title">Ievada priekšskatījums</string>
-    <string name="settings_whatsnew_entry_welcome_preview_summary">Jaunais pirmās palaišanas ievads rāda, kā OpenCode strādā klēpjdatorā un tiek vadīts no tālruņa, pēc tam savieno ierīces pārī vienā solī. Ieslēdz ievada priekšskatījumu sadaļā Iestatījumi › Eksperimentāls › Sānu panelis un pieskaries Rādīt ievadu. Aizverot to, atgriezīsies iepriekšējā skatā.</string>
-
     <!-- 2026-10-29-01-composer-text-selection -->
     <string name="settings_whatsnew_entry_composer_text_selection_title">Teksta atlase ziņas ievadē</string>
     <string name="settings_whatsnew_entry_composer_text_selection_summary">Velkot atlases turus vai lupu melnrakstā, tastatūra vairs nepazūd un ziņas ievade nepārvietojas augšup vai lejup.</string>
@@ -730,17 +712,9 @@
     <string name="settings_whatsnew_entry_wisp_orb_title">Balss lodīte tagad ir Wisp</string>
     <string name="settings_whatsnew_entry_wisp_orb_summary">Zvana lodītei tagad ir Wisp izskats: stikla lēca virs mirdzošiem punktiem, ko izgaismo abas balsis, un Wisp noskaņas savienojoties, klausoties, strādājot, runājot un gaidot tevi. Tas ir vienīgais lodītes stils, tāpēc vecie stili un lodītes iestatījumi ir noņemti.</string>
 
-    <!-- 2026-10-31-01-encrypted-notification-previews -->
-    <string name="settings_whatsnew_entry_encrypted_notification_previews_title">Šifrēti paziņojumu priekšskatījumi</string>
-    <string name="settings_whatsnew_entry_encrypted_notification_previews_summary">Ar atjaunināto paziņojumu spraudni un HTTPS savienojumu serveris šifrē virsrakstu un ziņu šai ierīcei. Ja priekšskatījumu nevar atvērt, paziņojumā redzams tikai “Jauna aktivitāte”.</string>
-
     <!-- 2026-10-31-02-move-session-folder-gone -->
     <string name="settings_whatsnew_entry_move_session_folder_gone_title">Sesijas paliek arī bez mapes</string>
     <string name="settings_whatsnew_entry_move_session_folder_gone_summary">Ja sesijas mapes vairs nav, piemēram, ir noņemta darbvieta, pēc neveiksmīgas sūtīšanas lietotne piedāvā pārvietot sesiju uz projekta mapi un nosūtīt vēlreiz.</string>
-
-    <!-- 2026-10-31-03-notification-plugin-setup -->
-    <string name="settings_whatsnew_entry_notification_plugin_setup_title">Paziņojumu iestatīšana ar OpenCode</string>
-    <string name="settings_whatsnew_entry_notification_plugin_setup_summary">Sadaļā Iestatījumi → Paziņojumi pieskaries Iestatīt ar OpenCode, lai pārskatītu uzvedni, kas instalē trūkstošo paziņojumu spraudni.</string>
 
     <!-- 2026-11-01-01-call-card-takes-over -->
     <string name="settings_whatsnew_entry_call_card_takes_over_title">Zvana kartīte aizņem ekrāna apakšu</string>
@@ -868,14 +842,14 @@
     <string name="settings_whatsnew_entry_server_addresses_title">Stabilāki servera savienojumi</string>
     <string name="settings_whatsnew_entry_server_addresses_summary">OpenCode izmēģina visas servera adreses reizē un izmanto pirmo, kas atbild, tāpēc, izejot no mājām, savienojums atjaunojas bez VPN izslēgšanas un ieslēgšanas.</string>
     <string name="settings_whatsnew_entry_server_addresses_detail_1">Adrese, kas darbojās mājas tīklā, vairs netiek izmēģināta pirmā visos citos tīklos.</string>
-    <string name="settings_whatsnew_entry_server_addresses_detail_2">Īss pārtraukums, tālruņa atbloķēšana vai ātro iestatījumu atvēršana vairs neliek uzplaiksnīt paziņojumam. “Atjauno savienojumu” parādās pēc dažām sekundēm, bet “Bezsaistē” — pēc aptuveni 12 sekundēm vai 4 sekundēm, ja tālrunim nav tīkla.</string>
+    <string name="settings_whatsnew_entry_server_addresses_detail_2">Ja savienojums īslaicīgi pazūd, tiek atbloķēts tavs %1$s vai pavilkti lejup Ātrie iestatījumi, paziņojumu josla vairs neuzplaiksnī. „Atjauno savienojumu” parādās pēc dažām sekundēm, bet „Bezsaistē” — pēc apmēram 12 sekundēm vai pēc 4, kad tavs %1$s ir bez tīkla.</string>
     <string name="settings_whatsnew_entry_server_addresses_example">Kad atvērta sesija serverī, kas savienots pārī ar Tailscale, izslēdz Wi-Fi un turpini darbu</string>
 
     <!-- 2026-11-07-01-server-voice -->
     <string name="settings_whatsnew_entry_server_voice_title">Zvani ar servera atslēgām</string>
-    <string name="settings_whatsnew_entry_server_voice_summary">Servera balss tagad ir ieslēgta visiem, bez slēdža. Zvaniem var izmantot tava OpenCode servera atslēgas, tāpēc šajā tālrunī nav vajadzīga atsevišķa OpenAI atslēga.</string>
-    <string name="settings_whatsnew_entry_server_voice_detail_1">Ja ieslēgta automātiskā izvēle, zvaniem vispirms izmanto pašreizējo serveri, tad OpenAI atslēgu šajā tālrunī un pēc tam citu saglabātu serveri, kas ir gatavs darbam.</string>
-    <string name="settings_whatsnew_entry_server_voice_detail_2">Ja gan šajā tālrunī, gan serverī ir OpenAI atslēga, zvaniem tagad izmanto servera atslēgu. Lai turpinātu izmantot tālruņa atslēgu, sadaļā “Balss pakalpojumu sniedzējs” atver “Tavs OpenAI konts” un pieskaries “Izmantot zvaniem”.</string>
+    <string name="settings_whatsnew_entry_server_voice_summary">Servera balss tagad ir ieslēgta visiem bez slēdža. Zvani var izmantot tava OpenCode servera atslēgas, tāpēc šis %1$s var iztikt bez savas OpenAI atslēgas.</string>
+    <string name="settings_whatsnew_entry_server_voice_detail_1">Kad ieslēgta iespēja „Izvēlēties automātiski”, zvani izmanto pašreizējo serveri, pēc tam tavu OpenAI atslēgu, ko glabā šis %1$s, un tad citu saglabāto serveri, kas ir gatavs.</string>
+    <string name="settings_whatsnew_entry_server_voice_detail_2">Ja gan šis %1$s, gan tavs serveris glabā OpenAI atslēgu, zvani tagad izmanto servera atslēgu. Lai turpinātu izmantot savējo, sadaļā „Balss pakalpojumu sniedzējs” atver „Tavs OpenAI konts” un pieskaries „Izmantot zvaniem”.</string>
     <string name="settings_whatsnew_entry_server_voice_detail_3">Serveros ar Gemini atslēgu tagad pieejams arī Gemini Live pakalpojumu sniedzējs.</string>
     <string name="settings_whatsnew_entry_server_voice_detail_4">Ja zvanu nevar sākt, tiek parādīts iemesls un poga problēmas novēršanai.</string>
     <string name="settings_whatsnew_entry_server_voice_example">Atver Iestatījumi › Balss un pieskaries “Balss pakalpojumu sniedzējs”</string>
@@ -935,4 +909,8 @@
     <!-- 2026-11-19-01-background-scripts -->
     <string name="settings_whatsnew_entry_background_scripts_title">Skripti fona darbos</string>
     <string name="settings_whatsnew_entry_background_scripts_summary">Skripti, kurus aģents pārvieto fonā, redzami līdzās apakšaģentiem un čaulām. Apakšaģents paliek sarakstā, kamēr vēl notiek tā attēlu vai video apstrāde vai darbojas skripti. Gan skriptus, gan apakšaģentus vari apturēt sarakstā.</string>
+
+    <!-- 2026-12-01-01-resonance-onboarding -->
+    <string name="settings_whatsnew_entry_resonance_onboarding_title">Jauni savienošanas pārī ekrāni</string>
+    <string name="settings_whatsnew_entry_resonance_onboarding_summary">Jauna tālruņa iestatīšana tagad sākas ar “Savienot pārī ar savu datoru”: soļi datora lietotnei vai CLI, tad noskenē kodu, ielīmē saiti vai pievieno serveri manuāli — virs lauka, kas atsaucas uz tavu pirkstu.</string>
 </resources>

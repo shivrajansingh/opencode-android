@@ -433,7 +433,7 @@ class LinkMenuTests {
         assertEquals("Share Link to example.com", LinkMenuText.accessibilityName(LinkMenuAction.Share, url = docs, among = listOf(docs, post)))
     }
 
-    /** Android-only: Android throws once a node has more than 32 custom actions; VoiceOver has no cap. */
+    /** Android-only: Android throws once a node has 32 or more custom actions; VoiceOver has no cap. */
     @Test
     fun manyLinksKeepEveryLinkReachableWithinTheNodeLimit() {
         val browserOn = ExperimentalFeatures.enabling(setOf(ExperimentalFeature.inAppBrowser))
@@ -454,6 +454,14 @@ class LinkMenuTests {
         val fits = LinkMenuText.accessibilityActions(few, actionsFor)
         assertEquals(few.flatMap { url -> actionsFor(url).map { it to url } }, fits.actions)
         assertTrue(fits.more.isEmpty())
+
+        // Eight links of four actions each make 32, which Compose already refuses.
+        val eight = List(8) { "https://example.net/n-$it" }
+        val eightOnNode = LinkMenuText.accessibilityCustomActions(
+            eight, { LinkMenuAction.actions(it, ExperimentalFeatures.testValue) }, { null }, emptyList(), perform = { _, _ -> }, showMore = {},
+        )
+        assertEquals(29, eightOnNode.size)
+        assertEquals(LinkMenuText.moreLinks, eightOnNode.last().label)
 
         val guarded = List(50) { CustomAccessibilityAction("Action $it") { true } }.withinNodeLimit()
         assertEquals(MAX_CUSTOM_ACCESSIBILITY_ACTIONS, guarded.size)
@@ -488,7 +496,7 @@ class LinkMenuTests {
         assertEquals("example.com link 2", LinkMenuText.accessibilityTarget(rootSlash, listOf(root, rootSlash)))
     }
 
-    /** Android-only: the block's Quote shares the links' node, after their actions and inside the 32-action cap. */
+    /** Android-only: the block's Quote shares the links' node, after their actions and inside the 31-action cap. */
     @Test
     fun quoteJoinsTheLinksActionsWithinTheNodeLimit() {
         val quote = CustomAccessibilityAction("Quote") { true }
@@ -497,7 +505,7 @@ class LinkMenuTests {
         val crowded = LinkMenuText.accessibilityCustomActions(
             many, { LinkMenuAction.actions(it, browserOn) }, { null }, listOf(quote), perform = { _, _ -> }, showMore = {},
         ).map { it.label }
-        assertTrue("${crowded.size} actions on one node", crowded.size <= MAX_CUSTOM_ACCESSIBILITY_ACTIONS)
+        assertEquals(27, crowded.size)
         assertEquals(listOf(LinkMenuText.moreLinks, "Quote"), crowded.takeLast(2))
         assertEquals(crowded.size, crowded.toSet().size)
 

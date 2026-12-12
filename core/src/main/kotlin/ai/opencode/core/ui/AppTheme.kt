@@ -24,11 +24,52 @@ import kotlinx.serialization.Serializable
 enum class AppTheme(val rawValue: String, private val brandTitle: String?) {
     @SerialName("system") System("system", null),
     @SerialName("oc-2") OpenCode("oc-2", "OpenCode"),
-    @SerialName("tokyonight") TokyoNight("tokyonight", "Tokyo Night"),
+    @SerialName("alabaster") Alabaster("alabaster", "Alabaster"),
+    @SerialName("amoled") Amoled("amoled", "AMOLED"),
+    @SerialName("aura") Aura("aura", "Aura"),
+    @SerialName("ayu") Ayu("ayu", "Ayu"),
+    @SerialName("carbonfox") Carbonfox("carbonfox", "Carbonfox"),
     @SerialName("catppuccin") Catppuccin("catppuccin", "Catppuccin"),
+    @SerialName("catppuccin-frappe") CatppuccinFrappe("catppuccin-frappe", "Catppuccin Frappe"),
+    @SerialName("catppuccin-macchiato") CatppuccinMacchiato("catppuccin-macchiato", "Catppuccin Macchiato"),
+    @SerialName("cobalt2") Cobalt2("cobalt2", "Cobalt2"),
+    @SerialName("cursor") Cursor("cursor", "Cursor"),
+    @SerialName("cyberdream") Cyberdream("cyberdream", "Cyberdream"),
     @SerialName("dracula") Dracula("dracula", "Dracula"),
-    @SerialName("rosepine") RosePine("rosepine", "Rosé Pine"),
+    @SerialName("dune") Dune("dune", "Dune"),
+    @SerialName("eink") EInk("eink", "E-Ink"),
+    @SerialName("espresso") Espresso("espresso", "Espresso"),
+    @SerialName("everforest") Everforest("everforest", "Everforest"),
+    @SerialName("flexoki") Flexoki("flexoki", "Flexoki"),
     @SerialName("github") GitHub("github", "GitHub"),
+    @SerialName("gruvbox") Gruvbox("gruvbox", "Gruvbox"),
+    @SerialName("kanagawa") Kanagawa("kanagawa", "Kanagawa"),
+    @SerialName("lucent-orng") LucentOrng("lucent-orng", "Lucent Orng"),
+    @SerialName("material") Material("material", "Material"),
+    @SerialName("matrix") Matrix("matrix", "Matrix"),
+    @SerialName("mercury") Mercury("mercury", "Mercury"),
+    @SerialName("modus") Modus("modus", "Modus"),
+    @SerialName("monokai") Monokai("monokai", "Monokai"),
+    @SerialName("nightowl") NightOwl("nightowl", "Night Owl"),
+    @SerialName("nord") Nord("nord", "Nord"),
+    @SerialName("one-dark") OneDark("one-dark", "One Dark"),
+    @SerialName("onedarkpro") OneDarkPro("onedarkpro", "One Dark Pro"),
+    @SerialName("orng") Orng("orng", "Orng"),
+    @SerialName("osaka-jade") OsakaJade("osaka-jade", "Osaka Jade"),
+    @SerialName("oxocarbon") Oxocarbon("oxocarbon", "Oxocarbon"),
+    @SerialName("palenight") Palenight("palenight", "Palenight"),
+    @SerialName("poimandres") Poimandres("poimandres", "Poimandres"),
+    @SerialName("rosepine") RosePine("rosepine", "Rosé Pine"),
+    @SerialName("sakura") Sakura("sakura", "Sakura"),
+    @SerialName("shadesofpurple") ShadesOfPurple("shadesofpurple", "Shades of Purple"),
+    @SerialName("solarized") Solarized("solarized", "Solarized"),
+    @SerialName("synthwave84") Synthwave84("synthwave84", "Synthwave '84"),
+    @SerialName("tokyonight") TokyoNight("tokyonight", "Tokyo Night"),
+    @SerialName("vercel") Vercel("vercel", "Vercel"),
+    @SerialName("vesper") Vesper("vesper", "Vesper"),
+    @SerialName("vscode") VSCode("vscode", "VS Code"),
+    @SerialName("witchhazel") WitchHazel("witchhazel", "Witch Hazel"),
+    @SerialName("zenburn") Zenburn("zenburn", "Zenburn"),
     ;
 
     val id: String get() = rawValue
@@ -318,20 +359,102 @@ object ThemePalette {
     )
 
     val opencode: ThemeDefinition get() = GeneratedThemePalettes.opencode
-    val tokyonight: ThemeDefinition get() = GeneratedThemePalettes.tokyonight
+    val alabaster: ThemeDefinition get() = GeneratedThemePalettes.alabaster
+    val amoled: ThemeDefinition get() = GeneratedThemePalettes.amoled
+    val aura: ThemeDefinition get() = GeneratedThemePalettes.aura
+    val ayu: ThemeDefinition get() = GeneratedThemePalettes.ayu
+    val carbonfox: ThemeDefinition get() = GeneratedThemePalettes.carbonfox
     val catppuccin: ThemeDefinition get() = GeneratedThemePalettes.catppuccin
+    val catppuccinFrappe: ThemeDefinition get() = GeneratedThemePalettes.catppuccinFrappe
+    val catppuccinMacchiato: ThemeDefinition get() = GeneratedThemePalettes.catppuccinMacchiato
+    val cobalt2: ThemeDefinition get() = GeneratedThemePalettes.cobalt2
+    val cursor: ThemeDefinition get() = GeneratedThemePalettes.cursor
+    val cyberdream: ThemeDefinition get() = GeneratedThemePalettes.cyberdream
     val dracula: ThemeDefinition get() = GeneratedThemePalettes.dracula
-    val rosepine: ThemeDefinition get() = GeneratedThemePalettes.rosepine
+    val dune: ThemeDefinition get() = GeneratedThemePalettes.dune
+    val eink: ThemeDefinition get() = GeneratedThemePalettes.eink
+    val espresso: ThemeDefinition get() = GeneratedThemePalettes.espresso
+    val everforest: ThemeDefinition get() = GeneratedThemePalettes.everforest
+    val flexoki: ThemeDefinition get() = GeneratedThemePalettes.flexoki
     val github: ThemeDefinition get() = GeneratedThemePalettes.github
+    val gruvbox: ThemeDefinition get() = GeneratedThemePalettes.gruvbox
+    val kanagawa: ThemeDefinition get() = GeneratedThemePalettes.kanagawa
+    val lucentOrng: ThemeDefinition get() = GeneratedThemePalettes.lucentOrng
+    val material: ThemeDefinition get() = GeneratedThemePalettes.material
+    val matrix: ThemeDefinition get() = GeneratedThemePalettes.matrix
+    val mercury: ThemeDefinition get() = GeneratedThemePalettes.mercury
+    val modus: ThemeDefinition get() = GeneratedThemePalettes.modus
+    val monokai: ThemeDefinition get() = GeneratedThemePalettes.monokai
+    val nightowl: ThemeDefinition get() = GeneratedThemePalettes.nightowl
+    val nord: ThemeDefinition get() = GeneratedThemePalettes.nord
+    val oneDark: ThemeDefinition get() = GeneratedThemePalettes.oneDark
+    val onedarkpro: ThemeDefinition get() = GeneratedThemePalettes.onedarkpro
+    val orng: ThemeDefinition get() = GeneratedThemePalettes.orng
+    val osakaJade: ThemeDefinition get() = GeneratedThemePalettes.osakaJade
+    val oxocarbon: ThemeDefinition get() = GeneratedThemePalettes.oxocarbon
+    val palenight: ThemeDefinition get() = GeneratedThemePalettes.palenight
+    val poimandres: ThemeDefinition get() = GeneratedThemePalettes.poimandres
+    val rosepine: ThemeDefinition get() = GeneratedThemePalettes.rosepine
+    val sakura: ThemeDefinition get() = GeneratedThemePalettes.sakura
+    val shadesofpurple: ThemeDefinition get() = GeneratedThemePalettes.shadesofpurple
+    val solarized: ThemeDefinition get() = GeneratedThemePalettes.solarized
+    val synthwave84: ThemeDefinition get() = GeneratedThemePalettes.synthwave84
+    val tokyonight: ThemeDefinition get() = GeneratedThemePalettes.tokyonight
+    val vercel: ThemeDefinition get() = GeneratedThemePalettes.vercel
+    val vesper: ThemeDefinition get() = GeneratedThemePalettes.vesper
+    val vscode: ThemeDefinition get() = GeneratedThemePalettes.vscode
+    val witchhazel: ThemeDefinition get() = GeneratedThemePalettes.witchhazel
+    val zenburn: ThemeDefinition get() = GeneratedThemePalettes.zenburn
 
     fun definition(theme: AppTheme): ThemeDefinition = when (theme) {
         AppTheme.System -> system
         AppTheme.OpenCode -> BrandPalette.opencode
-        AppTheme.TokyoNight -> tokyonight
+        AppTheme.Alabaster -> alabaster
+        AppTheme.Amoled -> amoled
+        AppTheme.Aura -> aura
+        AppTheme.Ayu -> ayu
+        AppTheme.Carbonfox -> carbonfox
         AppTheme.Catppuccin -> catppuccin
+        AppTheme.CatppuccinFrappe -> catppuccinFrappe
+        AppTheme.CatppuccinMacchiato -> catppuccinMacchiato
+        AppTheme.Cobalt2 -> cobalt2
+        AppTheme.Cursor -> cursor
+        AppTheme.Cyberdream -> cyberdream
         AppTheme.Dracula -> dracula
-        AppTheme.RosePine -> rosepine
+        AppTheme.Dune -> dune
+        AppTheme.EInk -> eink
+        AppTheme.Espresso -> espresso
+        AppTheme.Everforest -> everforest
+        AppTheme.Flexoki -> flexoki
         AppTheme.GitHub -> github
+        AppTheme.Gruvbox -> gruvbox
+        AppTheme.Kanagawa -> kanagawa
+        AppTheme.LucentOrng -> lucentOrng
+        AppTheme.Material -> material
+        AppTheme.Matrix -> matrix
+        AppTheme.Mercury -> mercury
+        AppTheme.Modus -> modus
+        AppTheme.Monokai -> monokai
+        AppTheme.NightOwl -> nightowl
+        AppTheme.Nord -> nord
+        AppTheme.OneDark -> oneDark
+        AppTheme.OneDarkPro -> onedarkpro
+        AppTheme.Orng -> orng
+        AppTheme.OsakaJade -> osakaJade
+        AppTheme.Oxocarbon -> oxocarbon
+        AppTheme.Palenight -> palenight
+        AppTheme.Poimandres -> poimandres
+        AppTheme.RosePine -> rosepine
+        AppTheme.Sakura -> sakura
+        AppTheme.ShadesOfPurple -> shadesofpurple
+        AppTheme.Solarized -> solarized
+        AppTheme.Synthwave84 -> synthwave84
+        AppTheme.TokyoNight -> tokyonight
+        AppTheme.Vercel -> vercel
+        AppTheme.Vesper -> vesper
+        AppTheme.VSCode -> vscode
+        AppTheme.WitchHazel -> witchhazel
+        AppTheme.Zenburn -> zenburn
     }
 
     /** Windows crossfade for this long when the theme or appearance changes. */

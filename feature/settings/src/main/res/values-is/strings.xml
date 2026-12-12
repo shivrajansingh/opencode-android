@@ -7,6 +7,8 @@
 
     <!-- Appearance › Themes -->
     <string name="settings_themes_title">Þemu</string>
+    <string name="settings_themes_search_placeholder">Leita að þemum</string>
+    <string name="settings_themes_no_matches">Engin samsvarandi þemu</string>
     <string name="settings_themes_preview_description">Forskoðun samtalsskrár</string>
     <string name="settings_themes_preview_user_message">Hjálpaðu mér að bæta setuskjáinn. Sýndu mér hvað þú finnur og útskýrðu breytingarnar.</string>
     <string name="settings_themes_preview_reply">Ég fann vandann í uppsetningunni í %1$s. Samtalsskráin og innslátturinn deila tiltækri hæð, svo lyklaborðið er góð leið til að reyna á uppsetninguna.</string>
@@ -50,29 +52,41 @@
 
     <!-- Notifications -->
     <string name="settings_notifications_title">Tilkynningar</string>
-    <string name="settings_notifications_device_header">Þetta %1$s</string>
-    <string name="settings_notifications_device_footer">Tilkynningar fara um millilið sem geymir ekkert. Aðeins setur sem eru hafnar á þessu %1$s senda því tilkynningar.</string>
-    <string name="settings_notifications_allow">Leyfa tilkynningar</string>
+    <string name="settings_notifications_notify_about">Tilkynna um</string>
+    <string name="settings_notifications_level_all">Allt</string>
+    <string name="settings_notifications_level_attention">Aðeins þegar mín er þörf</string>
+    <string name="settings_notifications_off_footer">Fáðu tilkynningu þegar setu lýkur, hún spyr spurningar eða þarf heimild.</string>
+    <string name="settings_notifications_blocked_footer">Slökkt er á tilkynningum fyrir OpenCode í stillingum Android.</string>
+    <string name="settings_notifications_unsupported_footer">Þessi netþjónn styður ekki tilkynningar. Uppfærðu OpenCode á tölvunni þinni.</string>
     <string name="settings_notifications_open_android_settings">Opna Android-stillingar</string>
-    <string name="settings_notifications_turn_on">Kveikja á tilkynningum</string>
-    <string name="settings_notifications_server_header">Netþjónn</string>
-    <string name="settings_notifications_set_up_footer">Opnar setu með beiðni til OpenCode um að setja upp viðbótina. Sendu beiðnina og athugaðu svo aftur.</string>
-    <string name="settings_notifications_plugin_needed_footer">Netþjónninn þarf notify-viðbótina fyrir OpenCode.</string>
-    <string name="settings_notifications_notify_plugin">Tilkynningaviðbót</string>
-    <string name="settings_notifications_plugin_installed">Uppsett</string>
-    <string name="settings_notifications_plugin_not_running">Ekki í gangi</string>
-    <string name="settings_notifications_plugin_not_installed">Ekki uppsett</string>
-    <string name="settings_notifications_plugin_check_failed">Ekki tókst að athuga stöðu</string>
-    <string name="settings_notifications_set_up">Setja upp með OpenCode</string>
-    <string name="settings_notifications_check_again">Athuga aftur</string>
 
     <!-- Sessions -->
     <string name="settings_sessions_title">Fundir</string>
     <string name="settings_sessions_composer_header">Innsláttur</string>
     <string name="settings_sessions_return_key_sends">Enter-takki sendir</string>
+    <string name="settings_sessions_dictation">Raddinnsláttur</string>
+    <string name="settings_sessions_transcript_header">Samtalsskrá</string>
+    <string name="settings_sessions_verbosity">Ítarleiki</string>
+    <string name="settings_sessions_verbosity_low">Lítill</string>
+    <string name="settings_sessions_verbosity_medium">Miðlungs</string>
+    <string name="settings_sessions_verbosity_high">Mikill</string>
+    <string name="settings_sessions_verbosity_low_summary">Verkfæraköll dragast saman í eina línu.</string>
+    <string name="settings_sessions_verbosity_medium_summary">Hvert verkfærakall fær sína eigin línu.</string>
+    <string name="settings_sessions_verbosity_high_summary">Skeljarskipanir, breytingar og hugleiðingar sýna einnig nánari upplýsingar.</string>
+    <string name="settings_sessions_show_thinking">Sýna hugsun</string>
     <string name="settings_sessions_new_sessions_header">Nýjar setur</string>
     <string name="settings_sessions_server_default">Sjálfgefið á netþjóni</string>
     <string name="settings_sessions_default_agent">Sjálfgefinn fulltrúi</string>
+    <string name="settings_sessions_list_header">Setulisti</string>
+    <string name="settings_sessions_group_by">Flokka eftir</string>
+    <string name="settings_sessions_open_sessions">Opnar setur</string>
+    <string name="settings_sessions_open_sessions_footer">„Opnar setur“ heldur setunum sem þú opnar efst á listanum þar til þú lokar þeim.</string>
+    <string name="settings_sessions_servers_header">Sýna setur frá</string>
+    <string name="settings_sessions_servers_footer">Setulistinn sýnir líka setur frá öðrum netþjónum þínum. Ef þú opnar eina er skipt yfir á netþjón hennar.</string>
+    <plurals name="settings_sessions_servers_show_all">
+        <item quantity="one">Sýna %1$d netþjón</item>
+        <item quantity="other">Sýna alla %1$d netþjónana</item>
+    </plurals>
 
     <!-- Shared values -->
     <string name="settings_value_on">Kveikt</string>
@@ -126,6 +140,7 @@
     <!-- Voice › API Key -->
     <string name="settings_voice_account_title">OpenAI-reikningurinn þinn</string>
     <string name="settings_voice_account_place">Á þessum síma</string>
+    <string name="settings_voice_account_place_tablet">Á þessari spjaldtölvu</string>
     <string name="settings_voice_account_key_footer">Símtöl nota OpenAI-reikninginn þinn í stað netþjóns.</string>
     <string name="settings_voice_account_use_for_calls">Nota fyrir símtöl</string>
 

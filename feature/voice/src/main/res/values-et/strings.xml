@@ -49,7 +49,7 @@
     <string name="voice_call_history_options_description">Ajaloo valikud</string>
     <string name="voice_call_history_delete_all">Kustuta kõik</string>
     <string name="voice_call_history_empty_title">Häälkõnesid veel pole</string>
-    <string name="voice_call_history_empty_message">Kõned salvestatakse sellesse telefoni, et saaksid neid uuesti kuulata.</string>
+    <string name="voice_call_history_empty_message">See %1$s salvestab kõned, et saaksid neid uuesti kuulata.</string>
     <string name="voice_call_history_delete_all_confirm_title">Kas kustutada kõik häälkõned?</string>
 
     <!-- Call replay -->
@@ -100,6 +100,7 @@
     <string name="voice_provider_state_needs_update">Uuenda OpenCode\'i</string>
     <string name="voice_provider_state_offline">Võrguühenduseta</string>
     <string name="voice_provider_place_phone">See telefon</string>
+    <string name="voice_provider_place_tablet">See tahvelarvuti</string>
     <string name="voice_provider_brand_openai_account">Sinu OpenAI konto</string>
     <string name="voice_provider_name">%1$s (%2$s)</string>
     <string name="voice_provider_subtitle">Asukoht: %1$s</string>
@@ -114,6 +115,7 @@
 
     <!-- Call failure fixes and diagnosis -->
     <string name="voice_fix_set_up_on_phone">Seadista selles telefonis</string>
+    <string name="voice_fix_set_up_on_tablet">Seadista selles tahvelarvutis</string>
     <string name="voice_fix_choose_provider">Vali pakkuja</string>
     <string name="voice_fix_update_opencode">Uuenda OpenCode\'i</string>
     <string name="voice_diagnosis_needs_update">%1$s vajab häälkõnedeks uuemat OpenCode\'i.</string>
@@ -124,8 +126,8 @@
     <string name="voice_diagnosis_your_server_unreachable">Sinu server pole kättesaadav.</string>
     <string name="voice_diagnosis_failed">%1$s ei saanud kõnet alustada.</string>
     <string name="voice_diagnosis_your_server_failed">Sinu server ei saanud kõnet alustada.</string>
-    <string name="voice_diagnosis_key_rejected">OpenAI ei aktsepteerinud selle telefoni klahvi.</string>
-    <string name="voice_diagnosis_missing_phone_key">Sellest telefonist helistamiseks lisa oma %1$s API klahv.</string>
+    <string name="voice_diagnosis_key_rejected">OpenAI ei võtnud vastu klahvi, mida see %1$s kasutab.</string>
+    <string name="voice_diagnosis_missing_phone_key">Lisa oma %1$s API klahv, et see %2$s saaks helistada.</string>
 
     <!-- Call errors -->
     <string name="voice_error_microphone_denied">Seansiga rääkimiseks luba seadetes juurdepääs mikrofonile.</string>

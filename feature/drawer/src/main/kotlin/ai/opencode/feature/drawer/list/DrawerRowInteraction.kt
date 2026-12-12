@@ -148,8 +148,9 @@ fun Modifier.drawerRowInteraction(
             if (pressDue && !landedOnMovingList && !current.isListMoving()) current.pressed()
 
             // Before the hold: a tap, or a drag someone else takes.
-            if (touch == DrawerRowTouch.Rested) {
-                touch = awaitTouch(viewConfiguration.longPressTimeoutMillis - DRAWER_ROW_PRESS_DELAY_MS)
+            val holdDelay = viewConfiguration.longPressTimeoutMillis - DRAWER_ROW_PRESS_DELAY_MS
+            if (touch == DrawerRowTouch.Rested && holdDelay > 0) {
+                touch = awaitTouch(holdDelay)
             }
             if (touch == DrawerRowTouch.Tapped) {
                 current.select()

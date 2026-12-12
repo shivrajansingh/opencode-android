@@ -49,7 +49,7 @@
     <string name="voice_call_history_options_description">Opciones del historial</string>
     <string name="voice_call_history_delete_all">Eliminar todo</string>
     <string name="voice_call_history_empty_title">Aún no hay llamadas de voz</string>
-    <string name="voice_call_history_empty_message">Las llamadas se guardan en este teléfono para que puedas volver a escucharlas.</string>
+    <string name="voice_call_history_empty_message">Las llamadas se guardan en tu %1$s para que puedas reproducirlas.</string>
     <string name="voice_call_history_delete_all_confirm_title">¿Eliminar todas las llamadas de voz?</string>
 
     <!-- Call replay -->
@@ -102,6 +102,7 @@
     <string name="voice_provider_state_needs_update">Actualizar OpenCode</string>
     <string name="voice_provider_state_offline">Sin conexión</string>
     <string name="voice_provider_place_phone">Este teléfono</string>
+    <string name="voice_provider_place_tablet">Esta tableta</string>
     <string name="voice_provider_brand_openai_account">Tu cuenta de OpenAI</string>
     <string name="voice_provider_name">%1$s en %2$s</string>
     <string name="voice_provider_subtitle">En %1$s</string>
@@ -116,6 +117,7 @@
 
     <!-- Call failure fixes and diagnosis -->
     <string name="voice_fix_set_up_on_phone">Configurar en este teléfono</string>
+    <string name="voice_fix_set_up_on_tablet">Configurar en esta tableta</string>
     <string name="voice_fix_choose_provider">Elegir proveedor</string>
     <string name="voice_fix_update_opencode">Actualizar OpenCode</string>
     <string name="voice_diagnosis_needs_update">%1$s necesita una versión más reciente de OpenCode para las llamadas de voz.</string>
@@ -126,8 +128,8 @@
     <string name="voice_diagnosis_your_server_unreachable">No se pudo conectar con tu servidor.</string>
     <string name="voice_diagnosis_failed">%1$s no pudo iniciar la llamada.</string>
     <string name="voice_diagnosis_your_server_failed">Tu servidor no pudo iniciar la llamada.</string>
-    <string name="voice_diagnosis_key_rejected">OpenAI no aceptó la clave de este teléfono.</string>
-    <string name="voice_diagnosis_missing_phone_key">Añade tu clave API de %1$s para llamar desde este teléfono.</string>
+    <string name="voice_diagnosis_key_rejected">OpenAI no aceptó la clave de tu %1$s.</string>
+    <string name="voice_diagnosis_missing_phone_key">Añade tu clave API de %1$s para llamar desde tu %2$s.</string>
 
     <!-- Call errors -->
     <string name="voice_error_microphone_denied">Permite el acceso al micrófono en Ajustes para hablar con tu sesión.</string>

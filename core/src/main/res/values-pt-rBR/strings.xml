@@ -9,18 +9,23 @@
 
     <!-- Text field -->
     <string name="core_text_field_invalid_input_description">Entrada inválida</string>
+    <!-- Session list grouping -->
+    <string name="core_session_list_grouping_none_title">Nenhum</string>
+    <string name="core_session_list_grouping_date_title">Data</string>
+    <string name="core_session_list_grouping_project_title">Projeto</string>
     <!-- Experimental features -->
     <string name="core_experiment_agent_selection_title">Seleção de agente</string>
     <string name="core_experiment_hide_models_title">Esconder modelos não usados</string>
+    <string name="core_experiment_auto_accept_permissions_title">Aceitar permissões automaticamente</string>
     <string name="core_experiment_background_call_intent_title">Atalho de chamada em segundo plano</string>
     <string name="core_experiment_voice_session_delegator_title">Delegador de sessões do OpenCode</string>
     <string name="core_experiment_share_screen_with_agents_title">Compartilhar tela com agentes</string>
     <string name="core_experiment_inbox_sidebar_title">Caixa de entrada na barra lateral</string>
+    <string name="core_experiment_session_list_title">Opções da lista de sessões</string>
     <string name="core_experiment_session_live_activity_title">Atualizações da sessão em tempo real</string>
     <string name="core_experiment_sound_effects_title">Efeitos sonoros</string>
     <string name="core_experiment_server_address_links_title">Abrir links pelo endereço do servidor</string>
     <string name="core_experiment_in_app_browser_title">Navegador no app</string>
-    <string name="core_experiment_welcome_preview_title">Prévia das boas-vindas</string>
     <string name="core_experiment_since_you_left_title">Desde que você saiu</string>
     <string name="core_experiment_session_switcher_title">Seletor de sessões</string>
     <string name="core_experiment_server_title_switch_title">Alterne pelo título</string>

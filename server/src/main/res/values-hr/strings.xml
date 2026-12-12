@@ -46,7 +46,6 @@
     <string name="server_run_error_rate_limit">Dosegnuto je ograničenje učestalosti zahtjeva</string>
     <string name="server_run_error_quota">Dosegnuto je ograničenje upotrebe</string>
     <string name="server_run_error_auth">Pružatelj usluga odbio je svoj ključ</string>
-    <string name="server_run_error_context_overflow">Sesija je preduga za ovaj model</string>
     <string name="server_run_error_invalid_request">Pružatelj usluga odbio je zahtjev</string>
     <string name="server_run_error_overloaded">Model je preopterećen</string>
     <string name="server_run_error_internal">Došlo je do problema kod pružatelja usluga</string>
@@ -56,6 +55,14 @@
     <string name="server_run_error_unavailable">Ovaj model nije dostupan</string>
     <string name="server_run_error_unsupported_operation">Ovaj model to ne može</string>
     <string name="server_run_error_tool_execution">Alat nije uspio pa je izvođenje zaustavljeno</string>
+    <string name="server_run_error_free_limit">Iskoristili ste današnje besplatne poruke.</string>
+    <string name="server_run_error_free_limit_reset">Iskoristili ste današnje besplatne poruke. Resetiraju se u %1$s.</string>
+    <string name="server_run_error_go_limit">Dosegnuli ste ograničenje upotrebe za OpenCode Go.</string>
+    <string name="server_run_error_go_limit_reset">Dosegnuli ste ograničenje upotrebe za OpenCode Go. Resetira se u %1$s.</string>
+    <string name="server_run_error_budget_limit">Budžet radnog prostora je dosegnut · plaćeni modeli pauzirani do resetiranja · besplatni modeli i dalje rade</string>
+    <string name="server_run_error_budget_limit_reset">Budžet radnog prostora je dosegnut · plaćeni modeli pauzirani do %1$s · besplatni modeli i dalje rade</string>
+    <string name="server_run_error_model_budget_limit">Budžet modela je dosegnut · ovaj model je pauziran do resetiranja</string>
+    <string name="server_run_error_model_budget_limit_reset">Budžet modela je dosegnut · ovaj model je pauziran do %1$s</string>
     <string name="server_run_error_other">Izvođenje je zaustavljeno zbog greške</string>
     <string name="server_run_retry_in_seconds">%1$s · ponovni pokušaj za %2$d s</string>
     <string name="server_run_retry_now">%1$s · ponovni pokušaj</string>
@@ -113,7 +120,6 @@
     <!-- LiveConnection.kt -->
     <string name="server_error_pairing_expired">Ovaj kod za uparivanje je istekao ili je već iskorišten. Ponovno pokrenite `opencode pair --remote`.</string>
     <string name="server_error_pairing_unsupported">Ovaj poslužitelj ne podržava veze za uparivanje. Ažurirajte OpenCode na računalu ili ručno unesite poslužitelj.</string>
-    <string name="server_error_notification_previews_need_https">Za šifrirane preglede obavijesti potrebna je HTTPS veza s poslužiteljem.</string>
 
     <!-- LiveEvents.kt, LiveTransport.kt, LiveFiles.kt, MediaReferenceFetch.kt, SharedEvents.kt -->
     <string name="server_error_invalid_url">Unesite valjani HTTP ili HTTPS URL poslužitelja.</string>
@@ -121,6 +127,7 @@
     <string name="server_error_http_status">Poslužitelj je vratio HTTP %1$d.</string>
     <string name="server_error_event_stream_http">Tok događaja vratio je HTTP %1$d.</string>
     <string name="server_error_event_stream_oversized_frame">Tok događaja poslao je prevelik okvir.</string>
+    <string name="server_error_response_too_large">Odgovor poslužitelja je prevelik za ovaj uređaj.</string>
     <string name="server_error_event_stream_ended">Tok događaja je završen.</string>
     <string name="server_error_event_stream_server_failure">Tok događaja prijavio je pogrešku poslužitelja.</string>
     <string name="server_tool_failed">Alat nije uspio</string>
@@ -129,7 +136,6 @@
     <!-- LiveFamily.kt, LiveSessions.kt, OpenCodeReadCache.kt -->
     <string name="server_error_load_projects_and_sessions">Nije moguće učitati projekte i sesije</string>
     <string name="server_error_load_session_family">Nije moguće učitati povezane sesije</string>
-    <string name="server_error_update_session">Nije moguće ažurirati sesiju</string>
     <string name="server_error_load_session_ancestry">Nije moguće učitati lanac nadređenih sesija aktivne sesije</string>
 
     <!-- LiveRequests.kt: a question settled elsewhere -->

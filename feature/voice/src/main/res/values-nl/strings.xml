@@ -49,7 +49,7 @@
     <string name="voice_call_history_options_description">Geschiedenisopties</string>
     <string name="voice_call_history_delete_all">Alles verwijderen</string>
     <string name="voice_call_history_empty_title">Nog geen spraakoproepen</string>
-    <string name="voice_call_history_empty_message">Oproepen worden op deze telefoon opgeslagen zodat je ze kunt terugluisteren.</string>
+    <string name="voice_call_history_empty_message">Oproepen worden op deze %1$s opgeslagen, zodat je ze kunt terugluisteren.</string>
     <string name="voice_call_history_delete_all_confirm_title">Alle spraakoproepen verwijderen?</string>
 
     <!-- Call replay -->
@@ -100,6 +100,7 @@
     <string name="voice_provider_state_needs_update">OpenCode bijwerken</string>
     <string name="voice_provider_state_offline">Offline</string>
     <string name="voice_provider_place_phone">Deze telefoon</string>
+    <string name="voice_provider_place_tablet">Deze tablet</string>
     <string name="voice_provider_brand_openai_account">Je OpenAI-account</string>
     <string name="voice_provider_name">%1$s op %2$s</string>
     <string name="voice_provider_subtitle">Op %1$s</string>
@@ -114,6 +115,7 @@
 
     <!-- Call failure fixes and diagnosis -->
     <string name="voice_fix_set_up_on_phone">Instellen op deze telefoon</string>
+    <string name="voice_fix_set_up_on_tablet">Instellen op deze tablet</string>
     <string name="voice_fix_choose_provider">Aanbieder kiezen</string>
     <string name="voice_fix_update_opencode">OpenCode bijwerken</string>
     <string name="voice_diagnosis_needs_update">%1$s heeft een nieuwere versie van OpenCode nodig voor spraakoproepen.</string>
@@ -124,8 +126,8 @@
     <string name="voice_diagnosis_your_server_unreachable">Je server is niet bereikbaar.</string>
     <string name="voice_diagnosis_failed">%1$s kon de oproep niet starten.</string>
     <string name="voice_diagnosis_your_server_failed">Je server kon de oproep niet starten.</string>
-    <string name="voice_diagnosis_key_rejected">OpenAI heeft de sleutel op deze telefoon niet geaccepteerd.</string>
-    <string name="voice_diagnosis_missing_phone_key">Voeg je API-sleutel van %1$s toe om vanaf deze telefoon te bellen.</string>
+    <string name="voice_diagnosis_key_rejected">OpenAI heeft de sleutel op deze %1$s niet geaccepteerd.</string>
+    <string name="voice_diagnosis_missing_phone_key">Voeg je API-sleutel van %1$s toe om vanaf deze %2$s te bellen.</string>
 
     <!-- Call errors -->
     <string name="voice_error_microphone_denied">Sta microfoontoegang toe in Instellingen om met je sessie te praten.</string>

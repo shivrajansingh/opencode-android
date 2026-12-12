@@ -34,7 +34,6 @@
     <string name="server_run_error_rate_limit">ถึงขีดจำกัดอัตราคำขอแล้ว</string>
     <string name="server_run_error_quota">ถึงขีดจำกัดการใช้งานแล้ว</string>
     <string name="server_run_error_auth">ผู้ให้บริการปฏิเสธคีย์ API</string>
-    <string name="server_run_error_context_overflow">เซสชันยาวเกินไปสำหรับโมเดลนี้</string>
     <string name="server_run_error_invalid_request">ผู้ให้บริการปฏิเสธคำขอ</string>
     <string name="server_run_error_overloaded">โมเดลมีภาระงานมากเกินไป</string>
     <string name="server_run_error_internal">ผู้ให้บริการมีปัญหา</string>
@@ -44,6 +43,14 @@
     <string name="server_run_error_unavailable">โมเดลนี้ไม่พร้อมใช้งาน</string>
     <string name="server_run_error_unsupported_operation">โมเดลนี้ทำแบบนั้นไม่ได้</string>
     <string name="server_run_error_tool_execution">เครื่องมือล้มเหลวและการทำงานหยุดลง</string>
+    <string name="server_run_error_free_limit">คุณใช้ข้อความฟรีของวันนี้หมดแล้ว</string>
+    <string name="server_run_error_free_limit_reset">คุณใช้ข้อความฟรีของวันนี้หมดแล้ว จะรีเซ็ตตอน %1$s</string>
+    <string name="server_run_error_go_limit">คุณใช้งาน OpenCode Go ถึงขีดจำกัดแล้ว</string>
+    <string name="server_run_error_go_limit_reset">คุณใช้งาน OpenCode Go ถึงขีดจำกัดแล้ว จะรีเซ็ตตอน %1$s</string>
+    <string name="server_run_error_budget_limit">ถึงงบประมาณพื้นที่ทำงานแล้ว · หยุดใช้โมเดลแบบเสียเงินชั่วคราวจนกว่าจะรีเซ็ต · โมเดลฟรียังใช้งานได้</string>
+    <string name="server_run_error_budget_limit_reset">ถึงงบประมาณพื้นที่ทำงานแล้ว · หยุดใช้โมเดลแบบเสียเงินชั่วคราวจนถึง %1$s · โมเดลฟรียังใช้งานได้</string>
+    <string name="server_run_error_model_budget_limit">ถึงงบประมาณโมเดลแล้ว · หยุดใช้โมเดลนี้ชั่วคราวจนกว่าจะรีเซ็ต</string>
+    <string name="server_run_error_model_budget_limit_reset">ถึงงบประมาณโมเดลแล้ว · หยุดใช้โมเดลนี้ชั่วคราวจนถึง %1$s</string>
     <string name="server_run_error_other">การทำงานหยุดลงเนื่องจากข้อผิดพลาด</string>
     <string name="server_run_retry_in_seconds">%1$s · จะลองใหม่ใน %2$d วินาที</string>
     <string name="server_run_retry_now">%1$s · กำลังลองใหม่</string>
@@ -101,7 +108,6 @@
     <!-- LiveConnection.kt -->
     <string name="server_error_pairing_expired">รหัสจับคู่นี้หมดอายุหรือใช้ไปแล้ว เรียกใช้ `opencode pair --remote` อีกครั้ง</string>
     <string name="server_error_pairing_unsupported">เซิร์ฟเวอร์นี้ไม่รองรับลิงก์จับคู่ อัปเดต OpenCode บนคอมพิวเตอร์ หรือป้อนข้อมูลเซิร์ฟเวอร์เอง</string>
-    <string name="server_error_notification_previews_need_https">ตัวอย่างการแจ้งเตือนที่เข้ารหัสต้องเชื่อมต่อเซิร์ฟเวอร์ผ่าน HTTPS</string>
 
     <!-- LiveEvents.kt, LiveTransport.kt, LiveFiles.kt, MediaReferenceFetch.kt, SharedEvents.kt -->
     <string name="server_error_invalid_url">ป้อน URL เซิร์ฟเวอร์แบบ HTTP หรือ HTTPS ที่ถูกต้อง</string>
@@ -109,6 +115,7 @@
     <string name="server_error_http_status">เซิร์ฟเวอร์ส่งรหัส HTTP %1$d กลับมา</string>
     <string name="server_error_event_stream_http">สตรีมเหตุการณ์ส่งรหัส HTTP %1$d กลับมา</string>
     <string name="server_error_event_stream_oversized_frame">สตรีมเหตุการณ์ส่งเฟรมที่ใหญ่เกินไป</string>
+    <string name="server_error_response_too_large">การตอบกลับจากเซิร์ฟเวอร์ใหญ่เกินไปสำหรับอุปกรณ์นี้</string>
     <string name="server_error_event_stream_ended">สตรีมเหตุการณ์สิ้นสุดแล้ว</string>
     <string name="server_error_event_stream_server_failure">สตรีมเหตุการณ์รายงานว่าเซิร์ฟเวอร์ล้มเหลว</string>
     <string name="server_tool_failed">เครื่องมือทำงานล้มเหลว</string>
@@ -117,7 +124,6 @@
     <!-- LiveFamily.kt, LiveSessions.kt, OpenCodeReadCache.kt -->
     <string name="server_error_load_projects_and_sessions">โหลดโปรเจกต์และเซสชันไม่ได้</string>
     <string name="server_error_load_session_family">โหลดกลุ่มเซสชันไม่ได้</string>
-    <string name="server_error_update_session">อัปเดตเซสชันไม่ได้</string>
     <string name="server_error_load_session_ancestry">โหลดลำดับเซสชันต้นทางของเซสชันที่ใช้งานอยู่ไม่ได้</string>
 
     <!-- LiveRequests.kt: a question settled elsewhere -->

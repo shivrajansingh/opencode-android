@@ -169,6 +169,7 @@
     <string name="composer_autocomplete_skill">Umiejętność</string>
     <string name="composer_autocomplete_subagent">Podagent</string>
     <string name="composer_autocomplete_command">Polecenie</string>
+    <string name="composer_autocomplete_btw">Zadaj poboczne pytanie</string>
     <string name="composer_autocomplete_no_matches">Brak dopasowań dla „%1$s”</string>
     <string name="composer_autocomplete_skill_description">Umiejętność, %1$s</string>
     <string name="composer_autocomplete_subagent_description">Podagent, %1$s</string>
@@ -193,8 +194,6 @@
     <!-- File attachments -->
     <string name="composer_file_uploading_description">Przesyłanie, %1$s</string>
     <!-- Diff preview -->
-    <string name="composer_diff_added_description">Dodano: %1$s</string>
-    <string name="composer_diff_removed_description">Usunięto: %1$s</string>
     <!-- Request dock -->
     <string name="composer_request_dismiss_failed">Nie udało się odrzucić prośby</string>
     <string name="composer_request_answer_failed">Nie udało się wysłać odpowiedzi</string>

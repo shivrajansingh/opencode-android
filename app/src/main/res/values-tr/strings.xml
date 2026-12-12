@@ -10,20 +10,9 @@
     <string name="app_servers_title">Sunucular</string>
     <string name="app_servers_back_description">%1$s ekranına dön</string>
     <string name="app_server_fallback_name">sunucu</string>
-    <string name="app_connection_intro_new">%1$s ile kodlama oturumlarınıza devam edin.</string>
     <string name="app_connection_intro_returning">Kaldığınız yerden devam edin veya başka bir bilgisayar eşleştirin.</string>
     <string name="app_connection_enter_manually">Elle sunucu ekle</string>
     <string name="app_connection_scan_pairing_code">Eşleştirme kodunu tara</string>
-
-    <!-- Setup steps -->
-    <string name="app_setup_instructions">Bilgisayarınızda OpenCode uygulamasını açıp Ayarlar → Eşleştirme bölümüne gidin veya terminalde opencode pair --remote komutunu çalıştırın. Ardından bu %1$s ile kodu tarayın.</string>
-    <string name="app_setup_install_title">Henüz OpenCode yok mu?</string>
-    <string name="app_setup_other_ways_to_install">Diğer kurulum yolları</string>
-    <string name="app_setup_terminal_title">Veya terminalde bunu çalıştırın</string>
-    <string name="app_setup_terminal_detail">Her ağdan çalışır.</string>
-    <string name="app_setup_paste_prompt">Veya çıkan bağlantıyı kopyalayın, ardından</string>
-    <string name="app_setup_paste">Yapıştır</string>
-    <string name="app_setup_copy_command_description">%1$s komutunu kopyala</string>
 
     <!-- Saved servers -->
     <string name="app_servers_connecting_description">Bağlanılıyor</string>
@@ -86,6 +75,12 @@
     <string name="app_error_title_pair">Eşleştirilemedi</string>
     <string name="app_error_title_load_sessions">Oturumlar yüklenemedi</string>
     <string name="app_error_title_connect">%1$s ile bağlantı kurulamadı</string>
+    <!-- Title of the onboarding's failure page when the computer didn't answer. %1$s is the computer's name. -->
+    <string name="app_resonance_title_connect">%1$s ile bağlantı kurulamadı</string>
+    <!-- Stands in for the computer's name in “Couldn’t Connect to Server” when it has none. -->
+    <string name="app_resonance_server_fallback_name">Sunucu</string>
+    <!-- Placeholder of the onboarding's server name field before anything is typed. -->
+    <string name="app_resonance_name_prompt">Ad</string>
     <string name="app_error_announcement">%1$s. %2$s</string>
 
     <!-- App messages (AppFeature) -->

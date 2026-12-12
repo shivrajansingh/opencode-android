@@ -49,7 +49,7 @@
     <string name="voice_call_history_options_description">ທາງເລືອກປະຫວັດ</string>
     <string name="voice_call_history_delete_all">ລຶບທັງໝົດ</string>
     <string name="voice_call_history_empty_title">ຍັງບໍ່ມີການໂທດ້ວຍສຽງ</string>
-    <string name="voice_call_history_empty_message">ການໂທຖືກບັນທຶກໄວ້ໃນໂທລະສັບນີ້ ເພື່ອໃຫ້ເຈົ້າຟັງຄືນໄດ້.</string>
+    <string name="voice_call_history_empty_message">ການໂທຈະຖືກບັນທຶກໄວ້ໃນ%1$sນີ້ ເພື່ອໃຫ້ເຈົ້າສາມາດຫຼິ້ນຄືນໄດ້.</string>
     <string name="voice_call_history_delete_all_confirm_title">ລຶບການໂທດ້ວຍສຽງທັງໝົດບໍ?</string>
 
     <!-- Call replay -->
@@ -98,6 +98,7 @@
     <string name="voice_provider_state_needs_update">ອັບເດດ OpenCode</string>
     <string name="voice_provider_state_offline">ອອບລາຍ</string>
     <string name="voice_provider_place_phone">ໂທລະສັບນີ້</string>
+    <string name="voice_provider_place_tablet">ແທັບເລັດນີ້</string>
     <string name="voice_provider_brand_openai_account">ບັນຊີ OpenAI ຂອງເຈົ້າ</string>
     <string name="voice_provider_name">%1$s ໃນ %2$s</string>
     <string name="voice_provider_subtitle">ໃນ %1$s</string>
@@ -112,6 +113,7 @@
 
     <!-- Call failure fixes and diagnosis -->
     <string name="voice_fix_set_up_on_phone">ຕັ້ງຄ່າໃນໂທລະສັບນີ້</string>
+    <string name="voice_fix_set_up_on_tablet">ຕັ້ງຄ່າໃນແທັບເລັດນີ້</string>
     <string name="voice_fix_choose_provider">ເລືອກຜູ້ໃຫ້ບໍລິການ</string>
     <string name="voice_fix_update_opencode">ອັບເດດ OpenCode</string>
     <string name="voice_diagnosis_needs_update">%1$s ຕ້ອງໃຊ້ OpenCode ລຸ້ນໃໝ່ກວ່າເພື່ອໂທດ້ວຍສຽງ.</string>
@@ -122,8 +124,8 @@
     <string name="voice_diagnosis_your_server_unreachable">ເຊື່ອມຕໍ່ຫາເຊີບເວີຂອງເຈົ້າບໍ່ໄດ້.</string>
     <string name="voice_diagnosis_failed">%1$s ເລີ່ມການໂທບໍ່ໄດ້.</string>
     <string name="voice_diagnosis_your_server_failed">ເຊີບເວີຂອງເຈົ້າເລີ່ມການໂທບໍ່ໄດ້.</string>
-    <string name="voice_diagnosis_key_rejected">OpenAI ບໍ່ຍອມຮັບລະຫັດໃນໂທລະສັບນີ້.</string>
-    <string name="voice_diagnosis_missing_phone_key">ເພີ່ມລະຫັດ API %1$s ຂອງເຈົ້າເພື່ອໂທຈາກໂທລະສັບນີ້.</string>
+    <string name="voice_diagnosis_key_rejected">OpenAI ບໍ່ຍອມຮັບລະຫັດໃນ%1$sນີ້.</string>
+    <string name="voice_diagnosis_missing_phone_key">ເພີ່ມລະຫັດ API %1$s ຂອງເຈົ້າ ເພື່ອໂທຈາກ%2$sນີ້.</string>
 
     <!-- Call errors -->
     <string name="voice_error_microphone_denied">ອະນຸຍາດໃຫ້ໃຊ້ໄມໂຄຣໂຟນໃນການຕັ້ງຄ່າເພື່ອລົມກັບເຊດຊັນຂອງເຈົ້າ.</string>

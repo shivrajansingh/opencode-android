@@ -8,6 +8,26 @@
     <string name="session_background_work_expanded_description">Kibontva</string>
     <string name="session_background_work_open_subagent_label">Az alügynök munkamenetének megnyitása</string>
     <string name="session_background_work_show_shell_label">A shell kimenetének megjelenítése</string>
+    <!-- Goal capsule and panel -->
+    <string name="session_goal_show_label">Cél megjelenítése</string>
+    <string name="session_goal_following">Cél követése</string>
+    <string name="session_goal_paused">Cél szüneteltetve</string>
+    <string name="session_goal_reached">Cél elérve</string>
+    <string name="session_goal_pause">Szünet</string>
+    <string name="session_goal_resume">Folytatás</string>
+    <string name="session_goal_clear">Törlés</string>
+    <string name="session_goal_command_failed">Nem sikerült frissíteni a célt</string>
+    <string name="session_btw_show_label">Mellékkérdések megjelenítése</string>
+    <string name="session_btw_summary">Mellékkérdések</string>
+    <string name="session_btw_summary_answering">Válaszadás egy mellékkérdésre</string>
+    <string name="session_btw_summary_unread">Új válasz egy mellékkérdésre</string>
+    <string name="session_btw_summary_failed">Nem sikerült megválaszolni egy mellékkérdést</string>
+    <string name="session_btw_show_answer">Válasz megjelenítése</string>
+    <string name="session_btw_answering">Válaszadás</string>
+    <string name="session_btw_failed">Nem sikerült megválaszolni ezt a kérdést</string>
+    <string name="session_btw_empty">A modell szöveg nélkül válaszolt.</string>
+    <string name="session_btw_copy">Válasz másolása</string>
+    <string name="session_btw_forget">Kérdés elfelejtése</string>
     <!-- The session's images and videos, paged in the full-screen viewer -->
     <string name="session_visual_attached_image">Csatolt kép</string>
     <string name="session_visual_tool_image">Eszköz képe</string>
@@ -71,9 +91,6 @@
     <string name="session_sheet_cost">Költség</string>
     <string name="session_sheet_media">Média</string>
     <string name="session_sheet_media_value">Fájlok és linkek</string>
-    <string name="session_always_notify">Mindig értesítsen</string>
-    <string name="session_always_notify_message_phone">Értesítés ezen a telefonon minden elkészült válaszról, akkor is, ha az üzenetet nem innen küldte.</string>
-    <string name="session_always_notify_message_tablet">Értesítés ezen a táblagépen minden elkészült válaszról, akkor is, ha az üzenetet nem innen küldte.</string>
     <string name="session_delete_session">Delete munkamenet</string>
     <string name="session_rename_placeholder">Cím</string>
     <string name="session_auto_rename">Automatikus átnevezés</string>
@@ -258,9 +275,6 @@
     <string name="session_sheet_fork_failed_title">Nem sikerült elágaztatni a munkamenetet</string>
     <string name="session_sheet_save_export_failed">Nem sikerült az export megtakarítása</string>
     <string name="session_sheet_export_failed_title">Nem sikerült exportálni a munkamenetet</string>
-    <string name="session_sheet_notifications_off_message">Előbb kapcsolja be az értesítéseket a beállításokban.</string>
-    <string name="session_sheet_always_notify_on_failed_title">Nem sikerült bekapcsolni a „Mindig értesítsen” beállítást</string>
-    <string name="session_sheet_always_notify_off_failed_title">Nem sikerült kikapcsolni a „Mindig értesítsen” beállítást</string>
 
     <!-- Attachments -->
     <string name="session_attachment_files_unsupported">A kiszolgáló nem támogatja a fájlokat</string>

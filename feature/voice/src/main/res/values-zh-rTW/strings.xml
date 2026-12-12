@@ -49,7 +49,7 @@
     <string name="voice_call_history_options_description">通話紀錄選項</string>
     <string name="voice_call_history_delete_all">全部刪除</string>
     <string name="voice_call_history_empty_title">尚無語音通話</string>
-    <string name="voice_call_history_empty_message">通話會儲存在這台手機上，方便你重播。</string>
+    <string name="voice_call_history_empty_message">通話會儲存在這台%1$s上，方便你重播。</string>
     <string name="voice_call_history_delete_all_confirm_title">刪除所有語音通話？</string>
 
     <!-- Call replay -->
@@ -98,6 +98,7 @@
     <string name="voice_provider_state_needs_update">更新 OpenCode</string>
     <string name="voice_provider_state_offline">離線</string>
     <string name="voice_provider_place_phone">這台手機</string>
+    <string name="voice_provider_place_tablet">這台平板</string>
     <string name="voice_provider_brand_openai_account">你的 OpenAI 帳號</string>
     <string name="voice_provider_name">%2$s 上的 %1$s</string>
     <string name="voice_provider_subtitle">在 %1$s 上</string>
@@ -112,6 +113,7 @@
 
     <!-- Call failure fixes and diagnosis -->
     <string name="voice_fix_set_up_on_phone">在這台手機上設定</string>
+    <string name="voice_fix_set_up_on_tablet">在這台平板上設定</string>
     <string name="voice_fix_choose_provider">選擇提供者</string>
     <string name="voice_fix_update_opencode">更新 OpenCode</string>
     <string name="voice_diagnosis_needs_update">%1$s 需要更新 OpenCode 才能使用語音通話。</string>
@@ -122,8 +124,8 @@
     <string name="voice_diagnosis_your_server_unreachable">無法連線至你的伺服器。</string>
     <string name="voice_diagnosis_failed">%1$s 無法開始通話。</string>
     <string name="voice_diagnosis_your_server_failed">你的伺服器無法開始通話。</string>
-    <string name="voice_diagnosis_key_rejected">OpenAI 不接受這台手機上的金鑰。</string>
-    <string name="voice_diagnosis_missing_phone_key">新增你的 %1$s API 金鑰，即可從這台手機通話。</string>
+    <string name="voice_diagnosis_key_rejected">OpenAI 未接受這台%1$s上的金鑰。</string>
+    <string name="voice_diagnosis_missing_phone_key">新增你的 %1$s API 金鑰，即可從這台%2$s通話。</string>
 
     <!-- Call errors -->
     <string name="voice_error_microphone_denied">請在設定中允許存取麥克風，才能與工作階段通話。</string>

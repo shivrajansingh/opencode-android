@@ -10,20 +10,9 @@
     <string name="app_servers_title">Serverid</string>
     <string name="app_servers_back_description">Tagasi: %1$s</string>
     <string name="app_server_fallback_name">server</string>
-    <string name="app_connection_intro_new">Jätka oma programmeerimisseansse seadmes %1$s.</string>
     <string name="app_connection_intro_returning">Jätka sealt, kus pooleli jäid, või seo teine arvuti.</string>
     <string name="app_connection_enter_manually">Sisesta server käsitsi</string>
     <string name="app_connection_scan_pairing_code">Skaneeri sidumiskood</string>
-
-    <!-- Setup steps -->
-    <string name="app_setup_instructions">Ava arvutis OpenCode ja vali Seaded → Sidumine või käivita terminalis opencode pair --remote. Seejärel skaneeri kood seadmega %1$s.</string>
-    <string name="app_setup_install_title">Sul pole veel OpenCode\'i?</string>
-    <string name="app_setup_other_ways_to_install">Muud paigaldusviisid</string>
-    <string name="app_setup_terminal_title">Või käivita see terminalis</string>
-    <string name="app_setup_terminal_detail">See töötab igas võrgus.</string>
-    <string name="app_setup_paste_prompt">Või kopeeri kuvatud link ja seejärel</string>
-    <string name="app_setup_paste">Kleebi</string>
-    <string name="app_setup_copy_command_description">Kopeeri %1$s</string>
 
     <!-- Saved servers -->
     <string name="app_servers_connecting_description">Ühendamine</string>
@@ -86,6 +75,12 @@
     <string name="app_error_title_pair">Sidumine ebaõnnestus</string>
     <string name="app_error_title_load_sessions">Seansside laadimine ebaõnnestus</string>
     <string name="app_error_title_connect">Ühendamine serveriga %1$s ebaõnnestus</string>
+    <!-- Title of the onboarding's failure page when the computer didn't answer. %1$s is the computer's name. -->
+    <string name="app_resonance_title_connect">Ühendamine ebaõnnestus: %1$s</string>
+    <!-- Stands in for the computer's name in “Couldn’t Connect to Server” when it has none. -->
+    <string name="app_resonance_server_fallback_name">server</string>
+    <!-- Placeholder of the onboarding's server name field before anything is typed. -->
+    <string name="app_resonance_name_prompt">Nimi</string>
     <string name="app_error_announcement">%1$s. %2$s</string>
 
     <!-- App messages (AppFeature) -->

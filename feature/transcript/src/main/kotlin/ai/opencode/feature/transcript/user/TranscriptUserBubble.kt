@@ -264,6 +264,8 @@ object UserBubbleFold {
     const val showLines = 8
     /** Lines a closed fold lays out: enough to fold and to fill what it shows. */
     const val closedLines = overLines + 3
+    /** Characters a closed fold lays out, and TalkBack reads: far more than [closedLines] hold. */
+    const val closedCharacters = 10_000
     const val lineSpacing = 2f
     val fade: Dp = 44.dp
     /** Show More's row, under the text inside the bubble. */
@@ -424,11 +426,13 @@ private fun UserBubbleFoldView(
 @Composable
 private fun UserBubbleText(text: String, maxLines: Int, modifier: Modifier) {
     val colors = OpenCodeTheme.colors
-    val marked = remember(text) { SessionLink.marked(text) }
+    // An ellipsized last line runs to the end of the text, and Android measures and draws all of it.
+    val shown = if (maxLines == Int.MAX_VALUE) text else text.take(UserBubbleFold.closedCharacters)
+    val marked = remember(shown) { SessionLink.marked(shown) }
     // Android lays out every line past maxLines unless it ellipsizes; the ellipsis sits under the fold.
     val overflow = if (maxLines == Int.MAX_VALUE) TextOverflow.Clip else TextOverflow.Ellipsis
     if (marked == null) {
-        Text(text, style = UserBubbleTextStyle, color = colors.text, overflow = overflow, maxLines = maxLines, modifier = modifier)
+        Text(shown, style = UserBubbleTextStyle, color = colors.text, overflow = overflow, maxLines = maxLines, modifier = modifier)
         return
     }
     val style = currentMarkdownStyle()

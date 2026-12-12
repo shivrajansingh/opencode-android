@@ -45,6 +45,12 @@
     <!-- Section headers, shortcut rows and list footer -->
     <string name="drawer_section_pinned">고정됨</string>
     <string name="drawer_section_recents">최근</string>
+    <string name="drawer_section_open">열림</string>
+    <string name="drawer_section_today">오늘</string>
+    <string name="drawer_section_older">이전</string>
+    <string name="drawer_show_all">모두 표시</string>
+    <string name="drawer_all_projects">모든 프로젝트</string>
+    <string name="drawer_new_session_in_project">%1$s에 새 세션 만들기</string>
     <plurals name="drawer_catch_up_session_count">
         <item quantity="other">세션 %1$d개</item>
     </plurals>
@@ -77,6 +83,8 @@
 
     <!-- Drawer button -->
     <string name="drawer_button_open_sessions_description">세션 열기</string>
+    <string name="drawer_button_hide_sidebar_description">사이드바 숨기기</string>
+    <string name="drawer_button_show_sidebar_description">사이드바 표시</string>
     <string name="drawer_button_attention_state">입력이 필요한 세션이 있어요</string>
     <string name="drawer_button_unread_state">읽지 않은 세션</string>
 
@@ -125,8 +133,6 @@
     <string name="drawer_row_unsent_sending_state">보내는 중</string>
 
     <!-- Errors -->
-    <string name="drawer_notifications_request_error">권한을 요청할 수 없어요. 다시 시도해 주세요.</string>
-    <string name="drawer_notifications_open_settings_error">설정을 열 수 없어요. Android 설정에서 알림 → OpenCode를 선택해 주세요.</string>
     <string name="drawer_delete_session_error">“%1$s” 세션을 삭제할 수 없어요</string>
     <plurals name="drawer_delete_sessions_error">
         <item quantity="other">세션 %1$d개를 삭제할 수 없어요</item>
@@ -159,4 +165,9 @@
     <!-- Appearance settings transcript preview -->
     <string name="drawer_appearance_preview_user_text">세션 화면을 개선해 주세요. 발견한 문제를 보여 주고 변경 사항을 설명해 주세요.</string>
     <string name="drawer_appearance_preview_assistant_text">`SessionView.swift`에서 레이아웃 문제를 찾았어요. 대화 기록과 입력창이 사용 가능한 높이를 나눠 쓰기 때문에 키보드를 띄워 보면 레이아웃을 점검하기 좋아요.</string>
+    <string name="drawer_appearance_preview_changes_heading">바꾸고 싶은 점</string>
+    <string name="drawer_appearance_preview_change_composer">입력창을 키보드 위에 유지해요.</string>
+    <string name="drawer_appearance_preview_change_scroll">텍스트가 들어와도 스크롤 위치를 고정해요.</string>
+    <string name="drawer_appearance_preview_change_tools">**도구 진행 상황**을 한눈에 보기 쉽게 만들어요.</string>
+    <string name="drawer_notifications_change_error">알림 설정을 변경할 수 없어요. 다시 시도해 주세요.</string>
 </resources>

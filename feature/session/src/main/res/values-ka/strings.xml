@@ -8,6 +8,26 @@
     <string name="session_background_work_expanded_description">გაშლილი</string>
     <string name="session_background_work_open_subagent_label">ქვეაგენტის სესიის გახსნა</string>
     <string name="session_background_work_show_shell_label">გარსის შედეგის ჩვენება</string>
+    <!-- Goal capsule and panel -->
+    <string name="session_goal_show_label">მიზნის ჩვენება</string>
+    <string name="session_goal_following">მიზანს მიჰყვება</string>
+    <string name="session_goal_paused">მიზანი შეჩერებულია</string>
+    <string name="session_goal_reached">მიზანი მიღწეულია</string>
+    <string name="session_goal_pause">პაუზა</string>
+    <string name="session_goal_resume">გაგრძელება</string>
+    <string name="session_goal_clear">გასუფთავება</string>
+    <string name="session_goal_command_failed">მიზნის განახლება ვერ მოხერხდა</string>
+    <string name="session_btw_show_label">გვერდითი კითხვების ჩვენება</string>
+    <string name="session_btw_summary">გვერდითი კითხვები</string>
+    <string name="session_btw_summary_answering">პასუხობს გვერდით კითხვას</string>
+    <string name="session_btw_summary_unread">ახალი პასუხი გვერდით კითხვაზე</string>
+    <string name="session_btw_summary_failed">გვერდით კითხვაზე პასუხის გაცემა ვერ მოხერხდა</string>
+    <string name="session_btw_show_answer">პასუხის ჩვენება</string>
+    <string name="session_btw_answering">პასუხობს</string>
+    <string name="session_btw_failed">ამ კითხვაზე პასუხის გაცემა ვერ მოხერხდა</string>
+    <string name="session_btw_empty">მოდელმა ტექსტის გარეშე უპასუხა.</string>
+    <string name="session_btw_copy">პასუხის კოპირება</string>
+    <string name="session_btw_forget">ამ კითხვის დავიწყება</string>
     <!-- The session's images and videos, paged in the full-screen viewer -->
     <string name="session_visual_attached_image">თანდართული სურათი</string>
     <string name="session_visual_tool_image">ხელსაწყოს სურათი</string>
@@ -71,9 +91,6 @@
     <string name="session_sheet_cost">ღირებულება</string>
     <string name="session_sheet_media">მედია</string>
     <string name="session_sheet_media_value">ფაილები და ბმულები</string>
-    <string name="session_always_notify">ყოველთვის შემატყობინე</string>
-    <string name="session_always_notify_message_phone">ამ ტელეფონზე შემატყობინე ყოველი პასუხის დასრულება, მაშინაც, თუ შეტყობინება აქედან არ გამიგზავნია.</string>
-    <string name="session_always_notify_message_tablet">ამ პლანშეტზე შემატყობინე ყოველი პასუხის დასრულება, მაშინაც, თუ შეტყობინება აქედან არ გამიგზავნია.</string>
     <string name="session_delete_session">სესიის წაშლა</string>
     <string name="session_rename_placeholder">სათაური</string>
     <string name="session_auto_rename">ავტომატური გადარქმევა</string>
@@ -258,9 +275,6 @@
     <string name="session_sheet_fork_failed_title">სესიის განშტოება ვერ მოხერხდა</string>
     <string name="session_sheet_save_export_failed">ექსპორტის შენახვა ვერ მოხერხდა</string>
     <string name="session_sheet_export_failed_title">სესიის ექსპორტი ვერ მოხერხდა</string>
-    <string name="session_sheet_notifications_off_message">ჯერ პარამეტრებში ჩართეთ შეტყობინებები.</string>
-    <string name="session_sheet_always_notify_on_failed_title">„ყოველთვის შემატყობინე“ ვერ ჩაირთო</string>
-    <string name="session_sheet_always_notify_off_failed_title">„ყოველთვის შემატყობინე“ ვერ გამოირთო</string>
 
     <!-- Attachments -->
     <string name="session_attachment_files_unsupported">სერვერს ფაილების მხარდაჭერა არ აქვს</string>

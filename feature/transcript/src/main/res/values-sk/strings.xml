@@ -106,6 +106,7 @@
 
     <!-- Message menus -->
     <string name="transcript_message_select">Vybrať</string>
+    <string name="transcript_goal_label">Cieľ</string>
     <string name="transcript_pending_send_now">Odoslať teraz</string>
     <string name="transcript_pending_move_to_queue">Presunúť do frontu</string>
     <string name="transcript_message_revert_to_here">Vrátiť správu</string>
@@ -136,6 +137,14 @@
     <string name="transcript_tool_search">hľadať %1$s</string>
     <string name="transcript_tool_search_quoted">hľadať „%1$s“</string>
     <string name="transcript_tool_group_updates">Aktualizácie</string>
+    <string name="transcript_thought">Myšlienka</string>
+    <string name="transcript_thinking">Premýšľanie</string>
+    <plurals name="transcript_thought_count">
+        <item quantity="one">%1$d myšlienka</item>
+        <item quantity="few">%1$d myšlienky</item>
+        <item quantity="many">%1$d myšlienky</item>
+        <item quantity="other">%1$d myšlienok</item>
+    </plurals>
     <plurals name="transcript_tool_group_used">
         <item quantity="one">Použitý %1$d nástroj</item>
         <item quantity="few">Použité %1$d nástroje</item>

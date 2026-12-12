@@ -7,6 +7,8 @@
 
     <!-- Appearance › Themes -->
     <string name="settings_themes_title">Chủ đề</string>
+    <string name="settings_themes_search_placeholder">Tìm kiếm chủ đề</string>
+    <string name="settings_themes_no_matches">Không có chủ đề phù hợp</string>
     <string name="settings_themes_preview_description">Xem trước bản chép lời</string>
     <string name="settings_themes_preview_user_message">Giúp tôi cải thiện màn hình phiên. Cho tôi xem những gì bạn tìm thấy và giải thích các thay đổi.</string>
     <string name="settings_themes_preview_reply">Tôi tìm thấy lỗi bố cục trong %1$s. Bản chép lời và phần soạn thảo dùng chung chiều cao có sẵn, nên bật bàn phím là cách hữu ích để kiểm tra khi không gian bị thu hẹp.</string>
@@ -49,29 +51,40 @@
 
     <!-- Notifications -->
     <string name="settings_notifications_title">Thông báo</string>
-    <string name="settings_notifications_device_header">%1$s này</string>
-    <string name="settings_notifications_device_footer">Thông báo đi qua máy chủ chuyển tiếp không lưu trữ gì. Chỉ các phiên bắt đầu trên %1$s này mới gửi thông báo đến thiết bị này.</string>
-    <string name="settings_notifications_allow">Cho phép thông báo</string>
+    <string name="settings_notifications_notify_about">Thông báo về</string>
+    <string name="settings_notifications_level_all">Mọi thứ</string>
+    <string name="settings_notifications_level_attention">Chỉ khi cần tôi</string>
+    <string name="settings_notifications_off_footer">Nhận thông báo khi phiên hoàn tất, đặt câu hỏi hoặc cần cấp quyền.</string>
+    <string name="settings_notifications_blocked_footer">Thông báo cho OpenCode đang tắt trong cài đặt Android.</string>
+    <string name="settings_notifications_unsupported_footer">Máy chủ này không hỗ trợ thông báo. Hãy cập nhật OpenCode trên máy tính của bạn.</string>
     <string name="settings_notifications_open_android_settings">Mở cài đặt Android</string>
-    <string name="settings_notifications_turn_on">Bật thông báo</string>
-    <string name="settings_notifications_server_header">Máy chủ</string>
-    <string name="settings_notifications_set_up_footer">Mở một phiên với yêu cầu OpenCode cài plugin. Hãy gửi yêu cầu rồi kiểm tra lại.</string>
-    <string name="settings_notifications_plugin_needed_footer">Máy chủ cần plugin thông báo của OpenCode.</string>
-    <string name="settings_notifications_notify_plugin">Plugin thông báo</string>
-    <string name="settings_notifications_plugin_installed">Đã cài đặt</string>
-    <string name="settings_notifications_plugin_not_running">Không chạy</string>
-    <string name="settings_notifications_plugin_not_installed">Chưa cài đặt</string>
-    <string name="settings_notifications_plugin_check_failed">Không thể kiểm tra trạng thái</string>
-    <string name="settings_notifications_set_up">Thiết lập bằng OpenCode</string>
-    <string name="settings_notifications_check_again">Kiểm tra lại</string>
 
     <!-- Sessions -->
     <string name="settings_sessions_title">Phiên</string>
     <string name="settings_sessions_composer_header">Soạn thảo</string>
     <string name="settings_sessions_return_key_sends">Nhấn Enter để gửi</string>
+    <string name="settings_sessions_dictation">Nhập bằng giọng nói</string>
+    <string name="settings_sessions_transcript_header">Bản chép lời</string>
+    <string name="settings_sessions_verbosity">Mức độ chi tiết</string>
+    <string name="settings_sessions_verbosity_low">Thấp</string>
+    <string name="settings_sessions_verbosity_medium">Trung bình</string>
+    <string name="settings_sessions_verbosity_high">Cao</string>
+    <string name="settings_sessions_verbosity_low_summary">Các lần gọi công cụ được thu gọn thành một dòng.</string>
+    <string name="settings_sessions_verbosity_medium_summary">Mỗi lần gọi công cụ nằm trên một dòng riêng.</string>
+    <string name="settings_sessions_verbosity_high_summary">Lệnh shell, chỉnh sửa và suy nghĩ cũng hiển thị chi tiết.</string>
+    <string name="settings_sessions_show_thinking">Hiện suy luận</string>
     <string name="settings_sessions_new_sessions_header">Phiên mới</string>
     <string name="settings_sessions_server_default">Mặc định của máy chủ</string>
     <string name="settings_sessions_default_agent">Tác nhân mặc định</string>
+    <string name="settings_sessions_list_header">Danh sách phiên</string>
+    <string name="settings_sessions_group_by">Nhóm theo</string>
+    <string name="settings_sessions_open_sessions">Phiên đang mở</string>
+    <string name="settings_sessions_open_sessions_footer">Phiên đang mở giữ các phiên bạn mở ở đầu danh sách cho đến khi bạn đóng chúng.</string>
+    <string name="settings_sessions_servers_header">Hiển thị phiên từ</string>
+    <string name="settings_sessions_servers_footer">Danh sách phiên cũng hiển thị phiên từ các máy chủ khác của bạn. Mở một phiên sẽ chuyển sang máy chủ của phiên đó.</string>
+    <plurals name="settings_sessions_servers_show_all">
+        <item quantity="other">Hiển thị tất cả %1$d máy chủ</item>
+    </plurals>
 
     <!-- Shared values -->
     <string name="settings_value_on">Bật</string>
@@ -124,6 +137,7 @@
     <!-- Voice › API Key -->
     <string name="settings_voice_account_title">Tài khoản OpenAI của bạn</string>
     <string name="settings_voice_account_place">Trên điện thoại này</string>
+    <string name="settings_voice_account_place_tablet">Trên máy tính bảng này</string>
     <string name="settings_voice_account_key_footer">Cuộc gọi dùng tài khoản OpenAI của bạn thay vì máy chủ.</string>
     <string name="settings_voice_account_use_for_calls">Dùng cho cuộc gọi</string>
 

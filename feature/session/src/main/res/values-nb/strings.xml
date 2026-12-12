@@ -8,6 +8,26 @@
     <string name="session_background_work_expanded_description">Utvidet</string>
     <string name="session_background_work_open_subagent_label">Åpne underagentens sesjon</string>
     <string name="session_background_work_show_shell_label">Vis utdata fra skallet</string>
+    <!-- Goal capsule and panel -->
+    <string name="session_goal_show_label">Vis målet</string>
+    <string name="session_goal_following">Følger målet</string>
+    <string name="session_goal_paused">Målet er på pause</string>
+    <string name="session_goal_reached">Målet er nådd</string>
+    <string name="session_goal_pause">Pause</string>
+    <string name="session_goal_resume">Fortsett</string>
+    <string name="session_goal_clear">Tøm</string>
+    <string name="session_goal_command_failed">Kunne ikke oppdatere målet</string>
+    <string name="session_btw_show_label">Vis sidespørsmål</string>
+    <string name="session_btw_summary">Sidespørsmål</string>
+    <string name="session_btw_summary_answering">Svarer på et sidespørsmål</string>
+    <string name="session_btw_summary_unread">Nytt svar på et sidespørsmål</string>
+    <string name="session_btw_summary_failed">Kunne ikke svare på et sidespørsmål</string>
+    <string name="session_btw_show_answer">Vis svaret</string>
+    <string name="session_btw_answering">Svarer</string>
+    <string name="session_btw_failed">Kunne ikke svare på det spørsmålet</string>
+    <string name="session_btw_empty">Modellen svarte uten tekst.</string>
+    <string name="session_btw_copy">Kopier svar</string>
+    <string name="session_btw_forget">Glem dette spørsmålet</string>
     <!-- The session's images and videos, paged in the full-screen viewer -->
     <string name="session_visual_attached_image">Vedlagt bilde</string>
     <string name="session_visual_tool_image">Verktøybilde</string>
@@ -71,9 +91,6 @@
     <string name="session_sheet_cost">Kostnad</string>
     <string name="session_sheet_media">Medier</string>
     <string name="session_sheet_media_value">Filer og lenker</string>
-    <string name="session_always_notify">Varsle alltid</string>
-    <string name="session_always_notify_message_phone">Varsle denne telefonen når et svar er klart, også når meldingen ikke ble sendt herfra.</string>
-    <string name="session_always_notify_message_tablet">Varsle dette nettbrettet når et svar er klart, også når meldingen ikke ble sendt herfra.</string>
     <string name="session_delete_session">Slett sesjon</string>
     <string name="session_rename_placeholder">Tittel</string>
     <string name="session_auto_rename">Gi navn automatisk</string>
@@ -258,9 +275,6 @@
     <string name="session_sheet_fork_failed_title">Kunne ikke forgrene sesjonen</string>
     <string name="session_sheet_save_export_failed">Kunne ikke lagre eksporten</string>
     <string name="session_sheet_export_failed_title">Kunne ikke eksportere sesjonen</string>
-    <string name="session_sheet_notifications_off_message">Slå på varsler i innstillingene først.</string>
-    <string name="session_sheet_always_notify_on_failed_title">Kunne ikke slå på «Varsle alltid»</string>
-    <string name="session_sheet_always_notify_off_failed_title">Kunne ikke slå av «Varsle alltid»</string>
 
     <!-- Attachments -->
     <string name="session_attachment_files_unsupported">Serveren støtter ikke filer</string>

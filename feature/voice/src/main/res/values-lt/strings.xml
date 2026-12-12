@@ -49,7 +49,7 @@
     <string name="voice_call_history_options_description">Istorijos parinktys</string>
     <string name="voice_call_history_delete_all">Ištrinti viską</string>
     <string name="voice_call_history_empty_title">Balso skambučių dar nėra</string>
-    <string name="voice_call_history_empty_message">Skambučiai išsaugomi šiame telefone, kad galėtumėte juos perklausyti.</string>
+    <string name="voice_call_history_empty_message">Skambučiai saugomi šiame įrenginyje (%1$s), kad galėtumėte juos perklausyti.</string>
     <string name="voice_call_history_delete_all_confirm_title">Ištrinti visus balso skambučius?</string>
 
     <!-- Call replay -->
@@ -104,6 +104,7 @@
     <string name="voice_provider_state_needs_update">Atnaujinti OpenCode</string>
     <string name="voice_provider_state_offline">Neprisijungęs</string>
     <string name="voice_provider_place_phone">Šis telefonas</string>
+    <string name="voice_provider_place_tablet">Ši planšetė</string>
     <string name="voice_provider_brand_openai_account">Jūsų OpenAI paskyra</string>
     <string name="voice_provider_name">%1$s (%2$s)</string>
     <string name="voice_provider_subtitle">Vieta: %1$s</string>
@@ -118,6 +119,7 @@
 
     <!-- Call failure fixes and diagnosis -->
     <string name="voice_fix_set_up_on_phone">Nustatyti šiame telefone</string>
+    <string name="voice_fix_set_up_on_tablet">Nustatyti šioje planšetėje</string>
     <string name="voice_fix_choose_provider">Pasirinkite teikėją</string>
     <string name="voice_fix_update_opencode">Atnaujinti OpenCode</string>
     <string name="voice_diagnosis_needs_update">Balso skambučiams per %1$s reikia naujesnės OpenCode versijos.</string>
@@ -128,8 +130,8 @@
     <string name="voice_diagnosis_your_server_unreachable">Nepavyko pasiekti jūsų serverio.</string>
     <string name="voice_diagnosis_failed">%1$s nepavyko pradėti skambučio.</string>
     <string name="voice_diagnosis_your_server_failed">Jūsų serveriui nepavyko pradėti skambučio.</string>
-    <string name="voice_diagnosis_key_rejected">OpenAI nepriėmė šiame telefone esančio rakto.</string>
-    <string name="voice_diagnosis_missing_phone_key">Pridėkite savo %1$s API raktą, kad galėtumėte skambinti iš šio telefono.</string>
+    <string name="voice_diagnosis_key_rejected">OpenAI nepriėmė rakto šiame įrenginyje (%1$s).</string>
+    <string name="voice_diagnosis_missing_phone_key">Pridėkite savo %1$s API raktą, kad galėtumėte skambinti iš šio įrenginio (%2$s).</string>
 
     <!-- Call errors -->
     <string name="voice_error_microphone_denied">Nustatymuose suteikite prieigą prie mikrofono, kad galėtumėte kalbėtis su savo seansu.</string>

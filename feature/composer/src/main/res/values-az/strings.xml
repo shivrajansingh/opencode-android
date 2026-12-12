@@ -163,6 +163,7 @@
     <string name="composer_autocomplete_skill">Bacarıq</string>
     <string name="composer_autocomplete_subagent">Alt-agent</string>
     <string name="composer_autocomplete_command">Əmr</string>
+    <string name="composer_autocomplete_btw">Əlavə sual ver</string>
     <string name="composer_autocomplete_no_matches">“%1$s” üçün uyğun nəticə yoxdur</string>
     <string name="composer_autocomplete_skill_description">Bacarıq, %1$s</string>
     <string name="composer_autocomplete_subagent_description">Alt-agent, %1$s</string>
@@ -187,8 +188,6 @@
     <!-- File attachments -->
     <string name="composer_file_uploading_description">Yüklənir, %1$s</string>
     <!-- Diff preview -->
-    <string name="composer_diff_added_description">Əlavə edildi: %1$s</string>
-    <string name="composer_diff_removed_description">Silindi: %1$s</string>
     <!-- Request dock -->
     <string name="composer_request_dismiss_failed">Sorğu bağlana bilmədi</string>
     <string name="composer_request_answer_failed">Cavab göndərilə bilmədi</string>

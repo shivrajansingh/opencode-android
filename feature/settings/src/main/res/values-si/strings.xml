@@ -7,6 +7,8 @@
 
     <!-- Appearance › Themes -->
     <string name="settings_themes_title">තේමා</string>
+    <string name="settings_themes_search_placeholder">තේමා සොයන්න</string>
+    <string name="settings_themes_no_matches">ගැළපෙන තේමා නැත</string>
     <string name="settings_themes_preview_description">සංවාද පිටපතේ පෙරදසුන</string>
     <string name="settings_themes_preview_user_message">සැසි තිරය වැඩිදියුණු කරන්න මට උදව් කරන්න. හමු වන දේ පෙන්වා වෙනස්කම් පැහැදිලි කරන්න.</string>
     <string name="settings_themes_preview_reply">%1$s තුළ පිරිසැලසුමේ ගැටලුව හමු වුණා. සංවාද පිටපත සහ පණිවිඩ සකසනය තිබෙන උස බෙදාගන්නා නිසා, යතුරුපුවරුවෙන් එහි සීමා පරීක්ෂා කළ හැකියි.</string>
@@ -50,29 +52,41 @@
 
     <!-- Notifications -->
     <string name="settings_notifications_title">දැනුම්දීම්</string>
-    <string name="settings_notifications_device_header">මෙම %1$s</string>
-    <string name="settings_notifications_device_footer">දැනුම්දීම් කිසිවක් ගබඩා නොකරන අතරමැදියෙකු හරහා යැවේ. මෙම %1$s මත ඇරඹූ සැසිවල දැනුම්දීම් පමණක් එයට ලැබේ.</string>
-    <string name="settings_notifications_allow">දැනුම්දීම්වලට ඉඩ දෙන්න</string>
+    <string name="settings_notifications_notify_about">දැනුම් දිය යුතු දේ</string>
+    <string name="settings_notifications_level_all">සියල්ල</string>
+    <string name="settings_notifications_level_attention">මගේ අවධානය අවශ්‍ය විට පමණි</string>
+    <string name="settings_notifications_off_footer">සැසියක් අවසන් වූ විට, ප්‍රශ්නයක් ඇසූ විට හෝ අවසරය අවශ්‍ය වූ විට දැනුම්දීමක් ලබාගන්න.</string>
+    <string name="settings_notifications_blocked_footer">Android සැකසීම් තුළ OpenCode සඳහා දැනුම්දීම් අක්‍රිය කර ඇත.</string>
+    <string name="settings_notifications_unsupported_footer">මෙම සේවාදායකය දැනුම්දීම්වලට සහය නොදක්වයි. ඔබේ පරිගණකයේ OpenCode යාවත්කාලීන කරන්න.</string>
     <string name="settings_notifications_open_android_settings">Android සැකසුම් විවෘත කරන්න</string>
-    <string name="settings_notifications_turn_on">දැනුම්දීම් සක්‍රිය කරන්න</string>
-    <string name="settings_notifications_server_header">සේවාදායකය</string>
-    <string name="settings_notifications_set_up_footer">ප්ලගීනය ස්ථාපනය කරන ලෙස OpenCode වෙතින් ඉල්ලන සැසියක් විවෘත කරයි. ඉල්ලීම යවා නැවත පරීක්ෂා කරන්න.</string>
-    <string name="settings_notifications_plugin_needed_footer">සේවාදායකයට OpenCode notify ප්ලගීනය අවශ්‍යයි.</string>
-    <string name="settings_notifications_notify_plugin">දැනුම්දීමේ ප්ලගීනය</string>
-    <string name="settings_notifications_plugin_installed">ස්ථාපනය කර ඇත</string>
-    <string name="settings_notifications_plugin_not_running">ක්‍රියාත්මක නැත</string>
-    <string name="settings_notifications_plugin_not_installed">ස්ථාපනය කර නැත</string>
-    <string name="settings_notifications_plugin_check_failed">තත්ත්වය පරීක්ෂා කිරීමට නොහැකි විය</string>
-    <string name="settings_notifications_set_up">OpenCode සමඟ සකසන්න</string>
-    <string name="settings_notifications_check_again">නැවත පරීක්ෂා කරන්න</string>
 
     <!-- Sessions -->
     <string name="settings_sessions_title">සැසි</string>
     <string name="settings_sessions_composer_header">පණිවිඩ සකසනය</string>
     <string name="settings_sessions_return_key_sends">Return යතුරෙන් යවන්න</string>
+    <string name="settings_sessions_dictation">හඬින් ලිවීම</string>
+    <string name="settings_sessions_transcript_header">සංවාද පිටපත</string>
+    <string name="settings_sessions_verbosity">විස්තර මට්ටම</string>
+    <string name="settings_sessions_verbosity_low">අඩු</string>
+    <string name="settings_sessions_verbosity_medium">මධ්‍යම</string>
+    <string name="settings_sessions_verbosity_high">ඉහළ</string>
+    <string name="settings_sessions_verbosity_low_summary">මෙවලම් කැඳවීම් එක් පේළියකට හැකිළේ.</string>
+    <string name="settings_sessions_verbosity_medium_summary">සෑම මෙවලම් කැඳවීමකටම වෙනම පේළියක් ලැබේ.</string>
+    <string name="settings_sessions_verbosity_high_summary">ෂෙල් විධාන, සංස්කරණ සහ සිතුවිලිවල විස්තරද පෙන්වයි.</string>
+    <string name="settings_sessions_show_thinking">සිතීම පෙන්වන්න</string>
     <string name="settings_sessions_new_sessions_header">නව සැසි</string>
     <string name="settings_sessions_server_default">සේවාදායක පෙරනිමිය</string>
     <string name="settings_sessions_default_agent">පෙරනිමි නියෝජිතයා</string>
+    <string name="settings_sessions_list_header">සැසි ලැයිස්තුව</string>
+    <string name="settings_sessions_group_by">සමූහගත කරන්න</string>
+    <string name="settings_sessions_open_sessions">විවෘත සැසි</string>
+    <string name="settings_sessions_open_sessions_footer">විවෘත සැසි මඟින් ඔබ විවෘත කරන සැසි, ඒවා වසන තෙක් ලැයිස්තුවේ ඉහළින් තබා ගනී.</string>
+    <string name="settings_sessions_servers_header">සැසි පෙන්වන සේවාදායකයන්</string>
+    <string name="settings_sessions_servers_footer">සැසි ලැයිස්තුවේ ඔබේ අනෙක් සේවාදායකයන්ගේ සැසි ද පෙන්වයි. ඉන් එකක් විවෘත කළ විට එහි සේවාදායකයට මාරු වේ.</string>
+    <plurals name="settings_sessions_servers_show_all">
+        <item quantity="one">සේවාදායකයන් %1$d ම පෙන්වන්න</item>
+        <item quantity="other">සේවාදායකයන් %1$d ම පෙන්වන්න</item>
+    </plurals>
 
     <!-- Shared values -->
     <string name="settings_value_on">සක්‍රියයි</string>
@@ -126,6 +140,7 @@
     <!-- Voice › API Key -->
     <string name="settings_voice_account_title">ඔබේ OpenAI ගිණුම</string>
     <string name="settings_voice_account_place">මෙම දුරකථනයේ</string>
+    <string name="settings_voice_account_place_tablet">මෙම ටැබ්ලටයේ</string>
     <string name="settings_voice_account_key_footer">ඇමතුම් සඳහා සේවාදායකයක් වෙනුවට ඔබේ OpenAI ගිණුම භාවිත කරයි.</string>
     <string name="settings_voice_account_use_for_calls">ඇමතුම් සඳහා භාවිත කරන්න</string>
 

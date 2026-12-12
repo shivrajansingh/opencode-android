@@ -40,7 +40,6 @@
     <string name="server_run_error_rate_limit">Verzoeklimiet bereikt</string>
     <string name="server_run_error_quota">Gebruikslimiet bereikt</string>
     <string name="server_run_error_auth">De aanbieder heeft de API-sleutel geweigerd</string>
-    <string name="server_run_error_context_overflow">Sessie te lang voor dit model</string>
     <string name="server_run_error_invalid_request">De aanbieder heeft het verzoek geweigerd</string>
     <string name="server_run_error_overloaded">Het model is overbelast</string>
     <string name="server_run_error_internal">Er was een probleem bij de aanbieder</string>
@@ -50,6 +49,14 @@
     <string name="server_run_error_unavailable">Dit model is niet beschikbaar</string>
     <string name="server_run_error_unsupported_operation">Dit model kan dat niet</string>
     <string name="server_run_error_tool_execution">Een hulpmiddel is mislukt en de uitvoering is gestopt</string>
+    <string name="server_run_error_free_limit">Je gratis berichten voor vandaag zijn op.</string>
+    <string name="server_run_error_free_limit_reset">Je gratis berichten voor vandaag zijn op. Ze worden om %1$s gereset.</string>
+    <string name="server_run_error_go_limit">Je hebt je gebruikslimiet voor OpenCode Go bereikt.</string>
+    <string name="server_run_error_go_limit_reset">Je hebt je gebruikslimiet voor OpenCode Go bereikt. Deze wordt om %1$s gereset.</string>
+    <string name="server_run_error_budget_limit">Werkruimtebudget bereikt · betaalde modellen gepauzeerd tot de reset · gratis modellen werken nog</string>
+    <string name="server_run_error_budget_limit_reset">Werkruimtebudget bereikt · betaalde modellen gepauzeerd tot %1$s · gratis modellen werken nog</string>
+    <string name="server_run_error_model_budget_limit">Modelbudget bereikt · dit model is gepauzeerd tot de reset</string>
+    <string name="server_run_error_model_budget_limit_reset">Modelbudget bereikt · dit model is gepauzeerd tot %1$s</string>
     <string name="server_run_error_other">De uitvoering is gestopt door een fout</string>
     <string name="server_run_retry_in_seconds">%1$s · opnieuw proberen over %2$d s</string>
     <string name="server_run_retry_now">%1$s · opnieuw proberen</string>
@@ -107,7 +114,6 @@
     <!-- LiveConnection.kt -->
     <string name="server_error_pairing_expired">Deze koppelcode is verlopen of al gebruikt. Voer `opencode pair --remote` opnieuw uit.</string>
     <string name="server_error_pairing_unsupported">Deze server ondersteunt geen koppellinks. Werk OpenCode op je computer bij of voer de server handmatig in.</string>
-    <string name="server_error_notification_previews_need_https">Versleutelde meldingsvoorbeelden vereisen een HTTPS-serververbinding.</string>
 
     <!-- LiveEvents.kt, LiveTransport.kt, LiveFiles.kt, MediaReferenceFetch.kt, SharedEvents.kt -->
     <string name="server_error_invalid_url">Voer een geldige HTTP- of HTTPS-server-URL in.</string>
@@ -115,6 +121,7 @@
     <string name="server_error_http_status">De server gaf HTTP %1$d terug.</string>
     <string name="server_error_event_stream_http">De gebeurtenisstroom gaf HTTP %1$d terug.</string>
     <string name="server_error_event_stream_oversized_frame">De gebeurtenisstroom heeft een te groot frame verstuurd.</string>
+    <string name="server_error_response_too_large">Het antwoord van de server is te groot voor dit apparaat.</string>
     <string name="server_error_event_stream_ended">De gebeurtenisstroom is beëindigd.</string>
     <string name="server_error_event_stream_server_failure">De gebeurtenisstroom heeft een serverfout gemeld.</string>
     <string name="server_tool_failed">Hulpmiddel mislukt</string>
@@ -123,7 +130,6 @@
     <!-- LiveFamily.kt, LiveSessions.kt, OpenCodeReadCache.kt -->
     <string name="server_error_load_projects_and_sessions">Projecten en sessies laden mislukt</string>
     <string name="server_error_load_session_family">Sessiefamilie laden mislukt</string>
-    <string name="server_error_update_session">Sessie bijwerken mislukt</string>
     <string name="server_error_load_session_ancestry">Bovenliggende sessies van de actieve sessie laden mislukt</string>
 
     <!-- LiveRequests.kt: a question settled elsewhere -->

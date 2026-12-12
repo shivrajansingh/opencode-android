@@ -10,20 +10,9 @@
     <string name="app_servers_title">সার্ভার</string>
     <string name="app_servers_back_description">%1$s-এ ফিরে যান</string>
     <string name="app_server_fallback_name">সার্ভার</string>
-    <string name="app_connection_intro_new">আপনার %1$s থেকে কোডিং সেশন চালিয়ে যান।</string>
     <string name="app_connection_intro_returning">যেখানে থেমেছিলেন সেখান থেকে শুরু করুন, বা অন্য কম্পিউটার পেয়ার করুন।</string>
     <string name="app_connection_enter_manually">সার্ভারের তথ্য নিজে লিখুন</string>
     <string name="app_connection_scan_pairing_code">পেয়ারিং কোড স্ক্যান করুন</string>
-
-    <!-- Setup steps -->
-    <string name="app_setup_instructions">কম্পিউটারে OpenCode খুলে সেটিংস → পেয়ারিং-এ যান, বা টার্মিনালে opencode pair --remote চালান। তারপর এই %1$s দিয়ে কোডটি স্ক্যান করুন।</string>
-    <string name="app_setup_install_title">এখনও OpenCode নেই?</string>
-    <string name="app_setup_other_ways_to_install">ইনস্টল করার অন্য উপায়</string>
-    <string name="app_setup_terminal_title">অথবা টার্মিনালে এটি চালান</string>
-    <string name="app_setup_terminal_detail">এটি যেকোনো নেটওয়ার্ক থেকে কাজ করে।</string>
-    <string name="app_setup_paste_prompt">অথবা দেখানো লিঙ্কটি কপি করুন, তারপর</string>
-    <string name="app_setup_paste">পেস্ট করুন</string>
-    <string name="app_setup_copy_command_description">%1$s কপি করুন</string>
 
     <!-- Saved servers -->
     <string name="app_servers_connecting_description">সংযোগ করা হচ্ছে</string>
@@ -86,6 +75,12 @@
     <string name="app_error_title_pair">পেয়ার করা যায়নি</string>
     <string name="app_error_title_load_sessions">সেশন লোড করা যায়নি</string>
     <string name="app_error_title_connect">%1$s-এর সাথে সংযোগ করা যায়নি</string>
+    <!-- Title of the onboarding's failure page when the computer didn't answer. %1$s is the computer's name. -->
+    <string name="app_resonance_title_connect">%1$s-এর সাথে সংযোগ করা যায়নি</string>
+    <!-- Stands in for the computer's name in “Couldn’t Connect to Server” when it has none. -->
+    <string name="app_resonance_server_fallback_name">সার্ভার</string>
+    <!-- Placeholder of the onboarding's server name field before anything is typed. -->
+    <string name="app_resonance_name_prompt">নাম</string>
     <string name="app_error_announcement">%1$s. %2$s</string>
 
     <!-- App messages (AppFeature) -->

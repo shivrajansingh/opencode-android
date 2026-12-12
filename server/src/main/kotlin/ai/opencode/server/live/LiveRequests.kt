@@ -7,6 +7,7 @@ import ai.opencode.server.OpenCodeServer
 import ai.opencode.server.R
 import ai.opencode.server.model.OpenCodeFormRequest
 import ai.opencode.server.model.OpenCodeFormValue
+import ai.opencode.server.model.OpenCodeGoal
 import ai.opencode.server.model.OpenCodeJob
 import ai.opencode.server.model.OpenCodePendingRequests
 import ai.opencode.server.model.OpenCodePermissionReply
@@ -17,6 +18,7 @@ import ai.opencode.server.model.OpenCodeShellOutputPage
 import ai.opencode.server.model.PromptContext
 import ai.opencode.server.model.nonEmpty
 import ai.opencode.server.retry.RequestIdempotency
+import ai.opencode.server.retry.RetryPolicy
 import kotlinx.coroutines.Deferred
 import kotlinx.coroutines.async
 import kotlinx.coroutines.awaitAll
@@ -240,6 +242,40 @@ internal suspend fun requestCancelJob(server: OpenCodeServer, jobID: String) {
     // Cancelling a job that already finished does nothing, so a second copy is harmless.
     perform("/api/experimental/job/$jobID/cancel", method = "POST", idempotency = RequestIdempotency.Idempotent, server = server)
 }
+
+// Goals (the `/goal` plugin's RPC).
+
+@Serializable
+private data class GoalGetBody(val input: Input) {
+    @Serializable data class Input(val sessionID: String)
+}
+
+@Serializable private data class GoalGetPayload(val output: GoalInfo? = null)
+
+internal suspend fun requestGoal(server: OpenCodeServer, directory: String, sessionID: String): OpenCodeGoal? =
+    request<GoalGetPayload>(
+        "/api/rpc/opencode.goal/get",
+        query = locationQuery(directory),
+        method = "POST",
+        body = encodedBody(GoalGetBody(GoalGetBody.Input(sessionID))),
+        idempotency = RequestIdempotency.Idempotent,
+        server = server,
+    ).output?.goal()
+
+@Serializable private data class GenerateBody(val prompt: String)
+
+@Serializable private data class GeneratePayload(val text: String)
+
+/** The model answers in one reply, so this waits as long as a long answer takes. Sent once: a retry is another model call. */
+internal suspend fun requestGenerate(server: OpenCodeServer, sessionID: String, prompt: String): String =
+    request<DataPayload<GeneratePayload>>(
+        "/api/session/$sessionID/generate",
+        method = "POST",
+        body = encodedBody(GenerateBody(prompt)),
+        timeout = 120.seconds,
+        retry = RetryPolicy.once,
+        server = server,
+    ).data.text
 
 // Shells.
 

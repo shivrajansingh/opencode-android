@@ -1,54 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Onboarding: Welcome -->
-    <string name="settings_onboarding_get_started">Začať</string>
-    <string name="settings_onboarding_scan_pairing_code">Naskenovať párovací kód</string>
-    <string name="settings_onboarding_other_ways_title">Ďalšie spôsoby pripojenia</string>
-    <string name="settings_onboarding_other_ways_terminal_header">Spustite toto v termináli</string>
-    <string name="settings_onboarding_other_ways_terminal_footer">Zobrazí kód na naskenovanie alebo odkaz na prilepenie a funguje z akejkoľvek siete.</string>
-    <string name="settings_onboarding_other_ways_paste_link">Prilepiť párovací odkaz</string>
-    <string name="settings_onboarding_other_ways_enter_address">Zadať adresu servera</string>
-    <string name="settings_onboarding_other_ways_install_header">Ešte nemáte OpenCode?</string>
-    <string name="settings_onboarding_other_ways_install">Ďalšie spôsoby inštalácie</string>
-    <string name="settings_onboarding_command_copy_description">Kopírovať %1$s</string>
-
-    <!-- Onboarding: Welcome scene accessibility labels -->
-    <string name="settings_onboarding_scene_pairing_description">Párovací kód OpenCode na notebooku a fotoaparát telefónu, ktorý ho skenuje</string>
-    <string name="settings_onboarding_scene_story_description">Niekto diktuje úlohu do telefónu, OpenCode ju vykoná na notebooku a vytvorí snímku obrazovky, ktorá sa zobrazí v telefóne</string>
-
-    <!-- Onboarding: Welcome scene, mock website -->
-    <string name="settings_onboarding_site_docs">Dokumentácia</string>
-    <string name="settings_onboarding_site_headline">Open source\nAI agent na programovanie.</string>
-    <string name="settings_onboarding_site_subhead">Claude, GPT a Gemini — v termináli, na počítači či v telefóne.</string>
-    <string name="settings_onboarding_site_platforms">macOS a Linux</string>
-    <string name="settings_onboarding_site_download_android">Stiahnuť pre Android</string>
-    <string name="settings_onboarding_site_couch_ready">aj z gauča →</string>
-
-    <!-- Onboarding: Welcome scene, mock desktop app -->
-    <string name="settings_onboarding_desktop_new_session">Nová relácia</string>
-    <string name="settings_onboarding_tool_exploring">Preskúmavanie</string>
-    <string name="settings_onboarding_tool_explored">Preskúmané</string>
-    <string name="settings_onboarding_tool_explored_counts">1 čítanie, 1 vyhľadávanie</string>
-    <string name="settings_onboarding_tool_browser">Webový prehliadač</string>
-    <string name="settings_onboarding_tool_edit">Upraviť</string>
-    <string name="settings_onboarding_tool_screenshot">Snímka obrazovky</string>
-    <string name="settings_onboarding_tool_running_commands">Spúšťanie príkazov</string>
-    <string name="settings_onboarding_desktop_composer_placeholder">Pýtajte sa čokoľvek, / pre príkazy, @ pre kontext…</string>
-    <string name="settings_onboarding_desktop_composer_follow_up_placeholder">Doplňte správu, / pre príkazy, @ pre kontext…</string>
-    <string name="settings_onboarding_desktop_back_to_app">Späť do aplikácie</string>
-    <string name="settings_onboarding_desktop_pairing_title">Párovanie</string>
-    <string name="settings_onboarding_desktop_pairing_subtitle">Pripojte ďalšie zariadenie k serveru OpenCode na tomto počítači.</string>
-    <string name="settings_onboarding_desktop_pair_device">Spárovať zariadenie</string>
-    <string name="settings_onboarding_desktop_pair_device_message">Naskenujte kód aplikáciou OpenCode na inom zariadení alebo skopírujte odkaz.</string>
-    <string name="settings_onboarding_desktop_copy_link">Kopírovať odkaz</string>
-    <string name="settings_onboarding_desktop_pair_expires">Platí ešte 4:52 · Nový kód</string>
-
-    <!-- Onboarding: Welcome scene, mock phone app -->
-    <string name="settings_onboarding_phone_new_session">Nová relácia</string>
-    <string name="settings_onboarding_phone_tool_explored_read_search">Preskúmané: 1 čítanie, 1 vyhľadávanie</string>
-    <string name="settings_onboarding_phone_tool_explored_read">Preskúmané: 1 čítanie</string>
-    <string name="settings_onboarding_phone_message_placeholder">Správa</string>
-
     <!-- What’s New -->
     <string name="settings_whatsnew_developer_updates">Novinky od vývojárov</string>
     <string name="settings_whatsnew_smaller_changes">Menšie zmeny</string>
@@ -56,28 +7,6 @@
     <string name="settings_whatsnew_options_description">Možnosti sekcie Čo je nové</string>
     <string name="settings_whatsnew_show_in_drawer">Zobraziť v bočnom paneli</string>
     <string name="settings_whatsnew_new_state">Nové</string>
-
-    <!-- Onboarding: WelcomeCopy -->
-    <string name="settings_onboarding_headline">OpenCode\nkdekoľvek.</string>
-    <string name="settings_onboarding_headline_spoken">OpenCode kdekoľvek.</string>
-    <string name="settings_onboarding_subhead">Zadávajte úlohy, odpovedajte na otázky a kontrolujte zmeny aj mimo pracovného stola.</string>
-    <string name="settings_onboarding_instruction">Na počítači otvorte OpenCode a prejdite na Nastavenia → Párovanie.</string>
-
-    <!-- Onboarding: WelcomeStory, the mock conversation (the reply's backticks mark code) -->
-    <string name="settings_onboarding_story_prompt">Pridaj tlačidlo na stiahnutie pre Android a ukáž mi to</string>
-    <string name="settings_onboarding_story_ship_it">Nasaď to</string>
-    <string name="settings_onboarding_story_reply">Hotovo: do `Hero.tsx` na domovskej stránke pribudlo tlačidlo Stiahnuť pre Android.</string>
-    <string name="settings_onboarding_story_title">Stiahnuť pre Android</string>
-
-    <!-- Onboarding: Welcome scene, mock desktop settings sidebar -->
-    <string name="settings_onboarding_desktop_nav_preferences">Predvoľby</string>
-    <string name="settings_onboarding_desktop_nav_appearance">Vzhľad</string>
-    <string name="settings_onboarding_desktop_nav_notifications">Upozornenia</string>
-    <string name="settings_onboarding_desktop_nav_shortcuts">Klávesové skratky</string>
-    <string name="settings_onboarding_desktop_nav_projects">Projekty</string>
-    <string name="settings_onboarding_desktop_nav_worktrees">Pracovné priestory</string>
-    <string name="settings_onboarding_desktop_nav_providers">Poskytovatelia</string>
-    <string name="settings_onboarding_desktop_nav_models">Modely</string>
 
     <!-- What’s New: WhatsNewActions -->
     <string name="settings_whatsnew_action_new_session">Nová relácia</string>
@@ -89,4 +18,57 @@
     <string name="settings_whatsnew_action_manage_servers">Spravovať servery</string>
     <string name="settings_whatsnew_action_open_page">Otvoriť %1$s</string>
     <string name="settings_whatsnew_page_servers">Servery</string>
+    <string name="settings_resonance_clipboard_empty">Schránka je prázdna</string>
+    <string name="settings_resonance_link_problem">Zadajte celý párovací odkaz z Nastavenia → Párovanie alebo príkazu opencode pair --remote.</string>
+    <string name="settings_resonance_title">Spárovať s počítačom</string>
+    <string name="settings_resonance_mode_label">Kde beží OpenCode</string>
+    <string name="settings_resonance_mode_desktop">Desktop</string>
+    <string name="settings_resonance_mode_cli">CLI</string>
+    <string name="settings_resonance_desktop_step_open">Otvorte **OpenCode** na počítači</string>
+    <string name="settings_resonance_desktop_step_settings">Prejdite do **Nastavenia → Párovanie**</string>
+    <string name="settings_resonance_desktop_step_pair">Kliknite na **Spárovať zariadenie**</string>
+    <string name="settings_resonance_cli_step_run">Spustite v termináli</string>
+    <string name="settings_resonance_cli_step_scan">Naskenujte zobrazený QR kód</string>
+    <string name="settings_resonance_step">%1$d, %2$s</string>
+    <string name="settings_resonance_copy_command">Kopírovať %1$s</string>
+    <string name="settings_resonance_scan_code">Naskenovať kód</string>
+    <string name="settings_resonance_add_manually">Pridať server ručne</string>
+    <string name="settings_resonance_scan_hint">Namierte na kód na počítači</string>
+    <string name="settings_resonance_paste_link">Prilepiť odkaz</string>
+    <string name="settings_resonance_no_camera_title">Fotoaparát nie je dostupný</string>
+    <string name="settings_resonance_camera_off_title">Prístup k fotoaparátu je vypnutý</string>
+    <string name="settings_resonance_camera_off_message">Povoľte prístup k fotoaparátu v Nastaveniach, aby ste mohli naskenovať párovací kód, alebo prilepte odkaz.</string>
+    <string name="settings_resonance_no_camera_message">Skopírujte odkaz, ktorý na počítači vypíše `opencode pair --remote`, a prilepte ho sem.</string>
+    <string name="settings_resonance_pairing">Páruje sa…</string>
+    <string name="settings_resonance_connected">Pripojené k\n%1$s</string>
+    <string name="settings_resonance_failure_title">Nepodarilo sa spárovať</string>
+    <string name="settings_resonance_copy_error_report">Kopírovať hlásenie o chybe</string>
+    <string name="settings_resonance_add_server">Pridať server</string>
+    <string name="settings_resonance_link_header">Párovací odkaz</string>
+    <string name="settings_resonance_link_hint">Skopírujte z **Nastavenia → Párovanie** v desktopovej aplikácii alebo spustite `opencode pair --remote`.</string>
+    <string name="settings_resonance_name_header">Názov servera (voliteľné)</string>
+    <string name="settings_resonance_name_label">Názov servera</string>
+    <string name="settings_resonance_paste">Prilepiť</string>
+    <string name="settings_resonance_pasted">Prilepené</string>
+    <string name="settings_resonance_connect">Pripojiť sa</string>
+    <string name="settings_resonance_address_header">Adresa servera</string>
+    <string name="settings_resonance_password_header">Heslo (voliteľné)</string>
+    <string name="settings_resonance_hide_password">Skryť heslo</string>
+    <string name="settings_resonance_show_password">Zobraziť heslo</string>
+    <string name="settings_resonance_password_hint">Ak ho chcete zobraziť, spustite `opencode service get password` na počítači servera.</string>
+    <string name="settings_resonance_address_problem">Zadajte platnú HTTP alebo HTTPS adresu servera.</string>
+    <string name="settings_resonance_no_link_prompt">Nemáte párovací odkaz?</string>
+    <string name="settings_resonance_enter_address">Zadať adresu servera</string>
+    <string name="settings_resonance_have_link_prompt">Máte párovací odkaz?</string>
+    <string name="settings_resonance_use_link">Použiť párovací odkaz</string>
+    <string name="settings_resonance_username_header">Používateľské meno</string>
+    <string name="settings_resonance_headers_header">Hlavičky</string>
+    <string name="settings_resonance_header_name">Názov</string>
+    <string name="settings_resonance_header_name_description">Názov hlavičky %1$d</string>
+    <string name="settings_resonance_header_value">Hodnota</string>
+    <string name="settings_resonance_header_value_description">Hodnota hlavičky %1$d</string>
+    <string name="settings_resonance_header_remove_description">Odstrániť hlavičku %1$d</string>
+    <string name="settings_resonance_header_add">Pridať hlavičku</string>
+    <string name="settings_resonance_headers_detail">Odosielajú sa s každou požiadavkou pre proxy pred serverom, napríklad Cloudflare Access.</string>
+    <string name="settings_resonance_pair">Spárovať</string>
 </resources>

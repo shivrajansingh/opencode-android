@@ -163,6 +163,7 @@
     <string name="composer_autocomplete_skill">Ussatlyk</string>
     <string name="composer_autocomplete_subagent">Kiçi agent</string>
     <string name="composer_autocomplete_command">Buýruk</string>
+    <string name="composer_autocomplete_btw">Goşmaça sorag beriň</string>
     <string name="composer_autocomplete_no_matches">“%1$s” üçin gabat gelýän zat ýok</string>
     <string name="composer_autocomplete_skill_description">Ussatlyk, %1$s</string>
     <string name="composer_autocomplete_subagent_description">Kiçi agent, %1$s</string>
@@ -187,8 +188,6 @@
     <!-- File attachments -->
     <string name="composer_file_uploading_description">Ýüklenýär, %1$s</string>
     <!-- Diff preview -->
-    <string name="composer_diff_added_description">Goşuldy: %1$s</string>
-    <string name="composer_diff_removed_description">Aýyryldy: %1$s</string>
     <!-- Request dock -->
     <string name="composer_request_dismiss_failed">Talaby aýryp bolmady</string>
     <string name="composer_request_answer_failed">Jogaby iberip bolmady</string>

@@ -9,18 +9,23 @@
 
     <!-- Text field -->
     <string name="core_text_field_invalid_input_description">Nädogry giriş</string>
+    <!-- Session list grouping -->
+    <string name="core_session_list_grouping_none_title">Ýok</string>
+    <string name="core_session_list_grouping_date_title">Sene</string>
+    <string name="core_session_list_grouping_project_title">Taslama</string>
     <!-- Experimental features -->
     <string name="core_experiment_agent_selection_title">Agent saýlamak</string>
     <string name="core_experiment_hide_models_title">Ulanylmaýan modelleri gizle</string>
+    <string name="core_experiment_auto_accept_permissions_title">Rugsatlary awtomatiki kabul etmek</string>
     <string name="core_experiment_background_call_intent_title">Fonda jaň salgylanmasy</string>
     <string name="core_experiment_voice_session_delegator_title">OpenCode sessiýa tabşyryjysy</string>
     <string name="core_experiment_share_screen_with_agents_title">Ekrany agentler bilen paýlaş</string>
     <string name="core_experiment_inbox_sidebar_title">Gelýänler gapdal paneli</string>
+    <string name="core_experiment_session_list_title">Sessiýa sanawynyň sazlamalary</string>
     <string name="core_experiment_session_live_activity_title">Sessiýanyň janly täzelenmeleri</string>
     <string name="core_experiment_sound_effects_title">Ses effektleri</string>
     <string name="core_experiment_server_address_links_title">Serwer salgysy boýunça baglanyşyklary açyň</string>
     <string name="core_experiment_in_app_browser_title">Programmadaky brauzer</string>
-    <string name="core_experiment_welcome_preview_title">Garşylama deslapky syny</string>
     <string name="core_experiment_since_you_left_title">Siz gideniňizden bäri</string>
     <string name="core_experiment_session_switcher_title">Sessiýa çalşyjy</string>
     <string name="core_experiment_server_title_switch_title">Sözbaşy arkaly çalyş</string>

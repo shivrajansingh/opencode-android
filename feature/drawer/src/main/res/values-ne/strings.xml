@@ -46,6 +46,12 @@
     <!-- Section headers, shortcut rows and list footer -->
     <string name="drawer_section_pinned">पिन गरिएका</string>
     <string name="drawer_section_recents">भर्खरका</string>
+    <string name="drawer_section_open">खुला</string>
+    <string name="drawer_section_today">आज</string>
+    <string name="drawer_section_older">पुरानो</string>
+    <string name="drawer_show_all">सबै देखाउनुहोस्</string>
+    <string name="drawer_all_projects">सबै परियोजनाहरू</string>
+    <string name="drawer_new_session_in_project">%1$s मा नयाँ सत्र</string>
     <plurals name="drawer_catch_up_session_count">
         <item quantity="one">%1$d सत्र</item>
         <item quantity="other">%1$d सत्र</item>
@@ -81,6 +87,8 @@
 
     <!-- Drawer button -->
     <string name="drawer_button_open_sessions_description">सत्रहरू खोल्नुहोस्</string>
+    <string name="drawer_button_hide_sidebar_description">साइडबार लुकाउनुहोस्</string>
+    <string name="drawer_button_show_sidebar_description">साइडबार देखाउनुहोस्</string>
     <string name="drawer_button_attention_state">एउटा सत्रमा तपाईंको इनपुट चाहिन्छ</string>
     <string name="drawer_button_unread_state">नपढिएका सत्रहरू</string>
 
@@ -129,8 +137,6 @@
     <string name="drawer_row_unsent_sending_state">पठाउँदै</string>
 
     <!-- Errors -->
-    <string name="drawer_notifications_request_error">अनुमति माग्न सकिएन। फेरि प्रयास गर्नुहोस्।</string>
-    <string name="drawer_notifications_open_settings_error">सेटिङहरू खोल्न सकिएन। Android सेटिङहरू खोलेर सूचनाहरू → OpenCode छान्नुहोस्।</string>
     <string name="drawer_delete_session_error">“%1$s” मेट्न सकिएन</string>
     <plurals name="drawer_delete_sessions_error">
         <item quantity="one">%1$d सत्र मेट्न सकिएन</item>
@@ -169,4 +175,9 @@
     <!-- Appearance settings transcript preview -->
     <string name="drawer_appearance_preview_user_text">सत्रको स्क्रिन सुधार्न मद्दत गर्नुहोस्। के भेटियो देखाउनुहोस् र परिवर्तनहरू बुझाउनुहोस्।</string>
     <string name="drawer_appearance_preview_assistant_text">मैले `SessionView.swift` मा लेआउटको समस्या भेट्टाएँ। वार्तालापको पाठ र सन्देश लेखनले उपलब्ध उचाइ बाँड्छन्, त्यसैले किबोर्ड खोलेर सीमित ठाउँमा कस्तो देखिन्छ जाँच्न सकिन्छ।</string>
+    <string name="drawer_appearance_preview_changes_heading">म के परिवर्तन गर्थें</string>
+    <string name="drawer_appearance_preview_change_composer">सन्देश लेखनलाई किबोर्डमाथि राख्नुहोस्।</string>
+    <string name="drawer_appearance_preview_change_scroll">पाठ आउँदा स्क्रोल स्थान स्थिर राख्नुहोस्।</string>
+    <string name="drawer_appearance_preview_change_tools">**उपकरणको प्रगति** हेर्न सजिलो बनाउनुहोस्।</string>
+    <string name="drawer_notifications_change_error">सूचनाहरू परिवर्तन गर्न सकिएन। फेरि प्रयास गर्नुहोस्।</string>
 </resources>

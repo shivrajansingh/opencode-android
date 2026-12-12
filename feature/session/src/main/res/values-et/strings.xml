@@ -8,6 +8,26 @@
     <string name="session_background_work_expanded_description">Laiendatud</string>
     <string name="session_background_work_open_subagent_label">Ava alamagendi seanss</string>
     <string name="session_background_work_show_shell_label">Näita shelli väljundit</string>
+    <!-- Goal capsule and panel -->
+    <string name="session_goal_show_label">Näita eesmärki</string>
+    <string name="session_goal_following">Eesmärgi järgimine</string>
+    <string name="session_goal_paused">Eesmärk peatatud</string>
+    <string name="session_goal_reached">Eesmärk saavutatud</string>
+    <string name="session_goal_pause">Peata</string>
+    <string name="session_goal_resume">Jätka</string>
+    <string name="session_goal_clear">Tühjenda</string>
+    <string name="session_goal_command_failed">Eesmärgi uuendamine ebaõnnestus</string>
+    <string name="session_btw_show_label">Näita kõrvalküsimusi</string>
+    <string name="session_btw_summary">Kõrvalküsimused</string>
+    <string name="session_btw_summary_answering">Kõrvalküsimusele vastamine</string>
+    <string name="session_btw_summary_unread">Uus vastus kõrvalküsimusele</string>
+    <string name="session_btw_summary_failed">Kõrvalküsimusele ei õnnestunud vastata</string>
+    <string name="session_btw_show_answer">Näita vastust</string>
+    <string name="session_btw_answering">Vastamine</string>
+    <string name="session_btw_failed">Sellele küsimusele ei õnnestunud vastata</string>
+    <string name="session_btw_empty">Mudel vastas ilma tekstita.</string>
+    <string name="session_btw_copy">Kopeeri vastus</string>
+    <string name="session_btw_forget">Unusta see küsimus</string>
     <!-- The session's images and videos, paged in the full-screen viewer -->
     <string name="session_visual_attached_image">Lisatud pilt</string>
     <string name="session_visual_tool_image">Tööriista pilt</string>
@@ -71,9 +91,6 @@
     <string name="session_sheet_cost">Kulu</string>
     <string name="session_sheet_media">Meedia</string>
     <string name="session_sheet_media_value">Failid ja lingid</string>
-    <string name="session_always_notify">Teavita alati</string>
-    <string name="session_always_notify_message_phone">Teavita selles telefonis iga vastuse valmimisest, ka siis, kui päring saadeti mujalt.</string>
-    <string name="session_always_notify_message_tablet">Teavita selles tahvelarvutis iga vastuse valmimisest, ka siis, kui päring saadeti mujalt.</string>
     <string name="session_delete_session">Kustuta seanss</string>
     <string name="session_rename_placeholder">Pealkiri</string>
     <string name="session_auto_rename">Nimeta automaatselt ümber</string>
@@ -258,9 +275,6 @@
     <string name="session_sheet_fork_failed_title">Seansi hargnemine ebaõnnestus</string>
     <string name="session_sheet_save_export_failed">Ekspordi salvestamine ebaõnnestus</string>
     <string name="session_sheet_export_failed_title">Seansi eksportimine ebaõnnestus</string>
-    <string name="session_sheet_notifications_off_message">Lülita esmalt seadetes teavitused sisse.</string>
-    <string name="session_sheet_always_notify_on_failed_title">„Teavita alati“ sisselülitamine ebaõnnestus</string>
-    <string name="session_sheet_always_notify_off_failed_title">„Teavita alati“ väljalülitamine ebaõnnestus</string>
 
     <!-- Attachments -->
     <string name="session_attachment_files_unsupported">Server ei toeta faile</string>

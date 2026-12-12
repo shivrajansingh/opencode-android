@@ -219,7 +219,7 @@ internal fun VoiceProviderAccountPage(store: SettingsStore) {
             VoiceProviderHeader(
                 option = null,
                 title = stringResource(R.string.settings_voice_account_title),
-                subtitle = stringResource(R.string.settings_voice_account_place),
+                subtitle = stringResource(if (ai.opencode.core.ui.ThisDevice.isTablet) R.string.settings_voice_account_place_tablet else R.string.settings_voice_account_place),
                 state = null,
             )
         }

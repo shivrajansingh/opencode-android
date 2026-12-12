@@ -160,6 +160,7 @@
     <string name="composer_autocomplete_skill">スキル</string>
     <string name="composer_autocomplete_subagent">サブエージェント</string>
     <string name="composer_autocomplete_command">コマンド</string>
+    <string name="composer_autocomplete_btw">本題とは別に質問する</string>
     <string name="composer_autocomplete_no_matches">「%1$s」に一致するものはありません</string>
     <string name="composer_autocomplete_skill_description">スキル、%1$s</string>
     <string name="composer_autocomplete_subagent_description">サブエージェント、%1$s</string>
@@ -184,8 +185,6 @@
     <!-- File attachments -->
     <string name="composer_file_uploading_description">アップロード中、%1$s</string>
     <!-- Diff preview -->
-    <string name="composer_diff_added_description">追加: %1$s</string>
-    <string name="composer_diff_removed_description">削除: %1$s</string>
     <!-- Request dock -->
     <string name="composer_request_dismiss_failed">リクエストを閉じられませんでした</string>
     <string name="composer_request_answer_failed">回答を送信できませんでした</string>

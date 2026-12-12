@@ -46,6 +46,12 @@
     <!-- Section headers, shortcut rows and list footer -->
     <string name="drawer_section_pinned">পিন করা</string>
     <string name="drawer_section_recents">সাম্প্রতিক</string>
+    <string name="drawer_section_open">খোলা</string>
+    <string name="drawer_section_today">আজ</string>
+    <string name="drawer_section_older">পুরোনো</string>
+    <string name="drawer_show_all">সব দেখান</string>
+    <string name="drawer_all_projects">সব প্রকল্প</string>
+    <string name="drawer_new_session_in_project">%1$s-এ নতুন সেশন</string>
     <plurals name="drawer_catch_up_session_count">
         <item quantity="one">%1$dটি সেশন</item>
         <item quantity="other">%1$dটি সেশন</item>
@@ -81,6 +87,8 @@
 
     <!-- Drawer button -->
     <string name="drawer_button_open_sessions_description">সেশন খুলুন</string>
+    <string name="drawer_button_hide_sidebar_description">সাইডবার লুকান</string>
+    <string name="drawer_button_show_sidebar_description">সাইডবার দেখান</string>
     <string name="drawer_button_attention_state">একটি সেশনে আপনার ইনপুট প্রয়োজন</string>
     <string name="drawer_button_unread_state">অপঠিত সেশন</string>
 
@@ -129,8 +137,6 @@
     <string name="drawer_row_unsent_sending_state">পাঠানো হচ্ছে</string>
 
     <!-- Errors -->
-    <string name="drawer_notifications_request_error">অনুমতি চাওয়া যায়নি। আবার চেষ্টা করুন।</string>
-    <string name="drawer_notifications_open_settings_error">সেটিংস খোলা যায়নি। Android সেটিংস খুলে বিজ্ঞপ্তি → OpenCode বেছে নিন।</string>
     <string name="drawer_delete_session_error">“%1$s” মোছা যায়নি</string>
     <plurals name="drawer_delete_sessions_error">
         <item quantity="one">%1$dটি সেশন মোছা যায়নি</item>
@@ -169,4 +175,9 @@
     <!-- Appearance settings transcript preview -->
     <string name="drawer_appearance_preview_user_text">সেশন স্ক্রিন আরও ভালো করতে সাহায্য করুন। কী পেলেন দেখান আর পরিবর্তনগুলো বুঝিয়ে দিন।</string>
     <string name="drawer_appearance_preview_assistant_text">`SessionView.swift`-এ লেআউটের সমস্যাটি পেয়েছি। ট্রান্সক্রিপ্ট আর কম্পোজার উপলব্ধ উচ্চতা ভাগ করে নেয়, তাই কীবোর্ড দিয়ে লেআউটটি ভালোভাবে পরীক্ষা করা যায়।</string>
+    <string name="drawer_appearance_preview_changes_heading">আমি যা পরিবর্তন করতাম</string>
+    <string name="drawer_appearance_preview_change_composer">কম্পোজার কীবোর্ডের ওপরে রাখুন।</string>
+    <string name="drawer_appearance_preview_change_scroll">পাঠ্য আসার সময় স্ক্রলের অবস্থান ধরে রাখুন।</string>
+    <string name="drawer_appearance_preview_change_tools">**টুলের অগ্রগতি** এক নজরে বোঝা সহজ করুন।</string>
+    <string name="drawer_notifications_change_error">বিজ্ঞপ্তি পরিবর্তন করা যায়নি। আবার চেষ্টা করুন।</string>
 </resources>

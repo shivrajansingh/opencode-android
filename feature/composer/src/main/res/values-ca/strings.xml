@@ -166,6 +166,7 @@
     <string name="composer_autocomplete_skill">Habilitat</string>
     <string name="composer_autocomplete_subagent">Subagent</string>
     <string name="composer_autocomplete_command">Ordre</string>
+    <string name="composer_autocomplete_btw">Fes una pregunta a part</string>
     <string name="composer_autocomplete_no_matches">No hi ha coincidències per a «%1$s»</string>
     <string name="composer_autocomplete_skill_description">Habilitat, %1$s</string>
     <string name="composer_autocomplete_subagent_description">Subagent, %1$s</string>
@@ -190,8 +191,6 @@
     <!-- File attachments -->
     <string name="composer_file_uploading_description">S\'està pujant, %1$s</string>
     <!-- Diff preview -->
-    <string name="composer_diff_added_description">Afegit: %1$s</string>
-    <string name="composer_diff_removed_description">Eliminat: %1$s</string>
     <!-- Request dock -->
     <string name="composer_request_dismiss_failed">No s\'ha pogut descartar la sol·licitud</string>
     <string name="composer_request_answer_failed">No s\'ha pogut enviar la resposta</string>

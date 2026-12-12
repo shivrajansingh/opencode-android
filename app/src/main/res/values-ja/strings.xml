@@ -10,20 +10,9 @@
     <string name="app_servers_title">サーバー</string>
     <string name="app_servers_back_description">%1$sに戻る</string>
     <string name="app_server_fallback_name">サーバー</string>
-    <string name="app_connection_intro_new">%1$sからコーディングセッションを続けましょう。</string>
     <string name="app_connection_intro_returning">前回の続きを始めるか、別のパソコンとペアリングしましょう。</string>
     <string name="app_connection_enter_manually">サーバーを手動で入力</string>
     <string name="app_connection_scan_pairing_code">ペアリングコードをスキャン</string>
-
-    <!-- Setup steps -->
-    <string name="app_setup_instructions">パソコンでOpenCodeを開いて「設定 → ペアリング」に進むか、ターミナルでopencode pair --remoteを実行してください。その後、この%1$sでコードをスキャンしてください。</string>
-    <string name="app_setup_install_title">OpenCodeをまだお持ちでないですか？</string>
-    <string name="app_setup_other_ways_to_install">その他のインストール方法</string>
-    <string name="app_setup_terminal_title">またはターミナルで実行</string>
-    <string name="app_setup_terminal_detail">どのネットワークからでも使えます。</string>
-    <string name="app_setup_paste_prompt">または、表示されたリンクをコピーして</string>
-    <string name="app_setup_paste">貼り付け</string>
-    <string name="app_setup_copy_command_description">%1$sをコピー</string>
 
     <!-- Saved servers -->
     <string name="app_servers_connecting_description">接続中</string>
@@ -86,6 +75,12 @@
     <string name="app_error_title_pair">ペアリングできませんでした</string>
     <string name="app_error_title_load_sessions">セッションを読み込めませんでした</string>
     <string name="app_error_title_connect">%1$sに接続できませんでした</string>
+    <!-- Title of the onboarding's failure page when the computer didn't answer. %1$s is the computer's name. -->
+    <string name="app_resonance_title_connect">%1$sに接続できませんでした</string>
+    <!-- Stands in for the computer's name in “Couldn’t Connect to Server” when it has none. -->
+    <string name="app_resonance_server_fallback_name">サーバー</string>
+    <!-- Placeholder of the onboarding's server name field before anything is typed. -->
+    <string name="app_resonance_name_prompt">名前</string>
     <string name="app_error_announcement">%1$s。%2$s</string>
 
     <!-- App messages (AppFeature) -->

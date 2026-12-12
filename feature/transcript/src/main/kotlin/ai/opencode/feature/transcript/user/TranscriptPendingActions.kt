@@ -9,6 +9,7 @@ import ai.opencode.feature.transcript.R
 import ai.opencode.feature.transcript.rows.rowClickable
 import ai.opencode.feature.transcript.rows.rowHitTarget
 import ai.opencode.server.model.OpenCodeDelivery
+import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -29,6 +30,7 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
@@ -43,6 +45,7 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
+import kotlin.math.hypot
 
 /**
  * A waiting steering message's actions: its long-press menu and the same names for TalkBack
@@ -212,6 +215,31 @@ internal fun TranscriptPendingLabel(delivery: OpenCodeDelivery, modifier: Modifi
         color = OpenCodeTheme.colors.secondaryText,
         modifier = modifier,
     )
+}
+
+/** “Goal” above the objective a goal was set with, beside the goal pill's target at rest. */
+@Composable
+internal fun TranscriptGoalLabel(modifier: Modifier = Modifier) {
+    val colors = OpenCodeTheme.colors
+    Row(modifier, horizontalArrangement = Arrangement.spacedBy(4.dp), verticalAlignment = Alignment.CenterVertically) {
+        Canvas(Modifier.size(14.dp)) {
+            val cell = size.minDimension / 7
+            for (row in -3..3) {
+                for (column in -3..3) {
+                    val distance = hypot(column.toFloat(), row.toFloat())
+                    if (distance > 3.5f) continue
+                    val light = if (distance < 0.5f) 1f else if (distance >= 2.8f) 0.8f else 0.12f
+                    drawCircle(colors.link, radius = cell * 0.33f, center = center + Offset(column * cell, row * cell), alpha = light)
+                }
+            }
+        }
+        Text(
+            stringResource(R.string.transcript_goal_label),
+            style = OpenCodeTextStyles.caption1,
+            color = colors.secondaryText,
+            maxLines = 1,
+        )
+    }
 }
 
 /**

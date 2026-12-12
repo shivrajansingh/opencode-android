@@ -1,54 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Onboarding: Welcome -->
-    <string name="settings_onboarding_get_started">सुरु गर्नुहोस्</string>
-    <string name="settings_onboarding_scan_pairing_code">जोड्ने कोड स्क्यान गर्नुहोस्</string>
-    <string name="settings_onboarding_other_ways_title">जडान गर्ने अन्य तरिकाहरू</string>
-    <string name="settings_onboarding_other_ways_terminal_header">टर्मिनलमा यो चलाउनुहोस्</string>
-    <string name="settings_onboarding_other_ways_terminal_footer">यसले स्क्यान गर्ने कोड वा टाँस्ने लिङ्क देखाउँछ र जुनसुकै नेटवर्कबाट काम गर्छ।</string>
-    <string name="settings_onboarding_other_ways_paste_link">जोड्ने लिङ्क टाँस्नुहोस्</string>
-    <string name="settings_onboarding_other_ways_enter_address">सर्भर ठेगाना लेख्नुहोस्</string>
-    <string name="settings_onboarding_other_ways_install_header">अझै OpenCode छैन?</string>
-    <string name="settings_onboarding_other_ways_install">स्थापना गर्ने अन्य तरिकाहरू</string>
-    <string name="settings_onboarding_command_copy_description">%1$s प्रतिलिपि गर्नुहोस्</string>
-
-    <!-- Onboarding: Welcome scene accessibility labels -->
-    <string name="settings_onboarding_scene_pairing_description">ल्यापटपमा OpenCode को जोड्ने कोड र त्यसलाई स्क्यान गर्दै गरेको फोनको क्यामेरा</string>
-    <string name="settings_onboarding_scene_story_description">कसैले फोनमा बोलेर कार्य दिन्छ, OpenCode ले ल्यापटपमा त्यो काम गरेर स्क्रिनसट लिन्छ र स्क्रिनसट फोनमा आउँछ</string>
-
-    <!-- Onboarding: Welcome scene, mock website -->
-    <string name="settings_onboarding_site_docs">कागजातहरू</string>
-    <string name="settings_onboarding_site_headline">खुला स्रोतको\nएआई कोडिङ एजेन्ट।</string>
-    <string name="settings_onboarding_site_subhead">Claude, GPT र Gemini — टर्मिनल, डेस्कटप वा फोनमा।</string>
-    <string name="settings_onboarding_site_platforms">macOS र Linux</string>
-    <string name="settings_onboarding_site_download_android">Android का लागि डाउनलोड गर्नुहोस्</string>
-    <string name="settings_onboarding_site_couch_ready">सोफाबाटै चलाउन तयार →</string>
-
-    <!-- Onboarding: Welcome scene, mock desktop app -->
-    <string name="settings_onboarding_desktop_new_session">नयाँ सत्र</string>
-    <string name="settings_onboarding_tool_exploring">अन्वेषण गर्दै</string>
-    <string name="settings_onboarding_tool_explored">अन्वेषण गरियो</string>
-    <string name="settings_onboarding_tool_explored_counts">1 पठन, 1 खोज</string>
-    <string name="settings_onboarding_tool_browser">ब्राउजर</string>
-    <string name="settings_onboarding_tool_edit">सम्पादन गर्नुहोस्</string>
-    <string name="settings_onboarding_tool_screenshot">स्क्रिनसट</string>
-    <string name="settings_onboarding_tool_running_commands">आदेशहरू चलाउँदै</string>
-    <string name="settings_onboarding_desktop_composer_placeholder">जे पनि सोध्नुहोस्, आदेशका लागि /, सन्दर्भका लागि @…</string>
-    <string name="settings_onboarding_desktop_composer_follow_up_placeholder">थप कुरा लेख्नुहोस्, आदेशका लागि /, सन्दर्भका लागि @…</string>
-    <string name="settings_onboarding_desktop_back_to_app">एपमा फर्कनुहोस्</string>
-    <string name="settings_onboarding_desktop_pairing_title">जोड्दै</string>
-    <string name="settings_onboarding_desktop_pairing_subtitle">यस कम्प्युटरको OpenCode सर्भरमा अर्को उपकरण जडान गर्नुहोस्।</string>
-    <string name="settings_onboarding_desktop_pair_device">उपकरण जोड्नुहोस्</string>
-    <string name="settings_onboarding_desktop_pair_device_message">अर्को उपकरणको OpenCode एपबाट कोड स्क्यान गर्नुहोस् वा लिङ्क प्रतिलिपि गर्नुहोस्।</string>
-    <string name="settings_onboarding_desktop_copy_link">लिङ्क प्रतिलिपि गर्नुहोस्</string>
-    <string name="settings_onboarding_desktop_pair_expires">4:52 मा म्याद सकिन्छ · नयाँ कोड</string>
-
-    <!-- Onboarding: Welcome scene, mock phone app -->
-    <string name="settings_onboarding_phone_new_session">नयाँ सत्र</string>
-    <string name="settings_onboarding_phone_tool_explored_read_search">अन्वेषण गरियो: 1 पठन, 1 खोज</string>
-    <string name="settings_onboarding_phone_tool_explored_read">अन्वेषण गरियो: 1 पठन</string>
-    <string name="settings_onboarding_phone_message_placeholder">सन्देश</string>
-
     <!-- What’s New -->
     <string name="settings_whatsnew_developer_updates">विकासकर्ताका अपडेटहरू</string>
     <string name="settings_whatsnew_smaller_changes">साना परिवर्तनहरू</string>
@@ -56,28 +7,6 @@
     <string name="settings_whatsnew_options_description">नयाँ के छ का विकल्पहरू</string>
     <string name="settings_whatsnew_show_in_drawer">साइड प्यानलमा देखाउनुहोस्</string>
     <string name="settings_whatsnew_new_state">नयाँ</string>
-
-    <!-- Onboarding: WelcomeCopy -->
-    <string name="settings_onboarding_headline">OpenCode\nजहाँ पनि।</string>
-    <string name="settings_onboarding_headline_spoken">OpenCode जहाँ पनि।</string>
-    <string name="settings_onboarding_subhead">डेस्कबाट टाढै हुँदा पनि कार्य सुरु गर्नुहोस्, प्रश्नको उत्तर दिनुहोस् र परिवर्तनहरूको समीक्षा गर्नुहोस्।</string>
-    <string name="settings_onboarding_instruction">कम्प्युटरमा OpenCode खोल्नुहोस् र सेटिङहरू → जोड्दै मा जानुहोस्।</string>
-
-    <!-- Onboarding: WelcomeStory, the mock conversation (the reply's backticks mark code) -->
-    <string name="settings_onboarding_story_prompt">Android डाउनलोड गर्ने बटन थपेर मलाई देखाउनुहोस्</string>
-    <string name="settings_onboarding_story_ship_it">जारी गर्नुहोस्</string>
-    <string name="settings_onboarding_story_reply">सकियो: गृहपृष्ठको `Hero.tsx` मा Android का लागि डाउनलोड गर्नुहोस् बटन थपियो।</string>
-    <string name="settings_onboarding_story_title">Android का लागि डाउनलोड गर्नुहोस्</string>
-
-    <!-- Onboarding: Welcome scene, mock desktop settings sidebar -->
-    <string name="settings_onboarding_desktop_nav_preferences">प्राथमिकताहरू</string>
-    <string name="settings_onboarding_desktop_nav_appearance">उपस्थिति</string>
-    <string name="settings_onboarding_desktop_nav_notifications">सूचनाहरू</string>
-    <string name="settings_onboarding_desktop_nav_shortcuts">सर्टकटहरू</string>
-    <string name="settings_onboarding_desktop_nav_projects">परियोजनाहरू</string>
-    <string name="settings_onboarding_desktop_nav_worktrees">कार्यस्थानहरू</string>
-    <string name="settings_onboarding_desktop_nav_providers">प्रदायकहरू</string>
-    <string name="settings_onboarding_desktop_nav_models">मोडेलहरू</string>
 
     <!-- What’s New: WhatsNewActions -->
     <string name="settings_whatsnew_action_new_session">नयाँ सत्र</string>
@@ -89,4 +18,57 @@
     <string name="settings_whatsnew_action_manage_servers">सर्भरहरू व्यवस्थापन गर्नुहोस्</string>
     <string name="settings_whatsnew_action_open_page">%1$s खोल्नुहोस्</string>
     <string name="settings_whatsnew_page_servers">सर्भरहरू</string>
+    <string name="settings_resonance_clipboard_empty">तपाईंको क्लिपबोर्ड खाली छ</string>
+    <string name="settings_resonance_link_problem">सेटिङहरू → जोड्दै वा opencode pair --remote बाट पूरा जोडी लिङ्क प्रविष्ट गर्नुहोस्।</string>
+    <string name="settings_resonance_title">आफ्नो कम्प्युटरसँग जोड्नुहोस्</string>
+    <string name="settings_resonance_mode_label">OpenCode कहाँ चल्छ</string>
+    <string name="settings_resonance_mode_desktop">डेस्कटप</string>
+    <string name="settings_resonance_mode_cli">CLI</string>
+    <string name="settings_resonance_desktop_step_open">आफ्नो कम्प्युटरमा **OpenCode** खोल्नुहोस्</string>
+    <string name="settings_resonance_desktop_step_settings">**सेटिङहरू → जोड्दै** मा जानुहोस्</string>
+    <string name="settings_resonance_desktop_step_pair">**उपकरण जोड्नुहोस्** मा क्लिक गर्नुहोस्</string>
+    <string name="settings_resonance_cli_step_run">आफ्नो टर्मिनलमा चलाउनुहोस्</string>
+    <string name="settings_resonance_cli_step_scan">त्यसले देखाउने QR कोड स्क्यान गर्नुहोस्</string>
+    <string name="settings_resonance_step">%1$d, %2$s</string>
+    <string name="settings_resonance_copy_command">%1$s प्रतिलिपि गर्नुहोस्</string>
+    <string name="settings_resonance_scan_code">कोड स्क्यान गर्नुहोस्</string>
+    <string name="settings_resonance_add_manually">सर्भर आफैं थप्नुहोस्</string>
+    <string name="settings_resonance_scan_hint">आफ्नो कम्प्युटरको कोडतिर देखाउनुहोस्</string>
+    <string name="settings_resonance_paste_link">लिङ्क टाँस्नुहोस्</string>
+    <string name="settings_resonance_no_camera_title">कुनै क्यामेरा उपलब्ध छैन</string>
+    <string name="settings_resonance_camera_off_title">क्यामेरा पहुँच बन्द छ</string>
+    <string name="settings_resonance_camera_off_message">जोड्ने कोड स्क्यान गर्न सेटिङहरूमा क्यामेरा पहुँच अनुमति दिनुहोस्, वा यसको सट्टा लिङ्क टाँस्नुहोस्।</string>
+    <string name="settings_resonance_no_camera_message">तपाईंको कम्प्युटरमा `opencode pair --remote` ले देखाउने लिङ्क प्रतिलिपि गर्नुहोस्, अनि यहाँ टाँस्नुहोस्।</string>
+    <string name="settings_resonance_pairing">जोड्दै…</string>
+    <string name="settings_resonance_connected">%1$s सँग\nजडान भयो</string>
+    <string name="settings_resonance_failure_title">जोड्न सकिएन</string>
+    <string name="settings_resonance_copy_error_report">त्रुटि रिपोर्ट प्रतिलिपि गर्नुहोस्</string>
+    <string name="settings_resonance_add_server">सर्भर थप्नुहोस्</string>
+    <string name="settings_resonance_link_header">जोडी लिङ्क</string>
+    <string name="settings_resonance_link_hint">डेस्कटपको **सेटिङहरू → जोड्दै** बाट प्रतिलिपि गर्नुहोस्, वा `opencode pair --remote` चलाउनुहोस्।</string>
+    <string name="settings_resonance_name_header">सर्भर नाम (वैकल्पिक)</string>
+    <string name="settings_resonance_name_label">सर्भर नाम</string>
+    <string name="settings_resonance_paste">टाँस्नुहोस्</string>
+    <string name="settings_resonance_pasted">टाँसियो</string>
+    <string name="settings_resonance_connect">जडान गर्नुहोस्</string>
+    <string name="settings_resonance_address_header">सर्भर ठेगाना</string>
+    <string name="settings_resonance_password_header">पासवर्ड (वैकल्पिक)</string>
+    <string name="settings_resonance_hide_password">पासवर्ड लुकाउनुहोस्</string>
+    <string name="settings_resonance_show_password">पासवर्ड देखाउनुहोस्</string>
+    <string name="settings_resonance_password_hint">यो हेर्न सर्भरको कम्प्युटरमा `opencode service get password` चलाउनुहोस्।</string>
+    <string name="settings_resonance_address_problem">मान्य HTTP वा HTTPS सर्भर ठेगाना प्रविष्ट गर्नुहोस्।</string>
+    <string name="settings_resonance_no_link_prompt">जोडी लिङ्क छैन?</string>
+    <string name="settings_resonance_enter_address">सर्भर ठेगाना लेख्नुहोस्</string>
+    <string name="settings_resonance_have_link_prompt">जोडी लिङ्क छ?</string>
+    <string name="settings_resonance_use_link">जोडी लिङ्क प्रयोग गर्नुहोस्</string>
+    <string name="settings_resonance_username_header">प्रयोगकर्ता नाम</string>
+    <string name="settings_resonance_headers_header">हेडरहरू</string>
+    <string name="settings_resonance_header_name">नाम</string>
+    <string name="settings_resonance_header_name_description">हेडर %1$d को नाम</string>
+    <string name="settings_resonance_header_value">मान</string>
+    <string name="settings_resonance_header_value_description">हेडर %1$d को मान</string>
+    <string name="settings_resonance_header_remove_description">हेडर %1$d हटाउनुहोस्</string>
+    <string name="settings_resonance_header_add">हेडर थप्नुहोस्</string>
+    <string name="settings_resonance_headers_detail">सर्भरअगाडि रहेको Cloudflare Access जस्तो प्रोक्सीका लागि हरेक अनुरोधसँग पठाइन्छ।</string>
+    <string name="settings_resonance_pair">जोड्ने</string>
 </resources>

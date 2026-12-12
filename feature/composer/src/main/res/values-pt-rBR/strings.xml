@@ -166,6 +166,7 @@
     <string name="composer_autocomplete_skill">Habilidade</string>
     <string name="composer_autocomplete_subagent">Subagente</string>
     <string name="composer_autocomplete_command">Comando</string>
+    <string name="composer_autocomplete_btw">Fazer uma pergunta à parte</string>
     <string name="composer_autocomplete_no_matches">Nenhuma correspondência para “%1$s”</string>
     <string name="composer_autocomplete_skill_description">Habilidade, %1$s</string>
     <string name="composer_autocomplete_subagent_description">Subagente, %1$s</string>
@@ -190,8 +191,6 @@
     <!-- File attachments -->
     <string name="composer_file_uploading_description">Enviando, %1$s</string>
     <!-- Diff preview -->
-    <string name="composer_diff_added_description">Adicionado: %1$s</string>
-    <string name="composer_diff_removed_description">Removido: %1$s</string>
     <!-- Request dock -->
     <string name="composer_request_dismiss_failed">Não foi possível descartar a solicitação</string>
     <string name="composer_request_answer_failed">Não foi possível enviar a resposta</string>

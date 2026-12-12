@@ -8,6 +8,7 @@ import ai.opencode.feature.composer.RequestReplies
 import ai.opencode.feature.composer.RequestBar
 import ai.opencode.feature.composer.RequestDockFeature
 import ai.opencode.core.haptics.Haptic
+import ai.opencode.core.log.AppLog
 import ai.opencode.core.store.Effect
 import ai.opencode.core.store.Reduced
 import ai.opencode.core.store.cancellable
@@ -15,6 +16,7 @@ import ai.opencode.feature.session.SessionFeature.Action
 import ai.opencode.feature.session.SessionFeature.State
 import ai.opencode.server.OpenCodeClientError
 import ai.opencode.server.model.OpenCodeFormRequest
+import ai.opencode.server.model.OpenCodePermissionReply
 import ai.opencode.server.model.OpenCodePermissionRequest
 import kotlin.time.Duration.Companion.seconds
 import ai.opencode.core.sound.SoundEffect
@@ -110,7 +112,22 @@ internal fun SessionFeature.reduceRequests(state: State, action: Action): Reduce
     }
 }
 
-private fun SessionFeature.pendingRequestsLoaded(requests: OpenCodePendingRequests, state: State): Reduced<State, Action> {
+private fun SessionFeature.pendingRequestsLoaded(fetched: OpenCodePendingRequests, state: State): Reduced<State, Action> {
+    var requests = fetched
+    var accepting: Effect<Action> = Effect.none()
+    if (fetched.permissions.isNotEmpty() && experimentalFeatures(ExperimentalFeature.autoAcceptPermissions)) {
+        requests = fetched.copy(permissions = emptyList())
+        val server = state.server
+        accepting = Effect.run {
+            for (permission in fetched.permissions) {
+                try {
+                    openCodeClient.replyPermission(server, permission.sessionID, permission.id, OpenCodePermissionReply.Once, null)
+                } catch (error: OpenCodeClientError) {
+                    AppLog.app.notice { "Auto-accept failed: ${error.logSummary}" }
+                }
+            }
+        }
+    }
     val reconciled = state.requestDock.reconciled(requests, state.familySessions.map { it.id }.toSet()) { dock ->
         restoringPersistedAnswers(dock, state)
     }
@@ -128,7 +145,7 @@ private fun SessionFeature.pendingRequestsLoaded(requests: OpenCodePendingReques
         // Never for what was already waiting when the screen opened or reconnected.
         if (arrivedLive && experimentalFeatures(ExperimentalFeature.soundEffects)) soundEffects.play(SoundEffect.needsInput)
     }
-    return Reduced(next)
+    return Reduced(next, accepting)
 }
 
 private fun SessionFeature.pendingRequestsFailed(error: OpenCodeClientError, state: State): Reduced<State, Action> {

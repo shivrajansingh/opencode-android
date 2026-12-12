@@ -1,12 +1,12 @@
 package ai.opencode.server.live
 
+import ai.opencode.core.sharing.SharedKeys
+import ai.opencode.core.sharing.shared
 import ai.opencode.core.strings.localized
 import ai.opencode.server.ConnectionRoute
 import ai.opencode.server.OpenCodeServer
 import ai.opencode.server.R
-import ai.opencode.server.internal.ElementSerializer
 import ai.opencode.server.internal.WireJson
-import ai.opencode.server.internal.bool
 import ai.opencode.server.internal.dbl
 import ai.opencode.server.internal.int
 import ai.opencode.server.internal.list
@@ -17,6 +17,7 @@ import ai.opencode.server.internal.req
 import ai.opencode.server.internal.str
 import ai.opencode.server.internal.stringMap
 import ai.opencode.server.model.OpenCodeImageAttachment
+import ai.opencode.server.model.OpenCodeGoal
 import ai.opencode.server.model.OpenCodeJob
 import ai.opencode.server.model.OpenCodeJSONValue
 import ai.opencode.server.model.OpenCodeMediaReference
@@ -112,6 +113,12 @@ internal data class JobInfo(
     )
 }
 
+/** `Goal.State`: only the fields the goal pill reads. */
+@Serializable
+internal data class GoalInfo(val objective: String, val status: String, val reason: String? = null) {
+    fun goal(): OpenCodeGoal? = OpenCodeGoal.Status.of(status)?.let { OpenCodeGoal(objective, it, reason) }
+}
+
 /**
  * V2 `GET /api/info`: the fields every V2 server sends, and the addresses it listens on. Required
  * fields only OpenCode reports make decoding reject other servers.
@@ -205,25 +212,11 @@ internal data class SessionPayload(
     val parentID: String? = null,
     val agent: String? = null,
     val cost: Double? = null,
-    @Serializable(with = SessionMetadataPayloadSerializer::class) val metadata: SessionMetadataPayload? = null,
     val revert: RevertPayload? = null,
 )
 
 @Serializable
 internal data class RevertPayload(val messageID: String)
-
-/** Only `metadata.notification.always`; anything else, or another shape, decodes as off. */
-internal data class SessionMetadataPayload(val alwaysNotify: Boolean)
-
-internal object SessionMetadataPayloadSerializer : ElementSerializer<SessionMetadataPayload>(
-    decode = { element ->
-        val always = try {
-            (element as? JsonObject)?.opt("notification") { it.obj() }?.opt("always") { it.bool() }
-        } catch (_: RuntimeException) { null }
-        SessionMetadataPayload(always == true)
-    },
-    encode = { JsonNull },
-)
 
 @Serializable
 internal data class ModelInfoPayload(
@@ -314,6 +307,7 @@ internal data class MessagePayload(
     val retry: RetryPayload? = null,
     /** `idle`: how the run ended (`succeeded`, `failed`, `interrupted`). */
     val outcome: String? = null,
+    val time: MessageTimePayload? = null,
 ) {
     companion object {
         private fun metadata(o: JsonObject) = o.opt("metadata") { it.stringMap(OpenCodeJSONValue::of) }
@@ -336,6 +330,7 @@ internal data class MessagePayload(
                     retry = c.opt("retry", decoded(RetryPayload.serializer())),
                     tokens = c.opt("tokens", decoded(TokensPayload.serializer())),
                     model = c.opt("model", ModelRefPayload::decode),
+                    time = c.opt("time", decoded(MessageTimePayload.serializer())),
                 )
                 "shell" -> base.copy(
                     shellID = c.opt("shellID") { it.str() },
@@ -363,6 +358,7 @@ internal data class MessagePayload(
                     base.copy(
                         outcome = outcome,
                         error = if (outcome == "failed") c.opt("error", decoded(ErrorPayload.serializer())) else null,
+                        time = c.opt("time", decoded(MessageTimePayload.serializer())),
                     )
                 }
                 else -> base
@@ -526,7 +522,20 @@ private fun strictUtf8(data: ByteArray): String? =
     try { Charsets.UTF_8.newDecoder().decode(java.nio.ByteBuffer.wrap(data)).toString() } catch (_: java.nio.charset.CharacterCodingException) { null }
 
 @Serializable
-internal data class ErrorPayload(val type: String? = null, val message: String? = null, val status: Int? = null)
+internal data class ErrorPayload(
+    val type: String? = null,
+    val message: String? = null,
+    val status: Int? = null,
+    val retryAfterMs: Double? = null,
+    val response: Response? = null,
+) {
+    @Serializable
+    data class Response(val body: String? = null)
+}
+
+/** A message's `time`, in epoch milliseconds. */
+@Serializable
+internal data class MessageTimePayload(val created: Double? = null, val completed: Double? = null)
 
 /** `Assistant.retry`: the server retries the failed step at [at] (ms). */
 @Serializable
@@ -556,7 +565,10 @@ internal data class ContentPartPayload(
                     state = c.opt("state", ToolStatePayload::decode),
                     time = c.opt("time") { WireJson.decodeFromJsonElement(PartTime.serializer(), it) },
                 )
-                // Skip `"reasoning"` text and encrypted state payloads.
+                "reasoning" -> ContentPartPayload(
+                    type,
+                    text = if (shared(SharedKeys.showThinking).value) c.opt("text") { it.str() } else null,
+                )
                 else -> ContentPartPayload(type)
             }
         }
@@ -663,12 +675,6 @@ internal data class WrittenFilePayload(val path: String)
 internal data class DirectoryListingPayload(val location: Location, val data: List<Entry>) {
     @Serializable data class Location(val directory: String)
     @Serializable data class Entry(val path: String, val type: String)
-}
-
-/** Lenient: the plugin list mixes builtins and packages; only the ID and status matter. */
-@Serializable
-internal data class PluginPayload(val id: String? = null, val state: State? = null) {
-    @Serializable data class State(val status: String? = null)
 }
 
 @Serializable

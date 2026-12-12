@@ -1,54 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Onboarding: Welcome -->
-    <string name="settings_onboarding_get_started">Fillo</string>
-    <string name="settings_onboarding_scan_pairing_code">Skano kodin e çiftimit</string>
-    <string name="settings_onboarding_other_ways_title">Mënyra të tjera lidhjeje</string>
-    <string name="settings_onboarding_other_ways_terminal_header">Ekzekutoje këtë në terminal</string>
-    <string name="settings_onboarding_other_ways_terminal_footer">Shfaq një kod për skanim ose një lidhje për ta ngjitur dhe funksionon nga çdo rrjet.</string>
-    <string name="settings_onboarding_other_ways_paste_link">Ngjit një lidhje çiftimi</string>
-    <string name="settings_onboarding_other_ways_enter_address">Shkruaj adresën e serverit</string>
-    <string name="settings_onboarding_other_ways_install_header">Nuk ke ende OpenCode?</string>
-    <string name="settings_onboarding_other_ways_install">Mënyra të tjera instalimi</string>
-    <string name="settings_onboarding_command_copy_description">Kopjo %1$s</string>
-
-    <!-- Onboarding: Welcome scene accessibility labels -->
-    <string name="settings_onboarding_scene_pairing_description">Kodi i çiftimit të OpenCode në një laptop dhe kamera e një telefoni që e skanon</string>
-    <string name="settings_onboarding_scene_story_description">Dikush dikton një detyrë në telefon, OpenCode e kryen në laptop dhe bën një pamje ekrani, e cila kthehet në telefon</string>
-
-    <!-- Onboarding: Welcome scene, mock website -->
-    <string name="settings_onboarding_site_docs">Dokumentacioni</string>
-    <string name="settings_onboarding_site_headline">Agjenti AI për kodim\nme burim të hapur.</string>
-    <string name="settings_onboarding_site_subhead">Claude, GPT dhe Gemini — në terminal, kompjuter ose telefon.</string>
-    <string name="settings_onboarding_site_platforms">macOS dhe Linux</string>
-    <string name="settings_onboarding_site_download_android">Shkarko për Android</string>
-    <string name="settings_onboarding_site_couch_ready">gati për divan →</string>
-
-    <!-- Onboarding: Welcome scene, mock desktop app -->
-    <string name="settings_onboarding_desktop_new_session">Sesion i ri</string>
-    <string name="settings_onboarding_tool_exploring">Duke eksploruar</string>
-    <string name="settings_onboarding_tool_explored">Eksploruar</string>
-    <string name="settings_onboarding_tool_explored_counts">1 lexim, 1 kërkim</string>
-    <string name="settings_onboarding_tool_browser">Shfletuesi</string>
-    <string name="settings_onboarding_tool_edit">Redakto</string>
-    <string name="settings_onboarding_tool_screenshot">Pamje ekrani</string>
-    <string name="settings_onboarding_tool_running_commands">Duke ekzekutuar komanda</string>
-    <string name="settings_onboarding_desktop_composer_placeholder">Pyet çfarë të duash, / për komanda, @ për kontekst…</string>
-    <string name="settings_onboarding_desktop_composer_follow_up_placeholder">Shto një kërkesë tjetër, / për komanda, @ për kontekst…</string>
-    <string name="settings_onboarding_desktop_back_to_app">Kthehu te aplikacioni</string>
-    <string name="settings_onboarding_desktop_pairing_title">Çiftimi</string>
-    <string name="settings_onboarding_desktop_pairing_subtitle">Lidh një pajisje tjetër me serverin OpenCode të këtij kompjuteri.</string>
-    <string name="settings_onboarding_desktop_pair_device">Çifto një pajisje</string>
-    <string name="settings_onboarding_desktop_pair_device_message">Skano kodin me aplikacionin OpenCode në një pajisje tjetër ose kopjo lidhjen.</string>
-    <string name="settings_onboarding_desktop_copy_link">Kopjo lidhjen</string>
-    <string name="settings_onboarding_desktop_pair_expires">Skadon pas 4:52 · Kod i ri</string>
-
-    <!-- Onboarding: Welcome scene, mock phone app -->
-    <string name="settings_onboarding_phone_new_session">Sesion i ri</string>
-    <string name="settings_onboarding_phone_tool_explored_read_search">Eksploruar: 1 lexim, 1 kërkim</string>
-    <string name="settings_onboarding_phone_tool_explored_read">Eksploruar: 1 lexim</string>
-    <string name="settings_onboarding_phone_message_placeholder">Mesazh</string>
-
     <!-- What’s New -->
     <string name="settings_whatsnew_developer_updates">Përditësime për zhvilluesit</string>
     <string name="settings_whatsnew_smaller_changes">Ndryshime më të vogla</string>
@@ -56,28 +7,6 @@
     <string name="settings_whatsnew_options_description">Opsionet e «Çfarë ka të re»</string>
     <string name="settings_whatsnew_show_in_drawer">Trego në panelin anësor</string>
     <string name="settings_whatsnew_new_state">E re</string>
-
-    <!-- Onboarding: WelcomeCopy -->
-    <string name="settings_onboarding_headline">OpenCode\nkudo.</string>
-    <string name="settings_onboarding_headline_spoken">OpenCode kudo.</string>
-    <string name="settings_onboarding_subhead">Nis detyra, përgjigju pyetjeve dhe rishiko ndryshimet larg tryezës së punës.</string>
-    <string name="settings_onboarding_instruction">Në kompjuter, hap OpenCode dhe shko te Cilësimet → Çiftimi.</string>
-
-    <!-- Onboarding: WelcomeStory, the mock conversation (the reply's backticks mark code) -->
-    <string name="settings_onboarding_story_prompt">Shto një buton shkarkimi për Android dhe ma trego</string>
-    <string name="settings_onboarding_story_ship_it">Publikoje</string>
-    <string name="settings_onboarding_story_reply">U krye: shtova butonin Shkarko për Android te `Hero.tsx` në faqen kryesore.</string>
-    <string name="settings_onboarding_story_title">Shkarko për Android</string>
-
-    <!-- Onboarding: Welcome scene, mock desktop settings sidebar -->
-    <string name="settings_onboarding_desktop_nav_preferences">Preferencat</string>
-    <string name="settings_onboarding_desktop_nav_appearance">Pamja e jashtme</string>
-    <string name="settings_onboarding_desktop_nav_notifications">Njoftimet</string>
-    <string name="settings_onboarding_desktop_nav_shortcuts">Shkurtoret</string>
-    <string name="settings_onboarding_desktop_nav_projects">Projektet</string>
-    <string name="settings_onboarding_desktop_nav_worktrees">Hapësirat e punës</string>
-    <string name="settings_onboarding_desktop_nav_providers">Ofruesit</string>
-    <string name="settings_onboarding_desktop_nav_models">Modelet</string>
 
     <!-- What’s New: WhatsNewActions -->
     <string name="settings_whatsnew_action_new_session">Sesion i ri</string>
@@ -89,4 +18,57 @@
     <string name="settings_whatsnew_action_manage_servers">Menaxho serverët</string>
     <string name="settings_whatsnew_action_open_page">Hap %1$s</string>
     <string name="settings_whatsnew_page_servers">Serverët</string>
+    <string name="settings_resonance_clipboard_empty">Kujtesa e fragmenteve është bosh</string>
+    <string name="settings_resonance_link_problem">Shkruaj një lidhje të plotë çiftimi nga Cilësimet → Çiftimi ose opencode pair --remote.</string>
+    <string name="settings_resonance_title">Çifto me kompjuterin tënd</string>
+    <string name="settings_resonance_mode_label">Ku ekzekutohet OpenCode</string>
+    <string name="settings_resonance_mode_desktop">Desktop</string>
+    <string name="settings_resonance_mode_cli">CLI</string>
+    <string name="settings_resonance_desktop_step_open">Hap **OpenCode** në kompjuterin tënd</string>
+    <string name="settings_resonance_desktop_step_settings">Shko te **Cilësimet → Çiftimi**</string>
+    <string name="settings_resonance_desktop_step_pair">Kliko **Çifto pajisjen**</string>
+    <string name="settings_resonance_cli_step_run">Ekzekuto në terminalin tënd</string>
+    <string name="settings_resonance_cli_step_scan">Skano kodin QR që shfaqet</string>
+    <string name="settings_resonance_step">%1$d, %2$s</string>
+    <string name="settings_resonance_copy_command">Kopjo %1$s</string>
+    <string name="settings_resonance_scan_code">Skano kodin</string>
+    <string name="settings_resonance_add_manually">Shto server manualisht</string>
+    <string name="settings_resonance_scan_hint">Drejtoje te kodi në kompjuterin tënd</string>
+    <string name="settings_resonance_paste_link">Ngjit lidhjen</string>
+    <string name="settings_resonance_no_camera_title">Asnjë kamerë e disponueshme</string>
+    <string name="settings_resonance_camera_off_title">Qasja në kamerë është çaktivizuar</string>
+    <string name="settings_resonance_camera_off_message">Lejo qasjen në kamerë te Cilësimet për të skanuar një kod çiftimi, ose ngjit lidhjen.</string>
+    <string name="settings_resonance_no_camera_message">Kopjo lidhjen që shfaq `opencode pair --remote` në kompjuterin tënd, pastaj ngjite këtu.</string>
+    <string name="settings_resonance_pairing">Po çiftohet…</string>
+    <string name="settings_resonance_connected">U lidh me\n%1$s</string>
+    <string name="settings_resonance_failure_title">Nuk u çiftua dot</string>
+    <string name="settings_resonance_copy_error_report">Kopjo raportin e gabimit</string>
+    <string name="settings_resonance_add_server">Shto server</string>
+    <string name="settings_resonance_link_header">Lidhja e çiftimit</string>
+    <string name="settings_resonance_link_hint">Kopjo nga **Cilësimet → Çiftimi** në Desktop, ose ekzekuto `opencode pair --remote`.</string>
+    <string name="settings_resonance_name_header">Emri i serverit (opsionale)</string>
+    <string name="settings_resonance_name_label">Emri i serverit</string>
+    <string name="settings_resonance_paste">Ngjit</string>
+    <string name="settings_resonance_pasted">U ngjit</string>
+    <string name="settings_resonance_connect">Lidhu</string>
+    <string name="settings_resonance_address_header">Adresa e serverit</string>
+    <string name="settings_resonance_password_header">Fjalëkalimi (opsionale)</string>
+    <string name="settings_resonance_hide_password">Fshih fjalëkalimin</string>
+    <string name="settings_resonance_show_password">Trego fjalëkalimin</string>
+    <string name="settings_resonance_password_hint">Për ta parë, ekzekuto `opencode service get password` në kompjuterin e serverit.</string>
+    <string name="settings_resonance_address_problem">Fut një adresë të vlefshme serveri HTTP ose HTTPS.</string>
+    <string name="settings_resonance_no_link_prompt">Nuk keni lidhje çiftimi?</string>
+    <string name="settings_resonance_enter_address">Shkruaj adresën e serverit</string>
+    <string name="settings_resonance_have_link_prompt">Keni lidhje çiftimi?</string>
+    <string name="settings_resonance_use_link">Përdor lidhjen e çiftimit</string>
+    <string name="settings_resonance_username_header">Emri i përdoruesit</string>
+    <string name="settings_resonance_headers_header">Kryefushat</string>
+    <string name="settings_resonance_header_name">Emri</string>
+    <string name="settings_resonance_header_name_description">Emri i kryefushës %1$d</string>
+    <string name="settings_resonance_header_value">Vlera</string>
+    <string name="settings_resonance_header_value_description">Vlera e kryefushës %1$d</string>
+    <string name="settings_resonance_header_remove_description">Hiq kryefushën %1$d</string>
+    <string name="settings_resonance_header_add">Shto kryefushë</string>
+    <string name="settings_resonance_headers_detail">Dërgohen me çdo kërkesë, për një ndërmjetës përpara serverit, si Cloudflare Access.</string>
+    <string name="settings_resonance_pair">Çifto</string>
 </resources>

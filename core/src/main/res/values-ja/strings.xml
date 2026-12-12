@@ -9,18 +9,23 @@
 
     <!-- Text field -->
     <string name="core_text_field_invalid_input_description">無効な入力</string>
+    <!-- Session list grouping -->
+    <string name="core_session_list_grouping_none_title">なし</string>
+    <string name="core_session_list_grouping_date_title">日付</string>
+    <string name="core_session_list_grouping_project_title">プロジェクト</string>
     <!-- Experimental features -->
     <string name="core_experiment_agent_selection_title">エージェントの選択</string>
     <string name="core_experiment_hide_models_title">未使用のモデルを非表示</string>
+    <string name="core_experiment_auto_accept_permissions_title">権限を自動承認</string>
     <string name="core_experiment_background_call_intent_title">バックグラウンド通話ショートカット</string>
     <string name="core_experiment_voice_session_delegator_title">OpenCode セッション委任</string>
     <string name="core_experiment_share_screen_with_agents_title">エージェントと画面を共有</string>
     <string name="core_experiment_inbox_sidebar_title">受信トレイのサイドバー</string>
+    <string name="core_experiment_session_list_title">セッション一覧のオプション</string>
     <string name="core_experiment_session_live_activity_title">セッションのリアルタイム更新</string>
     <string name="core_experiment_sound_effects_title">効果音</string>
     <string name="core_experiment_server_address_links_title">サーバーURLでリンクを開く</string>
     <string name="core_experiment_in_app_browser_title">アプリ内ブラウザー</string>
-    <string name="core_experiment_welcome_preview_title">ようこそ画面のプレビュー</string>
     <string name="core_experiment_since_you_left_title">離席中の更新</string>
     <string name="core_experiment_session_switcher_title">セッションの切り替え</string>
     <string name="core_experiment_server_title_switch_title">タイトルで切り替え</string>

@@ -9,18 +9,23 @@
 
     <!-- Text field -->
     <string name="core_text_field_invalid_input_description">ข้อมูลไม่ถูกต้อง</string>
+    <!-- Session list grouping -->
+    <string name="core_session_list_grouping_none_title">ไม่มี</string>
+    <string name="core_session_list_grouping_date_title">วันที่</string>
+    <string name="core_session_list_grouping_project_title">โปรเจกต์</string>
     <!-- Experimental features -->
     <string name="core_experiment_agent_selection_title">การเลือกเอเจนต์</string>
     <string name="core_experiment_hide_models_title">ซ่อนโมเดลที่ไม่ใช้</string>
+    <string name="core_experiment_auto_accept_permissions_title">ยอมรับสิทธิ์โดยอัตโนมัติ</string>
     <string name="core_experiment_background_call_intent_title">ทางลัดโทรเบื้องหลัง</string>
     <string name="core_experiment_voice_session_delegator_title">ตัวมอบหมายเซสชัน OpenCode</string>
     <string name="core_experiment_share_screen_with_agents_title">แชร์หน้าจอกับเอเจนต์</string>
     <string name="core_experiment_inbox_sidebar_title">แถบด้านข้างกล่องข้อความ</string>
+    <string name="core_experiment_session_list_title">ตัวเลือกรายการเซสชัน</string>
     <string name="core_experiment_session_live_activity_title">อัปเดตเซสชันแบบสด</string>
     <string name="core_experiment_sound_effects_title">เสียงเอฟเฟกต์</string>
     <string name="core_experiment_server_address_links_title">เปิดลิงก์ตาม URL เซิร์ฟเวอร์</string>
     <string name="core_experiment_in_app_browser_title">เบราว์เซอร์ในแอป</string>
-    <string name="core_experiment_welcome_preview_title">ตัวอย่างหน้าต้อนรับ</string>
     <string name="core_experiment_since_you_left_title">ตั้งแต่คุณออกไป</string>
     <string name="core_experiment_session_switcher_title">ตัวสลับเซสชัน</string>
     <string name="core_experiment_server_title_switch_title">แตะชื่อเพื่อสลับ</string>

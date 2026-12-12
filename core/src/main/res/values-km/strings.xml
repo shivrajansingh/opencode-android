@@ -9,18 +9,23 @@
 
     <!-- Text field -->
     <string name="core_text_field_invalid_input_description">ធាតុបញ្ចូលមិនត្រឹមត្រូវ</string>
+    <!-- Session list grouping -->
+    <string name="core_session_list_grouping_none_title">គ្មាន</string>
+    <string name="core_session_list_grouping_date_title">កាលបរិច្ឆេទ</string>
+    <string name="core_session_list_grouping_project_title">គម្រោង</string>
     <!-- Experimental features -->
     <string name="core_experiment_agent_selection_title">ការជ្រើសរើសភ្នាក់ងារ</string>
     <string name="core_experiment_hide_models_title">លាក់ម៉ូដែលដែលមិនប្រើ</string>
+    <string name="core_experiment_auto_accept_permissions_title">ការអនុញ្ញាតដោយស្វ័យប្រវត្តិ</string>
     <string name="core_experiment_background_call_intent_title">ផ្លូវកាត់ការហៅនៅផ្ទៃខាងក្រោយ</string>
     <string name="core_experiment_voice_session_delegator_title">ឧបករណ៍ផ្ទេរសម័យ OpenCode</string>
     <string name="core_experiment_share_screen_with_agents_title">ចែករំលែកអេក្រង់ជាមួយភ្នាក់ងារ</string>
     <string name="core_experiment_inbox_sidebar_title">របារចំហៀងប្រអប់ទទួល</string>
+    <string name="core_experiment_session_list_title">ជម្រើសបញ្ជីសម័យ</string>
     <string name="core_experiment_session_live_activity_title">បច្ចុប្បន្នភាពសម័យផ្ទាល់</string>
     <string name="core_experiment_sound_effects_title">បែបផែនសំឡេង</string>
     <string name="core_experiment_server_address_links_title">បើកតំណតាមអាសយដ្ឋានម៉ាស៊ីនមេ</string>
     <string name="core_experiment_in_app_browser_title">ម៉ាស៊ីនរកមើលក្នុងកម្មវិធី</string>
-    <string name="core_experiment_welcome_preview_title">មើលទំព័រស្វាគមន៍ជាមុន</string>
     <string name="core_experiment_since_you_left_title">តាំងពីអ្នកចាកចេញ</string>
     <string name="core_experiment_session_switcher_title">ឧបករណ៍ប្តូរសម័យ</string>
     <string name="core_experiment_server_title_switch_title">ប្រើចំណងជើងដើម្បីប្តូរ</string>

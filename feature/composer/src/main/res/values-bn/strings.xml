@@ -163,6 +163,7 @@
     <string name="composer_autocomplete_skill">দক্ষতা</string>
     <string name="composer_autocomplete_subagent">সাবএজেন্ট</string>
     <string name="composer_autocomplete_command">কমান্ড</string>
+    <string name="composer_autocomplete_btw">পাশাপাশি একটি প্রশ্ন করুন</string>
     <string name="composer_autocomplete_no_matches">“%1$s”-এর সাথে কোনো মিল নেই</string>
     <string name="composer_autocomplete_skill_description">দক্ষতা, %1$s</string>
     <string name="composer_autocomplete_subagent_description">সাবএজেন্ট, %1$s</string>
@@ -187,8 +188,6 @@
     <!-- File attachments -->
     <string name="composer_file_uploading_description">আপলোড হচ্ছে, %1$s</string>
     <!-- Diff preview -->
-    <string name="composer_diff_added_description">যোগ করা হয়েছে: %1$s</string>
-    <string name="composer_diff_removed_description">সরানো হয়েছে: %1$s</string>
     <!-- Request dock -->
     <string name="composer_request_dismiss_failed">অনুরোধ খারিজ করা যায়নি</string>
     <string name="composer_request_answer_failed">উত্তর পাঠানো যায়নি</string>

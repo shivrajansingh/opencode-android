@@ -27,7 +27,7 @@
     <string name="settings_whatsnew_entry_pair_from_anywhere_title">Uparivanje s bilo kojeg mjesta</string>
     <string name="settings_whatsnew_entry_pair_from_anywhere_summary">Pokrenite opencode pair --remote na računalu za povezivanje s bilo koje mreže, bez zajedničkog Wi-Fija ili Tailscalea.</string>
     <string name="settings_whatsnew_entry_pair_from_anywhere_detail_1">Skenirajte prikazani kod ili zalijepite ispisanu vezu.</string>
-    <string name="settings_whatsnew_entry_pair_from_anywhere_example">Pokrenite opencode pair --remote pa dodajte poslužitelj na telefonu</string>
+    <string name="settings_whatsnew_entry_pair_from_anywhere_example">Pokrenite opencode pair --remote, a zatim dodajte poslužitelj na svoj %1$s</string>
 
     <!-- 2026-10-08-04-drawer-peek -->
     <string name="settings_whatsnew_entry_drawer_peek_title">Kad su sesije bile aktivne</string>
@@ -65,18 +65,11 @@
     <string name="settings_whatsnew_entry_math_and_diagrams_example">Zatražite dijagram toka slanja poruke</string>
     <string name="settings_whatsnew_entry_math_and_diagrams_prompt">Nacrtaj dijagram toka slanja poruke</string>
 
-    <!-- 2026-10-09-04-always-notify -->
-    <string name="settings_whatsnew_entry_always_notify_title">Obavijesti kad završi</string>
-    <string name="settings_whatsnew_entry_always_notify_summary">Primite obavijest kad sesija koju ste ovdje pokrenuli završi, uz kratak sažetak onoga što je napravljeno.</string>
-    <string name="settings_whatsnew_entry_always_notify_detail_1">Uključite Uvijek obavijesti na ploči sesije za obavijest o svakom odgovoru, čak i onima pokrenutima na računalu.</string>
-    <string name="settings_whatsnew_entry_always_notify_detail_2">Dodirnite obavijest da otvorite njezinu sesiju.</string>
-    <string name="settings_whatsnew_entry_always_notify_example">Pošaljite poruku pa zaključajte telefon</string>
-
     <!-- 2026-10-09-05-server-switcher -->
     <string name="settings_whatsnew_entry_server_switcher_title">Promijeni poslužitelj</string>
     <string name="settings_whatsnew_entry_server_switcher_summary">Trenutni poslužitelj prikazan je u naslovu bočnog izbornika. Dodirnite ga za prelazak na drugi poslužitelj ili dodavanje novog.</string>
     <string name="settings_whatsnew_entry_server_switcher_detail_1">Postavke prikazuju vezu kao puls uživo, uz vrijeme povratnog odziva pored naziva poslužitelja.</string>
-    <string name="settings_whatsnew_entry_server_switcher_detail_2">Preimenujte poslužitelj; taj se naziv koristi samo na ovom telefonu.</string>
+    <string name="settings_whatsnew_entry_server_switcher_detail_2">Preimenujte poslužitelj; taj naziv koristi samo ovaj %1$s.</string>
     <string name="settings_whatsnew_entry_server_switcher_example">Otvorite bočni izbornik, dodirnite naziv poslužitelja i dodajte drugo računalo</string>
 
     <!-- 2026-10-10-01-share-opened-files -->
@@ -178,13 +171,6 @@
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_3">Nastavi u OpenCode otvara sesiju s podijeljenim sadržajem u polju za poruku.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_4">Ako slanje ne uspije, Pošalji kasnije šalje poruku kad sljedeći put otvorite aplikaciju.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_example">Podijelite snimku zaslona u OpenCode, upišite pitanje i dodirnite Pošalji</string>
-
-    <!-- 2026-10-12-08-app-icon-badge -->
-    <string name="settings_whatsnew_entry_app_icon_badge_title">Oznaka na ikoni aplikacije</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_summary">Ikona aplikacije pokazuje broj nepročitanih sesija ili onih koje čekaju na vas, isti kao u pregledu novosti.</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_detail_1">Utišane sesije ne broje se.</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_detail_2">Obavijesti moraju biti uključene.</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_example">Ostavite sesiju da čeka odgovor na pitanje pa se vratite na početni zaslon</string>
 
     <!-- 2026-10-12-09-drawer-keeps-keyboard -->
     <string name="settings_whatsnew_entry_drawer_keeps_keyboard_title">Tipkovnica klizi s bočnim izbornikom</string>
@@ -607,7 +593,7 @@
 
     <!-- 2026-10-23-04-voice-server-picker -->
     <string name="settings_whatsnew_entry_voice_server_picker_title">Odaberi poslužitelj za glas</string>
-    <string name="settings_whatsnew_entry_voice_server_picker_summary">U Postavke › Glas › Pružatelj glasovnih usluga odaberi spremljeni poslužitelj za pozive ili vlastiti OpenAI račun na ovom telefonu.</string>
+    <string name="settings_whatsnew_entry_voice_server_picker_summary">Pod Postavke › Glas › Pružatelj glasovnih usluga odaberite spremljeni poslužitelj preko kojeg idu vaši pozivi ili vlastiti OpenAI račun za ovaj %1$s.</string>
 
     <!-- 2026-10-24-01-living-orb-floats -->
     <string name="settings_whatsnew_entry_living_orb_floats_title">Živa kuglica lebdi posvuda</string>
@@ -710,10 +696,6 @@
     <string name="settings_whatsnew_entry_first_pairing_ready_session_title">Prva sesija spremna za rad</string>
     <string name="settings_whatsnew_entry_first_pairing_ready_session_summary">Uparivanje prvog računala sada otvara novu sesiju u njegovu najnovijem projektu, uz nekoliko pitanja za isprobavanje, a dodir potvrđuje da ste povezani. Nakon nove instalacije odjeljak Što je novo već je označen kao pročitan.</string>
 
-    <!-- 2026-10-28-02-welcome-preview -->
-    <string name="settings_whatsnew_entry_welcome_preview_title">Pregled dobrodošlice</string>
-    <string name="settings_whatsnew_entry_welcome_preview_summary">Nova dobrodošlica pri prvom pokretanju prikazuje kako OpenCode radi na prijenosnom računalu dok ga telefon usmjerava, a zatim slijedi uparivanje u jednom koraku. Uključite Pregled dobrodošlice u Postavke › Eksperimentalno › Bočni izbornik i dodirnite Prikaži dobrodošlicu; zatvaranje vas vraća natrag.</string>
-
     <!-- 2026-10-29-01-composer-text-selection -->
     <string name="settings_whatsnew_entry_composer_text_selection_title">Odabir teksta u unosu poruke</string>
     <string name="settings_whatsnew_entry_composer_text_selection_summary">Povlačenje ručica odabira ili povećala u skici više ne skriva tipkovnicu niti pomiče unos poruke gore ili dolje.</string>
@@ -730,17 +712,9 @@
     <string name="settings_whatsnew_entry_wisp_orb_title">Glasovna kuglica sada je Wisp</string>
     <string name="settings_whatsnew_entry_wisp_orb_summary">Kuglica poziva sada izgleda kao Wisp: staklena leća iznad svjetlećih točkica koje oba glasa osvjetljavaju, s Wispovim stanjima za povezivanje, slušanje, rad, govor i čekanje na vas. To je jedini stil kuglice, pa su stari stilovi i postavke kuglice uklonjeni.</string>
 
-    <!-- 2026-10-31-01-encrypted-notification-previews -->
-    <string name="settings_whatsnew_entry_encrypted_notification_previews_title">Šifrirani pregledi obavijesti</string>
-    <string name="settings_whatsnew_entry_encrypted_notification_previews_summary">Uz ažurirani dodatak za obavijesti i HTTPS vezu, poslužitelj šifrira naslov i poruku za ovaj uređaj. Ako se pregled ne može otvoriti, obavijest samo prikazuje „Nova aktivnost”.</string>
-
     <!-- 2026-10-31-02-move-session-folder-gone -->
     <string name="settings_whatsnew_entry_move_session_folder_gone_title">Sesije ostaju i bez svoje mape</string>
     <string name="settings_whatsnew_entry_move_session_folder_gone_summary">Kad mapa sesije više ne postoji, primjerice nakon uklanjanja radnog prostora, neuspjelo slanje nudi premještanje sesije u mapu projekta i ponovno šalje poruku.</string>
-
-    <!-- 2026-10-31-03-notification-plugin-setup -->
-    <string name="settings_whatsnew_entry_notification_plugin_setup_title">Postavite obavijesti uz OpenCode</string>
-    <string name="settings_whatsnew_entry_notification_plugin_setup_summary">U Postavke → Obavijesti dodirnite Postavi uz OpenCode kako biste pregledali upit koji instalira dodatak za obavijesti koji nedostaje.</string>
 
     <!-- 2026-11-01-01-call-card-takes-over -->
     <string name="settings_whatsnew_entry_call_card_takes_over_title">Kartica poziva preuzima dno zaslona</string>
@@ -868,14 +842,14 @@
     <string name="settings_whatsnew_entry_server_addresses_title">Stabilnije veze s poslužiteljem</string>
     <string name="settings_whatsnew_entry_server_addresses_summary">OpenCode istodobno pokušava sve adrese poslužitelja i koristi onu koja prva odgovori, pa se ponovno povezuje kad odete od kuće bez isključivanja i uključivanja VPN-a.</string>
     <string name="settings_whatsnew_entry_server_addresses_detail_1">Adresa koja je radila na kućnoj mreži više se ne isprobava prva na svim drugim mrežama.</string>
-    <string name="settings_whatsnew_entry_server_addresses_detail_2">Kratak prekid veze, otključavanje telefona ili otvaranje brzih postavki više ne izaziva bljesak obavijesti. Ponovno povezivanje prikazuje se nakon nekoliko sekundi, a Izvan mreže nakon otprilike 12, odnosno 4 ako telefon nema mrežu.</string>
+    <string name="settings_whatsnew_entry_server_addresses_detail_2">Ako veza nakratko pukne, otključate svoj %1$s ili povučete Brze postavke, traka s obavijesti više ne bljeska. Ponovno povezivanje pojavljuje se nakon nekoliko sekundi, a Izvan mreže nakon otprilike 12, ili 4 kad vaš %1$s nema mrežu.</string>
     <string name="settings_whatsnew_entry_server_addresses_example">U otvorenoj sesiji na poslužitelju uparenom putem Tailscalea isključite Wi-Fi i nastavite raditi</string>
 
     <!-- 2026-11-07-01-server-voice -->
     <string name="settings_whatsnew_entry_server_voice_title">Pozivi s ključevima poslužitelja</string>
-    <string name="settings_whatsnew_entry_server_voice_summary">Glas putem poslužitelja sada je uključen svima, bez prekidača. Pozivi mogu koristiti ključeve vašeg OpenCode poslužitelja pa ovom telefonu ne treba vlastiti OpenAI ključ.</string>
-    <string name="settings_whatsnew_entry_server_voice_detail_1">Kad je uključena opcija Odaberi automatski, pozivi prvo koriste trenutačni poslužitelj, zatim OpenAI ključ na ovom telefonu, pa drugi spremljeni poslužitelj koji je spreman.</string>
-    <string name="settings_whatsnew_entry_server_voice_detail_2">Ako i telefon i poslužitelj imaju OpenAI ključ, pozivi sada koriste ključ poslužitelja. Za nastavak korištenja ključa s telefona otvorite Vaš OpenAI račun u odjeljku Pružatelj glasovnih usluga i dodirnite Koristi za pozive.</string>
+    <string name="settings_whatsnew_entry_server_voice_summary">Glas na poslužitelju sada je uključen za sve, bez prekidača. Pozivi mogu koristiti ključeve vašeg OpenCode poslužitelja, pa ovaj %1$s ne treba vlastiti OpenAI ključ.</string>
+    <string name="settings_whatsnew_entry_server_voice_detail_1">Kad je uključeno Odaberi automatski, pozivi koriste poslužitelj na kojem ste, zatim vaš OpenAI ključ za ovaj %1$s, a potom drugi spremljeni poslužitelj koji je spreman.</string>
+    <string name="settings_whatsnew_entry_server_voice_detail_2">Ako i ovaj %1$s i vaš poslužitelj imaju OpenAI ključ, pozivi sada koriste ključ poslužitelja. Da biste i dalje koristili svoj, otvorite Vaš OpenAI račun pod Pružatelj glasovnih usluga i dodirnite Koristi za pozive.</string>
     <string name="settings_whatsnew_entry_server_voice_detail_3">Gemini Live sada je također pružatelj usluga na poslužiteljima s ključem za Gemini.</string>
     <string name="settings_whatsnew_entry_server_voice_detail_4">Ako se poziv ne može pokrenuti, prikazuje se razlog i gumb za rješavanje problema.</string>
     <string name="settings_whatsnew_entry_server_voice_example">Otvorite Postavke › Glas i dodirnite Pružatelj glasovnih usluga</string>
@@ -935,4 +909,8 @@
     <!-- 2026-11-19-01-background-scripts -->
     <string name="settings_whatsnew_entry_background_scripts_title">Skripte u pozadinskom radu</string>
     <string name="settings_whatsnew_entry_background_scripts_summary">Skripte koje agent premjesti u pozadinu prikazuju se uz subagente i ljuske, a subagent ostaje na popisu dok su njegove slike, videozapisi ili skripte još aktivni. I skripte i subagente možete zaustaviti s popisa.</string>
+
+    <!-- 2026-12-01-01-resonance-onboarding -->
+    <string name="settings_whatsnew_entry_resonance_onboarding_title">Novi zasloni za uparivanje</string>
+    <string name="settings_whatsnew_entry_resonance_onboarding_summary">Postavljanje novog telefona sada počinje s „Upari s računalom”: koraci za desktop aplikaciju ili CLI, zatim skeniranje koda, lijepljenje poveznice ili ručno dodavanje poslužitelja, iznad polja koje reagira na vaš prst.</string>
 </resources>

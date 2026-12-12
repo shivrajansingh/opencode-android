@@ -45,6 +45,12 @@
     <!-- Section headers, shortcut rows and list footer -->
     <string name="drawer_section_pinned">已釘選</string>
     <string name="drawer_section_recents">最近使用</string>
+    <string name="drawer_section_open">開啟中</string>
+    <string name="drawer_section_today">今天</string>
+    <string name="drawer_section_older">更早</string>
+    <string name="drawer_show_all">全部顯示</string>
+    <string name="drawer_all_projects">所有專案</string>
+    <string name="drawer_new_session_in_project">在 %1$s 中新增工作階段</string>
     <plurals name="drawer_catch_up_session_count">
         <item quantity="other">%1$d 個工作階段</item>
     </plurals>
@@ -77,6 +83,8 @@
 
     <!-- Drawer button -->
     <string name="drawer_button_open_sessions_description">開啟工作階段清單</string>
+    <string name="drawer_button_hide_sidebar_description">隱藏側邊欄</string>
+    <string name="drawer_button_show_sidebar_description">顯示側邊欄</string>
     <string name="drawer_button_attention_state">有工作階段需要你回應</string>
     <string name="drawer_button_unread_state">有未讀工作階段</string>
 
@@ -125,8 +133,6 @@
     <string name="drawer_row_unsent_sending_state">傳送中</string>
 
     <!-- Errors -->
-    <string name="drawer_notifications_request_error">無法要求權限，請再試一次。</string>
-    <string name="drawer_notifications_open_settings_error">無法開啟設定。請開啟 Android 設定，選擇「通知」→「OpenCode」。</string>
     <string name="drawer_delete_session_error">無法刪除「%1$s」</string>
     <plurals name="drawer_delete_sessions_error">
         <item quantity="other">無法刪除 %1$d 個工作階段</item>
@@ -159,4 +165,9 @@
     <!-- Appearance settings transcript preview -->
     <string name="drawer_appearance_preview_user_text">幫我改善工作階段畫面。讓我看看你發現了什麼，並說明修改內容。</string>
     <string name="drawer_appearance_preview_assistant_text">我在 `SessionView.swift` 找到了版面配置問題。對話紀錄和輸入區共用可用高度，所以可以用鍵盤來測試版面能否正常運作。</string>
+    <string name="drawer_appearance_preview_changes_heading">我會調整的地方</string>
+    <string name="drawer_appearance_preview_change_composer">讓輸入區保持在鍵盤上方。</string>
+    <string name="drawer_appearance_preview_change_scroll">新文字出現時固定捲動位置。</string>
+    <string name="drawer_appearance_preview_change_tools">讓**工具進度**一目了然。</string>
+    <string name="drawer_notifications_change_error">無法變更通知設定，請再試一次。</string>
 </resources>

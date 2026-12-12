@@ -48,6 +48,12 @@
     <!-- Section headers, shortcut rows and list footer -->
     <string name="drawer_section_pinned">Przypięte</string>
     <string name="drawer_section_recents">Ostatnie</string>
+    <string name="drawer_section_open">Otwarte</string>
+    <string name="drawer_section_today">Dzisiaj</string>
+    <string name="drawer_section_older">Starsze</string>
+    <string name="drawer_show_all">Pokaż wszystkie</string>
+    <string name="drawer_all_projects">Wszystkie projekty</string>
+    <string name="drawer_new_session_in_project">Nowa sesja w %1$s</string>
     <plurals name="drawer_catch_up_session_count">
         <item quantity="one">%1$d sesja</item>
         <item quantity="few">%1$d sesje</item>
@@ -89,6 +95,8 @@
 
     <!-- Drawer button -->
     <string name="drawer_button_open_sessions_description">Otwórz sesje</string>
+    <string name="drawer_button_hide_sidebar_description">Ukryj pasek boczny</string>
+    <string name="drawer_button_show_sidebar_description">Pokaż pasek boczny</string>
     <string name="drawer_button_attention_state">Sesja wymaga twojej odpowiedzi</string>
     <string name="drawer_button_unread_state">Nieprzeczytane sesje</string>
 
@@ -137,8 +145,6 @@
     <string name="drawer_row_unsent_sending_state">Wysyłanie</string>
 
     <!-- Errors -->
-    <string name="drawer_notifications_request_error">Nie udało się poprosić o uprawnienie. Spróbuj ponownie.</string>
-    <string name="drawer_notifications_open_settings_error">Nie udało się otworzyć ustawień. Otwórz ustawienia Androida i wybierz Powiadomienia → OpenCode.</string>
     <string name="drawer_delete_session_error">Nie udało się usunąć „%1$s”</string>
     <plurals name="drawer_delete_sessions_error">
         <item quantity="one">Nie udało się usunąć %1$d sesji</item>
@@ -189,4 +195,9 @@
     <!-- Appearance settings transcript preview -->
     <string name="drawer_appearance_preview_user_text">Pomóż mi ulepszyć ekran sesji. Pokaż, co znajdziesz, i wyjaśnij zmiany.</string>
     <string name="drawer_appearance_preview_assistant_text">Problem z układem jest w `SessionView.swift`. Transkrypcja i pole wiadomości dzielą dostępną wysokość, więc klawiatura dobrze sprawdza, jak układ radzi sobie z brakiem miejsca.</string>
+    <string name="drawer_appearance_preview_changes_heading">Co bym zmienił</string>
+    <string name="drawer_appearance_preview_change_composer">Utrzymywać pole wiadomości nad klawiaturą.</string>
+    <string name="drawer_appearance_preview_change_scroll">Zachowywać pozycję przewijania, gdy napływa tekst.</string>
+    <string name="drawer_appearance_preview_change_tools">Zadbać o czytelny **postęp narzędzi**.</string>
+    <string name="drawer_notifications_change_error">Nie udało się zmienić powiadomień. Spróbuj ponownie.</string>
 </resources>

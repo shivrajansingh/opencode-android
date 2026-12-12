@@ -27,7 +27,7 @@
     <string name="settings_whatsnew_entry_pair_from_anywhere_title">ከየትም አጣምር</string>
     <string name="settings_whatsnew_entry_pair_from_anywhere_summary">የጋራ Wi-Fi ወይም Tailscale ሳያስፈልግ ከማንኛውም አውታረ መረብ ለመገናኘት በኮምፒውተርዎ opencode pair --remote ያሂዱ።</string>
     <string name="settings_whatsnew_entry_pair_from_anywhere_detail_1">የሚያሳየውን ኮድ ይቃኙ፣ ወይም የሚያወጣውን አገናኝ ይለጥፉ።</string>
-    <string name="settings_whatsnew_entry_pair_from_anywhere_example">opencode pair --remote ያሂዱ፣ ከዚያ አገልጋዩን በስልክዎ ያክሉ</string>
+    <string name="settings_whatsnew_entry_pair_from_anywhere_example">opencode pair --remote ያሂዱ፣ ከዚያ አገልጋዩን በእርስዎ %1$s ላይ ያክሉ</string>
 
     <!-- 2026-10-08-04-drawer-peek -->
     <string name="settings_whatsnew_entry_drawer_peek_title">ክፍለ ጊዜዎች መቼ እንደሠሩ</string>
@@ -65,18 +65,11 @@
     <string name="settings_whatsnew_entry_math_and_diagrams_example">መልእክት እንዴት እንደሚላክ የሂደት ንድፍ ይጠይቁ</string>
     <string name="settings_whatsnew_entry_math_and_diagrams_prompt">መልእክት እንዴት እንደሚላክ የሂደት ንድፍ ሳል</string>
 
-    <!-- 2026-10-09-04-always-notify -->
-    <string name="settings_whatsnew_entry_always_notify_title">ሲጠናቀቅ አሳውቅ</string>
-    <string name="settings_whatsnew_entry_always_notify_summary">እዚህ የጀመሩት ክፍለ ጊዜ ሲጠናቀቅ፣ የተከናወነውን በአጭሩ የሚገልጽ ማሳወቂያ ያግኙ።</string>
-    <string name="settings_whatsnew_entry_always_notify_detail_1">በኮምፒውተርዎ ለጀመሯቸውም ጭምር ለእያንዳንዱ ምላሽ ማሳወቂያ ለማግኘት፣ በክፍለ ጊዜው ፓነል «ሁልጊዜ አሳውቅ» ያብሩ።</string>
-    <string name="settings_whatsnew_entry_always_notify_detail_2">ክፍለ ጊዜውን ለመክፈት ማሳወቂያውን መታ ያድርጉ።</string>
-    <string name="settings_whatsnew_entry_always_notify_example">መልእክት ይላኩ፣ ከዚያ ስልክዎን ይቆልፉ</string>
-
     <!-- 2026-10-09-05-server-switcher -->
     <string name="settings_whatsnew_entry_server_switcher_title">አገልጋይ ቀይር</string>
     <string name="settings_whatsnew_entry_server_switcher_summary">የተገናኙበት አገልጋይ የጎን ምናሌው ርዕስ ነው። ወደ ሌላ አገልጋይ ለመቀየር ወይም አዲስ ለማከል መታ ያድርጉት።</string>
     <string name="settings_whatsnew_entry_server_switcher_detail_1">ቅንብሮች ግንኙነቱን እንደ ቀጥታ የልብ ምት ያሳያል፤ ከአገልጋዩ ስም አጠገብም የመሄጃና መመለሻ ጊዜው ይታያል።</string>
-    <string name="settings_whatsnew_entry_server_switcher_detail_2">የአገልጋዩን ስም ይቀይሩ፤ ስሙን የሚጠቀመው ይህ ስልክ ብቻ ነው።</string>
+    <string name="settings_whatsnew_entry_server_switcher_detail_2">የአገልጋይ ስም ይቀይሩ፤ ስሙን የሚጠቀመው ይህ %1$s ብቻ ነው።</string>
     <string name="settings_whatsnew_entry_server_switcher_example">የጎን ምናሌውን ይክፈቱ፣ የአገልጋዩን ስም መታ ያድርጉና ሌላውን ኮምፒውተርዎን ያክሉ</string>
 
     <!-- 2026-10-10-01-share-opened-files -->
@@ -178,13 +171,6 @@
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_3">«በOpenCode ቀጥል» ያጋሩትን በመልእክት ሳጥኑ ውስጥ አስቀምጦ ክፍለ ጊዜውን ይከፍታል።</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_4">መላክ ካልተቻለ፣ «በኋላ ላክ» በሚቀጥለው ጊዜ መተግበሪያውን ሲከፍቱ ይልከዋል።</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_example">የማያ ገጽ ፎቶ ለOpenCode ያጋሩ፣ ጥያቄ ይጻፉና «ላክ» የሚለውን ይንኩ</string>
-
-    <!-- 2026-10-12-08-app-icon-badge -->
-    <string name="settings_whatsnew_entry_app_icon_badge_title">በመተግበሪያው አዶ ላይ ቆጣሪ</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_summary">የመተግበሪያው አዶ ስንት ክፍለ ጊዜዎች እንዳልተነበቡ ወይም እርስዎን እንደሚጠብቁ ያሳያል፤ ቁጥሩም በ«ያመለጠዎትን ይዩ» ካለው ጋር አንድ ነው።</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_detail_1">ድምፀ ከል የተደረጉ ክፍለ ጊዜዎች አይቆጠሩም።</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_detail_2">ማሳወቂያዎች መብራት አለባቸው።</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_example">ክፍለ ጊዜን የጥያቄ መልስ እየጠበቀ ይተዉት፣ ከዚያ ወደ መነሻ ማያ ገጽ ይሂዱ</string>
 
     <!-- 2026-10-12-09-drawer-keeps-keyboard -->
     <string name="settings_whatsnew_entry_drawer_keeps_keyboard_title">የቁልፍ ሰሌዳው ከጎን ምናሌው ጋር ይንሸራተታል</string>
@@ -607,7 +593,7 @@
 
     <!-- 2026-10-23-04-voice-server-picker -->
     <string name="settings_whatsnew_entry_voice_server_picker_title">የድምፅ አገልጋይ ምረጥ</string>
-    <string name="settings_whatsnew_entry_voice_server_picker_summary">በቅንብሮች › ድምፅ › የድምፅ አቅራቢ ውስጥ፣ ጥሪዎችዎ የሚያልፉበትን የተቀመጠ አገልጋይ ወይም በዚህ ስልክ ያለውን የራስዎን የOpenAI መለያ ይምረጡ።</string>
+    <string name="settings_whatsnew_entry_voice_server_picker_summary">በቅንብሮች › ድምፅ › የድምፅ አቅራቢ ውስጥ፣ ጥሪዎችዎ የሚያልፉበትን የተቀመጠ አገልጋይ ወይም በዚህ %1$s ላይ ያለውን የራስዎን OpenAI መለያ ይምረጡ።</string>
 
     <!-- 2026-10-24-01-living-orb-floats -->
     <string name="settings_whatsnew_entry_living_orb_floats_title">ሕያው ክብ ምልክት በሁሉም ገጾች ላይ</string>
@@ -710,10 +696,6 @@
     <string name="settings_whatsnew_entry_first_pairing_ready_session_title">ዝግጁ የመጀመሪያ ክፍለ ጊዜ</string>
     <string name="settings_whatsnew_entry_first_pairing_ready_session_summary">የመጀመሪያ ኮምፒውተርዎን ሲያጣምሩ፣ አሁን በቅርብ በተጠቀሙበት ፕሮጀክት ውስጥ አዲስ ክፍለ ጊዜ ከጥቂት መሞከሪያ ጥያቄዎች ጋር ይከፈታል፤ አንድ መታ ማድረግም መገናኘትዎን ያረጋግጣል። አዲስ ጭነትም «ምን አዲስ ነገር አለ» እንደተነበበ ተደርጎ ይጀምራል።</string>
 
-    <!-- 2026-10-28-02-welcome-preview -->
-    <string name="settings_whatsnew_entry_welcome_preview_title">የእንኳን ደህና መጡ ቅድመ እይታ</string>
-    <string name="settings_whatsnew_entry_welcome_preview_summary">አዲሱ የመጀመሪያ ጊዜ መግቢያ፣ OpenCode በላፕቶፕ ሲሠራ ስልክ አቅጣጫ ሲሰጠው ያሳያል፣ ከዚያም በአንድ ደረጃ ያጣምራል። ለማየት በቅንብሮች › ሙከራዊ › የጎን ምናሌ ውስጥ የእንኳን ደህና መጡ ቅድመ እይታን ያብሩና «እንኳን ደህና መጡን አሳይ» ይንኩ፤ ሲዘጉት ወደነበሩበት ይመለሳሉ።</string>
-
     <!-- 2026-10-29-01-composer-text-selection -->
     <string name="settings_whatsnew_entry_composer_text_selection_title">በመጻፊያው ውስጥ ጽሑፍ ምረጥ</string>
     <string name="settings_whatsnew_entry_composer_text_selection_summary">በረቂቅ ውስጥ የጽሑፍ ምርጫ እጀታዎችን ወይም ማጉያውን መጎተት ከእንግዲህ የቁልፍ ሰሌዳውን አይደብቅም፣ መጻፊያውንም ወደ ላይ ወይም ወደ ታች አይጎትትም።</string>
@@ -730,17 +712,9 @@
     <string name="settings_whatsnew_entry_wisp_orb_title">የድምፅ ክብ ምልክቱ አሁን Wisp ነው</string>
     <string name="settings_whatsnew_entry_wisp_orb_summary">የጥሪው ክብ ምልክት አሁን የWisp መልክ አለው፦ በሁለቱም ድምፆች በሚበሩ ነጥቦች ላይ ያለ የብርጭቆ ሌንስ፣ ሲገናኝ፣ ሲያዳምጥ፣ ሲሠራ፣ ሲናገርና እርስዎን ሲጠብቅ የWisp ስሜቶችን ያሳያል። ብቸኛው የክብ ምልክት ቅጥ ስለሆነ፣ የቀድሞ ቅጦችና የክብ ምልክት ቅንብሮች ተወግደዋል።</string>
 
-    <!-- 2026-10-31-01-encrypted-notification-previews -->
-    <string name="settings_whatsnew_entry_encrypted_notification_previews_title">የተመሰጠሩ የማሳወቂያ ቅድመ እይታዎች</string>
-    <string name="settings_whatsnew_entry_encrypted_notification_previews_summary">በተዘመነው የማሳወቂያ ፕለጊንና በHTTPS ግንኙነት፣ አገልጋይዎ ርዕሱንና መልእክቱን ለዚህ መሣሪያ ያመሰጥራል። ቅድመ እይታው መከፈት ካልቻለ፣ ማሳወቂያው «አዲስ እንቅስቃሴ» ብቻ ይላል።</string>
-
     <!-- 2026-10-31-02-move-session-folder-gone -->
     <string name="settings_whatsnew_entry_move_session_folder_gone_title">አቃፊያቸው ቢጠፋም ክፍለ-ጊዜዎች ይቀጥላሉ</string>
     <string name="settings_whatsnew_entry_move_session_folder_gone_summary">የክፍለ ጊዜ አቃፊ ሲጠፋ፣ ለምሳሌ የGit worktree ሲወገድ፣ መላክ ካልተሳካ ክፍለ ጊዜውን ወደ ፕሮጀክቱ አቃፊ ለማንቀሳቀስ አማራጭ ይቀርባል፣ ከዚያም እንደገና ይላካል።</string>
-
-    <!-- 2026-10-31-03-notification-plugin-setup -->
-    <string name="settings_whatsnew_entry_notification_plugin_setup_title">ማሳወቂያዎችን በOpenCode አዋቅር</string>
-    <string name="settings_whatsnew_entry_notification_plugin_setup_summary">በቅንብሮች → ማሳወቂያዎች ውስጥ፣ የጎደለውን የማሳወቂያ ፕለጊን የሚጭን ፕሮምፕት ለመገምገም «በOpenCode አዋቅር» ይንኩ።</string>
 
     <!-- 2026-11-01-01-call-card-takes-over -->
     <string name="settings_whatsnew_entry_call_card_takes_over_title">የጥሪው ካርድ የማያ ገጹን ታችኛውን ክፍል ይሞላል</string>
@@ -868,14 +842,14 @@
     <string name="settings_whatsnew_entry_server_addresses_title">የተረጋጉ የአገልጋይ ግንኙነቶች</string>
     <string name="settings_whatsnew_entry_server_addresses_summary">OpenCode ሁሉንም የአገልጋዩን አድራሻዎች በአንድ ጊዜ ይሞክራል፣ መጀመሪያ ምላሽ የሰጠውንም ይጠቀማል። ስለዚህ ከቤት ሲወጡ VPNዎን አጥፍተው ማብራት ሳያስፈልግ እንደገና ይገናኛል።</string>
     <string name="settings_whatsnew_entry_server_addresses_detail_1">በቤትዎ አውታረ መረብ ላይ የሠራ አድራሻ ከእንግዲህ በሌላ ቦታ ሁሉ ቀድሞ አይሞከርም።</string>
-    <string name="settings_whatsnew_entry_server_addresses_detail_2">አጭር የግንኙነት መቋረጥ፣ የስልክዎን መቆለፊያ መክፈት ወይም ፈጣን ቅንብሮችን ወደ ታች መሳብ ከእንግዲህ ማሳወቂያ ብልጭ አያደርግም። «እንደገና በመገናኘት ላይ» ከጥቂት ሰከንዶች በኋላ፣ «ከመስመር ውጭ» ደግሞ ከ12 ሰከንድ ገደማ በኋላ ይታያል፤ ስልክዎ አውታረ መረብ ከሌለው ግን ከ4 ሰከንድ በኋላ ይታያል።</string>
+    <string name="settings_whatsnew_entry_server_addresses_detail_2">ለአፍታ መቋረጥ፣ የእርስዎን %1$s መክፈት ወይም ፈጣን ቅንብሮችን ወደ ታች መሳብ ከእንግዲህ ባነር አያሳይም። «እንደገና በመገናኘት ላይ» ከጥቂት ሰከንዶች በኋላ ይታያል፤ «ከመስመር ውጭ» ደግሞ ከ12 ሰከንድ ገደማ በኋላ፣ ወይም የእርስዎ %1$s አውታረ መረብ ከሌለው ከ4 ሰከንድ በኋላ ይታያል።</string>
     <string name="settings_whatsnew_entry_server_addresses_example">በTailscale በተጣመረ አገልጋይ ላይ ክፍለ ጊዜ ከፍተው፣ Wi-Fiን ያጥፉና ሥራዎን ይቀጥሉ</string>
 
     <!-- 2026-11-07-01-server-voice -->
     <string name="settings_whatsnew_entry_server_voice_title">በአገልጋይዎ ቁልፎች መደወል</string>
-    <string name="settings_whatsnew_entry_server_voice_summary">የአገልጋይ ድምፅ አሁን ለሁሉም በርቷል፤ ማብሪያ የለውም። ጥሪዎች የOpenCode አገልጋይዎን ቁልፎች ሊጠቀሙ ስለሚችሉ፣ ይህ ስልክ የራሱ የOpenAI ቁልፍ አያስፈልገውም።</string>
-    <string name="settings_whatsnew_entry_server_voice_detail_1">ራስ-ሰር ምረጥ ሲበራ፣ ጥሪዎች መጀመሪያ የተገናኙበትን አገልጋይ፣ ቀጥሎ በዚህ ስልክ ያለውን የOpenAI ቁልፍዎን፣ ከዚያም ሌላ ዝግጁ የሆነ የተቀመጠ አገልጋይ ይጠቀማሉ።</string>
-    <string name="settings_whatsnew_entry_server_voice_detail_2">ይህ ስልክና አገልጋይዎ ሁለቱም የOpenAI ቁልፍ ካላቸው፣ ጥሪዎች አሁን የአገልጋዩን ይጠቀማሉ። የእርስዎን መጠቀም ለመቀጠል፣ በድምፅ አቅራቢ ውስጥ «የእርስዎ የOpenAI መለያ»ን ይክፈቱና «ለጥሪዎች ተጠቀም»ን ይንኩ።</string>
+    <string name="settings_whatsnew_entry_server_voice_summary">የአገልጋይ ድምፅ አሁን ያለ መቀየሪያ ለሁሉም በርቷል። ጥሪዎች የOpenCode አገልጋይዎን ቁልፎች መጠቀም ይችላሉ፣ ስለዚህ ይህ %1$s የራሱ OpenAI ቁልፍ አያስፈልገውም።</string>
+    <string name="settings_whatsnew_entry_server_voice_detail_1">«በራስ-ሰር ምረጥ» ሲበራ፣ ጥሪዎች መጀመሪያ ያሉበትን አገልጋይ፣ ከዚያ በዚህ %1$s ላይ ያለውን የእርስዎን OpenAI ቁልፍ፣ ከዚያም ዝግጁ የሆነ ሌላ የተቀመጠ አገልጋይ ይጠቀማሉ።</string>
+    <string name="settings_whatsnew_entry_server_voice_detail_2">ይህ %1$s እና አገልጋይዎ ሁለቱም OpenAI ቁልፍ ካላቸው፣ ጥሪዎች አሁን የአገልጋዩን ይጠቀማሉ። የእርስዎን መጠቀም ለመቀጠል፣ በ«የድምፅ አቅራቢ» ውስጥ «የእርስዎ OpenAI መለያ»ን ይክፈቱና «ለጥሪዎች ተጠቀም»ን መታ ያድርጉ።</string>
     <string name="settings_whatsnew_entry_server_voice_detail_3">የGemini ቁልፍ ባላቸው አገልጋዮች ላይ፣ Gemini Live አሁን እንደ አቅራቢ ይገኛል።</string>
     <string name="settings_whatsnew_entry_server_voice_detail_4">ጥሪ መጀመር ካልቻለ፣ ምክንያቱን ይገልጻል፣ ችግሩን የሚፈታውንም አዝራር ያሳያል።</string>
     <string name="settings_whatsnew_entry_server_voice_example">ቅንብሮች › ድምፅ ይክፈቱና የድምፅ አቅራቢን ይንኩ</string>
@@ -935,4 +909,8 @@
     <!-- 2026-11-19-01-background-scripts -->
     <string name="settings_whatsnew_entry_background_scripts_title">በበስተጀርባ ሥራ ውስጥ ስክሪፕቶች</string>
     <string name="settings_whatsnew_entry_background_scripts_summary">ወኪሉ ወደ በስተጀርባ የሚያዛውራቸው ስክሪፕቶች ከንዑስ ወኪሎችና ሼሎች ጋር ይታያሉ። የንዑስ ወኪል ምስሎች፣ ቪዲዮዎች ወይም ስክሪፕቶች እየተሠሩ እስካሉ ድረስ ወኪሉ በዝርዝሩ ይቆያል። ሁለቱንም ከዝርዝሩ ማቆም ይችላሉ።</string>
+
+    <!-- 2026-12-01-01-resonance-onboarding -->
+    <string name="settings_whatsnew_entry_resonance_onboarding_title">አዲስ የማጣመሪያ ማያዎች</string>
+    <string name="settings_whatsnew_entry_resonance_onboarding_summary">አዲስ ስልክ ማዋቀር አሁን “ከኮምፒውተርዎ ጋር አጣምር” በሚለው ይጀምራል፦ ለዴስክቶፕ መተግበሪያው ወይም ለCLI የሚሆኑ ደረጃዎች፣ ከዚያም ለጣትዎ ምላሽ በሚሰጥ መስክ ላይ ኮዱን መቃኘት፣ አገናኙን መለጠፍ ወይም አገልጋዩን በእጅ ማከል።</string>
 </resources>

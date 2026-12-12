@@ -101,10 +101,17 @@ data class AgentFileReference(
      * location for that folder on the server, so only an explicit tap, or a Markdown image
      * drawn on screen, resolves one.
      */
-    data class Target(val location: String, val relativePath: String, val absolutePath: String)
+    data class Target(
+        val location: String,
+        val relativePath: String,
+        val absolutePath: String,
+        /** Set for a file on one of the server's machines, read through the machine file endpoints. */
+        val machinePath: MachinePath? = null,
+    )
 
     fun target(directory: String?): Target? {
         if (media != null) return null
+        MachinePath.parse(path)?.let { return it.target() }
         if (isWindowsAbsolute(path) || (directory != null && isWindowsAbsolute(directory))) return windowsTarget(directory)
         var path = this.path
         if (path.startsWith("~/") || path == "~") {
@@ -209,9 +216,9 @@ data class AgentFileReference(
                 value = parsed.second
                 // `file:///C:/Users/kit/a.pdf` names a Windows path.
                 if (windowsDriveInFileURL.containsMatchIn(value)) value = value.drop(1)
-            } else if (!isWindowsAbsolute(value) && schemePrefix.containsMatchIn(value)) {
-                // A scheme, but not `SessionView.swift:42` (a dot is legal in schemes) or a Windows
-                // drive (`C:/Users/kit/a.pdf`).
+            } else if (!isWindowsAbsolute(value) && schemePrefix.containsMatchIn(value) && MachinePath.parse(value) == null) {
+                // A scheme, but not `SessionView.swift:42` (a dot is legal in schemes), a Windows
+                // drive (`C:/Users/kit/a.pdf`) or a machine path (`lnx:/home/kit/a.mp4`).
                 return null
             } else {
                 // Keep a GitHub-style `#L42` for `withLocation`; drop other fragments.

@@ -5,11 +5,13 @@ import ai.opencode.core.dependencies.TestClock
 import ai.opencode.core.sharing.shared
 import ai.opencode.core.store.TestStore
 import ai.opencode.core.testing.TestIsolationRule
+import ai.opencode.feature.composer.ComposerAutocompleteAction
 import ai.opencode.feature.composer.modelpicker.ModelDisplayNames
 import ai.opencode.feature.drawer.HomeFeature
 import ai.opencode.feature.session.SessionFeature
 import ai.opencode.feature.session.currentLevelScale
 import ai.opencode.feature.session.currentModelName
+import ai.opencode.feature.session.effectiveDirectory
 import ai.opencode.feature.session.taskIdentity
 import ai.opencode.server.CachedHomeSnapshot
 import ai.opencode.server.OpenCodeClient
@@ -46,6 +48,17 @@ class NewSessionDraftTests {
     private fun AppFeature.State.detail(update: (SessionFeature.State) -> SessionFeature.State) = copy(home = home?.detail(update))
 
     private fun detailAction(action: SessionFeature.Action) = AppFeature.Action.Home(HomeFeature.Action.detail(action))
+
+    private fun directory(state: AppFeature.State) = state.home?.sessionDetail?.effectiveDirectory ?: ""
+
+    private fun SessionFeature.State.readingCommands() =
+        copy(autocomplete = autocomplete.copy(isLoadingCommands = true, loadingCommandsDirectoryKey = effectiveDirectory ?: ""))
+
+    private fun SessionFeature.State.commandsRead() = copy(
+        autocomplete = autocomplete.copy(
+            isLoadingCommands = false, loadingCommandsDirectoryKey = null, loadedCommandsDirectoryKey = effectiveDirectory ?: "",
+        ),
+    )
 
     /**
      * Two initial drafts still differ in `taskIdentity` by `server.persistenceID`, so the new
@@ -90,7 +103,7 @@ class NewSessionDraftTests {
             )
         }
 
-        store.send(detailAction(SessionFeature.Action.Task)) { it.detail { d -> d.copy(isLoadingModels = true) } }
+        store.send(detailAction(SessionFeature.Action.Task)) { it.detail { d -> d.copy(isLoadingModels = true).readingCommands() } }
         store.receive(detailAction(SessionFeature.Action.AgentsRequested))
         store.receive(
             { it == detailAction(SessionFeature.Action.ModelsResponse(Result.success(OpenCodeModelCatalog(models = listOf(laptopModel), defaultModel = laptopModel)))) },
@@ -99,6 +112,9 @@ class NewSessionDraftTests {
             it.detail { d ->
                 d.copy(isLoadingModels = false, models = listOf(laptopModel), currentModel = laptopModel.ref, agentSelection = d.agentSelection.copy(defaultModel = laptopModel))
             }
+        }
+        store.receive(detailAction(SessionFeature.Action.Autocomplete(ComposerAutocompleteAction.CommandsLoaded(directory(store.state), emptyList())))) {
+            it.detail { d -> d.commandsRead() }
         }
         store.receive(detailAction(SessionFeature.Action.AgentsResponse(Result.success(emptyList()))))
         assertEquals(ModelDisplayNames(listOf(laptopModel)), store.state.home?.sessionDetail?.modelDisplayNamesByServer?.value?.get(laptop.persistenceID))
@@ -138,7 +154,7 @@ class NewSessionDraftTests {
         assertEquals(SessionFeature.State.TaskIdentity(serverID = studio.persistenceID, visit = 1, sessionID = null), studioIdentity)
         assertNotEquals("Both initial drafts have visit 1, but serverID distinguishes them", laptopIdentity, studioIdentity)
 
-        store.send(detailAction(SessionFeature.Action.Task)) { it.detail { d -> d.copy(isLoadingModels = true) } }
+        store.send(detailAction(SessionFeature.Action.Task)) { it.detail { d -> d.copy(isLoadingModels = true).readingCommands() } }
         store.receive(detailAction(SessionFeature.Action.AgentsRequested))
         store.receive(
             { it == detailAction(SessionFeature.Action.ModelsResponse(Result.success(OpenCodeModelCatalog(models = listOf(studioModel), defaultModel = studioModel)))) },
@@ -147,6 +163,9 @@ class NewSessionDraftTests {
             it.detail { d ->
                 d.copy(isLoadingModels = false, models = listOf(studioModel), currentModel = studioModel.ref, agentSelection = d.agentSelection.copy(defaultModel = studioModel))
             }
+        }
+        store.receive(detailAction(SessionFeature.Action.Autocomplete(ComposerAutocompleteAction.CommandsLoaded(directory(store.state), emptyList())))) {
+            it.detail { d -> d.commandsRead() }
         }
         store.receive(detailAction(SessionFeature.Action.AgentsResponse(Result.success(emptyList()))))
         assertEquals(ModelDisplayNames(listOf(studioModel)), store.state.home?.sessionDetail?.modelDisplayNamesByServer?.value?.get(studio.persistenceID))

@@ -49,7 +49,7 @@
     <string name="voice_call_history_options_description">ជម្រើសប្រវត្តិ</string>
     <string name="voice_call_history_delete_all">លុបទាំងអស់</string>
     <string name="voice_call_history_empty_title">មិនទាន់មានការហៅជាសំឡេង</string>
-    <string name="voice_call_history_empty_message">ការហៅត្រូវបានរក្សាទុកលើទូរសព្ទនេះ ដើម្បីឱ្យអ្នកអាចចាក់ស្ដាប់ឡើងវិញ។</string>
+    <string name="voice_call_history_empty_message">ការហៅត្រូវបានរក្សាទុកលើ%1$sនេះ ដើម្បីឱ្យអ្នកអាចចាក់ឡើងវិញបាន។</string>
     <string name="voice_call_history_delete_all_confirm_title">លុបការហៅជាសំឡេងទាំងអស់?</string>
 
     <!-- Call replay -->
@@ -98,6 +98,7 @@
     <string name="voice_provider_state_needs_update">ធ្វើបច្ចុប្បន្នភាព OpenCode</string>
     <string name="voice_provider_state_offline">គ្មានអ៊ីនធឺណិត</string>
     <string name="voice_provider_place_phone">ទូរសព្ទនេះ</string>
+    <string name="voice_provider_place_tablet">ថេប្លេតនេះ</string>
     <string name="voice_provider_brand_openai_account">គណនី OpenAI របស់អ្នក</string>
     <string name="voice_provider_name">%1$s លើ %2$s</string>
     <string name="voice_provider_subtitle">លើ %1$s</string>
@@ -112,6 +113,7 @@
 
     <!-- Call failure fixes and diagnosis -->
     <string name="voice_fix_set_up_on_phone">រៀបចំលើទូរសព្ទនេះ</string>
+    <string name="voice_fix_set_up_on_tablet">រៀបចំលើថេប្លេតនេះ</string>
     <string name="voice_fix_choose_provider">ជ្រើសរើសអ្នកផ្តល់សេវា</string>
     <string name="voice_fix_update_opencode">ធ្វើបច្ចុប្បន្នភាព OpenCode</string>
     <string name="voice_diagnosis_needs_update">%1$s ត្រូវការ OpenCode កំណែថ្មីជាងនេះសម្រាប់ការហៅជាសំឡេង។</string>
@@ -122,8 +124,8 @@
     <string name="voice_diagnosis_your_server_unreachable">មិនអាចភ្ជាប់ទៅម៉ាស៊ីនមេរបស់អ្នកបានទេ។</string>
     <string name="voice_diagnosis_failed">%1$s មិនអាចចាប់ផ្ដើមការហៅបានទេ។</string>
     <string name="voice_diagnosis_your_server_failed">ម៉ាស៊ីនមេរបស់អ្នកមិនអាចចាប់ផ្ដើមការហៅបានទេ។</string>
-    <string name="voice_diagnosis_key_rejected">OpenAI មិនទទួលយកសោលើទូរសព្ទនេះទេ។</string>
-    <string name="voice_diagnosis_missing_phone_key">បន្ថែមសោ API %1$s របស់អ្នក ដើម្បីហៅពីទូរសព្ទនេះ។</string>
+    <string name="voice_diagnosis_key_rejected">OpenAI មិនបានទទួលយកសោលើ%1$sនេះទេ។</string>
+    <string name="voice_diagnosis_missing_phone_key">បន្ថែមសោ API %1$s របស់អ្នក ដើម្បីហៅពី%2$sនេះ។</string>
 
     <!-- Call errors -->
     <string name="voice_error_microphone_denied">អនុញ្ញាតឱ្យប្រើមីក្រូហ្វូនក្នុងការកំណត់ ដើម្បីនិយាយជាមួយសម័យរបស់អ្នក។</string>

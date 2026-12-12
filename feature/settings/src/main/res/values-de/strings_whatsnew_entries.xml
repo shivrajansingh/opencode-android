@@ -27,7 +27,7 @@
     <string name="settings_whatsnew_entry_pair_from_anywhere_title">Von überall koppeln</string>
     <string name="settings_whatsnew_entry_pair_from_anywhere_summary">Führe opencode pair --remote auf deinem Computer aus, um dich aus jedem Netzwerk zu verbinden – ohne gemeinsames WLAN oder Tailscale.</string>
     <string name="settings_whatsnew_entry_pair_from_anywhere_detail_1">Scanne den angezeigten Code oder füge den ausgegebenen Link ein.</string>
-    <string name="settings_whatsnew_entry_pair_from_anywhere_example">Führe opencode pair --remote aus und füge dann den Server auf deinem Handy hinzu</string>
+    <string name="settings_whatsnew_entry_pair_from_anywhere_example">Führe opencode pair --remote aus und füge den Server dann auf deinem %1$s hinzu</string>
 
     <!-- 2026-10-08-04-drawer-peek -->
     <string name="settings_whatsnew_entry_drawer_peek_title">Zuletzt aktive Sitzungen</string>
@@ -65,18 +65,11 @@
     <string name="settings_whatsnew_entry_math_and_diagrams_example">Bitte um ein Flussdiagramm zum Senden einer Nachricht</string>
     <string name="settings_whatsnew_entry_math_and_diagrams_prompt">Zeichne ein Flussdiagramm zum Senden einer Nachricht</string>
 
-    <!-- 2026-10-09-04-always-notify -->
-    <string name="settings_whatsnew_entry_always_notify_title">Bei Abschluss benachrichtigen</string>
-    <string name="settings_whatsnew_entry_always_notify_summary">Du erhältst eine Benachrichtigung, wenn eine hier gestartete Sitzung fertig ist – mit einer kurzen Zusammenfassung.</string>
-    <string name="settings_whatsnew_entry_always_notify_detail_1">Aktiviere „Immer benachrichtigen“ im Sitzungsmenü, um über jede Antwort informiert zu werden – auch bei Anfragen vom Computer.</string>
-    <string name="settings_whatsnew_entry_always_notify_detail_2">Tippe auf eine Benachrichtigung, um die zugehörige Sitzung zu öffnen.</string>
-    <string name="settings_whatsnew_entry_always_notify_example">Sende eine Nachricht und sperre dann dein Handy</string>
-
     <!-- 2026-10-09-05-server-switcher -->
     <string name="settings_whatsnew_entry_server_switcher_title">Server wechseln</string>
     <string name="settings_whatsnew_entry_server_switcher_summary">Dein aktueller Server steht als Titel im Seitenmenü. Tippe darauf, um den Server zu wechseln oder einen hinzuzufügen.</string>
     <string name="settings_whatsnew_entry_server_switcher_detail_1">In den Einstellungen zeigt ein Puls die aktive Verbindung an. Neben dem Servernamen steht die Antwortzeit.</string>
-    <string name="settings_whatsnew_entry_server_switcher_detail_2">Benenne einen Server um. Der Name gilt nur auf diesem Handy.</string>
+    <string name="settings_whatsnew_entry_server_switcher_detail_2">Benenne einen Server um; nur dieses %1$s verwendet den Namen.</string>
     <string name="settings_whatsnew_entry_server_switcher_example">Öffne das Seitenmenü, tippe auf den Servernamen und füge deinen anderen Computer hinzu</string>
 
     <!-- 2026-10-10-01-share-opened-files -->
@@ -178,13 +171,6 @@
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_3">„In OpenCode fortfahren“ öffnet die Sitzung mit dem geteilten Inhalt im Nachrichtenfeld.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_4">Falls das Senden nicht klappt, sendet „Später senden“ den Inhalt beim nächsten Öffnen der App.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_example">Teile einen Screenshot mit OpenCode, gib eine Frage ein und tippe auf „Senden“</string>
-
-    <!-- 2026-10-12-08-app-icon-badge -->
-    <string name="settings_whatsnew_entry_app_icon_badge_title">Zähler am App-Symbol</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_summary">Das App-Symbol zeigt, wie viele Sitzungen ungelesen sind oder auf dich warten – dieselbe Anzahl wie unter „Nachlesen“.</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_detail_1">Stummgeschaltete Sitzungen zählen nicht mit.</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_detail_2">Dafür müssen Benachrichtigungen aktiviert sein.</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_example">Lass eine Frage in einer Sitzung unbeantwortet und wechsle zum Home-Bildschirm</string>
 
     <!-- 2026-10-12-09-drawer-keeps-keyboard -->
     <string name="settings_whatsnew_entry_drawer_keeps_keyboard_title">Tastatur gleitet mit dem Seitenmenü</string>
@@ -607,7 +593,7 @@
 
     <!-- 2026-10-23-04-voice-server-picker -->
     <string name="settings_whatsnew_entry_voice_server_picker_title">Server für Sprachanrufe wählen</string>
-    <string name="settings_whatsnew_entry_voice_server_picker_summary">Unter Einstellungen › Stimme › Sprachanbieter wählst du, über welchen gespeicherten Server deine Anrufe laufen – oder über dein eigenes OpenAI-Konto auf diesem Handy.</string>
+    <string name="settings_whatsnew_entry_voice_server_picker_summary">Wähle unter Einstellungen › Stimme › Sprachanbieter aus, über welchen gespeicherten Server deine Anrufe laufen, oder verwende dein eigenes OpenAI-Konto auf diesem %1$s.</string>
 
     <!-- 2026-10-24-01-living-orb-floats -->
     <string name="settings_whatsnew_entry_living_orb_floats_title">Lebendige Kugel schwebt überall</string>
@@ -710,10 +696,6 @@
     <string name="settings_whatsnew_entry_first_pairing_ready_session_title">Erste Sitzung startklar</string>
     <string name="settings_whatsnew_entry_first_pairing_ready_session_summary">Wenn du deinen ersten Computer koppelst, öffnet sich eine neue Sitzung im zuletzt verwendeten Projekt mit Beispielfragen. Ein Tippen bestätigt die Verbindung. Bei einer Neuinstallation ist „Was ist neu“ bereits als gelesen markiert.</string>
 
-    <!-- 2026-10-28-02-welcome-preview -->
-    <string name="settings_whatsnew_entry_welcome_preview_title">Vorschau der Begrüßung</string>
-    <string name="settings_whatsnew_entry_welcome_preview_summary">Die neue Begrüßung beim ersten Start zeigt OpenCode auf einem Laptop, gesteuert per Handy. Danach koppelst du in einem Schritt. Aktiviere „Vorschau der Begrüßung“ unter Einstellungen › Experimentell › Seitenmenü und tippe auf „Begrüßung anzeigen“. Beim Schließen kommst du zurück.</string>
-
     <!-- 2026-10-29-01-composer-text-selection -->
     <string name="settings_whatsnew_entry_composer_text_selection_title">Text in der Nachrichteneingabe auswählen</string>
     <string name="settings_whatsnew_entry_composer_text_selection_summary">Wenn du in einem Entwurf die Auswahlgriffe oder die Lupe ziehst, wird die Tastatur nicht mehr ausgeblendet und die Nachrichteneingabe bleibt an ihrem Platz.</string>
@@ -730,17 +712,9 @@
     <string name="settings_whatsnew_entry_wisp_orb_title">Die Sprachkugel ist jetzt Wisp</string>
     <string name="settings_whatsnew_entry_wisp_orb_summary">Die Anrufkugel sieht jetzt aus wie Wisp: eine Glaslinse über Punkten, die bei beiden Stimmen aufleuchten. Wisps Stimmungen zeigen Verbinden, Zuhören, Arbeiten, Sprechen und Warten auf dich an. Das ist der einzige Kugelstil; die alten Stile und Kugel-Einstellungen entfallen.</string>
 
-    <!-- 2026-10-31-01-encrypted-notification-previews -->
-    <string name="settings_whatsnew_entry_encrypted_notification_previews_title">Verschlüsselte Benachrichtigungsvorschau</string>
-    <string name="settings_whatsnew_entry_encrypted_notification_previews_summary">Mit dem aktualisierten Benachrichtigungs-Plugin und einer HTTPS-Verbindung verschlüsselt dein Server Titel und Nachricht für dieses Gerät. Lässt sich eine Vorschau nicht öffnen, steht in der Benachrichtigung nur „Neue Aktivität“.</string>
-
     <!-- 2026-10-31-02-move-session-folder-gone -->
     <string name="settings_whatsnew_entry_move_session_folder_gone_title">Sitzungen bleiben ohne Ordner erhalten</string>
     <string name="settings_whatsnew_entry_move_session_folder_gone_summary">Fehlt der Ordner einer Sitzung, etwa nach dem Entfernen eines Arbeitsbereichs, bietet die App bei einem Sendefehler an, die Sitzung in den Projektordner zu verschieben und erneut zu senden.</string>
-
-    <!-- 2026-10-31-03-notification-plugin-setup -->
-    <string name="settings_whatsnew_entry_notification_plugin_setup_title">Benachrichtigungen mit OpenCode einrichten</string>
-    <string name="settings_whatsnew_entry_notification_plugin_setup_summary">Tippe unter Einstellungen → Benachrichtigungen auf „Mit OpenCode einrichten“, um eine Anweisung zur Installation des fehlenden Benachrichtigungs-Plugins zu prüfen.</string>
 
     <!-- 2026-11-01-01-call-card-takes-over -->
     <string name="settings_whatsnew_entry_call_card_takes_over_title">Anrufkarte füllt den unteren Bereich</string>
@@ -868,14 +842,14 @@
     <string name="settings_whatsnew_entry_server_addresses_title">Stabilere Serververbindungen</string>
     <string name="settings_whatsnew_entry_server_addresses_summary">OpenCode probiert alle Adressen eines Servers gleichzeitig und nutzt die erste, die antwortet. So wird die Verbindung beim Verlassen deines Zuhauses wiederhergestellt, ohne dass du dein VPN aus- und einschalten musst.</string>
     <string name="settings_whatsnew_entry_server_addresses_detail_1">Eine Adresse, die in deinem Heimnetz funktioniert hat, wird anderswo nicht mehr grundsätzlich zuerst probiert.</string>
-    <string name="settings_whatsnew_entry_server_addresses_detail_2">Bei kurzen Unterbrechungen, beim Entsperren oder beim Herunterziehen der Schnelleinstellungen blinkt kein Banner mehr auf. „Verbindung wird wiederhergestellt“ erscheint nach wenigen Sekunden, „Offline“ nach etwa 12 – oder nach 4, wenn dein Handy kein Netz hat.</string>
+    <string name="settings_whatsnew_entry_server_addresses_detail_2">Bei einem kurzen Aussetzer, wenn du dein %1$s entsperrst oder die Schnelleinstellungen herunterziehst, blitzt kein Banner mehr auf. „Verbindung wird wiederhergestellt“ erscheint nach ein paar Sekunden und „Offline“ nach etwa 12 – oder nach 4, wenn dein %1$s kein Netzwerk hat.</string>
     <string name="settings_whatsnew_entry_server_addresses_example">Öffne eine Sitzung auf einem über Tailscale gekoppelten Server, schalte WLAN aus und arbeite weiter</string>
 
     <!-- 2026-11-07-01-server-voice -->
     <string name="settings_whatsnew_entry_server_voice_title">Anrufe mit deinen Serverschlüsseln</string>
-    <string name="settings_whatsnew_entry_server_voice_summary">Sprachanrufe über den Server sind jetzt für alle aktiv – ohne Schalter. Anrufe können die Schlüssel deines OpenCode-Servers nutzen. Dein Handy braucht also keinen eigenen OpenAI-Schlüssel.</string>
-    <string name="settings_whatsnew_entry_server_voice_detail_1">Ist „Automatisch auswählen“ aktiv, nutzen Anrufe zuerst den aktuellen Server, dann den OpenAI-Schlüssel auf deinem Handy und zuletzt einen anderen gespeicherten Server, der bereit ist.</string>
-    <string name="settings_whatsnew_entry_server_voice_detail_2">Haben sowohl dein Handy als auch dein Server einen OpenAI-Schlüssel, nutzen Anrufe jetzt den des Servers. Um weiter den Schlüssel auf deinem Handy zu nutzen, öffne „Dein OpenAI-Konto“ unter „Sprachanbieter“ und tippe auf „Für Anrufe verwenden“.</string>
+    <string name="settings_whatsnew_entry_server_voice_summary">Die Server-Sprachfunktion ist jetzt für alle ohne Schalter aktiv. Anrufe können die Schlüssel deines OpenCode-Servers nutzen, sodass dieses %1$s keinen eigenen OpenAI-Schlüssel braucht.</string>
+    <string name="settings_whatsnew_entry_server_voice_detail_1">Ist „Automatisch auswählen“ aktiviert, nutzen Anrufe zuerst den aktuellen Server, dann deinen OpenAI-Schlüssel auf diesem %1$s und schließlich einen anderen gespeicherten Server, der bereit ist.</string>
+    <string name="settings_whatsnew_entry_server_voice_detail_2">Haben sowohl dieses %1$s als auch dein Server einen OpenAI-Schlüssel, nutzen Anrufe jetzt den des Servers. Um weiterhin deinen zu nutzen, öffne „Dein OpenAI-Konto“ unter „Sprachanbieter“ und tippe auf „Für Anrufe verwenden“.</string>
     <string name="settings_whatsnew_entry_server_voice_detail_3">Auf Servern mit einem Gemini-Schlüssel ist jetzt auch Gemini Live als Anbieter verfügbar.</string>
     <string name="settings_whatsnew_entry_server_voice_detail_4">Kann ein Anruf nicht starten, siehst du den Grund und die passende Schaltfläche zur Lösung.</string>
     <string name="settings_whatsnew_entry_server_voice_example">Öffne Einstellungen › Stimme und tippe auf „Sprachanbieter“</string>
@@ -935,4 +909,8 @@
     <!-- 2026-11-19-01-background-scripts -->
     <string name="settings_whatsnew_entry_background_scripts_title">Skripte im Hintergrund</string>
     <string name="settings_whatsnew_entry_background_scripts_summary">Skripte, die der Agent in den Hintergrund verschiebt, erscheinen neben Unteragenten und Shells. Ein Unteragent bleibt aufgelistet, solange seine Bilder, Videos oder Skripte noch laufen. Beide lassen sich direkt in der Liste stoppen.</string>
+
+    <!-- 2026-12-01-01-resonance-onboarding -->
+    <string name="settings_whatsnew_entry_resonance_onboarding_title">Neue Kopplungsansichten</string>
+    <string name="settings_whatsnew_entry_resonance_onboarding_summary">Beim Einrichten eines neuen Handys siehst du jetzt zuerst „Mit deinem Computer koppeln“: Schritte für die Desktop-App oder die CLI, dann Code scannen, Link einfügen oder Server manuell hinzufügen – über einem Feld, das auf deinen Finger reagiert.</string>
 </resources>

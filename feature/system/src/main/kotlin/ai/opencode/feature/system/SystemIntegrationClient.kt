@@ -7,6 +7,7 @@ import ai.opencode.core.log.AppLog
 import ai.opencode.feature.system.intents.SystemQuickAction
 import ai.opencode.feature.system.intents.SystemSearchIndex
 import ai.opencode.feature.system.widgets.OpenCodeControls
+import ai.opencode.feature.system.widgets.home.HomeWidgetStore
 import ai.opencode.server.OpenCodeServer
 import ai.opencode.server.friendlyName
 import ai.opencode.server.model.OpenCodeProject
@@ -229,6 +230,7 @@ internal object SystemIntegrationEffects {
                 setQuickActions(context, SystemQuickAction.items(job.server, job.voiceAvailable))
             }
             is SystemIntegrationPublisher.Job.Remove -> {
+                HomeWidgetStore.update(context) { it.removeServer(job.key) }
                 var directory = SessionDirectory.load(file) ?: return
                 val wasCurrent = directory.currentServerKey == job.key
                 directory = directory.removeServer(job.key)

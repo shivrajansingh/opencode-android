@@ -8,6 +8,26 @@
     <string name="session_background_work_expanded_description">Développé</string>
     <string name="session_background_work_open_subagent_label">Ouvrir la session du sous-agent</string>
     <string name="session_background_work_show_shell_label">Afficher la sortie du shell</string>
+    <!-- Goal capsule and panel -->
+    <string name="session_goal_show_label">Afficher l’objectif</string>
+    <string name="session_goal_following">Objectif en cours</string>
+    <string name="session_goal_paused">Objectif en pause</string>
+    <string name="session_goal_reached">Objectif atteint</string>
+    <string name="session_goal_pause">Pause</string>
+    <string name="session_goal_resume">Reprendre</string>
+    <string name="session_goal_clear">Effacer</string>
+    <string name="session_goal_command_failed">Impossible de mettre à jour l’objectif</string>
+    <string name="session_btw_show_label">Afficher les questions à part</string>
+    <string name="session_btw_summary">Questions à part</string>
+    <string name="session_btw_summary_answering">Répond à une question à part</string>
+    <string name="session_btw_summary_unread">Nouvelle réponse à une question à part</string>
+    <string name="session_btw_summary_failed">Impossible de répondre à une question à part</string>
+    <string name="session_btw_show_answer">Afficher la réponse</string>
+    <string name="session_btw_answering">Réponse en cours</string>
+    <string name="session_btw_failed">Impossible de répondre à cette question</string>
+    <string name="session_btw_empty">Le modèle a répondu sans aucun texte.</string>
+    <string name="session_btw_copy">Copier la réponse</string>
+    <string name="session_btw_forget">Oublier cette question</string>
     <!-- The session's images and videos, paged in the full-screen viewer -->
     <string name="session_visual_attached_image">Image jointe</string>
     <string name="session_visual_tool_image">Image de l’outil</string>
@@ -71,9 +91,6 @@
     <string name="session_sheet_cost">Coût</string>
     <string name="session_sheet_media">Médias</string>
     <string name="session_sheet_media_value">Fichiers et liens</string>
-    <string name="session_always_notify">Toujours notifier</string>
-    <string name="session_always_notify_message_phone">Notifier ce téléphone à chaque réponse terminée, même si le message n’a pas été envoyé d’ici.</string>
-    <string name="session_always_notify_message_tablet">Notifier cette tablette à chaque réponse terminée, même si le message n’a pas été envoyé d’ici.</string>
     <string name="session_delete_session">Supprimer la session</string>
     <string name="session_rename_placeholder">Titre</string>
     <string name="session_auto_rename">Renommer automatiquement</string>
@@ -266,9 +283,6 @@
     <string name="session_sheet_fork_failed_title">Impossible de bifurquer la session</string>
     <string name="session_sheet_save_export_failed">Impossible d’enregistrer l’export</string>
     <string name="session_sheet_export_failed_title">Impossible d’exporter la session</string>
-    <string name="session_sheet_notifications_off_message">Activez d’abord les notifications dans les paramètres.</string>
-    <string name="session_sheet_always_notify_on_failed_title">Impossible d’activer « Toujours notifier »</string>
-    <string name="session_sheet_always_notify_off_failed_title">Impossible de désactiver « Toujours notifier »</string>
 
     <!-- Attachments -->
     <string name="session_attachment_files_unsupported">Le serveur ne prend pas en charge les fichiers</string>

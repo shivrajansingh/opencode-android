@@ -192,4 +192,11 @@
     <string name="media_mermaid_type_radar">ແຜນພູມເຣດາ</string>
     <string name="media_mermaid_type_treemap">ແຜນພູມຕົ້ນໄມ້</string>
     <string name="media_viewer_page_counter">%1$d / %2$d</string>
+    <string name="media_diff_added_description">ເພີ່ມ: %1$s</string>
+    <string name="media_diff_removed_description">ເອົາອອກແລ້ວ: %1$s</string>
+
+    <!-- MCP App: a view an MCP server's tool draws under its call in the transcript. %1$s is the MCP server's name -->
+    <string name="media_mcp_app_title">ແອັບ %1$s</string>
+    <string name="media_mcp_app_loading">ກຳລັງໂຫຼດແອັບ</string>
+    <string name="media_mcp_app_failed">ສະແດງແອັບ %1$s ບໍ່ໄດ້</string>
 </resources>

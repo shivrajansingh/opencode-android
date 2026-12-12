@@ -47,6 +47,12 @@
     <!-- Section headers, shortcut rows and list footer -->
     <string name="drawer_section_pinned">Fijadas</string>
     <string name="drawer_section_recents">Recientes</string>
+    <string name="drawer_section_open">Abiertas</string>
+    <string name="drawer_section_today">Hoy</string>
+    <string name="drawer_section_older">Anteriores</string>
+    <string name="drawer_show_all">Mostrar todas</string>
+    <string name="drawer_all_projects">Todos los proyectos</string>
+    <string name="drawer_new_session_in_project">Nueva sesión en %1$s</string>
     <plurals name="drawer_catch_up_session_count">
         <item quantity="one">%1$d sesión</item>
         <item quantity="many">%1$d sesiones</item>
@@ -85,6 +91,8 @@
 
     <!-- Drawer button -->
     <string name="drawer_button_open_sessions_description">Abrir sesiones</string>
+    <string name="drawer_button_hide_sidebar_description">Ocultar barra lateral</string>
+    <string name="drawer_button_show_sidebar_description">Mostrar barra lateral</string>
     <string name="drawer_button_attention_state">Una sesión necesita tu respuesta</string>
     <string name="drawer_button_unread_state">Sesiones sin leer</string>
 
@@ -133,8 +141,6 @@
     <string name="drawer_row_unsent_sending_state">Enviando</string>
 
     <!-- Errors -->
-    <string name="drawer_notifications_request_error">No se pudo solicitar el permiso. Vuelve a intentarlo.</string>
-    <string name="drawer_notifications_open_settings_error">No se pudieron abrir los ajustes. Abre los ajustes de Android y elige Notificaciones → OpenCode.</string>
     <string name="drawer_delete_session_error">No se pudo eliminar «%1$s»</string>
     <plurals name="drawer_delete_sessions_error">
         <item quantity="one">No se pudo eliminar %1$d sesión</item>
@@ -179,4 +185,9 @@
     <!-- Appearance settings transcript preview -->
     <string name="drawer_appearance_preview_user_text">Ayúdame a mejorar la pantalla de sesión. Muéstrame lo que encuentres y explica los cambios.</string>
     <string name="drawer_appearance_preview_assistant_text">Encontré el problema de diseño en `SessionView.swift`. La transcripción y el redactor comparten la altura disponible, así que el teclado es una buena prueba de estrés.</string>
+    <string name="drawer_appearance_preview_changes_heading">Lo que cambiaría</string>
+    <string name="drawer_appearance_preview_change_composer">Mantener el redactor sobre el teclado.</string>
+    <string name="drawer_appearance_preview_change_scroll">Mantener la posición de desplazamiento mientras llega el texto.</string>
+    <string name="drawer_appearance_preview_change_tools">Hacer que el **progreso de las herramientas** sea fácil de leer.</string>
+    <string name="drawer_notifications_change_error">No se pudieron cambiar las notificaciones. Vuelve a intentarlo.</string>
 </resources>

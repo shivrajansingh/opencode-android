@@ -27,7 +27,7 @@
     <string name="settings_whatsnew_entry_pair_from_anywhere_title">Emparelhar de qualquer lugar</string>
     <string name="settings_whatsnew_entry_pair_from_anywhere_summary">Execute opencode pair --remote no computador para se conectar de qualquer rede, sem precisar do mesmo Wi-Fi ou do Tailscale.</string>
     <string name="settings_whatsnew_entry_pair_from_anywhere_detail_1">Escaneie o código exibido ou cole o link gerado.</string>
-    <string name="settings_whatsnew_entry_pair_from_anywhere_example">Execute opencode pair --remote e adicione o servidor no celular</string>
+    <string name="settings_whatsnew_entry_pair_from_anywhere_example">Execute opencode pair --remote e depois adicione o servidor no seu %1$s</string>
 
     <!-- 2026-10-08-04-drawer-peek -->
     <string name="settings_whatsnew_entry_drawer_peek_title">Última atividade das sessões</string>
@@ -65,18 +65,11 @@
     <string name="settings_whatsnew_entry_math_and_diagrams_example">Peça um fluxograma de como uma mensagem é enviada</string>
     <string name="settings_whatsnew_entry_math_and_diagrams_prompt">Desenhe um fluxograma de como uma mensagem é enviada</string>
 
-    <!-- 2026-10-09-04-always-notify -->
-    <string name="settings_whatsnew_entry_always_notify_title">Notificar ao concluir</string>
-    <string name="settings_whatsnew_entry_always_notify_summary">Receba uma notificação quando uma sessão iniciada aqui terminar, com um breve resumo do que aconteceu.</string>
-    <string name="settings_whatsnew_entry_always_notify_detail_1">Ative Sempre notificar no painel da sessão para receber avisos de todas as respostas, até as iniciadas no computador.</string>
-    <string name="settings_whatsnew_entry_always_notify_detail_2">Toque em uma notificação para abrir a sessão.</string>
-    <string name="settings_whatsnew_entry_always_notify_example">Envie uma mensagem e bloqueie o celular</string>
-
     <!-- 2026-10-09-05-server-switcher -->
     <string name="settings_whatsnew_entry_server_switcher_title">Trocar de servidor</string>
     <string name="settings_whatsnew_entry_server_switcher_summary">O servidor atual aparece no título do painel lateral. Toque nele para trocar de servidor ou adicionar outro.</string>
     <string name="settings_whatsnew_entry_server_switcher_detail_1">Configurações mostra a conexão como um pulso em tempo real, com o tempo de ida e volta ao lado do nome do servidor.</string>
-    <string name="settings_whatsnew_entry_server_switcher_detail_2">Renomeie um servidor; o nome só é usado neste celular.</string>
+    <string name="settings_whatsnew_entry_server_switcher_detail_2">Renomeie um servidor; apenas este %1$s usa esse nome.</string>
     <string name="settings_whatsnew_entry_server_switcher_example">Abra o painel lateral, toque no nome do servidor e adicione seu outro computador</string>
 
     <!-- 2026-10-10-01-share-opened-files -->
@@ -178,13 +171,6 @@
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_3">Continuar no OpenCode abre a sessão com o que você compartilhou na caixa de mensagem.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_4">Se não for possível enviar, Enviar depois envia na próxima vez que você abrir o app.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_example">Compartilhe uma captura de tela com o OpenCode, digite uma pergunta e toque em Enviar</string>
-
-    <!-- 2026-10-12-08-app-icon-badge -->
-    <string name="settings_whatsnew_entry_app_icon_badge_title">Contador no ícone do app</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_summary">O ícone do app mostra quantas sessões estão não lidas ou aguardando você, a mesma contagem de Fique em dia.</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_detail_1">Sessões silenciadas não entram na contagem.</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_detail_2">As notificações precisam estar ativadas.</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_example">Deixe uma sessão aguardando uma pergunta e vá para a tela inicial</string>
 
     <!-- 2026-10-12-09-drawer-keeps-keyboard -->
     <string name="settings_whatsnew_entry_drawer_keeps_keyboard_title">O teclado desliza com o painel lateral</string>
@@ -607,7 +593,7 @@
 
     <!-- 2026-10-23-04-voice-server-picker -->
     <string name="settings_whatsnew_entry_voice_server_picker_title">Escolha um servidor de voz</string>
-    <string name="settings_whatsnew_entry_voice_server_picker_summary">Em Configurações › Voz › Provedor de voz, escolha qual servidor salvo usar nas chamadas ou use sua própria conta da OpenAI neste celular.</string>
+    <string name="settings_whatsnew_entry_voice_server_picker_summary">Em Configurações › Voz › Provedor de voz, escolha qual servidor salvo usar nas chamadas ou use sua própria conta da OpenAI neste %1$s.</string>
 
     <!-- 2026-10-24-01-living-orb-floats -->
     <string name="settings_whatsnew_entry_living_orb_floats_title">Esfera viva flutua em todas as telas</string>
@@ -710,10 +696,6 @@
     <string name="settings_whatsnew_entry_first_pairing_ready_session_title">Primeira sessão pronta</string>
     <string name="settings_whatsnew_entry_first_pairing_ready_session_summary">Ao emparelhar seu primeiro computador, uma nova sessão abre no projeto mais recente, com algumas perguntas para experimentar, e um toque confirma a conexão. Novas instalações também começam com Novidades já marcadas como lidas.</string>
 
-    <!-- 2026-10-28-02-welcome-preview -->
-    <string name="settings_whatsnew_entry_welcome_preview_title">Prévia das boas-vindas</string>
-    <string name="settings_whatsnew_entry_welcome_preview_summary">As novas boas-vindas mostram o OpenCode trabalhando em um notebook enquanto um celular o orienta, e depois fazem o emparelhamento em uma etapa. Ative Prévia das boas-vindas em Configurações › Experimental › Painel lateral e toque em Mostrar boas-vindas para ver; ao fechar, você volta à tela anterior.</string>
-
     <!-- 2026-10-29-01-composer-text-selection -->
     <string name="settings_whatsnew_entry_composer_text_selection_title">Selecione texto no editor de mensagens</string>
     <string name="settings_whatsnew_entry_composer_text_selection_summary">Arrastar as alças de seleção ou a lupa em um rascunho não esconde mais o teclado nem move o editor de mensagens para cima ou para baixo.</string>
@@ -730,17 +712,9 @@
     <string name="settings_whatsnew_entry_wisp_orb_title">A esfera de voz agora é Wisp</string>
     <string name="settings_whatsnew_entry_wisp_orb_summary">A esfera da chamada agora tem o visual do Wisp: uma lente de vidro sobre pontos que se iluminam com as duas vozes, com estados para conectar, ouvir, trabalhar, falar e esperar por você. É o único estilo de esfera, então os estilos antigos e as configurações de Esfera foram removidos.</string>
 
-    <!-- 2026-10-31-01-encrypted-notification-previews -->
-    <string name="settings_whatsnew_entry_encrypted_notification_previews_title">Prévias de notificação criptografadas</string>
-    <string name="settings_whatsnew_entry_encrypted_notification_previews_summary">Com o plug-in de notificações atualizado e uma conexão HTTPS, seu servidor criptografa o título e a mensagem para este dispositivo. Se não for possível abrir a prévia, a notificação diz apenas “Nova atividade”.</string>
-
     <!-- 2026-10-31-02-move-session-folder-gone -->
     <string name="settings_whatsnew_entry_move_session_folder_gone_title">Sessões continuam sem a pasta</string>
     <string name="settings_whatsnew_entry_move_session_folder_gone_summary">Quando a pasta de uma sessão não existe mais, como um espaço de trabalho removido, uma falha no envio oferece mover a sessão para a pasta do projeto e tentar enviar de novo.</string>
-
-    <!-- 2026-10-31-03-notification-plugin-setup -->
-    <string name="settings_whatsnew_entry_notification_plugin_setup_title">Configure notificações com o OpenCode</string>
-    <string name="settings_whatsnew_entry_notification_plugin_setup_summary">Em Configurações → Notificações, toque em Configurar com o OpenCode para revisar uma instrução que instala o plug-in de notificações ausente.</string>
 
     <!-- 2026-11-01-01-call-card-takes-over -->
     <string name="settings_whatsnew_entry_call_card_takes_over_title">Cartão da chamada ocupa a parte inferior</string>
@@ -868,14 +842,14 @@
     <string name="settings_whatsnew_entry_server_addresses_title">Conexões mais estáveis</string>
     <string name="settings_whatsnew_entry_server_addresses_summary">O OpenCode testa todos os endereços do servidor ao mesmo tempo e usa o primeiro que responder. Assim, ele se reconecta quando você sai de casa, sem precisar desligar e ligar a VPN.</string>
     <string name="settings_whatsnew_entry_server_addresses_detail_1">Um endereço que funcionou na sua rede de casa não é mais testado primeiro em todas as outras redes.</string>
-    <string name="settings_whatsnew_entry_server_addresses_detail_2">Uma queda breve, desbloquear o celular ou abrir as configurações rápidas não faz mais um aviso piscar. Reconectando aparece após alguns segundos, e Sem conexão após cerca de 12, ou 4 se o celular estiver sem rede.</string>
+    <string name="settings_whatsnew_entry_server_addresses_detail_2">Uma queda rápida, desbloquear seu %1$s ou puxar as Configurações rápidas não mostra mais um banner por um instante. Reconectando aparece após alguns segundos, e Sem conexão após cerca de 12, ou 4 quando seu %1$s está sem rede.</string>
     <string name="settings_whatsnew_entry_server_addresses_example">Com uma sessão aberta em um servidor emparelhado pelo Tailscale, desligue o Wi-Fi e continue trabalhando</string>
 
     <!-- 2026-11-07-01-server-voice -->
     <string name="settings_whatsnew_entry_server_voice_title">Chamadas com chaves do servidor</string>
-    <string name="settings_whatsnew_entry_server_voice_summary">Voz pelo servidor agora está ativo para todos, sem opção de ativação. As chamadas podem usar as chaves do seu servidor OpenCode, sem precisar de uma chave da OpenAI neste celular.</string>
-    <string name="settings_whatsnew_entry_server_voice_detail_1">Com Escolher automaticamente ativado, as chamadas usam o servidor atual, depois sua chave da OpenAI neste celular e, por fim, outro servidor salvo que esteja pronto.</string>
-    <string name="settings_whatsnew_entry_server_voice_detail_2">Se o celular e o servidor tiverem uma chave da OpenAI, as chamadas agora usam a do servidor. Para continuar usando a sua, abra Sua conta OpenAI em Provedor de voz e toque em Usar para chamadas.</string>
+    <string name="settings_whatsnew_entry_server_voice_summary">Voz do servidor agora está ativada para todos, sem interruptor. As chamadas podem usar as chaves do seu servidor OpenCode, então este %1$s não precisa de uma chave própria da OpenAI.</string>
+    <string name="settings_whatsnew_entry_server_voice_detail_1">Com Escolher automaticamente ativado, as chamadas usam o servidor em que você está, depois sua chave da OpenAI neste %1$s e, por fim, outro servidor salvo que esteja pronto.</string>
+    <string name="settings_whatsnew_entry_server_voice_detail_2">Se este %1$s e seu servidor tiverem uma chave da OpenAI, as chamadas agora usam a do servidor. Para continuar usando a sua, abra Sua conta da OpenAI em Provedor de voz e toque em Usar nas chamadas.</string>
     <string name="settings_whatsnew_entry_server_voice_detail_3">Gemini Live agora também é um provedor, em servidores com uma chave do Gemini.</string>
     <string name="settings_whatsnew_entry_server_voice_detail_4">Se uma chamada não puder iniciar, o app explica o motivo e mostra o botão para resolver.</string>
     <string name="settings_whatsnew_entry_server_voice_example">Abra Configurações › Voz e toque em Provedor de voz</string>
@@ -935,4 +909,8 @@
     <!-- 2026-11-19-01-background-scripts -->
     <string name="settings_whatsnew_entry_background_scripts_title">Scripts em segundo plano</string>
     <string name="settings_whatsnew_entry_background_scripts_summary">Os scripts que o agente move para segundo plano aparecem ao lado de subagentes e shells. Um subagente continua na lista enquanto suas imagens, vídeos ou scripts estiverem em execução. Você pode parar qualquer um deles pela lista.</string>
+
+    <!-- 2026-12-01-01-resonance-onboarding -->
+    <string name="settings_whatsnew_entry_resonance_onboarding_title">Novas telas de emparelhamento</string>
+    <string name="settings_whatsnew_entry_resonance_onboarding_summary">Configurar um novo celular agora começa com Emparelhar com seu computador: etapas para o app desktop ou a CLI, depois escaneie o código, cole o link ou adicione o servidor manualmente, sobre um campo que responde ao seu dedo.</string>
 </resources>

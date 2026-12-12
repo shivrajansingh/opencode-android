@@ -1,54 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Onboarding: Welcome -->
-    <string name="settings_onboarding_get_started">Սկսել</string>
-    <string name="settings_onboarding_scan_pairing_code">Սկանավորել զուգակցման կոդը</string>
-    <string name="settings_onboarding_other_ways_title">Կապվելու այլ եղանակներ</string>
-    <string name="settings_onboarding_other_ways_terminal_header">Գործարկեք սա տերմինալում</string>
-    <string name="settings_onboarding_other_ways_terminal_footer">Ցույց է տալիս սկանավորվող կոդ կամ տեղադրվող հղում և աշխատում է ցանկացած ցանցից։</string>
-    <string name="settings_onboarding_other_ways_paste_link">Տեղադրել զուգակցման հղումը</string>
-    <string name="settings_onboarding_other_ways_enter_address">Մուտքագրել սերվերի հասցեն</string>
-    <string name="settings_onboarding_other_ways_install_header">Դեռ չունե՞ք OpenCode</string>
-    <string name="settings_onboarding_other_ways_install">Տեղադրման այլ եղանակներ</string>
-    <string name="settings_onboarding_command_copy_description">Պատճենել %1$s</string>
-
-    <!-- Onboarding: Welcome scene accessibility labels -->
-    <string name="settings_onboarding_scene_pairing_description">OpenCode-ի զուգակցման կոդը նոթբուքում և այն սկանավորող հեռախոսի տեսախցիկը</string>
-    <string name="settings_onboarding_scene_story_description">Մարդը հեռախոսով թելադրում է առաջադրանք, OpenCode-ը կատարում է այն նոթբուքում և էկրանակադր անում, որն ուղարկվում է հեռախոսին</string>
-
-    <!-- Onboarding: Welcome scene, mock website -->
-    <string name="settings_onboarding_site_docs">Փաստաթղթեր</string>
-    <string name="settings_onboarding_site_headline">Բաց կոդով\nԱԲ ծրագրավորման գործակալ։</string>
-    <string name="settings_onboarding_site_subhead">Claude, GPT և Gemini՝ տերմինալում, համակարգչում կամ հեռախոսում։</string>
-    <string name="settings_onboarding_site_platforms">macOS և Linux</string>
-    <string name="settings_onboarding_site_download_android">Ներբեռնել Android-ի համար</string>
-    <string name="settings_onboarding_site_couch_ready">հենց բազմոցից →</string>
-
-    <!-- Onboarding: Welcome scene, mock desktop app -->
-    <string name="settings_onboarding_desktop_new_session">Նոր նիստ</string>
-    <string name="settings_onboarding_tool_exploring">Ուսումնասիրում</string>
-    <string name="settings_onboarding_tool_explored">Ուսումնասիրված</string>
-    <string name="settings_onboarding_tool_explored_counts">1 ընթերցում, 1 որոնում</string>
-    <string name="settings_onboarding_tool_browser">Բրաուզեր</string>
-    <string name="settings_onboarding_tool_edit">Խմբագրել</string>
-    <string name="settings_onboarding_tool_screenshot">Էկրանակադր</string>
-    <string name="settings_onboarding_tool_running_commands">Հրամանների գործարկում</string>
-    <string name="settings_onboarding_desktop_composer_placeholder">Հարցրեք ինչ ուզում եք, /՝ հրամանների, @՝ համատեքստի համար…</string>
-    <string name="settings_onboarding_desktop_composer_follow_up_placeholder">Ավելացրեք շարունակություն, /՝ հրամանների, @՝ համատեքստի համար…</string>
-    <string name="settings_onboarding_desktop_back_to_app">Վերադառնալ հավելված</string>
-    <string name="settings_onboarding_desktop_pairing_title">Զուգակցվում է</string>
-    <string name="settings_onboarding_desktop_pairing_subtitle">Այլ սարք կապեք այս համակարգչի OpenCode սերվերին։</string>
-    <string name="settings_onboarding_desktop_pair_device">Զուգակցել սարք</string>
-    <string name="settings_onboarding_desktop_pair_device_message">Սկանավորեք կոդը մեկ այլ սարքի OpenCode հավելվածով կամ պատճենեք հղումը։</string>
-    <string name="settings_onboarding_desktop_copy_link">Պատճենել հղումը</string>
-    <string name="settings_onboarding_desktop_pair_expires">Ուժի մեջ է ևս 4:52 · Նոր կոդ</string>
-
-    <!-- Onboarding: Welcome scene, mock phone app -->
-    <string name="settings_onboarding_phone_new_session">Նոր նիստ</string>
-    <string name="settings_onboarding_phone_tool_explored_read_search">Ուսումնասիրված՝ 1 ընթերցում, 1 որոնում</string>
-    <string name="settings_onboarding_phone_tool_explored_read">Ուսումնասիրված՝ 1 ընթերցում</string>
-    <string name="settings_onboarding_phone_message_placeholder">Հաղորդագրություն</string>
-
     <!-- What’s New -->
     <string name="settings_whatsnew_developer_updates">Մշակողի թարմացումներ</string>
     <string name="settings_whatsnew_smaller_changes">Փոքր փոփոխություններ</string>
@@ -56,28 +7,6 @@
     <string name="settings_whatsnew_options_description">«Ի՞նչ նորություն կա» բաժնի ընտրանքները</string>
     <string name="settings_whatsnew_show_in_drawer">Ցույց տալ կողային վահանակում</string>
     <string name="settings_whatsnew_new_state">Նոր</string>
-
-    <!-- Onboarding: WelcomeCopy -->
-    <string name="settings_onboarding_headline">OpenCode՝\nամենուր։</string>
-    <string name="settings_onboarding_headline_spoken">OpenCode՝ ամենուր։</string>
-    <string name="settings_onboarding_subhead">Սկսեք առաջադրանքներ, պատասխանեք հարցերին և վերանայեք փոփոխությունները՝ համակարգչից հեռու։</string>
-    <string name="settings_onboarding_instruction">Համակարգչում բացեք OpenCode-ը և անցեք Կարգավորումներ → Զուգակցվում է։</string>
-
-    <!-- Onboarding: WelcomeStory, the mock conversation (the reply's backticks mark code) -->
-    <string name="settings_onboarding_story_prompt">Ավելացրու Android-ի ներբեռնման կոճակ և ցույց տուր</string>
-    <string name="settings_onboarding_story_ship_it">Թողարկիր</string>
-    <string name="settings_onboarding_story_reply">Պատրաստ է․ գլխավոր էջի `Hero.tsx` ֆայլում ավելացվել է «Ներբեռնել Android-ի համար» կոճակը։</string>
-    <string name="settings_onboarding_story_title">Ներբեռնել Android-ի համար</string>
-
-    <!-- Onboarding: Welcome scene, mock desktop settings sidebar -->
-    <string name="settings_onboarding_desktop_nav_preferences">Նախընտրություններ</string>
-    <string name="settings_onboarding_desktop_nav_appearance">Արտաքին տեսք</string>
-    <string name="settings_onboarding_desktop_nav_notifications">Ծանուցումներ</string>
-    <string name="settings_onboarding_desktop_nav_shortcuts">Դյուրանցումներ</string>
-    <string name="settings_onboarding_desktop_nav_projects">Նախագծեր</string>
-    <string name="settings_onboarding_desktop_nav_worktrees">Աշխատանքային տարածքներ</string>
-    <string name="settings_onboarding_desktop_nav_providers">Մատակարարներ</string>
-    <string name="settings_onboarding_desktop_nav_models">Մոդելներ</string>
 
     <!-- What’s New: WhatsNewActions -->
     <string name="settings_whatsnew_action_new_session">Նոր նիստ</string>
@@ -89,4 +18,57 @@
     <string name="settings_whatsnew_action_manage_servers">Կառավարել սերվերները</string>
     <string name="settings_whatsnew_action_open_page">Բացել %1$s</string>
     <string name="settings_whatsnew_page_servers">Սերվերներ</string>
+    <string name="settings_resonance_clipboard_empty">Ձեր սեղմատախտակը դատարկ է</string>
+    <string name="settings_resonance_link_problem">Մուտքագրեք զուգակցման ամբողջական հղումը Կարգավորումներ → Զուգակցում բաժնից կամ opencode pair --remote հրամանից։</string>
+    <string name="settings_resonance_title">Զուգակցել ձեր համակարգչի հետ</string>
+    <string name="settings_resonance_mode_label">Որտեղ է աշխատում OpenCode-ը</string>
+    <string name="settings_resonance_mode_desktop">Դեսքթոփ</string>
+    <string name="settings_resonance_mode_cli">CLI</string>
+    <string name="settings_resonance_desktop_step_open">Բացեք **OpenCode**-ը ձեր համակարգչում</string>
+    <string name="settings_resonance_desktop_step_settings">Անցեք **Կարգավորումներ → Զուգակցում**</string>
+    <string name="settings_resonance_desktop_step_pair">Սեղմեք **Զուգակցել սարք**</string>
+    <string name="settings_resonance_cli_step_run">Գործարկեք ձեր տերմինալում</string>
+    <string name="settings_resonance_cli_step_scan">Սկանավորեք արտածված QR կոդը</string>
+    <string name="settings_resonance_step">%1$d, %2$s</string>
+    <string name="settings_resonance_copy_command">Պատճենել %1$s</string>
+    <string name="settings_resonance_scan_code">Սկանավորել կոդը</string>
+    <string name="settings_resonance_add_manually">Ավելացնել սերվեր ձեռքով</string>
+    <string name="settings_resonance_scan_hint">Ուղղեք դեպի համակարգչի կոդը</string>
+    <string name="settings_resonance_paste_link">Տեղադրել հղումը</string>
+    <string name="settings_resonance_no_camera_title">Տեսախցիկը հասանելի չէ</string>
+    <string name="settings_resonance_camera_off_title">Տեսախցիկի հասանելիությունն անջատված է</string>
+    <string name="settings_resonance_camera_off_message">Կարգավորումներում թույլատրեք տեսախցիկի հասանելիությունը՝ զուգակցման կոդը սկանավորելու համար, կամ փոխարենը տեղադրեք հղումը։</string>
+    <string name="settings_resonance_no_camera_message">Պատճենեք ձեր համակարգչում `opencode pair --remote` հրամանի արտածած հղումը, ապա տեղադրեք այստեղ։</string>
+    <string name="settings_resonance_pairing">Զուգակցվում է…</string>
+    <string name="settings_resonance_connected">Կապվել է\n%1$s-ի հետ</string>
+    <string name="settings_resonance_failure_title">Չհաջողվեց զուգակցել</string>
+    <string name="settings_resonance_copy_error_report">Պատճենել սխալի զեկույցը</string>
+    <string name="settings_resonance_add_server">Ավելացնել սերվեր</string>
+    <string name="settings_resonance_link_header">Զուգակցման հղում</string>
+    <string name="settings_resonance_link_hint">Պատճենեք Դեսքթոփի **Կարգավորումներ → Զուգակցում** բաժնից կամ գործարկեք `opencode pair --remote`։</string>
+    <string name="settings_resonance_name_header">Սերվերի անունը (ըստ ցանկության)</string>
+    <string name="settings_resonance_name_label">Սերվերի անունը</string>
+    <string name="settings_resonance_paste">Տեղադրել</string>
+    <string name="settings_resonance_pasted">Տեղադրվեց</string>
+    <string name="settings_resonance_connect">Կապվել</string>
+    <string name="settings_resonance_address_header">Սերվերի հասցեն</string>
+    <string name="settings_resonance_password_header">Գաղտնաբառ (ըստ ցանկության)</string>
+    <string name="settings_resonance_hide_password">Թաքցնել գաղտնաբառը</string>
+    <string name="settings_resonance_show_password">Ցույց տալ գաղտնաբառը</string>
+    <string name="settings_resonance_password_hint">Այն տեսնելու համար սերվերի համակարգչում գործարկեք `opencode service get password`։</string>
+    <string name="settings_resonance_address_problem">Մուտքագրեք սերվերի վավեր HTTP կամ HTTPS հասցե։</string>
+    <string name="settings_resonance_no_link_prompt">Զուգակցման հղում չկա՞</string>
+    <string name="settings_resonance_enter_address">Մուտքագրել սերվերի հասցեն</string>
+    <string name="settings_resonance_have_link_prompt">Զուգակցման հղում ունե՞ք</string>
+    <string name="settings_resonance_use_link">Օգտագործել զուգակցման հղում</string>
+    <string name="settings_resonance_username_header">Օգտանուն</string>
+    <string name="settings_resonance_headers_header">Վերնագրեր</string>
+    <string name="settings_resonance_header_name">Անուն</string>
+    <string name="settings_resonance_header_name_description">Վերնագիր %1$d-ի անունը</string>
+    <string name="settings_resonance_header_value">Արժեք</string>
+    <string name="settings_resonance_header_value_description">Վերնագիր %1$d-ի արժեքը</string>
+    <string name="settings_resonance_header_remove_description">Հեռացնել վերնագիր %1$d-ը</string>
+    <string name="settings_resonance_header_add">Ավելացնել վերնագիր</string>
+    <string name="settings_resonance_headers_detail">Ուղարկվում են ամեն հարցման հետ՝ սերվերի առջև գործող միջնորդի համար, օրինակ՝ Cloudflare Access։</string>
+    <string name="settings_resonance_pair">Զուգակցել</string>
 </resources>

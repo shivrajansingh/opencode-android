@@ -100,6 +100,7 @@
 
     <!-- Message menus -->
     <string name="transcript_message_select">選択</string>
+    <string name="transcript_goal_label">目標</string>
     <string name="transcript_pending_send_now">今すぐ送信</string>
     <string name="transcript_pending_move_to_queue">キューに移動</string>
     <string name="transcript_message_revert_to_here">この時点までリセット</string>
@@ -130,6 +131,11 @@
     <string name="transcript_tool_search">%1$sを検索</string>
     <string name="transcript_tool_search_quoted">「%1$s」を検索</string>
     <string name="transcript_tool_group_updates">更新</string>
+    <string name="transcript_thought">思考</string>
+    <string name="transcript_thinking">思考中</string>
+    <plurals name="transcript_thought_count">
+        <item quantity="other">%1$d件の思考</item>
+    </plurals>
     <plurals name="transcript_tool_group_used">
         <item quantity="other">%1$d個のツールを使用</item>
     </plurals>

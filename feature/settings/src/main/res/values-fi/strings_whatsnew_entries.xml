@@ -27,7 +27,7 @@
     <string name="settings_whatsnew_entry_pair_from_anywhere_title">Muodosta laitepari mistä vain</string>
     <string name="settings_whatsnew_entry_pair_from_anywhere_summary">Suorita tietokoneella opencode pair --remote, niin voit yhdistää mistä tahansa verkosta ilman yhteistä Wi-Fi-verkkoa tai Tailscalea.</string>
     <string name="settings_whatsnew_entry_pair_from_anywhere_detail_1">Skannaa komennon näyttämä koodi tai liitä sen tulostama linkki.</string>
-    <string name="settings_whatsnew_entry_pair_from_anywhere_example">Suorita opencode pair --remote ja lisää sitten palvelin puhelimessa</string>
+    <string name="settings_whatsnew_entry_pair_from_anywhere_example">Suorita opencode pair --remote ja lisää sitten palvelin laitteellesi (%1$s)</string>
 
     <!-- 2026-10-08-04-drawer-peek -->
     <string name="settings_whatsnew_entry_drawer_peek_title">Istuntojen viimeisin toiminta</string>
@@ -65,18 +65,11 @@
     <string name="settings_whatsnew_entry_math_and_diagrams_example">Pyydä vuokaavio viestin lähettämisestä</string>
     <string name="settings_whatsnew_entry_math_and_diagrams_prompt">Piirrä vuokaavio viestin lähettämisestä</string>
 
-    <!-- 2026-10-09-04-always-notify -->
-    <string name="settings_whatsnew_entry_always_notify_title">Ilmoita valmistumisesta</string>
-    <string name="settings_whatsnew_entry_always_notify_summary">Saat ilmoituksen, kun täällä aloittamasi istunto valmistuu, sekä lyhyen yhteenvedon tapahtuneesta.</string>
-    <string name="settings_whatsnew_entry_always_notify_detail_1">Ota istunnon valikosta käyttöön Ilmoita aina, niin saat ilmoituksen jokaisesta vastauksesta, myös tietokoneella aloitetuista.</string>
-    <string name="settings_whatsnew_entry_always_notify_detail_2">Avaa istunto napauttamalla sen ilmoitusta.</string>
-    <string name="settings_whatsnew_entry_always_notify_example">Lähetä viesti ja lukitse sitten puhelin</string>
-
     <!-- 2026-10-09-05-server-switcher -->
     <string name="settings_whatsnew_entry_server_switcher_title">Vaihda palvelinta</string>
     <string name="settings_whatsnew_entry_server_switcher_summary">Nykyinen palvelin näkyy sivuvalikon otsikkona. Napauta sitä vaihtaaksesi palvelinta tai lisätäksesi uuden.</string>
     <string name="settings_whatsnew_entry_server_switcher_detail_1">Asetuksissa yhteys näkyy sykkivänä ilmaisimena ja edestakainen viive palvelimen nimen vieressä.</string>
-    <string name="settings_whatsnew_entry_server_switcher_detail_2">Voit nimetä palvelimen uudelleen. Nimi on käytössä vain tässä puhelimessa.</string>
+    <string name="settings_whatsnew_entry_server_switcher_detail_2">Nimeä palvelin uudelleen; vain tämä %1$s käyttää nimeä.</string>
     <string name="settings_whatsnew_entry_server_switcher_example">Avaa sivuvalikko, napauta palvelimen nimeä ja lisää toinen tietokoneesi</string>
 
     <!-- 2026-10-10-01-share-opened-files -->
@@ -178,13 +171,6 @@
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_3">Jatka OpenCodessa avaa istunnon ja tuo jakamasi sisällön viestikenttään.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_4">Jos lähetys ei onnistu, Lähetä myöhemmin lähettää sisällön, kun seuraavan kerran avaat sovelluksen.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_example">Jaa kuvakaappaus OpenCodeen, kirjoita kysymys ja napauta Lähetä</string>
-
-    <!-- 2026-10-12-08-app-icon-badge -->
-    <string name="settings_whatsnew_entry_app_icon_badge_title">Merkki sovelluskuvakkeessa</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_summary">Sovelluskuvake näyttää lukemattomien tai sinua odottavien istuntojen määrän, kuten Käy läpi -näkymä.</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_detail_1">Mykistettyjä istuntoja ei lasketa mukaan.</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_detail_2">Ilmoitusten on oltava käytössä.</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_example">Jätä istunto odottamaan vastausta kysymykseen ja siirry aloitusnäyttöön</string>
 
     <!-- 2026-10-12-09-drawer-keeps-keyboard -->
     <string name="settings_whatsnew_entry_drawer_keeps_keyboard_title">Näppäimistö liukuu sivuvalikon mukana</string>
@@ -607,7 +593,7 @@
 
     <!-- 2026-10-23-04-voice-server-picker -->
     <string name="settings_whatsnew_entry_voice_server_picker_title">Valitse äänipalvelin</string>
-    <string name="settings_whatsnew_entry_voice_server_picker_summary">Valitse kohdassa Asetukset › Ääni › Äänen palveluntarjoaja, mitä tallennettua palvelinta puhelut käyttävät, tai käytä puhelimessa omaa OpenAI-tiliäsi.</string>
+    <string name="settings_whatsnew_entry_voice_server_picker_summary">Valitse kohdassa Asetukset › Ääni › Äänipalveluntarjoaja, minkä tallennetun palvelimen kautta puhelusi kulkevat, tai käytä omaa OpenAI-tiliäsi tällä laitteella (%1$s).</string>
 
     <!-- 2026-10-24-01-living-orb-floats -->
     <string name="settings_whatsnew_entry_living_orb_floats_title">Elävä pallo kelluu kaikkialla</string>
@@ -710,10 +696,6 @@
     <string name="settings_whatsnew_entry_first_pairing_ready_session_title">Ensimmäinen istunto valmiina</string>
     <string name="settings_whatsnew_entry_first_pairing_ready_session_summary">Ensimmäisen tietokoneen pariliitos avaa nyt uuden istunnon sen viimeisimpään projektiin ja tarjoaa muutaman kokeiltavan kysymyksen. Napautus vahvistaa yhteyden. Uudessa asennuksessa myös Uutta on valmiiksi merkitty luetuksi.</string>
 
-    <!-- 2026-10-28-02-welcome-preview -->
-    <string name="settings_whatsnew_entry_welcome_preview_title">Aloitusnäkymän esikatselu</string>
-    <string name="settings_whatsnew_entry_welcome_preview_summary">Uusi aloitusnäkymä näyttää OpenCoden työskentelemässä kannettavalla puhelimen ohjaamana ja muodostaa sitten laiteparin yhdellä vaiheella. Ota Aloitusnäkymän esikatselu käyttöön kohdassa Asetukset › Kokeellinen › Sivuvalikko ja napauta Näytä aloitusnäkymä. Sulkeminen palauttaa sinut takaisin.</string>
-
     <!-- 2026-10-29-01-composer-text-selection -->
     <string name="settings_whatsnew_entry_composer_text_selection_title">Tekstin valinta viestikentässä</string>
     <string name="settings_whatsnew_entry_composer_text_selection_summary">Valintakahvojen tai suurennuslasin vetäminen luonnoksessa ei enää piilota näppäimistöä eikä siirrä viestikenttää ylös tai alas.</string>
@@ -730,17 +712,9 @@
     <string name="settings_whatsnew_entry_wisp_orb_title">Puhelupallo on nyt Wisp</string>
     <string name="settings_whatsnew_entry_wisp_orb_summary">Puhelupallolla on nyt Wispin ilme: lasilinssin alla hehkuvat pisteet reagoivat molempien ääniin. Wispin eri tilat näyttävät yhdistämisen, kuuntelun, työskentelyn, puhumisen ja vastauksesi odottamisen. Tämä on ainoa pallotyyli, joten vanhat tyylit ja Pallo-asetukset on poistettu.</string>
 
-    <!-- 2026-10-31-01-encrypted-notification-previews -->
-    <string name="settings_whatsnew_entry_encrypted_notification_previews_title">Salatut ilmoitusten esikatselut</string>
-    <string name="settings_whatsnew_entry_encrypted_notification_previews_summary">Päivitetty ilmoituslaajennus ja HTTPS-yhteys saavat palvelimen salaamaan otsikon ja viestin tälle laitteelle. Jos esikatselua ei voi avata, ilmoituksessa lukee vain ”Uutta toimintaa”.</string>
-
     <!-- 2026-10-31-02-move-session-folder-gone -->
     <string name="settings_whatsnew_entry_move_session_folder_gone_title">Istunnot säilyvät ilman kansiotaan</string>
     <string name="settings_whatsnew_entry_move_session_folder_gone_summary">Jos istunnon kansio puuttuu esimerkiksi työtilan poiston takia, epäonnistunut lähetys tarjoaa istunnon siirtoa projektin kansioon ja yrittää lähettää uudelleen.</string>
-
-    <!-- 2026-10-31-03-notification-plugin-setup -->
-    <string name="settings_whatsnew_entry_notification_plugin_setup_title">Ota ilmoitukset käyttöön OpenCodella</string>
-    <string name="settings_whatsnew_entry_notification_plugin_setup_summary">Napauta kohdassa Asetukset → Ilmoitukset painiketta Ota käyttöön OpenCodella. Voit tarkistaa kehotteen, joka asentaa puuttuvan ilmoituslaajennuksen.</string>
 
     <!-- 2026-11-01-01-call-card-takes-over -->
     <string name="settings_whatsnew_entry_call_card_takes_over_title">Puhelukortti täyttää alareunan</string>
@@ -868,14 +842,14 @@
     <string name="settings_whatsnew_entry_server_addresses_title">Vakaammat palvelinyhteydet</string>
     <string name="settings_whatsnew_entry_server_addresses_summary">OpenCode kokeilee palvelimen kaikkia osoitteita yhtä aikaa ja käyttää ensimmäisenä vastaavaa. Yhteys palautuu kotoa lähtiessä ilman VPN:n sammuttamista ja käynnistämistä.</string>
     <string name="settings_whatsnew_entry_server_addresses_detail_1">Kotiverkossa toiminutta osoitetta ei enää kokeilla ensimmäisenä kaikkialla muualla.</string>
-    <string name="settings_whatsnew_entry_server_addresses_detail_2">Lyhyt katkos, puhelimen lukituksen avaaminen tai pika-asetusten avaaminen ei enää väläytä ilmoitusta. Yhdistetään uudelleen näkyy muutaman sekunnin kuluttua ja Ei yhteyttä noin 12 sekunnin kuluttua, tai 4 sekunnin, jos puhelimella ei ole verkkoa.</string>
+    <string name="settings_whatsnew_entry_server_addresses_detail_2">Banneri ei enää välähdä lyhyestä katkoksesta eikä silloin, kun %1$s avataan lukituksesta tai Pika-asetukset vedetään alas. Yhdistetään uudelleen näkyy muutaman sekunnin kuluttua ja Ei yhteyttä noin 12 sekunnin kuluttua – tai 4 sekunnin, kun %1$s ei ole verkossa.</string>
     <string name="settings_whatsnew_entry_server_addresses_example">Avaa istunto Tailscalen kautta paritetulla palvelimella, poista Wi-Fi käytöstä ja jatka työskentelyä</string>
 
     <!-- 2026-11-07-01-server-voice -->
     <string name="settings_whatsnew_entry_server_voice_title">Puhelut palvelimesi avaimilla</string>
-    <string name="settings_whatsnew_entry_server_voice_summary">Palvelimen äänitoiminto on nyt kaikkien käytössä ilman kytkintä. Puhelut voivat käyttää OpenCode-palvelimesi avaimia, joten puhelin ei tarvitse omaa OpenAI-avainta.</string>
-    <string name="settings_whatsnew_entry_server_voice_detail_1">Kun Valitse automaattisesti on käytössä, puhelut käyttävät ensin nykyistä palvelinta, sitten puhelimen OpenAI-avainta ja lopuksi toista tallennettua, käyttövalmista palvelinta.</string>
-    <string name="settings_whatsnew_entry_server_voice_detail_2">Jos sekä puhelimella että palvelimella on OpenAI-avain, puhelut käyttävät nyt palvelimen avainta. Jos haluat käyttää omaasi, avaa Äänipalveluntarjoaja-kohdasta Oma OpenAI-tili ja napauta Käytä puheluihin.</string>
+    <string name="settings_whatsnew_entry_server_voice_summary">Palvelimen ääni on nyt käytössä kaikilla ilman kytkintä. Puhelut voivat käyttää OpenCode-palvelimesi avaimia, joten tämä %1$s ei tarvitse omaa OpenAI-avainta.</string>
+    <string name="settings_whatsnew_entry_server_voice_detail_1">Kun Valitse automaattisesti on päällä, puhelut käyttävät ensin nykyistä palvelintasi, sitten OpenAI-avaintasi tällä laitteella (%1$s) ja sen jälkeen toista tallennettua palvelinta, joka on valmiina.</string>
+    <string name="settings_whatsnew_entry_server_voice_detail_2">Jos sekä tällä laitteella (%1$s) että palvelimellasi on OpenAI-avain, puhelut käyttävät nyt palvelimen avainta. Jos haluat edelleen käyttää omaasi, avaa Oma OpenAI-tilisi kohdassa Äänipalveluntarjoaja ja napauta Käytä puheluissa.</string>
     <string name="settings_whatsnew_entry_server_voice_detail_3">Myös Gemini Live on nyt palveluntarjoajana palvelimilla, joilla on Gemini-avain.</string>
     <string name="settings_whatsnew_entry_server_voice_detail_4">Jos puhelu ei käynnisty, näet syyn ja painikkeen ongelman korjaamiseen.</string>
     <string name="settings_whatsnew_entry_server_voice_example">Avaa Asetukset › Ääni ja napauta Äänipalveluntarjoaja</string>
@@ -935,4 +909,8 @@
     <!-- 2026-11-19-01-background-scripts -->
     <string name="settings_whatsnew_entry_background_scripts_title">Skriptit taustatöissä</string>
     <string name="settings_whatsnew_entry_background_scripts_summary">Agentin taustalle siirtämät skriptit näkyvät aliagenttien ja komentotulkkien rinnalla. Aliagentti pysyy luettelossa, kunnes sen kuvien tai videoiden käsittely ja skriptien suoritus on päättynyt. Voit pysäyttää skriptin tai aliagentin luettelosta.</string>
+
+    <!-- 2026-12-01-01-resonance-onboarding -->
+    <string name="settings_whatsnew_entry_resonance_onboarding_title">Uudet pariliitosnäkymät</string>
+    <string name="settings_whatsnew_entry_resonance_onboarding_summary">Uuden puhelimen käyttöönotto alkaa nyt näkymästä Muodosta laitepari tietokoneesi kanssa: vaiheet työpöytäsovellukselle tai CLI:lle, minkä jälkeen voit skannata koodin, liittää linkin tai lisätä palvelimen käsin – sormeesi reagoivan kentän päällä.</string>
 </resources>

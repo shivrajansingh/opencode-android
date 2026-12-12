@@ -160,6 +160,7 @@
     <string name="composer_autocomplete_skill">ကျွမ်းကျင်မှု</string>
     <string name="composer_autocomplete_subagent">အေးဂျင့်ခွဲ</string>
     <string name="composer_autocomplete_command">အမိန့်</string>
+    <string name="composer_autocomplete_btw">သီးခြားမေးခွန်း မေးပါ</string>
     <string name="composer_autocomplete_no_matches">“%1$s” နှင့် တိုက်ဆိုင်မှု မရှိပါ။</string>
     <string name="composer_autocomplete_skill_description">ကျွမ်းကျင်မှု၊ %1$s</string>
     <string name="composer_autocomplete_subagent_description">အေးဂျင့်ခွဲ၊ %1$s</string>
@@ -184,8 +185,6 @@
     <!-- File attachments -->
     <string name="composer_file_uploading_description">အပ်လုဒ်လုပ်နေသည်၊ %1$s</string>
     <!-- Diff preview -->
-    <string name="composer_diff_added_description">ထည့်ထားသည်: %1$s</string>
-    <string name="composer_diff_removed_description">ဖယ်ရှားခဲ့သည်: %1$s</string>
     <!-- Request dock -->
     <string name="composer_request_dismiss_failed">တောင်းဆိုမှုကို မပယ်နိုင်ပါ</string>
     <string name="composer_request_answer_failed">အဖြေ မပို့နိုင်ပါ</string>

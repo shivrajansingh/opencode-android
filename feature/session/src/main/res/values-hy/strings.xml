@@ -8,6 +8,26 @@
     <string name="session_background_work_expanded_description">Ընդարձակված</string>
     <string name="session_background_work_open_subagent_label">Բացել ենթագործակալի նիստը</string>
     <string name="session_background_work_show_shell_label">Ցույց տալ Shell-ի ելքը</string>
+    <!-- Goal capsule and panel -->
+    <string name="session_goal_show_label">Ցույց տալ նպատակը</string>
+    <string name="session_goal_following">Հետևում է նպատակին</string>
+    <string name="session_goal_paused">Նպատակը դադարեցված է</string>
+    <string name="session_goal_reached">Նպատակին հասել է</string>
+    <string name="session_goal_pause">Դադարեցնել</string>
+    <string name="session_goal_resume">Վերսկսել</string>
+    <string name="session_goal_clear">Մաքրել</string>
+    <string name="session_goal_command_failed">Չհաջողվեց թարմացնել նպատակը</string>
+    <string name="session_btw_show_label">Ցույց տալ կողմնակի հարցերը</string>
+    <string name="session_btw_summary">Կողմնակի հարցեր</string>
+    <string name="session_btw_summary_answering">Պատասխանում է կողմնակի հարցին</string>
+    <string name="session_btw_summary_unread">Կողմնակի հարցի նոր պատասխան</string>
+    <string name="session_btw_summary_failed">Չհաջողվեց պատասխանել կողմնակի հարցին</string>
+    <string name="session_btw_show_answer">Ցույց տալ պատասխանը</string>
+    <string name="session_btw_answering">Պատասխանում է</string>
+    <string name="session_btw_failed">Չհաջողվեց պատասխանել այդ հարցին</string>
+    <string name="session_btw_empty">Մոդելը պատասխանեց առանց տեքստի։</string>
+    <string name="session_btw_copy">Պատճենել պատասխանը</string>
+    <string name="session_btw_forget">Մոռանալ այս հարցը</string>
     <!-- The session's images and videos, paged in the full-screen viewer -->
     <string name="session_visual_attached_image">Կցված պատկեր</string>
     <string name="session_visual_tool_image">Գործիքի պատկեր</string>
@@ -71,9 +91,6 @@
     <string name="session_sheet_cost">Արժեք</string>
     <string name="session_sheet_media">Մեդիա</string>
     <string name="session_sheet_media_value">Ֆայլեր և հղումներ</string>
-    <string name="session_always_notify">Միշտ ծանուցել</string>
-    <string name="session_always_notify_message_phone">Ծանուցել այս հեռախոսին, երբ պատասխանը պատրաստ է, նույնիսկ եթե հարցումն այստեղից չի ուղարկվել։</string>
-    <string name="session_always_notify_message_tablet">Ծանուցել այս պլանշետին, երբ պատասխանը պատրաստ է, նույնիսկ եթե հարցումն այստեղից չի ուղարկվել։</string>
     <string name="session_delete_session">Ջնջել նիստը</string>
     <string name="session_rename_placeholder">Վերնագիր</string>
     <string name="session_auto_rename">Ավտոմատ վերանվանել</string>
@@ -258,9 +275,6 @@
     <string name="session_sheet_fork_failed_title">Չհաջողվեց ստեղծել նիստի ճյուղ</string>
     <string name="session_sheet_save_export_failed">Չհաջողվեց պահել արտահանված ֆայլը</string>
     <string name="session_sheet_export_failed_title">Չհաջողվեց արտահանել նիստը</string>
-    <string name="session_sheet_notifications_off_message">Նախ միացրեք ծանուցումները կարգավորումներում։</string>
-    <string name="session_sheet_always_notify_on_failed_title">Չհաջողվեց միացնել «Միշտ ծանուցել» գործառույթը</string>
-    <string name="session_sheet_always_notify_off_failed_title">Չհաջողվեց անջատել «Միշտ ծանուցել» գործառույթը</string>
 
     <!-- Attachments -->
     <string name="session_attachment_files_unsupported">Սերվերը չի աջակցում ֆայլերին</string>

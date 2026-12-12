@@ -102,6 +102,7 @@
 
     <!-- Message menus -->
     <string name="transcript_message_select">Seç</string>
+    <string name="transcript_goal_label">Hədəf</string>
     <string name="transcript_pending_send_now">İndi göndər</string>
     <string name="transcript_pending_move_to_queue">Növbəyə keçir</string>
     <string name="transcript_message_revert_to_here">Mesajı geri al</string>
@@ -132,6 +133,12 @@
     <string name="transcript_tool_search">%1$s axtar</string>
     <string name="transcript_tool_search_quoted">“%1$s” axtar</string>
     <string name="transcript_tool_group_updates">Yeniləmələr</string>
+    <string name="transcript_thought">Düşüncə</string>
+    <string name="transcript_thinking">Düşünür</string>
+    <plurals name="transcript_thought_count">
+        <item quantity="one">%1$d düşüncə</item>
+        <item quantity="other">%1$d düşüncə</item>
+    </plurals>
     <plurals name="transcript_tool_group_used">
         <item quantity="one">%1$d alət istifadə edildi</item>
         <item quantity="other">%1$d alət istifadə edildi</item>

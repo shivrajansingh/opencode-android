@@ -27,7 +27,7 @@
     <string name="settings_whatsnew_entry_pair_from_anywhere_title">Párování odkudkoli</string>
     <string name="settings_whatsnew_entry_pair_from_anywhere_summary">Spusťte na počítači opencode pair --remote a připojte se z libovolné sítě, bez společné Wi-Fi nebo Tailscale.</string>
     <string name="settings_whatsnew_entry_pair_from_anywhere_detail_1">Naskenujte zobrazený kód nebo vložte vypsaný odkaz.</string>
-    <string name="settings_whatsnew_entry_pair_from_anywhere_example">Spusťte opencode pair --remote a pak přidejte server v telefonu</string>
+    <string name="settings_whatsnew_entry_pair_from_anywhere_example">Spusťte opencode pair --remote a pak přidejte server na svůj %1$s</string>
 
     <!-- 2026-10-08-04-drawer-peek -->
     <string name="settings_whatsnew_entry_drawer_peek_title">Poslední aktivita relací</string>
@@ -65,18 +65,11 @@
     <string name="settings_whatsnew_entry_math_and_diagrams_example">Požádejte o vývojový diagram odesílání zprávy</string>
     <string name="settings_whatsnew_entry_math_and_diagrams_prompt">Nakresli vývojový diagram odesílání zprávy</string>
 
-    <!-- 2026-10-09-04-always-notify -->
-    <string name="settings_whatsnew_entry_always_notify_title">Oznámení po dokončení</string>
-    <string name="settings_whatsnew_entry_always_notify_summary">Po dokončení relace, kterou zde spustíte, dostanete oznámení s krátkým shrnutím průběhu.</string>
-    <string name="settings_whatsnew_entry_always_notify_detail_1">V panelu relace zapněte Vždy upozornit a dostanete oznámení o každé odpovědi, i na zprávy odeslané z počítače.</string>
-    <string name="settings_whatsnew_entry_always_notify_detail_2">Klepnutím na oznámení otevřete příslušnou relaci.</string>
-    <string name="settings_whatsnew_entry_always_notify_example">Odešlete zprávu a zamkněte telefon</string>
-
     <!-- 2026-10-09-05-server-switcher -->
     <string name="settings_whatsnew_entry_server_switcher_title">Přepínání serverů</string>
     <string name="settings_whatsnew_entry_server_switcher_summary">Název aktuálního serveru je v záhlaví výsuvného panelu. Klepnutím přepnete na jiný server nebo přidáte nový.</string>
     <string name="settings_whatsnew_entry_server_switcher_detail_1">Nastavení ukazuje připojení jako živý pulz a vedle názvu serveru zobrazuje dobu odezvy.</string>
-    <string name="settings_whatsnew_entry_server_switcher_detail_2">Server můžete přejmenovat. Název se použije jen v tomto telefonu.</string>
+    <string name="settings_whatsnew_entry_server_switcher_detail_2">Přejmenujte server; název používá jen tento %1$s.</string>
     <string name="settings_whatsnew_entry_server_switcher_example">Otevřete výsuvný panel, klepněte na název serveru a přidejte další počítač</string>
 
     <!-- 2026-10-10-01-share-opened-files -->
@@ -178,13 +171,6 @@
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_3">Volba Pokračovat v OpenCode otevře relaci se sdíleným obsahem v poli zprávy.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_4">Pokud se odeslání nezdaří, volba Odeslat později zprávu odešle při příštím otevření aplikace.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_example">Sdílejte snímek obrazovky do OpenCode, napište otázku a klepněte na Odeslat</string>
-
-    <!-- 2026-10-12-08-app-icon-badge -->
-    <string name="settings_whatsnew_entry_app_icon_badge_title">Odznak na ikoně aplikace</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_summary">Ikona aplikace ukazuje počet nepřečtených relací nebo relací čekajících na vás, stejně jako Přehled novinek.</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_detail_1">Ztlumené relace se nepočítají.</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_detail_2">Vyžaduje zapnutá oznámení.</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_example">Nechte v relaci nezodpovězenou otázku a přejděte na plochu</string>
 
     <!-- 2026-10-12-09-drawer-keeps-keyboard -->
     <string name="settings_whatsnew_entry_drawer_keeps_keyboard_title">Klávesnice se posouvá s panelem</string>
@@ -607,7 +593,7 @@
 
     <!-- 2026-10-23-04-voice-server-picker -->
     <string name="settings_whatsnew_entry_voice_server_picker_title">Vyberte server pro hovory</string>
-    <string name="settings_whatsnew_entry_voice_server_picker_summary">V Nastavení › Hlas › Poskytovatel hlasu vyberte uložený server pro hovory nebo svůj vlastní účet OpenAI v tomto telefonu.</string>
+    <string name="settings_whatsnew_entry_voice_server_picker_summary">V Nastavení › Hlas › Poskytovatel hlasu vyberte, přes který uložený server hovory půjdou, nebo použijte vlastní účet OpenAI pro tento %1$s.</string>
 
     <!-- 2026-10-24-01-living-orb-floats -->
     <string name="settings_whatsnew_entry_living_orb_floats_title">Živá koule pluje všude</string>
@@ -710,10 +696,6 @@
     <string name="settings_whatsnew_entry_first_pairing_ready_session_title">První relace je připravená</string>
     <string name="settings_whatsnew_entry_first_pairing_ready_session_summary">Po spárování prvního počítače se teď otevře nová relace v jeho posledním projektu s několika otázkami na vyzkoušení. Klepnutím si ověříte připojení. Po nové instalaci je také přehled Co je nového už označený jako přečtený.</string>
 
-    <!-- 2026-10-28-02-welcome-preview -->
-    <string name="settings_whatsnew_entry_welcome_preview_title">Náhled uvítání</string>
-    <string name="settings_whatsnew_entry_welcome_preview_summary">Nové úvodní uvítání ukazuje OpenCode při práci na notebooku, který ovládáte telefonem, a pak vás v jednom kroku provede párováním. Zapněte Náhled uvítání v Nastavení › Experimentální › Výsuvný panel a klepněte na Zobrazit uvítání. Po zavření se vrátíte zpět.</string>
-
     <!-- 2026-10-29-01-composer-text-selection -->
     <string name="settings_whatsnew_entry_composer_text_selection_title">Výběr textu v editoru zpráv</string>
     <string name="settings_whatsnew_entry_composer_text_selection_summary">Přetahování úchytů výběru nebo lupy v konceptu už neschovává klávesnici ani neposouvá editor zpráv nahoru či dolů.</string>
@@ -730,17 +712,9 @@
     <string name="settings_whatsnew_entry_wisp_orb_title">Hlasová koule má teď vzhled Wisp</string>
     <string name="settings_whatsnew_entry_wisp_orb_summary">Koule hovoru má teď vzhled Wisp: skleněnou čočku nad zářícími body, které rozsvěcují oba hlasy, a nálady Wisp pro připojování, poslech, práci, mluvení i čekání na vás. Je to jediný styl koule, takže staré styly i nastavení Koule zmizely.</string>
 
-    <!-- 2026-10-31-01-encrypted-notification-previews -->
-    <string name="settings_whatsnew_entry_encrypted_notification_previews_title">Šifrované náhledy oznámení</string>
-    <string name="settings_whatsnew_entry_encrypted_notification_previews_summary">S aktualizovaným pluginem pro oznámení a připojením HTTPS server šifruje název i zprávu pro toto zařízení. Pokud náhled nelze otevřít, oznámení zobrazí jen „Nová aktivita“.</string>
-
     <!-- 2026-10-31-02-move-session-folder-gone -->
     <string name="settings_whatsnew_entry_move_session_folder_gone_title">Relace přežijí svou složku</string>
     <string name="settings_whatsnew_entry_move_session_folder_gone_summary">Když složka relace zmizí, třeba po odstranění pracovního prostoru, neúspěšné odeslání nabídne přesun relace do složky jejího projektu a zopakuje odeslání.</string>
-
-    <!-- 2026-10-31-03-notification-plugin-setup -->
-    <string name="settings_whatsnew_entry_notification_plugin_setup_title">Nastavení oznámení s OpenCode</string>
-    <string name="settings_whatsnew_entry_notification_plugin_setup_summary">V Nastavení → Oznámení klepněte na Nastavit s OpenCode. Zobrazí se zadání k instalaci chybějícího pluginu pro oznámení, které si můžete zkontrolovat.</string>
 
     <!-- 2026-11-01-01-call-card-takes-over -->
     <string name="settings_whatsnew_entry_call_card_takes_over_title">Karta hovoru zabere spodní část</string>
@@ -868,14 +842,14 @@
     <string name="settings_whatsnew_entry_server_addresses_title">Spolehlivější připojení k serverům</string>
     <string name="settings_whatsnew_entry_server_addresses_summary">OpenCode zkouší všechny adresy serveru najednou a použije tu, která odpoví první. Po odchodu z domova se tak znovu připojí bez vypínání a zapínání VPN.</string>
     <string name="settings_whatsnew_entry_server_addresses_detail_1">Adresa, která fungovala v domácí síti, už jinde nemá při připojování přednost.</string>
-    <string name="settings_whatsnew_entry_server_addresses_detail_2">Krátký výpadek, odemknutí telefonu ani stažení rychlého nastavení už nezpůsobí probliknutí oznámení. Obnovování připojení se zobrazí po pár sekundách a Bez připojení asi po 12, nebo po 4, pokud telefon nemá síť.</string>
+    <string name="settings_whatsnew_entry_server_addresses_detail_2">Banner už neproblikne při krátkém výpadku, ani když odemknete svůj %1$s nebo stáhnete Rychlé nastavení. Opětovné připojování se zobrazí po několika sekundách a Bez připojení asi po 12, nebo po 4, když je váš %1$s bez sítě.</string>
     <string name="settings_whatsnew_entry_server_addresses_example">V otevřené relaci na serveru spárovaném přes Tailscale vypněte Wi-Fi a pokračujte v práci</string>
 
     <!-- 2026-11-07-01-server-voice -->
     <string name="settings_whatsnew_entry_server_voice_title">Hovory s klíči serveru</string>
-    <string name="settings_whatsnew_entry_server_voice_summary">Hlas přes server je teď zapnutý pro všechny, bez přepínače. Hovory mohou používat klíče vašeho serveru OpenCode, takže telefon nepotřebuje vlastní klíč OpenAI.</string>
-    <string name="settings_whatsnew_entry_server_voice_detail_1">Při zapnuté volbě Vybrat automaticky hovory použijí aktuální server, pak váš klíč OpenAI v telefonu a nakonec jiný připravený uložený server.</string>
-    <string name="settings_whatsnew_entry_server_voice_detail_2">Pokud mají telefon i server klíč OpenAI, hovory teď používají ten ze serveru. Chcete-li dál používat svůj, otevřete Váš účet OpenAI v nabídce Poskytovatel hlasu a klepněte na Použít pro hovory.</string>
+    <string name="settings_whatsnew_entry_server_voice_summary">Hlas přes server je teď zapnutý pro všechny, bez přepínače. Hovory mohou používat klíče vašeho serveru OpenCode, takže tento %1$s nepotřebuje vlastní klíč OpenAI.</string>
+    <string name="settings_whatsnew_entry_server_voice_detail_1">Se zapnutou volbou Vybrat automaticky hovory použijí aktuální server, pak váš klíč OpenAI pro tento %1$s a poté jiný uložený server, který je připravený.</string>
+    <string name="settings_whatsnew_entry_server_voice_detail_2">Když mají tento %1$s i váš server klíč OpenAI, hovory teď použijí klíč ze serveru. Pokud chcete dál používat svůj, otevřete Váš účet OpenAI v části Poskytovatel hlasu a klepněte na Použít pro hovory.</string>
     <string name="settings_whatsnew_entry_server_voice_detail_3">Na serverech s klíčem pro Gemini je teď mezi poskytovateli i Gemini Live.</string>
     <string name="settings_whatsnew_entry_server_voice_detail_4">Pokud hovor nejde zahájit, zobrazí se důvod a tlačítko pro nápravu.</string>
     <string name="settings_whatsnew_entry_server_voice_example">Otevřete Nastavení › Hlas a klepněte na Poskytovatel hlasu</string>
@@ -935,4 +909,8 @@
     <!-- 2026-11-19-01-background-scripts -->
     <string name="settings_whatsnew_entry_background_scripts_title">Skripty mezi úlohami na pozadí</string>
     <string name="settings_whatsnew_entry_background_scripts_summary">Skripty, které agent přesune na pozadí, se zobrazují vedle subagentů a shellů. Subagent zůstává v seznamu, dokud probíhá práce s jeho obrázky či videi nebo běží jeho skripty. Skripty i subagenty můžete zastavit přímo ze seznamu.</string>
+
+    <!-- 2026-12-01-01-resonance-onboarding -->
+    <string name="settings_whatsnew_entry_resonance_onboarding_title">Nové obrazovky párování</string>
+    <string name="settings_whatsnew_entry_resonance_onboarding_summary">Nastavení nového telefonu teď začíná obrazovkou „Spárovat s počítačem“: kroky pro desktopovou aplikaci nebo CLI, pak stačí naskenovat kód, vložit odkaz nebo přidat server ručně – nad polem, které reaguje na váš prst.</string>
 </resources>

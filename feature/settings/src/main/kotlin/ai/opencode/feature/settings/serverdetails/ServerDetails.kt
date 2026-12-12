@@ -103,6 +103,7 @@ class ServerDetailsFeature : Reducer<ServerDetailsFeature.State, ServerDetailsFe
          */
         data object Disappeared : Action
         data object RefreshPulled : Action
+        data object CapabilitiesChanged : Action
         data class Loaded(val capabilities: OpenCodeServerCapabilities) : Action
         data class LoadFailed(val message: String) : Action
         data class TrayChanged(val tray: Tray?) : Action
@@ -171,7 +172,7 @@ class ServerDetailsFeature : Reducer<ServerDetailsFeature.State, ServerDetailsFe
             )
         }
 
-        Action.RefreshPulled -> load(state)
+        Action.RefreshPulled, Action.CapabilitiesChanged -> load(state)
 
         is Action.Loaded -> Reduced(
             state.copy(

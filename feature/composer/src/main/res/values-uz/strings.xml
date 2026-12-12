@@ -163,6 +163,7 @@
     <string name="composer_autocomplete_skill">Malaka</string>
     <string name="composer_autocomplete_subagent">Subagent</string>
     <string name="composer_autocomplete_command">Buyruq</string>
+    <string name="composer_autocomplete_btw">Qo‘shimcha savol berish</string>
     <string name="composer_autocomplete_no_matches">“%1$s” uchun moslik topilmadi</string>
     <string name="composer_autocomplete_skill_description">Malaka, %1$s</string>
     <string name="composer_autocomplete_subagent_description">Subagent, %1$s</string>
@@ -187,8 +188,6 @@
     <!-- File attachments -->
     <string name="composer_file_uploading_description">Yuklanmoqda, %1$s</string>
     <!-- Diff preview -->
-    <string name="composer_diff_added_description">Qo\'shilgan: %1$s</string>
-    <string name="composer_diff_removed_description">Oʻchirildi: %1$s</string>
     <!-- Request dock -->
     <string name="composer_request_dismiss_failed">So‘rovni rad etib bo‘lmadi</string>
     <string name="composer_request_answer_failed">Javobni yuborib bo‘lmadi</string>

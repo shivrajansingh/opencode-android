@@ -195,4 +195,11 @@
     <string name="media_mermaid_type_radar">Wykres radarowy</string>
     <string name="media_mermaid_type_treemap">Mapa drzewa</string>
     <string name="media_viewer_page_counter">%1$d / %2$d</string>
+    <string name="media_diff_added_description">Dodano: %1$s</string>
+    <string name="media_diff_removed_description">Usunięto: %1$s</string>
+
+    <!-- MCP App: a view an MCP server's tool draws under its call in the transcript. %1$s is the MCP server's name -->
+    <string name="media_mcp_app_title">Aplikacja %1$s</string>
+    <string name="media_mcp_app_loading">Ładowanie aplikacji</string>
+    <string name="media_mcp_app_failed">Nie udało się wyświetlić aplikacji %1$s</string>
 </resources>

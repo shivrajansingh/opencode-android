@@ -9,18 +9,23 @@
 
     <!-- Text field -->
     <string name="core_text_field_invalid_input_description">Yanlış giriş</string>
+    <!-- Session list grouping -->
+    <string name="core_session_list_grouping_none_title">Yoxdur</string>
+    <string name="core_session_list_grouping_date_title">Tarix</string>
+    <string name="core_session_list_grouping_project_title">Layihə</string>
     <!-- Experimental features -->
     <string name="core_experiment_agent_selection_title">Agent seçimi</string>
     <string name="core_experiment_hide_models_title">İstifadə olunmayan modelləri gizlət</string>
+    <string name="core_experiment_auto_accept_permissions_title">İcazələri avtomatik qəbul et</string>
     <string name="core_experiment_background_call_intent_title">Arxa plan zəngi üçün qısa yol</string>
     <string name="core_experiment_voice_session_delegator_title">OpenCode sessiya yönləndiricisi</string>
     <string name="core_experiment_share_screen_with_agents_title">Ekranı agentlərlə paylaş</string>
     <string name="core_experiment_inbox_sidebar_title">Gələnlər yan paneli</string>
+    <string name="core_experiment_session_list_title">Sessiya siyahısı seçimləri</string>
     <string name="core_experiment_session_live_activity_title">Sessiyanın canlı yeniləmələri</string>
     <string name="core_experiment_sound_effects_title">Səs effektləri</string>
     <string name="core_experiment_server_address_links_title">Linkləri server ünvanına görə aç</string>
     <string name="core_experiment_in_app_browser_title">Tətbiqdaxili brauzer</string>
-    <string name="core_experiment_welcome_preview_title">Qarşılama önbaxışı</string>
     <string name="core_experiment_since_you_left_title">Siz gedəndən bəri</string>
     <string name="core_experiment_session_switcher_title">Sessiyalar arasında keçid</string>
     <string name="core_experiment_server_title_switch_title">Başlıqla keçid</string>

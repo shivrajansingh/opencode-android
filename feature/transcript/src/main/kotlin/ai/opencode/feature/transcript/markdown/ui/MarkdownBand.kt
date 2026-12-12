@@ -126,6 +126,7 @@ class TableRules {
  * still scrolls and cancels its tap.
  *
  * @param bandModifier applied to the whole block: a drag source there lifts the whole band.
+ * @param fillsWidth false makes the block only as wide as its content, up to the available width.
  */
 @Composable
 fun MarkdownBand(
@@ -133,8 +134,10 @@ fun MarkdownBand(
     rules: TableRules? = null,
     bandModifier: Modifier = Modifier,
     action: (@Composable () -> Unit)? = null,
+    fillsWidth: Boolean = true,
     content: @Composable () -> Unit,
 ) {
+    val width = if (fillsWidth) Modifier.fillMaxWidth() else Modifier
     val colors = OpenCodeTheme.colors
     val scroll = rememberScrollState()
     val overscroll = rememberOverscrollEffect()
@@ -143,8 +146,7 @@ fun MarkdownBand(
     Column(modifier.then(bandModifier)) {
         val shape = RoundedCornerShape(TranscriptBandStyle.cornerRadius)
         Box(
-            Modifier
-                .fillMaxWidth()
+            width
                 .clip(shape)
                 .background(TranscriptBandStyle.fill(colors))
                 .border(hairline, colors.border, shape)
@@ -158,8 +160,7 @@ fun MarkdownBand(
             contentAlignment = Alignment.CenterStart,
         ) {
             Box(
-                Modifier
-                    .fillMaxWidth()
+                width
                     .padding(vertical = TranscriptBandStyle.verticalPadding)
                     .drawWithContent {
                         drawContent()

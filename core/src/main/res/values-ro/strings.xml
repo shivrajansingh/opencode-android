@@ -9,18 +9,23 @@
 
     <!-- Text field -->
     <string name="core_text_field_invalid_input_description">Date introduse invalide</string>
+    <!-- Session list grouping -->
+    <string name="core_session_list_grouping_none_title">Fără</string>
+    <string name="core_session_list_grouping_date_title">Dată</string>
+    <string name="core_session_list_grouping_project_title">Proiect</string>
     <!-- Experimental features -->
     <string name="core_experiment_agent_selection_title">Selectarea agentului</string>
     <string name="core_experiment_hide_models_title">Ascunde modelele nefolosite</string>
+    <string name="core_experiment_auto_accept_permissions_title">Acceptă automat permisiunile</string>
     <string name="core_experiment_background_call_intent_title">Scurtătură pentru apel în fundal</string>
     <string name="core_experiment_voice_session_delegator_title">Delegator de sesiuni OpenCode</string>
     <string name="core_experiment_share_screen_with_agents_title">Distribuie ecranul agenților</string>
     <string name="core_experiment_inbox_sidebar_title">Panou lateral de mesaje</string>
+    <string name="core_experiment_session_list_title">Opțiuni pentru lista de sesiuni</string>
     <string name="core_experiment_session_live_activity_title">Actualizări live ale sesiunii</string>
     <string name="core_experiment_sound_effects_title">Efecte sonore</string>
     <string name="core_experiment_server_address_links_title">Deschide linkuri după adresa serverului</string>
     <string name="core_experiment_in_app_browser_title">Browser în aplicație</string>
-    <string name="core_experiment_welcome_preview_title">Previzualizare ecran de bun venit</string>
     <string name="core_experiment_since_you_left_title">De când ai plecat</string>
     <string name="core_experiment_session_switcher_title">Selector de sesiuni</string>
     <string name="core_experiment_server_title_switch_title">Titlul ca selector</string>

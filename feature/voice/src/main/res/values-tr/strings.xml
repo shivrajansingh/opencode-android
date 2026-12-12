@@ -49,7 +49,7 @@
     <string name="voice_call_history_options_description">Geçmiş seçenekleri</string>
     <string name="voice_call_history_delete_all">Tümünü sil</string>
     <string name="voice_call_history_empty_title">Henüz sesli arama yok</string>
-    <string name="voice_call_history_empty_message">Aramalar, tekrar dinleyebilmeniz için bu telefona kaydedilir.</string>
+    <string name="voice_call_history_empty_message">Aramalar, tekrar dinleyebilmeniz için bu %1$s üzerinde saklanır.</string>
     <string name="voice_call_history_delete_all_confirm_title">Tüm sesli aramalar silinsin mi?</string>
 
     <!-- Call replay -->
@@ -100,6 +100,7 @@
     <string name="voice_provider_state_needs_update">OpenCode\'u güncelle</string>
     <string name="voice_provider_state_offline">Çevrimdışı</string>
     <string name="voice_provider_place_phone">Bu telefon</string>
+    <string name="voice_provider_place_tablet">Bu tablet</string>
     <string name="voice_provider_brand_openai_account">OpenAI hesabınız</string>
     <string name="voice_provider_name">%2$s üzerinde %1$s</string>
     <string name="voice_provider_subtitle">%1$s üzerinde</string>
@@ -114,6 +115,7 @@
 
     <!-- Call failure fixes and diagnosis -->
     <string name="voice_fix_set_up_on_phone">Bu telefonda kur</string>
+    <string name="voice_fix_set_up_on_tablet">Bu tablette kur</string>
     <string name="voice_fix_choose_provider">Sağlayıcı seç</string>
     <string name="voice_fix_update_opencode">OpenCode\'u güncelle</string>
     <string name="voice_diagnosis_needs_update">%1$s, sesli aramalar için daha yeni bir OpenCode sürümüne ihtiyaç duyuyor.</string>
@@ -124,8 +126,8 @@
     <string name="voice_diagnosis_your_server_unreachable">Sunucunuza ulaşılamadı.</string>
     <string name="voice_diagnosis_failed">%1$s aramayı başlatamadı.</string>
     <string name="voice_diagnosis_your_server_failed">Sunucunuz aramayı başlatamadı.</string>
-    <string name="voice_diagnosis_key_rejected">OpenAI bu telefondaki anahtarı kabul etmedi.</string>
-    <string name="voice_diagnosis_missing_phone_key">Bu telefondan arama yapmak için %1$s API anahtarınızı ekleyin.</string>
+    <string name="voice_diagnosis_key_rejected">OpenAI bu %1$s üzerindeki anahtarı kabul etmedi.</string>
+    <string name="voice_diagnosis_missing_phone_key">Bu %2$s üzerinden arama yapmak için %1$s API anahtarınızı ekleyin.</string>
 
     <!-- Call errors -->
     <string name="voice_error_microphone_denied">Oturumunuzla konuşmak için Ayarlar\'dan mikrofon erişimine izin verin.</string>

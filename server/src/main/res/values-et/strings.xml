@@ -40,7 +40,6 @@
     <string name="server_run_error_rate_limit">Päringusageduse piirang on täis</string>
     <string name="server_run_error_quota">Kasutuslimiit on täis</string>
     <string name="server_run_error_auth">Pakkuja lükkas võtme tagasi</string>
-    <string name="server_run_error_context_overflow">Seanss on selle mudeli jaoks liiga pikk</string>
     <string name="server_run_error_invalid_request">Pakkuja lükkas päringu tagasi</string>
     <string name="server_run_error_overloaded">Mudel on ülekoormatud</string>
     <string name="server_run_error_internal">Pakkujal tekkis probleem</string>
@@ -50,6 +49,14 @@
     <string name="server_run_error_unavailable">See mudel pole saadaval</string>
     <string name="server_run_error_unsupported_operation">See mudel ei saa seda teha</string>
     <string name="server_run_error_tool_execution">Tööriista viga peatas töö</string>
+    <string name="server_run_error_free_limit">Oled tänased tasuta sõnumid ära kasutanud.</string>
+    <string name="server_run_error_free_limit_reset">Oled tänased tasuta sõnumid ära kasutanud. Need lähtestuvad kell %1$s.</string>
+    <string name="server_run_error_go_limit">Sinu OpenCode Go kasutuslimiit on täis.</string>
+    <string name="server_run_error_go_limit_reset">Sinu OpenCode Go kasutuslimiit on täis. See lähtestub kell %1$s.</string>
+    <string name="server_run_error_budget_limit">Tööruumi eelarve on täis · tasulised mudelid on lähtestumiseni peatatud · tasuta mudelid töötavad endiselt</string>
+    <string name="server_run_error_budget_limit_reset">Tööruumi eelarve on täis · tasulised mudelid on peatatud kuni %1$s · tasuta mudelid töötavad endiselt</string>
+    <string name="server_run_error_model_budget_limit">Mudeli eelarve on täis · see mudel on lähtestumiseni peatatud</string>
+    <string name="server_run_error_model_budget_limit_reset">Mudeli eelarve on täis · see mudel on peatatud kuni %1$s</string>
     <string name="server_run_error_other">Töö peatus vea tõttu</string>
     <string name="server_run_retry_in_seconds">%1$s · uus katse %2$d s pärast</string>
     <string name="server_run_retry_now">%1$s · uuesti proovimine</string>
@@ -107,7 +114,6 @@
     <!-- LiveConnection.kt -->
     <string name="server_error_pairing_expired">See sidumiskood on aegunud või juba kasutatud. Käivita uuesti `opencode pair --remote`.</string>
     <string name="server_error_pairing_unsupported">See server ei toeta sidumislinke. Uuenda arvutis OpenCode\'i või sisesta server käsitsi.</string>
-    <string name="server_error_notification_previews_need_https">Krüpteeritud teavituste eelvaated vajavad HTTPS-ühendust serveriga.</string>
 
     <!-- LiveEvents.kt, LiveTransport.kt, LiveFiles.kt, MediaReferenceFetch.kt, SharedEvents.kt -->
     <string name="server_error_invalid_url">Sisesta kehtiv serveri HTTP- või HTTPS-URL.</string>
@@ -115,6 +121,7 @@
     <string name="server_error_http_status">Server tagastas HTTP %1$d.</string>
     <string name="server_error_event_stream_http">Sündmuste voog tagastas HTTP %1$d.</string>
     <string name="server_error_event_stream_oversized_frame">Sündmuste voog saatis liiga suure kaadri.</string>
+    <string name="server_error_response_too_large">Serveri vastus on selle seadme jaoks liiga suur.</string>
     <string name="server_error_event_stream_ended">Sündmuste voog lõppes.</string>
     <string name="server_error_event_stream_server_failure">Sündmuste voog teatas serveri tõrkest.</string>
     <string name="server_tool_failed">Tööriist lõpetas veaga</string>
@@ -123,7 +130,6 @@
     <!-- LiveFamily.kt, LiveSessions.kt, OpenCodeReadCache.kt -->
     <string name="server_error_load_projects_and_sessions">Projektide ja seansside laadimine ebaõnnestus</string>
     <string name="server_error_load_session_family">Seansipere laadimine ebaõnnestus</string>
-    <string name="server_error_update_session">Seansi uuendamine ebaõnnestus</string>
     <string name="server_error_load_session_ancestry">Aktiivse seansi eellaste laadimine ebaõnnestus</string>
 
     <!-- LiveRequests.kt: a question settled elsewhere -->

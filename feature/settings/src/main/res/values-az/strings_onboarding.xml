@@ -1,54 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Onboarding: Welcome -->
-    <string name="settings_onboarding_get_started">Başla</string>
-    <string name="settings_onboarding_scan_pairing_code">Cütləşdirmə kodunu skan et</string>
-    <string name="settings_onboarding_other_ways_title">Digər qoşulma yolları</string>
-    <string name="settings_onboarding_other_ways_terminal_header">Bunu terminalda işə sal</string>
-    <string name="settings_onboarding_other_ways_terminal_footer">Skan etmək üçün kod və ya yapışdırmaq üçün link göstərir, istənilən şəbəkədə işləyir.</string>
-    <string name="settings_onboarding_other_ways_paste_link">Cütləşdirmə linkini yapışdır</string>
-    <string name="settings_onboarding_other_ways_enter_address">Server ünvanını daxil et</string>
-    <string name="settings_onboarding_other_ways_install_header">Hələ OpenCode yoxdur?</string>
-    <string name="settings_onboarding_other_ways_install">Digər quraşdırma yolları</string>
-    <string name="settings_onboarding_command_copy_description">%1$s kopyala</string>
-
-    <!-- Onboarding: Welcome scene accessibility labels -->
-    <string name="settings_onboarding_scene_pairing_description">Noutbukda OpenCode cütləşdirmə kodu və onu skan edən telefon kamerası</string>
-    <string name="settings_onboarding_scene_story_description">Kimsə telefona səslə tapşırıq verir, OpenCode onu noutbukda yerinə yetirib ekran görüntüsü çəkir və görüntü telefona qayıdır</string>
-
-    <!-- Onboarding: Welcome scene, mock website -->
-    <string name="settings_onboarding_site_docs">Sənədlər</string>
-    <string name="settings_onboarding_site_headline">Açıq mənbəli\nsüni intellekt kodlaşdırma agenti.</string>
-    <string name="settings_onboarding_site_subhead">Claude, GPT və Gemini — terminalda, kompüterdə və ya telefonda.</string>
-    <string name="settings_onboarding_site_platforms">macOS və Linux</string>
-    <string name="settings_onboarding_site_download_android">Android üçün endir</string>
-    <string name="settings_onboarding_site_couch_ready">divandan işləməyə hazır →</string>
-
-    <!-- Onboarding: Welcome scene, mock desktop app -->
-    <string name="settings_onboarding_desktop_new_session">Yeni sessiya</string>
-    <string name="settings_onboarding_tool_exploring">Araşdırılır</string>
-    <string name="settings_onboarding_tool_explored">Araşdırıldı</string>
-    <string name="settings_onboarding_tool_explored_counts">1 oxuma, 1 axtarış</string>
-    <string name="settings_onboarding_tool_browser">Brauzer</string>
-    <string name="settings_onboarding_tool_edit">Redaktə et</string>
-    <string name="settings_onboarding_tool_screenshot">Ekran görüntüsü</string>
-    <string name="settings_onboarding_tool_running_commands">Əmrlər icra olunur</string>
-    <string name="settings_onboarding_desktop_composer_placeholder">İstədiyini soruş, əmrlər üçün /, kontekst üçün @…</string>
-    <string name="settings_onboarding_desktop_composer_follow_up_placeholder">Əlavə yaz, əmrlər üçün /, kontekst üçün @…</string>
-    <string name="settings_onboarding_desktop_back_to_app">Tətbiqə qayıt</string>
-    <string name="settings_onboarding_desktop_pairing_title">Cütləşdirilir</string>
-    <string name="settings_onboarding_desktop_pairing_subtitle">Başqa cihazı bu kompüterdəki OpenCode serverinə qoş.</string>
-    <string name="settings_onboarding_desktop_pair_device">Cihazı cütləşdir</string>
-    <string name="settings_onboarding_desktop_pair_device_message">Kodu başqa cihazdakı OpenCode tətbiqi ilə skan et və ya linki kopyala.</string>
-    <string name="settings_onboarding_desktop_copy_link">Linki kopyala</string>
-    <string name="settings_onboarding_desktop_pair_expires">4:52 sonra bitir · Yeni kod</string>
-
-    <!-- Onboarding: Welcome scene, mock phone app -->
-    <string name="settings_onboarding_phone_new_session">Yeni sessiya</string>
-    <string name="settings_onboarding_phone_tool_explored_read_search">Araşdırıldı: 1 oxuma, 1 axtarış</string>
-    <string name="settings_onboarding_phone_tool_explored_read">Araşdırıldı: 1 oxuma</string>
-    <string name="settings_onboarding_phone_message_placeholder">Mesaj</string>
-
     <!-- What’s New -->
     <string name="settings_whatsnew_developer_updates">Tərtibatçı yenilikləri</string>
     <string name="settings_whatsnew_smaller_changes">Kiçik dəyişikliklər</string>
@@ -56,28 +7,6 @@
     <string name="settings_whatsnew_options_description">Yeniliklər seçimləri</string>
     <string name="settings_whatsnew_show_in_drawer">Yan paneldə göstər</string>
     <string name="settings_whatsnew_new_state">Yeni</string>
-
-    <!-- Onboarding: WelcomeCopy -->
-    <string name="settings_onboarding_headline">OpenCode\nhər yerdə.</string>
-    <string name="settings_onboarding_headline_spoken">OpenCode hər yerdə.</string>
-    <string name="settings_onboarding_subhead">Kompüterdən uzaqda da tapşırıqlara başla, sualları cavablandır və dəyişiklikləri nəzərdən keçir.</string>
-    <string name="settings_onboarding_instruction">Kompüterində OpenCode tətbiqini aç və Tənzimləmələr → Cütləşdirilir bölməsinə keç.</string>
-
-    <!-- Onboarding: WelcomeStory, the mock conversation (the reply's backticks mark code) -->
-    <string name="settings_onboarding_story_prompt">Android üçün endirmə düyməsi əlavə et və mənə göstər</string>
-    <string name="settings_onboarding_story_ship_it">Yayımla</string>
-    <string name="settings_onboarding_story_reply">Hazırdır: ana səhifədəki `Hero.tsx` faylına Android üçün endir düyməsi əlavə edildi.</string>
-    <string name="settings_onboarding_story_title">Android üçün endir</string>
-
-    <!-- Onboarding: Welcome scene, mock desktop settings sidebar -->
-    <string name="settings_onboarding_desktop_nav_preferences">Tərcihlər</string>
-    <string name="settings_onboarding_desktop_nav_appearance">Görünüş</string>
-    <string name="settings_onboarding_desktop_nav_notifications">Bildirişlər</string>
-    <string name="settings_onboarding_desktop_nav_shortcuts">Qısa yollar</string>
-    <string name="settings_onboarding_desktop_nav_projects">Layihələr</string>
-    <string name="settings_onboarding_desktop_nav_worktrees">İş sahələri</string>
-    <string name="settings_onboarding_desktop_nav_providers">Provayderlər</string>
-    <string name="settings_onboarding_desktop_nav_models">Modellər</string>
 
     <!-- What’s New: WhatsNewActions -->
     <string name="settings_whatsnew_action_new_session">Yeni sessiya</string>
@@ -89,4 +18,57 @@
     <string name="settings_whatsnew_action_manage_servers">Serverləri idarə et</string>
     <string name="settings_whatsnew_action_open_page">%1$s aç</string>
     <string name="settings_whatsnew_page_servers">Serverlər</string>
+    <string name="settings_resonance_clipboard_empty">Buferiniz boşdur</string>
+    <string name="settings_resonance_link_problem">Tənzimləmələr → Cütləşdirmə və ya opencode pair --remote əmrindən tam cütləşdirmə linki daxil edin.</string>
+    <string name="settings_resonance_title">Kompüterinizlə cütləşdirin</string>
+    <string name="settings_resonance_mode_label">OpenCode harada işləyir</string>
+    <string name="settings_resonance_mode_desktop">Masaüstü</string>
+    <string name="settings_resonance_mode_cli">CLI</string>
+    <string name="settings_resonance_desktop_step_open">Kompüterinizdə **OpenCode**-u açın</string>
+    <string name="settings_resonance_desktop_step_settings">**Tənzimləmələr → Cütləşdirmə** bölməsinə keçin</string>
+    <string name="settings_resonance_desktop_step_pair">**Cihazı cütləşdir** düyməsinə klikləyin</string>
+    <string name="settings_resonance_cli_step_run">Terminalınızda işə salın</string>
+    <string name="settings_resonance_cli_step_scan">Göstərilən QR kodu skan edin</string>
+    <string name="settings_resonance_step">%1$d, %2$s</string>
+    <string name="settings_resonance_copy_command">%1$s kopyala</string>
+    <string name="settings_resonance_scan_code">Kodu skan et</string>
+    <string name="settings_resonance_add_manually">Serveri əl ilə əlavə et</string>
+    <string name="settings_resonance_scan_hint">Kompüterinizdəki koda yönəldin</string>
+    <string name="settings_resonance_paste_link">Linki yapışdır</string>
+    <string name="settings_resonance_no_camera_title">Kamera mövcud deyil</string>
+    <string name="settings_resonance_camera_off_title">Kamera icazəsi bağlıdır</string>
+    <string name="settings_resonance_camera_off_message">Cütləşdirmə kodunu skan etmək üçün Tənzimləmələrdə kamera icazəsi verin və ya əvəzində linki yapışdırın.</string>
+    <string name="settings_resonance_no_camera_message">Kompüterinizdə `opencode pair --remote` əmrinin göstərdiyi linki kopyalayın, sonra bura yapışdırın.</string>
+    <string name="settings_resonance_pairing">Cütləşdirilir…</string>
+    <string name="settings_resonance_connected">Qoşuldu:\n%1$s</string>
+    <string name="settings_resonance_failure_title">Cütləşdirmək mümkün olmadı</string>
+    <string name="settings_resonance_copy_error_report">Xəta hesabatını kopyala</string>
+    <string name="settings_resonance_add_server">Server əlavə et</string>
+    <string name="settings_resonance_link_header">Cütləşdirmə linki</string>
+    <string name="settings_resonance_link_hint">Masaüstündə **Tənzimləmələr → Cütləşdirmə** bölməsindən kopyalayın və ya `opencode pair --remote` əmrini işə salın.</string>
+    <string name="settings_resonance_name_header">Server adı (istəyə bağlı)</string>
+    <string name="settings_resonance_name_label">Server adı</string>
+    <string name="settings_resonance_paste">Yapışdır</string>
+    <string name="settings_resonance_pasted">Yapışdırıldı</string>
+    <string name="settings_resonance_connect">Qoş</string>
+    <string name="settings_resonance_address_header">Server ünvanı</string>
+    <string name="settings_resonance_password_header">Şifrə (istəyə bağlı)</string>
+    <string name="settings_resonance_hide_password">Şifrəni gizlət</string>
+    <string name="settings_resonance_show_password">Şifrəni göstər</string>
+    <string name="settings_resonance_password_hint">Onu görmək üçün serverin kompüterində `opencode service get password` əmrini işə salın.</string>
+    <string name="settings_resonance_address_problem">Düzgün HTTP və ya HTTPS server ünvanı daxil edin.</string>
+    <string name="settings_resonance_no_link_prompt">Cütləşdirmə linki yoxdur?</string>
+    <string name="settings_resonance_enter_address">Server ünvanını daxil et</string>
+    <string name="settings_resonance_have_link_prompt">Cütləşdirmə linkiniz var?</string>
+    <string name="settings_resonance_use_link">Cütləşdirmə linkindən istifadə et</string>
+    <string name="settings_resonance_username_header">İstifadəçi adı</string>
+    <string name="settings_resonance_headers_header">Başlıqlar</string>
+    <string name="settings_resonance_header_name">Ad</string>
+    <string name="settings_resonance_header_name_description">%1$d nömrəli başlığın adı</string>
+    <string name="settings_resonance_header_value">Dəyər</string>
+    <string name="settings_resonance_header_value_description">%1$d nömrəli başlığın dəyəri</string>
+    <string name="settings_resonance_header_remove_description">%1$d nömrəli başlığı sil</string>
+    <string name="settings_resonance_header_add">Başlıq əlavə et</string>
+    <string name="settings_resonance_headers_detail">Cloudflare Access kimi serverin qarşısında işləyən proksi üçün hər sorğu ilə göndərilir.</string>
+    <string name="settings_resonance_pair">Cütləşdir</string>
 </resources>

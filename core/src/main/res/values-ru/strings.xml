@@ -9,18 +9,23 @@
 
     <!-- Text field -->
     <string name="core_text_field_invalid_input_description">Недопустимый ввод</string>
+    <!-- Session list grouping -->
+    <string name="core_session_list_grouping_none_title">Нет</string>
+    <string name="core_session_list_grouping_date_title">Дата</string>
+    <string name="core_session_list_grouping_project_title">Проект</string>
     <!-- Experimental features -->
     <string name="core_experiment_agent_selection_title">Выбор агента</string>
     <string name="core_experiment_hide_models_title">Скрыть неиспользуемые модели</string>
+    <string name="core_experiment_auto_accept_permissions_title">Автоматически принимать разрешения</string>
     <string name="core_experiment_background_call_intent_title">Ярлык фонового звонка</string>
     <string name="core_experiment_voice_session_delegator_title">Делегирование сессий OpenCode</string>
     <string name="core_experiment_share_screen_with_agents_title">Показ экрана агентам</string>
     <string name="core_experiment_inbox_sidebar_title">Входящие в боковой панели</string>
+    <string name="core_experiment_session_list_title">Параметры списка сессий</string>
     <string name="core_experiment_session_live_activity_title">Обновления сессии в реальном времени</string>
     <string name="core_experiment_sound_effects_title">Звуковые эффекты</string>
     <string name="core_experiment_server_address_links_title">Открывать ссылки по адресу сервера</string>
     <string name="core_experiment_in_app_browser_title">Встроенный браузер</string>
-    <string name="core_experiment_welcome_preview_title">Предпросмотр приветствия</string>
     <string name="core_experiment_since_you_left_title">Пока вас не было</string>
     <string name="core_experiment_session_switcher_title">Переключение сессий</string>
     <string name="core_experiment_server_title_switch_title">Заголовок-переключатель</string>

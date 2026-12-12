@@ -8,6 +8,26 @@
     <string name="session_background_work_expanded_description">Expandido</string>
     <string name="session_background_work_open_subagent_label">Abrir a sessão do subagente</string>
     <string name="session_background_work_show_shell_label">Mostrar a saída do shell</string>
+    <!-- Goal capsule and panel -->
+    <string name="session_goal_show_label">Mostrar o objetivo</string>
+    <string name="session_goal_following">Seguindo objetivo</string>
+    <string name="session_goal_paused">Objetivo pausado</string>
+    <string name="session_goal_reached">Objetivo atingido</string>
+    <string name="session_goal_pause">Pausar</string>
+    <string name="session_goal_resume">Retomar</string>
+    <string name="session_goal_clear">Limpar</string>
+    <string name="session_goal_command_failed">Não foi possível atualizar o objetivo</string>
+    <string name="session_btw_show_label">Mostrar perguntas à parte</string>
+    <string name="session_btw_summary">Perguntas à parte</string>
+    <string name="session_btw_summary_answering">Respondendo a uma pergunta à parte</string>
+    <string name="session_btw_summary_unread">Nova resposta para uma pergunta à parte</string>
+    <string name="session_btw_summary_failed">Não foi possível responder a uma pergunta à parte</string>
+    <string name="session_btw_show_answer">Mostrar a resposta</string>
+    <string name="session_btw_answering">Respondendo</string>
+    <string name="session_btw_failed">Não foi possível responder a essa pergunta</string>
+    <string name="session_btw_empty">O modelo respondeu sem nenhum texto.</string>
+    <string name="session_btw_copy">Copiar resposta</string>
+    <string name="session_btw_forget">Esquecer esta pergunta</string>
     <!-- The session's images and videos, paged in the full-screen viewer -->
     <string name="session_visual_attached_image">Imagem anexada</string>
     <string name="session_visual_tool_image">Imagem da ferramenta</string>
@@ -71,9 +91,6 @@
     <string name="session_sheet_cost">Custo</string>
     <string name="session_sheet_media">Mídia</string>
     <string name="session_sheet_media_value">Arquivos e links</string>
-    <string name="session_always_notify">Notificar sempre</string>
-    <string name="session_always_notify_message_phone">Notificar neste celular sempre que uma resposta ficar pronta, mesmo para mensagens enviadas de outro dispositivo.</string>
-    <string name="session_always_notify_message_tablet">Notificar neste tablet sempre que uma resposta ficar pronta, mesmo para mensagens enviadas de outro dispositivo.</string>
     <string name="session_delete_session">Excluir sessão</string>
     <string name="session_rename_placeholder">Título</string>
     <string name="session_auto_rename">Renomear automaticamente</string>
@@ -266,9 +283,6 @@
     <string name="session_sheet_fork_failed_title">Não foi possível bifurcar a sessão</string>
     <string name="session_sheet_save_export_failed">Não foi possível salvar a exportação</string>
     <string name="session_sheet_export_failed_title">Não foi possível exportar a sessão</string>
-    <string name="session_sheet_notifications_off_message">Ative as notificações nas configurações primeiro.</string>
-    <string name="session_sheet_always_notify_on_failed_title">Não foi possível ativar Notificar sempre</string>
-    <string name="session_sheet_always_notify_off_failed_title">Não foi possível desativar Notificar sempre</string>
 
     <!-- Attachments -->
     <string name="session_attachment_files_unsupported">O servidor não aceita arquivos</string>

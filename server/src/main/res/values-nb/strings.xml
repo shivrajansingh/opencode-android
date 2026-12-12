@@ -40,7 +40,6 @@
     <string name="server_run_error_rate_limit">Forespørselsgrensen er nådd</string>
     <string name="server_run_error_quota">Bruksgrensen er nådd</string>
     <string name="server_run_error_auth">Leverandøren avviste API-nøkkelen</string>
-    <string name="server_run_error_context_overflow">Sesjonen er for lang for denne modellen</string>
     <string name="server_run_error_invalid_request">Leverandøren avviste forespørselen</string>
     <string name="server_run_error_overloaded">Modellen er overbelastet</string>
     <string name="server_run_error_internal">Det oppstod et problem hos leverandøren</string>
@@ -50,6 +49,14 @@
     <string name="server_run_error_unavailable">Denne modellen er ikke tilgjengelig</string>
     <string name="server_run_error_unsupported_operation">Denne modellen kan ikke gjøre det</string>
     <string name="server_run_error_tool_execution">Et verktøy feilet, og kjøringen stoppet</string>
+    <string name="server_run_error_free_limit">Du har brukt opp dagens gratis meldinger.</string>
+    <string name="server_run_error_free_limit_reset">Du har brukt opp dagens gratis meldinger. De tilbakestilles %1$s.</string>
+    <string name="server_run_error_go_limit">Du har nådd bruksgrensen din for OpenCode Go.</string>
+    <string name="server_run_error_go_limit_reset">Du har nådd bruksgrensen din for OpenCode Go. Den tilbakestilles %1$s.</string>
+    <string name="server_run_error_budget_limit">Arbeidsområdets budsjett er nådd · betalte modeller satt på pause til det tilbakestilles · gratis modeller fungerer fortsatt</string>
+    <string name="server_run_error_budget_limit_reset">Arbeidsområdets budsjett er nådd · betalte modeller satt på pause til %1$s · gratis modeller fungerer fortsatt</string>
+    <string name="server_run_error_model_budget_limit">Modellbudsjettet er nådd · denne modellen er satt på pause til det tilbakestilles</string>
+    <string name="server_run_error_model_budget_limit_reset">Modellbudsjettet er nådd · denne modellen er satt på pause til %1$s</string>
     <string name="server_run_error_other">Kjøringen stoppet med en feil</string>
     <string name="server_run_retry_in_seconds">%1$s · prøver på nytt om %2$d s</string>
     <string name="server_run_retry_now">%1$s · prøver på nytt</string>
@@ -107,7 +114,6 @@
     <!-- LiveConnection.kt -->
     <string name="server_error_pairing_expired">Denne sammenkoblingskoden er utløpt eller allerede brukt. Kjør `opencode pair --remote` på nytt.</string>
     <string name="server_error_pairing_unsupported">Denne serveren støtter ikke sammenkoblingslenker. Oppdater OpenCode på datamaskinen, eller legg til serveren manuelt.</string>
-    <string name="server_error_notification_previews_need_https">Krypterte varselforhåndsvisninger krever en HTTPS-tilkobling til serveren.</string>
 
     <!-- LiveEvents.kt, LiveTransport.kt, LiveFiles.kt, MediaReferenceFetch.kt, SharedEvents.kt -->
     <string name="server_error_invalid_url">Skriv inn en gyldig HTTP- eller HTTPS-URL til serveren.</string>
@@ -115,6 +121,7 @@
     <string name="server_error_http_status">Serveren returnerte HTTP %1$d.</string>
     <string name="server_error_event_stream_http">Hendelsesstrømmen returnerte HTTP %1$d.</string>
     <string name="server_error_event_stream_oversized_frame">Hendelsesstrømmen sendte en for stor dataramme.</string>
+    <string name="server_error_response_too_large">Svaret fra serveren er for stort for denne enheten.</string>
     <string name="server_error_event_stream_ended">Hendelsesstrømmen ble avsluttet.</string>
     <string name="server_error_event_stream_server_failure">Hendelsesstrømmen rapporterte en serverfeil.</string>
     <string name="server_tool_failed">Verktøyet mislyktes</string>
@@ -123,7 +130,6 @@
     <!-- LiveFamily.kt, LiveSessions.kt, OpenCodeReadCache.kt -->
     <string name="server_error_load_projects_and_sessions">Kunne ikke laste inn prosjekter og sesjoner</string>
     <string name="server_error_load_session_family">Kunne ikke laste inn sesjonsfamilien</string>
-    <string name="server_error_update_session">Kunne ikke oppdatere sesjonen</string>
     <string name="server_error_load_session_ancestry">Kunne ikke laste inn overordnede sesjoner til den aktive sesjonen</string>
 
     <!-- LiveRequests.kt: a question settled elsewhere -->

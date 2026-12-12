@@ -47,6 +47,12 @@
     <!-- Section headers, shortcut rows and list footer -->
     <string name="drawer_section_pinned">Fixadas</string>
     <string name="drawer_section_recents">Recentes</string>
+    <string name="drawer_section_open">Abertas</string>
+    <string name="drawer_section_today">Hoje</string>
+    <string name="drawer_section_older">Mais antigas</string>
+    <string name="drawer_show_all">Mostrar tudo</string>
+    <string name="drawer_all_projects">Todos os projetos</string>
+    <string name="drawer_new_session_in_project">Nova sessão em %1$s</string>
     <plurals name="drawer_catch_up_session_count">
         <item quantity="one">%1$d sessão</item>
         <item quantity="many">%1$d sessões</item>
@@ -85,6 +91,8 @@
 
     <!-- Drawer button -->
     <string name="drawer_button_open_sessions_description">Abrir sessões</string>
+    <string name="drawer_button_hide_sidebar_description">Esconder painel lateral</string>
+    <string name="drawer_button_show_sidebar_description">Mostrar painel lateral</string>
     <string name="drawer_button_attention_state">Uma sessão precisa da sua resposta</string>
     <string name="drawer_button_unread_state">Sessões não lidas</string>
 
@@ -133,8 +141,6 @@
     <string name="drawer_row_unsent_sending_state">Enviando</string>
 
     <!-- Errors -->
-    <string name="drawer_notifications_request_error">Não foi possível solicitar permissão. Tente novamente.</string>
-    <string name="drawer_notifications_open_settings_error">Não foi possível abrir as configurações. Abra as configurações do Android e selecione Notificações → OpenCode.</string>
     <string name="drawer_delete_session_error">Não foi possível excluir “%1$s”</string>
     <plurals name="drawer_delete_sessions_error">
         <item quantity="one">Não foi possível excluir %1$d sessão</item>
@@ -179,4 +185,9 @@
     <!-- Appearance settings transcript preview -->
     <string name="drawer_appearance_preview_user_text">Me ajude a melhorar a tela da sessão. Mostre o que encontrar e explique as alterações.</string>
     <string name="drawer_appearance_preview_assistant_text">Encontrei o problema de layout em `SessionView.swift`. A transcrição e o editor de mensagens dividem a altura disponível, então o teclado é um bom teste para esse limite.</string>
+    <string name="drawer_appearance_preview_changes_heading">O que eu mudaria</string>
+    <string name="drawer_appearance_preview_change_composer">Manter o editor acima do teclado.</string>
+    <string name="drawer_appearance_preview_change_scroll">Preservar a posição da rolagem conforme o texto chega.</string>
+    <string name="drawer_appearance_preview_change_tools">Deixar o **progresso das ferramentas** fácil de ler.</string>
+    <string name="drawer_notifications_change_error">Não foi possível alterar as notificações. Tente novamente.</string>
 </resources>

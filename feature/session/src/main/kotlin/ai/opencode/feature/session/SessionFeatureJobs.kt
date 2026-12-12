@@ -23,7 +23,7 @@ import java.time.Instant
 
 // Background jobs, as the desktop's activity pill reads them: listed when the session opens, comes
 // back, reconnects or finds a new subagent, then kept by `experimental.job.updated` events. Never
-// polled.
+// polled. The session's goal is read with them.
 
 /** A script the session moved to the background, while its job runs. */
 data class BackgroundScript(val id: String, val label: String, val startedAt: Instant?)
@@ -36,13 +36,16 @@ internal fun SessionFeature.refreshJobs(state: State): Reduced<State, Action> {
     val next = if (state.jobChangesDuringRefresh.isEmpty()) state else state.copy(jobChangesDuringRefresh = emptyMap())
     return Reduced(
         next,
-        Effect.run<Action> { send ->
-            try {
-                send(Action.JobsResponse(sessionID, client.runningJobs(server, sessionID)))
-            } catch (error: OpenCodeClientError) {
-                AppLog.network.notice { "Couldn’t list background jobs: ${error.logSummary}" }
-            }
-        }.cancellable(CancelID.Jobs, cancelInFlight = true),
+        Effect.merge(
+            Effect.run<Action> { send ->
+                try {
+                    send(Action.JobsResponse(sessionID, client.runningJobs(server, sessionID)))
+                } catch (error: OpenCodeClientError) {
+                    AppLog.network.notice { "Couldn’t list background jobs: ${error.logSummary}" }
+                }
+            }.cancellable(CancelID.Jobs, cancelInFlight = true),
+            readGoal(state),
+        ),
     )
 }
 

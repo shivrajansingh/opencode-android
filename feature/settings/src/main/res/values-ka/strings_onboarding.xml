@@ -1,54 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Onboarding: Welcome -->
-    <string name="settings_onboarding_get_started">დაწყება</string>
-    <string name="settings_onboarding_scan_pairing_code">დაწყვილების კოდის სკანირება</string>
-    <string name="settings_onboarding_other_ways_title">დაკავშირების სხვა გზები</string>
-    <string name="settings_onboarding_other_ways_terminal_header">გაუშვით ტერმინალში</string>
-    <string name="settings_onboarding_other_ways_terminal_footer">გამოჩნდება კოდი სკანირებისთვის ან ბმული ჩასასმელად. მუშაობს ნებისმიერი ქსელიდან.</string>
-    <string name="settings_onboarding_other_ways_paste_link">დაწყვილების ბმულის ჩასმა</string>
-    <string name="settings_onboarding_other_ways_enter_address">სერვერის მისამართის შეყვანა</string>
-    <string name="settings_onboarding_other_ways_install_header">ჯერ არ გაქვთ OpenCode?</string>
-    <string name="settings_onboarding_other_ways_install">დაყენების სხვა გზები</string>
-    <string name="settings_onboarding_command_copy_description">%1$s-ის კოპირება</string>
-
-    <!-- Onboarding: Welcome scene accessibility labels -->
-    <string name="settings_onboarding_scene_pairing_description">OpenCode-ის დაწყვილების კოდი ლეპტოპზე და ტელეფონის კამერა, რომელიც მას ასკანერებს</string>
-    <string name="settings_onboarding_scene_story_description">მომხმარებელი ტელეფონში კარნახობს ამოცანას, OpenCode მას ლეპტოპზე ასრულებს, ეკრანის სურათს იღებს და ტელეფონში აგზავნის</string>
-
-    <!-- Onboarding: Welcome scene, mock website -->
-    <string name="settings_onboarding_site_docs">დოკუმენტაცია</string>
-    <string name="settings_onboarding_site_headline">ღია კოდის\nპროგრამირების აგენტი ხელოვნური ინტელექტით.</string>
-    <string name="settings_onboarding_site_subhead">Claude, GPT და Gemini — ტერმინალში, კომპიუტერში ან ტელეფონში.</string>
-    <string name="settings_onboarding_site_platforms">macOS და Linux</string>
-    <string name="settings_onboarding_site_download_android">ჩამოტვირთვა Android-ისთვის</string>
-    <string name="settings_onboarding_site_couch_ready">დივნიდანაც →</string>
-
-    <!-- Onboarding: Welcome scene, mock desktop app -->
-    <string name="settings_onboarding_desktop_new_session">ახალი სესია</string>
-    <string name="settings_onboarding_tool_exploring">შესწავლა</string>
-    <string name="settings_onboarding_tool_explored">გამოკვლეული</string>
-    <string name="settings_onboarding_tool_explored_counts">1 წაკითხვა, 1 ძიება</string>
-    <string name="settings_onboarding_tool_browser">ბრაუზერი</string>
-    <string name="settings_onboarding_tool_edit">რედაქტირება</string>
-    <string name="settings_onboarding_tool_screenshot">ეკრანის სურათი</string>
-    <string name="settings_onboarding_tool_running_commands">ბრძანებების გაშვება</string>
-    <string name="settings_onboarding_desktop_composer_placeholder">იკითხეთ რამე, / ბრძანებებისთვის, @ კონტექსტისთვის…</string>
-    <string name="settings_onboarding_desktop_composer_follow_up_placeholder">დაამატეთ მოთხოვნა, / ბრძანებებისთვის, @ კონტექსტისთვის…</string>
-    <string name="settings_onboarding_desktop_back_to_app">აპში დაბრუნება</string>
-    <string name="settings_onboarding_desktop_pairing_title">დაწყვილება</string>
-    <string name="settings_onboarding_desktop_pairing_subtitle">დააკავშირეთ სხვა მოწყობილობა ამ კომპიუტერის OpenCode სერვერთან.</string>
-    <string name="settings_onboarding_desktop_pair_device">მოწყობილობის დაწყვილება</string>
-    <string name="settings_onboarding_desktop_pair_device_message">დაასკანერეთ კოდი სხვა მოწყობილობის OpenCode აპით ან დააკოპირეთ ბმული.</string>
-    <string name="settings_onboarding_desktop_copy_link">ბმულის კოპირება</string>
-    <string name="settings_onboarding_desktop_pair_expires">ვადა იწურება 4:52-ში · ახალი კოდი</string>
-
-    <!-- Onboarding: Welcome scene, mock phone app -->
-    <string name="settings_onboarding_phone_new_session">ახალი სესია</string>
-    <string name="settings_onboarding_phone_tool_explored_read_search">გამოკვლეული: 1 წაკითხვა, 1 ძიება</string>
-    <string name="settings_onboarding_phone_tool_explored_read">გამოკვლეული: 1 წაკითხვა</string>
-    <string name="settings_onboarding_phone_message_placeholder">შეტყობინება</string>
-
     <!-- What’s New -->
     <string name="settings_whatsnew_developer_updates">დეველოპერის სიახლეები</string>
     <string name="settings_whatsnew_smaller_changes">მცირე ცვლილებები</string>
@@ -56,28 +7,6 @@
     <string name="settings_whatsnew_options_description">„რა არის ახალი“ — პარამეტრები</string>
     <string name="settings_whatsnew_show_in_drawer">გვერდით პანელში ჩვენება</string>
     <string name="settings_whatsnew_new_state">ახალი</string>
-
-    <!-- Onboarding: WelcomeCopy -->
-    <string name="settings_onboarding_headline">OpenCode\nყველგან.</string>
-    <string name="settings_onboarding_headline_spoken">OpenCode ყველგან.</string>
-    <string name="settings_onboarding_subhead">დაიწყეთ ამოცანები, უპასუხეთ კითხვებს და გადახედეთ ცვლილებებს კომპიუტერთან მიუჯდომლად.</string>
-    <string name="settings_onboarding_instruction">კომპიუტერზე გახსენით OpenCode და გადადით: პარამეტრები → დაწყვილება.</string>
-
-    <!-- Onboarding: WelcomeStory, the mock conversation (the reply's backticks mark code) -->
-    <string name="settings_onboarding_story_prompt">დაამატე Android-ის ჩამოტვირთვის ღილაკი და მაჩვენე</string>
-    <string name="settings_onboarding_story_ship_it">გამოუშვი</string>
-    <string name="settings_onboarding_story_reply">მზადაა: მთავარ გვერდზე, `Hero.tsx`-ში, დავამატე ღილაკი „ჩამოტვირთვა Android-ისთვის“.</string>
-    <string name="settings_onboarding_story_title">ჩამოტვირთვა Android-ისთვის</string>
-
-    <!-- Onboarding: Welcome scene, mock desktop settings sidebar -->
-    <string name="settings_onboarding_desktop_nav_preferences">პარამეტრები</string>
-    <string name="settings_onboarding_desktop_nav_appearance">გარეგნობა</string>
-    <string name="settings_onboarding_desktop_nav_notifications">შეტყობინებები</string>
-    <string name="settings_onboarding_desktop_nav_shortcuts">მალსახმობები</string>
-    <string name="settings_onboarding_desktop_nav_projects">პროექტები</string>
-    <string name="settings_onboarding_desktop_nav_worktrees">სამუშაო სივრცეები</string>
-    <string name="settings_onboarding_desktop_nav_providers">პროვაიდერები</string>
-    <string name="settings_onboarding_desktop_nav_models">მოდელები</string>
 
     <!-- What’s New: WhatsNewActions -->
     <string name="settings_whatsnew_action_new_session">ახალი სესია</string>
@@ -89,4 +18,57 @@
     <string name="settings_whatsnew_action_manage_servers">სერვერების მართვა</string>
     <string name="settings_whatsnew_action_open_page">%1$s — გახსნა</string>
     <string name="settings_whatsnew_page_servers">სერვერები</string>
+    <string name="settings_resonance_clipboard_empty">თქვენი ბუფერი ცარიელია</string>
+    <string name="settings_resonance_link_problem">შეიყვანეთ დაწყვილების სრული ბმული მენიუდან პარამეტრები → დაწყვილება ან ბრძანებიდან opencode pair --remote.</string>
+    <string name="settings_resonance_title">კომპიუტერთან დაწყვილება</string>
+    <string name="settings_resonance_mode_label">სად მუშაობს OpenCode</string>
+    <string name="settings_resonance_mode_desktop">დესკტოპი</string>
+    <string name="settings_resonance_mode_cli">CLI</string>
+    <string name="settings_resonance_desktop_step_open">გახსენით **OpenCode** თქვენს კომპიუტერზე</string>
+    <string name="settings_resonance_desktop_step_settings">გადადით მენიუში **პარამეტრები → დაწყვილება**</string>
+    <string name="settings_resonance_desktop_step_pair">დააჭირეთ ღილაკს **მოწყობილობის დაწყვილება**</string>
+    <string name="settings_resonance_cli_step_run">გაუშვით თქვენს ტერმინალში</string>
+    <string name="settings_resonance_cli_step_scan">დაასკანირეთ გამოტანილი QR კოდი</string>
+    <string name="settings_resonance_step">%1$d, %2$s</string>
+    <string name="settings_resonance_copy_command">%1$s-ის კოპირება</string>
+    <string name="settings_resonance_scan_code">კოდის სკანირება</string>
+    <string name="settings_resonance_add_manually">სერვერის ხელით დამატება</string>
+    <string name="settings_resonance_scan_hint">მიმართეთ კომპიუტერზე ნაჩვენებ კოდზე</string>
+    <string name="settings_resonance_paste_link">ბმულის ჩასმა</string>
+    <string name="settings_resonance_no_camera_title">კამერა მიუწვდომელია</string>
+    <string name="settings_resonance_camera_off_title">კამერაზე წვდომა გამორთულია</string>
+    <string name="settings_resonance_camera_off_message">დაწყვილების კოდის სკანირებისთვის დაუშვით კამერაზე წვდომა პარამეტრებში, ან ჩასვით ბმული.</string>
+    <string name="settings_resonance_no_camera_message">დააკოპირეთ ბმული, რომელსაც `opencode pair --remote` გამოიტანს თქვენს კომპიუტერზე, შემდეგ კი ჩასვით აქ.</string>
+    <string name="settings_resonance_pairing">დაწყვილება…</string>
+    <string name="settings_resonance_connected">დაკავშირებულია\n%1$s-თან</string>
+    <string name="settings_resonance_failure_title">დაწყვილება ვერ მოხერხდა</string>
+    <string name="settings_resonance_copy_error_report">შეცდომის ანგარიშის კოპირება</string>
+    <string name="settings_resonance_add_server">სერვერის დამატება</string>
+    <string name="settings_resonance_link_header">დაწყვილების ბმული</string>
+    <string name="settings_resonance_link_hint">დააკოპირეთ დესკტოპის მენიუდან **პარამეტრები → დაწყვილება**, ან გაუშვით `opencode pair --remote`.</string>
+    <string name="settings_resonance_name_header">სერვერის სახელი (არასავალდებულო)</string>
+    <string name="settings_resonance_name_label">სერვერის სახელი</string>
+    <string name="settings_resonance_paste">ჩასმა</string>
+    <string name="settings_resonance_pasted">ჩასმულია</string>
+    <string name="settings_resonance_connect">დაკავშირება</string>
+    <string name="settings_resonance_address_header">სერვერის მისამართი</string>
+    <string name="settings_resonance_password_header">პაროლი (არასავალდებულო)</string>
+    <string name="settings_resonance_hide_password">პაროლის დამალვა</string>
+    <string name="settings_resonance_show_password">პაროლის ჩვენება</string>
+    <string name="settings_resonance_password_hint">მის სანახავად სერვერის კომპიუტერზე გაუშვით `opencode service get password`.</string>
+    <string name="settings_resonance_address_problem">შეიყვანეთ სერვერის სწორი HTTP ან HTTPS მისამართი.</string>
+    <string name="settings_resonance_no_link_prompt">არ გაქვთ დაწყვილების ბმული?</string>
+    <string name="settings_resonance_enter_address">სერვერის მისამართის შეყვანა</string>
+    <string name="settings_resonance_have_link_prompt">გაქვთ დაწყვილების ბმული?</string>
+    <string name="settings_resonance_use_link">დაწყვილების ბმულის გამოყენება</string>
+    <string name="settings_resonance_username_header">მომხმარებლის სახელი</string>
+    <string name="settings_resonance_headers_header">სათაურები</string>
+    <string name="settings_resonance_header_name">სახელი</string>
+    <string name="settings_resonance_header_name_description">სათაურის %1$d სახელი</string>
+    <string name="settings_resonance_header_value">მნიშვნელობა</string>
+    <string name="settings_resonance_header_value_description">სათაურის %1$d მნიშვნელობა</string>
+    <string name="settings_resonance_header_remove_description">სათაურის %1$d წაშლა</string>
+    <string name="settings_resonance_header_add">სათაურის დამატება</string>
+    <string name="settings_resonance_headers_detail">იგზავნება ყოველ მოთხოვნასთან ერთად სერვერის წინ მდგომი პროქსისთვის, მაგალითად Cloudflare Access-ისთვის.</string>
+    <string name="settings_resonance_pair">დაწყვილება</string>
 </resources>

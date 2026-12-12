@@ -10,20 +10,9 @@
     <string name="app_servers_title">Serwerler</string>
     <string name="app_servers_back_description">%1$s bölümine dolan</string>
     <string name="app_server_fallback_name">serwer</string>
-    <string name="app_connection_intro_new">%1$s arkaly kod sessiýalaryňyzy dowam etdiriň.</string>
     <string name="app_connection_intro_returning">Galan ýeriňizden dowam ediň ýa-da başga kompýuteri jübütleşdiriň.</string>
     <string name="app_connection_enter_manually">Serweri el bilen giriziň</string>
     <string name="app_connection_scan_pairing_code">Jübütleşdiriş koduny skanirläň</string>
-
-    <!-- Setup steps -->
-    <string name="app_setup_instructions">Kompýuteriňizde OpenCode açyň we Sazlamalar → Jübütleşdiriş bölümine giriň ýa-da terminalda opencode pair --remote işlediň. Soň bu %1$s bilen kody skanirläň.</string>
-    <string name="app_setup_install_title">Entek OpenCode ýokmy?</string>
-    <string name="app_setup_other_ways_to_install">Gurnamagyň beýleki ýollary</string>
-    <string name="app_setup_terminal_title">Ýa-da muny terminalda işlediň</string>
-    <string name="app_setup_terminal_detail">Islendik torda işleýär.</string>
-    <string name="app_setup_paste_prompt">Ýa-da görkezilen baglanyşygy göçüriň, soňra</string>
-    <string name="app_setup_paste">Goý</string>
-    <string name="app_setup_copy_command_description">%1$s göçüriň</string>
 
     <!-- Saved servers -->
     <string name="app_servers_connecting_description">Birikdirilýär</string>
@@ -86,6 +75,12 @@
     <string name="app_error_title_pair">Jübütleşip bolmady</string>
     <string name="app_error_title_load_sessions">Sessiýalary ýükläp bolmady</string>
     <string name="app_error_title_connect">%1$s bilen birigip bolmady</string>
+    <!-- Title of the onboarding's failure page when the computer didn't answer. %1$s is the computer's name. -->
+    <string name="app_resonance_title_connect">%1$s bilen birigip bolmady</string>
+    <!-- Stands in for the computer's name in “Couldn’t Connect to Server” when it has none. -->
+    <string name="app_resonance_server_fallback_name">Serwer</string>
+    <!-- Placeholder of the onboarding's server name field before anything is typed. -->
+    <string name="app_resonance_name_prompt">Ady</string>
     <string name="app_error_announcement">%1$s. %2$s</string>
 
     <!-- App messages (AppFeature) -->

@@ -48,6 +48,12 @@
     <!-- Section headers, shortcut rows and list footer -->
     <string name="drawer_section_pinned">Закреплённые</string>
     <string name="drawer_section_recents">Недавние</string>
+    <string name="drawer_section_open">Открытые</string>
+    <string name="drawer_section_today">Сегодня</string>
+    <string name="drawer_section_older">Ранее</string>
+    <string name="drawer_show_all">Показать все</string>
+    <string name="drawer_all_projects">Все проекты</string>
+    <string name="drawer_new_session_in_project">Новая сессия в %1$s</string>
     <plurals name="drawer_catch_up_session_count">
         <item quantity="one">%1$d сессия</item>
         <item quantity="few">%1$d сессии</item>
@@ -89,6 +95,8 @@
 
     <!-- Drawer button -->
     <string name="drawer_button_open_sessions_description">Открыть сессии</string>
+    <string name="drawer_button_hide_sidebar_description">Скрыть боковую панель</string>
+    <string name="drawer_button_show_sidebar_description">Показать боковую панель</string>
     <string name="drawer_button_attention_state">В сессии нужен ваш ответ</string>
     <string name="drawer_button_unread_state">Непрочитанные сессии</string>
 
@@ -137,8 +145,6 @@
     <string name="drawer_row_unsent_sending_state">Отправка</string>
 
     <!-- Errors -->
-    <string name="drawer_notifications_request_error">Не удалось запросить разрешение. Попробуйте снова.</string>
-    <string name="drawer_notifications_open_settings_error">Не удалось открыть настройки. Откройте настройки Android и выберите Уведомления → OpenCode.</string>
     <string name="drawer_delete_session_error">Не удалось удалить «%1$s»</string>
     <plurals name="drawer_delete_sessions_error">
         <item quantity="one">Не удалось удалить %1$d сессию</item>
@@ -189,4 +195,9 @@
     <!-- Appearance settings transcript preview -->
     <string name="drawer_appearance_preview_user_text">Помоги улучшить экран сессии. Покажи, что найдёшь, и объясни изменения.</string>
     <string name="drawer_appearance_preview_assistant_text">Я нашёл проблему с компоновкой в `SessionView.swift`. Переписка и поле ввода делят доступную высоту, поэтому открытие клавиатуры — хорошая проверка.</string>
+    <string name="drawer_appearance_preview_changes_heading">Что бы я изменил</string>
+    <string name="drawer_appearance_preview_change_composer">Держать поле ввода над клавиатурой.</string>
+    <string name="drawer_appearance_preview_change_scroll">Сохранять позицию прокрутки при появлении текста.</string>
+    <string name="drawer_appearance_preview_change_tools">Сделать **ход работы инструментов** наглядным.</string>
+    <string name="drawer_notifications_change_error">Не удалось изменить настройки уведомлений. Попробуйте снова.</string>
 </resources>

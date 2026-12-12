@@ -40,7 +40,6 @@
     <string name="server_run_error_rate_limit">ඉල්ලීම් වේග සීමාවට ළඟා වුණා</string>
     <string name="server_run_error_quota">භාවිත සීමාවට ළඟා වුණා</string>
     <string name="server_run_error_auth">සපයන්නා API යතුර ප්‍රතික්ෂේප කළා</string>
-    <string name="server_run_error_context_overflow">මෙම ආකෘතියට සැසිය දිග වැඩියි</string>
     <string name="server_run_error_invalid_request">සපයන්නා ඉල්ලීම ප්‍රතික්ෂේප කළා</string>
     <string name="server_run_error_overloaded">ආකෘතියට වැඩ බර වැඩියි</string>
     <string name="server_run_error_internal">සපයන්නාගේ ගැටලුවක් ඇති වුණා</string>
@@ -50,6 +49,14 @@
     <string name="server_run_error_unavailable">මෙම ආකෘතිය ලබාගත නොහැකියි</string>
     <string name="server_run_error_unsupported_operation">මෙම ආකෘතියට එය කළ නොහැකියි</string>
     <string name="server_run_error_tool_execution">මෙවලමක් අසාර්ථක වී ධාවනය නැවතුණා</string>
+    <string name="server_run_error_free_limit">ඔබ අද නොමිලේ පණිවිඩ භාවිත කර අවසන්.</string>
+    <string name="server_run_error_free_limit_reset">ඔබ අද නොමිලේ පණිවිඩ භාවිත කර අවසන්. ඒවා %1$s ට යළි පිහිටුවේ.</string>
+    <string name="server_run_error_go_limit">ඔබේ OpenCode Go භාවිත සීමාවට ළඟා වුණා.</string>
+    <string name="server_run_error_go_limit_reset">ඔබේ OpenCode Go භාවිත සීමාවට ළඟා වුණා. එය %1$s ට යළි පිහිටුවේ.</string>
+    <string name="server_run_error_budget_limit">වැඩබිම් අයවැයට ළඟා විය · යළි පිහිටුවන තෙක් ගෙවන ආකෘති විරාම කර ඇත · නොමිලේ ආකෘති තවමත් වැඩ කරයි</string>
+    <string name="server_run_error_budget_limit_reset">වැඩබිම් අයවැයට ළඟා විය · %1$s තෙක් ගෙවන ආකෘති විරාම කර ඇත · නොමිලේ ආකෘති තවමත් වැඩ කරයි</string>
+    <string name="server_run_error_model_budget_limit">ආකෘති අයවැයට ළඟා විය · යළි පිහිටුවන තෙක් මෙම ආකෘතිය විරාම කර ඇත</string>
+    <string name="server_run_error_model_budget_limit_reset">ආකෘති අයවැයට ළඟා විය · %1$s තෙක් මෙම ආකෘතිය විරාම කර ඇත</string>
     <string name="server_run_error_other">දෝෂයක් නිසා ධාවනය නැවතුණා</string>
     <string name="server_run_retry_in_seconds">%1$s · තත්පර %2$dකින් නැවත උත්සාහ කරනවා</string>
     <string name="server_run_retry_now">%1$s · නැවත උත්සාහ කරනවා</string>
@@ -107,7 +114,6 @@
     <!-- LiveConnection.kt -->
     <string name="server_error_pairing_expired">මෙම යුගල කිරීමේ කේතය කල් ඉකුත් වී හෝ දැනටමත් භාවිත කර ඇත. නැවත `opencode pair --remote` ක්‍රියාත්මක කරන්න.</string>
     <string name="server_error_pairing_unsupported">මෙම සේවාදායකය යුගල කිරීමේ සබැඳි සඳහා සහාය නොදක්වයි. පරිගණකයේ OpenCode යාවත්කාලීන කරන්න, නැත්නම් සේවාදායක විස්තර අතින් ඇතුළත් කරන්න.</string>
-    <string name="server_error_notification_previews_need_https">සංකේතනය කළ දැනුම්දීම් පෙරදසුන් සඳහා HTTPS සේවාදායක සම්බන්ධතාවයක් අවශ්‍යයි.</string>
 
     <!-- LiveEvents.kt, LiveTransport.kt, LiveFiles.kt, MediaReferenceFetch.kt, SharedEvents.kt -->
     <string name="server_error_invalid_url">වලංගු HTTP හෝ HTTPS සේවාදායක URL එකක් ඇතුළත් කරන්න.</string>
@@ -115,6 +121,7 @@
     <string name="server_error_http_status">සේවාදායකයෙන් HTTP %1$d ලැබුණා.</string>
     <string name="server_error_event_stream_http">සිදුවීම් ප්‍රවාහයෙන් HTTP %1$d ලැබුණා.</string>
     <string name="server_error_event_stream_oversized_frame">සිදුවීම් ප්‍රවාහය විශාල වැඩි දත්ත රාමුවක් එවා ඇත.</string>
+    <string name="server_error_response_too_large">සේවාදායකයේ ප්‍රතිචාරය මෙම උපාංගයට විශාල වැඩියි.</string>
     <string name="server_error_event_stream_ended">සිදුවීම් ප්‍රවාහය අවසන් වුණා.</string>
     <string name="server_error_event_stream_server_failure">සිදුවීම් ප්‍රවාහය සේවාදායක දෝෂයක් වාර්තා කළා.</string>
     <string name="server_tool_failed">මෙවලම අසාර්ථකයි</string>
@@ -123,7 +130,6 @@
     <!-- LiveFamily.kt, LiveSessions.kt, OpenCodeReadCache.kt -->
     <string name="server_error_load_projects_and_sessions">ව්‍යාපෘති සහ සැසි පූරණය කිරීමට නොහැකි විය</string>
     <string name="server_error_load_session_family">අදාළ සැසි සමූහය පූරණය කිරීමට නොහැකි විය</string>
-    <string name="server_error_update_session">සැසිය යාවත්කාලීන කිරීමට නොහැකි විය</string>
     <string name="server_error_load_session_ancestry">සක්‍රිය සැසියේ මව් සැසි පෙළ පූරණය කිරීමට නොහැකි විය</string>
 
     <!-- LiveRequests.kt: a question settled elsewhere -->

@@ -49,7 +49,7 @@
     <string name="voice_call_history_options_description">Опции за историјата</string>
     <string name="voice_call_history_delete_all">Избриши ги сите</string>
     <string name="voice_call_history_empty_title">Сè уште нема гласовни повици</string>
-    <string name="voice_call_history_empty_message">Повиците се зачувуваат на овој телефон за да можеш повторно да ги слушаш.</string>
+    <string name="voice_call_history_empty_message">Повиците се зачувуваат на овој %1$s за да можеш повторно да ги преслушаш.</string>
     <string name="voice_call_history_delete_all_confirm_title">Да се избришат сите гласовни повици?</string>
 
     <!-- Call replay -->
@@ -100,6 +100,7 @@
     <string name="voice_provider_state_needs_update">Ажурирај OpenCode</string>
     <string name="voice_provider_state_offline">Нема врска</string>
     <string name="voice_provider_place_phone">Овој телефон</string>
+    <string name="voice_provider_place_tablet">Овој таблет</string>
     <string name="voice_provider_brand_openai_account">Твојата сметка на OpenAI</string>
     <string name="voice_provider_name">%1$s на %2$s</string>
     <string name="voice_provider_subtitle">На %1$s</string>
@@ -114,6 +115,7 @@
 
     <!-- Call failure fixes and diagnosis -->
     <string name="voice_fix_set_up_on_phone">Постави на овој телефон</string>
+    <string name="voice_fix_set_up_on_tablet">Постави на овој таблет</string>
     <string name="voice_fix_choose_provider">Избери провајдер</string>
     <string name="voice_fix_update_opencode">Ажурирај OpenCode</string>
     <string name="voice_diagnosis_needs_update">На %1$s му треба понов OpenCode за гласовни повици.</string>
@@ -124,8 +126,8 @@
     <string name="voice_diagnosis_your_server_unreachable">Не може да се воспостави врска со твојот сервер.</string>
     <string name="voice_diagnosis_failed">%1$s не успеа да го започне повикот.</string>
     <string name="voice_diagnosis_your_server_failed">Твојот сервер не успеа да го започне повикот.</string>
-    <string name="voice_diagnosis_key_rejected">OpenAI не го прифати клучот на овој телефон.</string>
-    <string name="voice_diagnosis_missing_phone_key">Додади го твојот клуч API за %1$s за повици од овој телефон.</string>
+    <string name="voice_diagnosis_key_rejected">OpenAI не го прифати клучот на овој %1$s.</string>
+    <string name="voice_diagnosis_missing_phone_key">Додај го својот клуч API за %1$s за повици од овој %2$s.</string>
 
     <!-- Call errors -->
     <string name="voice_error_microphone_denied">Дозволи пристап до микрофонот во Поставки за да разговараш со твојата сесија.</string>

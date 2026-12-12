@@ -163,6 +163,7 @@
     <string name="composer_autocomplete_skill">सीप</string>
     <string name="composer_autocomplete_subagent">उप-एजेन्ट</string>
     <string name="composer_autocomplete_command">आदेश</string>
+    <string name="composer_autocomplete_btw">छुट्टै प्रश्न सोध्नुहोस्</string>
     <string name="composer_autocomplete_no_matches">“%1$s” सँग कुनै मिलान छैन</string>
     <string name="composer_autocomplete_skill_description">सीप, %1$s</string>
     <string name="composer_autocomplete_subagent_description">उप-एजेन्ट, %1$s</string>
@@ -187,8 +188,6 @@
     <!-- File attachments -->
     <string name="composer_file_uploading_description">अपलोड गर्दै, %1$s</string>
     <!-- Diff preview -->
-    <string name="composer_diff_added_description">थपियो: %1$s</string>
-    <string name="composer_diff_removed_description">हटाइयो: %1$s</string>
     <!-- Request dock -->
     <string name="composer_request_dismiss_failed">अनुरोध खारेज गर्न सकिएन</string>
     <string name="composer_request_answer_failed">उत्तर पठाउन सकिएन</string>

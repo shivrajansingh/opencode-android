@@ -7,6 +7,8 @@
 
     <!-- Appearance › Themes -->
     <string name="settings_themes_title">ธีม</string>
+    <string name="settings_themes_search_placeholder">ค้นหาธีม</string>
+    <string name="settings_themes_no_matches">ไม่พบธีมที่ตรงกัน</string>
     <string name="settings_themes_preview_description">ตัวอย่างบันทึกการสนทนา</string>
     <string name="settings_themes_preview_user_message">ช่วยปรับปรุงหน้าจอเซสชันให้หน่อย บอกสิ่งที่พบและอธิบายการเปลี่ยนแปลงด้วย</string>
     <string name="settings_themes_preview_reply">พบปัญหาการจัดวางใน %1$s บันทึกการสนทนาและช่องเขียนข้อความใช้พื้นที่แนวตั้งร่วมกัน การเปิดแป้นพิมพ์จึงช่วยทดสอบเมื่อพื้นที่จำกัดได้ดี</string>
@@ -49,29 +51,40 @@
 
     <!-- Notifications -->
     <string name="settings_notifications_title">การแจ้งเตือน</string>
-    <string name="settings_notifications_device_header">%1$s เครื่องนี้</string>
-    <string name="settings_notifications_device_footer">การแจ้งเตือนส่งผ่านตัวกลางที่ไม่เก็บข้อมูลใดๆ เฉพาะเซสชันที่เริ่มบน %1$s เครื่องนี้เท่านั้นที่จะแจ้งเตือนมายังเครื่องนี้</string>
-    <string name="settings_notifications_allow">อนุญาตการแจ้งเตือน</string>
+    <string name="settings_notifications_notify_about">แจ้งเตือนเกี่ยวกับ</string>
+    <string name="settings_notifications_level_all">ทุกอย่าง</string>
+    <string name="settings_notifications_level_attention">เฉพาะเมื่อรอคุณดำเนินการ</string>
+    <string name="settings_notifications_off_footer">รับการแจ้งเตือนเมื่อเซสชันทำงานเสร็จ มีคำถาม หรือต้องการการอนุญาต</string>
+    <string name="settings_notifications_blocked_footer">การแจ้งเตือนของ OpenCode ปิดอยู่ในการตั้งค่า Android</string>
+    <string name="settings_notifications_unsupported_footer">เซิร์ฟเวอร์นี้ไม่รองรับการแจ้งเตือน อัปเดต OpenCode บนคอมพิวเตอร์ของคุณ</string>
     <string name="settings_notifications_open_android_settings">เปิดการตั้งค่า Android</string>
-    <string name="settings_notifications_turn_on">เปิดการแจ้งเตือน</string>
-    <string name="settings_notifications_server_header">เซิร์ฟเวอร์</string>
-    <string name="settings_notifications_set_up_footer">เปิดเซสชันเพื่อขอให้ OpenCode ติดตั้งปลั๊กอิน ส่งข้อความแล้วตรวจสอบอีกครั้ง</string>
-    <string name="settings_notifications_plugin_needed_footer">เซิร์ฟเวอร์ต้องมีปลั๊กอินแจ้งเตือนของ OpenCode</string>
-    <string name="settings_notifications_notify_plugin">ปลั๊กอินแจ้งเตือน</string>
-    <string name="settings_notifications_plugin_installed">ติดตั้งแล้ว</string>
-    <string name="settings_notifications_plugin_not_running">ไม่ได้ทำงานอยู่</string>
-    <string name="settings_notifications_plugin_not_installed">ยังไม่ได้ติดตั้ง</string>
-    <string name="settings_notifications_plugin_check_failed">ตรวจสอบสถานะไม่ได้</string>
-    <string name="settings_notifications_set_up">ตั้งค่าด้วย OpenCode</string>
-    <string name="settings_notifications_check_again">ตรวจสอบอีกครั้ง</string>
 
     <!-- Sessions -->
     <string name="settings_sessions_title">เซสชัน</string>
     <string name="settings_sessions_composer_header">ช่องเขียนข้อความ</string>
     <string name="settings_sessions_return_key_sends">กด Enter เพื่อส่ง</string>
+    <string name="settings_sessions_dictation">การพิมพ์ด้วยเสียง</string>
+    <string name="settings_sessions_transcript_header">บันทึกการสนทนา</string>
+    <string name="settings_sessions_verbosity">ระดับรายละเอียด</string>
+    <string name="settings_sessions_verbosity_low">ต่ำ</string>
+    <string name="settings_sessions_verbosity_medium">ปานกลาง</string>
+    <string name="settings_sessions_verbosity_high">สูง</string>
+    <string name="settings_sessions_verbosity_low_summary">ยุบการเรียกใช้เครื่องมือรวมเป็นบรรทัดเดียว</string>
+    <string name="settings_sessions_verbosity_medium_summary">แสดงการเรียกใช้เครื่องมือแต่ละครั้งแยกบรรทัด</string>
+    <string name="settings_sessions_verbosity_high_summary">แสดงรายละเอียดของคำสั่งเชลล์ การแก้ไข และความคิดด้วย</string>
+    <string name="settings_sessions_show_thinking">แสดงการคิด</string>
     <string name="settings_sessions_new_sessions_header">เซสชันใหม่</string>
     <string name="settings_sessions_server_default">ค่าเริ่มต้นของเซิร์ฟเวอร์</string>
     <string name="settings_sessions_default_agent">เอเจนต์เริ่มต้น</string>
+    <string name="settings_sessions_list_header">รายการเซสชัน</string>
+    <string name="settings_sessions_group_by">จัดกลุ่มตาม</string>
+    <string name="settings_sessions_open_sessions">เซสชันที่เปิดอยู่</string>
+    <string name="settings_sessions_open_sessions_footer">เซสชันที่เปิดอยู่จะเก็บเซสชันที่คุณเปิดไว้ด้านบนของรายการจนกว่าคุณจะปิด</string>
+    <string name="settings_sessions_servers_header">แสดงเซสชันจาก</string>
+    <string name="settings_sessions_servers_footer">รายการเซสชันจะแสดงเซสชันจากเซิร์ฟเวอร์อื่นของคุณด้วย เมื่อเปิดเซสชัน ระบบจะสลับไปยังเซิร์ฟเวอร์นั้น</string>
+    <plurals name="settings_sessions_servers_show_all">
+        <item quantity="other">แสดงเซิร์ฟเวอร์ทั้ง %1$d เครื่อง</item>
+    </plurals>
 
     <!-- Shared values -->
     <string name="settings_value_on">เปิด</string>
@@ -124,6 +137,7 @@
     <!-- Voice › API Key -->
     <string name="settings_voice_account_title">บัญชี OpenAI ของคุณ</string>
     <string name="settings_voice_account_place">บนมือถือเครื่องนี้</string>
+    <string name="settings_voice_account_place_tablet">บนแท็บเล็ตเครื่องนี้</string>
     <string name="settings_voice_account_key_footer">การโทรใช้บัญชี OpenAI ของคุณแทนเซิร์ฟเวอร์</string>
     <string name="settings_voice_account_use_for_calls">ใช้สำหรับการโทร</string>
 

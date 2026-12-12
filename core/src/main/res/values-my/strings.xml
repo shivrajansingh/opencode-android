@@ -9,18 +9,23 @@
 
     <!-- Text field -->
     <string name="core_text_field_invalid_input_description">ထည့်သွင်းမှု မမှန်ပါ</string>
+    <!-- Session list grouping -->
+    <string name="core_session_list_grouping_none_title">မရှိ</string>
+    <string name="core_session_list_grouping_date_title">ရက်စွဲ</string>
+    <string name="core_session_list_grouping_project_title">ပရောဂျက်</string>
     <!-- Experimental features -->
     <string name="core_experiment_agent_selection_title">အေးဂျင့် ရွေးချယ်မှု</string>
     <string name="core_experiment_hide_models_title">မသုံးသော မော်ဒယ်များကို ဖျောက်ရန်</string>
+    <string name="core_experiment_auto_accept_permissions_title">ခွင့်ပြုချက်များကို အလိုအလျောက် လက်ခံခြင်း</string>
     <string name="core_experiment_background_call_intent_title">နောက်ခံခေါ်ဆိုမှု ဖြတ်လမ်း</string>
     <string name="core_experiment_voice_session_delegator_title">OpenCode စက်ရှင် လွှဲအပ်ကိရိယာ</string>
     <string name="core_experiment_share_screen_with_agents_title">အေးဂျင့်များနှင့် မျက်နှာပြင် မျှဝေပါ</string>
     <string name="core_experiment_inbox_sidebar_title">ဝင်စာ ဘေးအကန့်</string>
+    <string name="core_experiment_session_list_title">စက်ရှင်စာရင်း ရွေးချယ်စရာများ</string>
     <string name="core_experiment_session_live_activity_title">စက်ရှင် တိုက်ရိုက်အပ်ဒိတ်များ</string>
     <string name="core_experiment_sound_effects_title">အသံသက်ရောက်မှု</string>
     <string name="core_experiment_server_address_links_title">ဆာဗာလိပ်စာအလိုက် လင့်ခ်များကို ဖွင့်ပါ</string>
     <string name="core_experiment_in_app_browser_title">အက်ပ်တွင်း ဘရောက်ဇာ</string>
-    <string name="core_experiment_welcome_preview_title">ကြိုဆိုမျက်နှာပြင် အစမ်းကြည့်ရန်</string>
     <string name="core_experiment_since_you_left_title">သင်ထွက်သွားပြီးနောက်</string>
     <string name="core_experiment_session_switcher_title">စက်ရှင် ပြောင်းရန်</string>
     <string name="core_experiment_server_title_switch_title">ခေါင်းစဉ်မှ ပြောင်းရန်</string>

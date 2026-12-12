@@ -27,7 +27,7 @@
     <string name="settings_whatsnew_entry_pair_from_anywhere_title">Islendik ýerden jübütleşdir</string>
     <string name="settings_whatsnew_entry_pair_from_anywhere_summary">Bir Wi-Fi ulgamynda bolmazdan ýa-da Tailscale ulanmazdan, islendik ulgamdan birikmek üçin kompýuteriňizde opencode pair --remote işlediň.</string>
     <string name="settings_whatsnew_entry_pair_from_anywhere_detail_1">Görkezilen kody skanirläň ýa-da çykarylan baglanyşygy goýuň.</string>
-    <string name="settings_whatsnew_entry_pair_from_anywhere_example">opencode pair --remote işlediň, soňra telefonyňyzda serweri goşuň</string>
+    <string name="settings_whatsnew_entry_pair_from_anywhere_example">opencode pair --remote buýrugyny işlediň, soňra serweri bu %1$s arkaly goşuň</string>
 
     <!-- 2026-10-08-04-drawer-peek -->
     <string name="settings_whatsnew_entry_drawer_peek_title">Sessiýalaryň soňky işjeň wagty</string>
@@ -65,18 +65,11 @@
     <string name="settings_whatsnew_entry_math_and_diagrams_example">Habaryň nähili iberilýändiginiň akym diagrammasyny soraň</string>
     <string name="settings_whatsnew_entry_math_and_diagrams_prompt">Habaryň nähili iberilýändiginiň akym diagrammasyny çyz</string>
 
-    <!-- 2026-10-09-04-always-notify -->
-    <string name="settings_whatsnew_entry_always_notify_title">Gutaranda habar ber</string>
-    <string name="settings_whatsnew_entry_always_notify_summary">Şu ýerde başlan sessiýaňyz gutaranda, edilen işiň gysgaça beýany bilen bildiriş alyň.</string>
-    <string name="settings_whatsnew_entry_always_notify_detail_1">Her jogap, hatda kompýuterde başlananlar barada-da bildiriş almak üçin sessiýanyň panelinde Elmydama habar ber sazlamasyny açyň.</string>
-    <string name="settings_whatsnew_entry_always_notify_detail_2">Sessiýany açmak üçin bildirişe basyň.</string>
-    <string name="settings_whatsnew_entry_always_notify_example">Habar iberiň, soňra telefonyňyzy gulplaň</string>
-
     <!-- 2026-10-09-05-server-switcher -->
     <string name="settings_whatsnew_entry_server_switcher_title">Serweri çalşyr</string>
     <string name="settings_whatsnew_entry_server_switcher_summary">Häzirki serweriňiz gapdal paneliň adynda görkezilýär. Başga serwere geçmek ýa-da täzesini goşmak üçin oňa basyň.</string>
     <string name="settings_whatsnew_entry_server_switcher_detail_1">Sazlamalarda baglanyşyk janly ýürek urgusy ýaly, sorag-jogap wagty bolsa serweriň adynyň ýanynda görkezilýär.</string>
-    <string name="settings_whatsnew_entry_server_switcher_detail_2">Serweriň adyny üýtgediň; bu at diňe şu telefonda ulanylýar.</string>
+    <string name="settings_whatsnew_entry_server_switcher_detail_2">Serweriň adyny üýtgediň; şol ady diňe bu %1$s ulanýar.</string>
     <string name="settings_whatsnew_entry_server_switcher_example">Gapdal paneli açyň, serweriň adyna basyň we beýleki kompýuteriňizi goşuň</string>
 
     <!-- 2026-10-10-01-share-opened-files -->
@@ -178,13 +171,6 @@
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_3">«OpenCode-da dowam et» paýlaşan zadyňyzy habar meýdançasyna ýerleşdirip, sessiýany açýar.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_4">Iberip bolmasa, «Soň iber» ony programmany indiki gezek açanyňyzda iberýär.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_example">Ekran suratyny OpenCode bilen paýlaşyň, sorag ýazyň we «Iber» düwmesine basyň</string>
-
-    <!-- 2026-10-12-08-app-icon-badge -->
-    <string name="settings_whatsnew_entry_app_icon_badge_title">Programma nyşanyndaky san</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_summary">Programma nyşany okalmadyk ýa-da size garaşýan sessiýalaryň sanyny görkezýär. Bu san «Habarly bol» bölümindäki bilen deňdir.</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_detail_1">Bildirişleri öçürilen sessiýalar hasaba alynmaýar.</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_detail_2">Munuň üçin bildirişler açyk bolmaly.</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_example">Sessiýadaky soragy jogapsyz goýup, baş ekrana geçiň</string>
 
     <!-- 2026-10-12-09-drawer-keeps-keyboard -->
     <string name="settings_whatsnew_entry_drawer_keeps_keyboard_title">Klawiatura gapdal panel bilen süýşýär</string>
@@ -607,7 +593,7 @@
 
     <!-- 2026-10-23-04-voice-server-picker -->
     <string name="settings_whatsnew_entry_voice_server_picker_title">Ses serwerini saýlaň</string>
-    <string name="settings_whatsnew_entry_voice_server_picker_summary">Sazlamalar › Ses › Ses üpjün edijisi bölüminde jaňlaryňyz üçin ýatda saklanan serweri ýa-da şu telefondaky öz OpenAI hasabyňyzy saýlaň.</string>
+    <string name="settings_whatsnew_entry_voice_server_picker_summary">Sazlamalar › Ses › Ses üpjün edijisi bölüminde jaňlaryňyzyň haýsy saklanan serwer arkaly geçjekdigini ýa-da bu %1$s üçin öz OpenAI hasabyňyzy saýlaň.</string>
 
     <!-- 2026-10-24-01-living-orb-floats -->
     <string name="settings_whatsnew_entry_living_orb_floats_title">Janly şar ähli ýerde ýüzýär</string>
@@ -710,10 +696,6 @@
     <string name="settings_whatsnew_entry_first_pairing_ready_session_title">Ilkinji sessiýa taýýar</string>
     <string name="settings_whatsnew_entry_first_pairing_ready_session_summary">Ilkinji kompýuteriňizi jübütleşdireniňizde, onuň iň soňky taslamasynda täze sessiýa we synap görmek üçin birnäçe sorag açylýar. Bir gezek basyp, birikmäni tassyklaýarsyňyz. Täze gurnamada Täzelikler hem eýýäm okalan diýlip bellenýär.</string>
 
-    <!-- 2026-10-28-02-welcome-preview -->
-    <string name="settings_whatsnew_entry_welcome_preview_title">Garşylama syny</string>
-    <string name="settings_whatsnew_entry_welcome_preview_summary">Ilkinji açylyşdaky täze garşylamada OpenCode noutbukda işleýär, telefon bolsa ony ugrukdyrýar. Soň bir ädimde jübütleşdirilýär. Görmek üçin Sazlamalar › Synag › Gapdal panel bölüminde Garşylama synyny açyp, Garşylamany görkez düwmesine basyň. Ýapsaňyz, öňki ýeriňize dolanarsyňyz.</string>
-
     <!-- 2026-10-29-01-composer-text-selection -->
     <string name="settings_whatsnew_entry_composer_text_selection_title">Habar ýazanda tekst saýlamak</string>
     <string name="settings_whatsnew_entry_composer_text_selection_summary">Garalamada saýlaw tutawaçlaryny ýa-da ulaldyjy aýnany süýremek indi klawiaturany ýapmaýar we ýazuw meýdanyny ýokary-aşak süýşürmeýär.</string>
@@ -730,17 +712,9 @@
     <string name="settings_whatsnew_entry_wisp_orb_title">Ses şary indi Wisp</string>
     <string name="settings_whatsnew_entry_wisp_orb_summary">Jaň şary indi Wisp görnüşinde: iki tarapyň sesi bilen ýagtylanýan nokatlaryň üstünde aýna linza bar. Birikende, diňlände, işlände, geplände we size garaşanda Wisp-iň dürli hallaryny görkezýär. Indi diňe şu görnüş bar, şonuň üçin köne görnüşler we Şar sazlamalary aýryldy.</string>
 
-    <!-- 2026-10-31-01-encrypted-notification-previews -->
-    <string name="settings_whatsnew_entry_encrypted_notification_previews_title">Şifrlenen bildiriş synlary</string>
-    <string name="settings_whatsnew_entry_encrypted_notification_previews_summary">Täzelenen bildiriş plugini we HTTPS baglanyşygy bilen serweriňiz ady we habary şu enjam üçin şifrleýär. Deslapky syn açylmasa, bildirişde diňe «Täze işjeňlik» diýilýär.</string>
-
     <!-- 2026-10-31-02-move-session-folder-gone -->
     <string name="settings_whatsnew_entry_move_session_folder_gone_title">Papka ýok bolsa-da sessiýa galýar</string>
     <string name="settings_whatsnew_entry_move_session_folder_gone_summary">Sessiýanyň papkasy ýok bolsa, mysal üçin workspace aýrylan bolsa, şowsuz iberiş ony taslamanyň papkasyna geçirmegi teklip edýär we täzeden iberýär.</string>
-
-    <!-- 2026-10-31-03-notification-plugin-setup -->
-    <string name="settings_whatsnew_entry_notification_plugin_setup_title">Bildirişleri OpenCode bilen sazlaň</string>
-    <string name="settings_whatsnew_entry_notification_plugin_setup_summary">Sazlamalar → Bildirişler bölüminde OpenCode bilen sazla düwmesine basyň. Ýetmeýän bildiriş pluginini gurýan tabşyrygy gözden geçirip bilersiňiz.</string>
 
     <!-- 2026-11-01-01-call-card-takes-over -->
     <string name="settings_whatsnew_entry_call_card_takes_over_title">Jaň kartasy ekranyň aşagyny tutýar</string>
@@ -868,14 +842,14 @@
     <string name="settings_whatsnew_entry_server_addresses_title">Has durnukly serwer baglanyşyklary</string>
     <string name="settings_whatsnew_entry_server_addresses_summary">OpenCode serweriň ähli salgylaryny birden barlap, ilkinji jogap berenini ulanýar. Şonuň üçin öýden çykanyňyzda VPN-i öçürip-ýakmazdan täzeden birigýär.</string>
     <string name="settings_whatsnew_entry_server_addresses_detail_1">Öý toruňyzda işlän salgy indi başga ýerlerde hemişe ilkinji synanyşylýan salgy däl.</string>
-    <string name="settings_whatsnew_entry_server_addresses_detail_2">Gysga wagtlyk arakesme, telefonyň gulpuny açmak ýa-da Çalt sazlamalary aşak çekmek indi duýduryşy ýalpyldatmaýar. Täzeden birikýär ýazgysy birnäçe sekuntdan, Oflayn bolsa takmynan 12 sekuntdan, telefonda tor ýok bolsa 4 sekuntdan görünýär.</string>
+    <string name="settings_whatsnew_entry_server_addresses_detail_2">Gysga wagtlaýyn kesilmede, %1$s gulpuny açanyňyzda ýa-da Çalt sazlamalary aşak çekeniňizde indi banner çykmaýar. «Täzeden birikdirilýär» birnäçe sekuntdan soň, «Oflaýn» bolsa takmynan 12 sekuntdan soň — %1$s tora birikmedik wagty 4 sekuntdan soň görünýär.</string>
     <string name="settings_whatsnew_entry_server_addresses_example">Tailscale arkaly jübütleşdirilen serwerde sessiýa açykka Wi-Fi-y öçüriň we işlemegi dowam ediň</string>
 
     <!-- 2026-11-07-01-server-voice -->
     <string name="settings_whatsnew_entry_server_voice_title">Serweriňiziň açarlary bilen jaňlar</string>
-    <string name="settings_whatsnew_entry_server_voice_summary">Serwer sesi indi hemmeler üçin işledilen, aýratyn düwmesi ýok. Jaňlar OpenCode serweriňiziň açarlaryny ulanyp bilýär, şonuň üçin bu telefona aýratyn OpenAI açary gerek däl.</string>
-    <string name="settings_whatsnew_entry_server_voice_detail_1">Awtomatik saýlamak işledilende, jaňlar ilki häzirki serweriňizi, soň bu telefondaky OpenAI açaryňyzy, soňra bolsa ýatda saklanan başga bir taýýar serweri ulanýar.</string>
-    <string name="settings_whatsnew_entry_server_voice_detail_2">Bu telefonda-da, serweriňizde-de OpenAI açary bar bolsa, jaňlar indi serweriň açaryny ulanýar. Özüňiziňkini ulanmagy dowam etmek üçin Ses üpjün edijisi bölüminde Siziň OpenAI hasabyňyzy açyň we Jaňlar üçin ulan düwmesine basyň.</string>
+    <string name="settings_whatsnew_entry_server_voice_summary">Serwer sesi indi aýratyn geçirijisiz hemmeler üçin açyk. Jaňlar OpenCode serweriňiziň açarlaryny ulanyp bilýär, bu %1$s üçin bolsa öz OpenAI açary gerek däl.</string>
+    <string name="settings_whatsnew_entry_server_voice_detail_1">«Awtomatik saýla» açyk bolanda, jaňlar häzir ulanýan serweriňizi, soňra bu %1$s üçin OpenAI açaryňyzy, soň bolsa taýýar bolan başga bir saklanan serweri ulanýar.</string>
+    <string name="settings_whatsnew_entry_server_voice_detail_2">Eger bu %1$s üçin hem, serweriňizde hem OpenAI açary bar bolsa, jaňlar indi serweriňkini ulanýar. Öz açaryňyzy ulanmagy dowam etdirmek üçin «Ses üpjün edijisi» bölüminde «Siziň OpenAI hasabyňyz» sahypasyny açyň we «Jaňlar üçin ulan» düwmesine basyň.</string>
     <string name="settings_whatsnew_entry_server_voice_detail_3">Gemini açary bolan serwerlerde Gemini Live hem indi üpjün ediji hökmünde elýeterli.</string>
     <string name="settings_whatsnew_entry_server_voice_detail_4">Jaň başlap bilmese, sebäbini we ony düzetmek üçin düwmäni görkezýär.</string>
     <string name="settings_whatsnew_entry_server_voice_example">Sazlamalar › Ses bölümini açyň we Ses üpjün edijisi düwmesine basyň</string>
@@ -935,4 +909,8 @@
     <!-- 2026-11-19-01-background-scripts -->
     <string name="settings_whatsnew_entry_background_scripts_title">Yzky fonda işleýän skriptler</string>
     <string name="settings_whatsnew_entry_background_scripts_summary">Agentiň yzky fona geçiren skriptleri kiçi agentleriň we shell-leriň ýanynda görkezilýär. Kiçi agentiň suratlary, wideolary ýa-da skriptleri henizem işlenýän bolsa, ol sanawda galýar. Bularyň islendigini sanawdan durzup bilersiňiz.</string>
+
+    <!-- 2026-12-01-01-resonance-onboarding -->
+    <string name="settings_whatsnew_entry_resonance_onboarding_title">Täze jübütleşdiriş ekranlary</string>
+    <string name="settings_whatsnew_entry_resonance_onboarding_summary">Täze telefony sazlamak indi “Kompýuteriňiz bilen jübütleşdir” bilen başlaýar: desktop programmasy ýa-da CLI üçin ädimler, soňra kody skanirlemek, baglanyşygy goýmak ýa-da serweri el bilen goşmak — ählisi barmagyňyza jogap berýän meýdanyň üstünde.</string>
 </resources>

@@ -49,7 +49,7 @@
     <string name="voice_call_history_options_description">इतिहासका विकल्पहरू</string>
     <string name="voice_call_history_delete_all">सबै मेट्नुहोस्</string>
     <string name="voice_call_history_empty_title">अझै कुनै आवाज कल छैन</string>
-    <string name="voice_call_history_empty_message">फेरि सुन्न मिल्ने गरी कलहरू यो फोनमा सुरक्षित गरिन्छन्।</string>
+    <string name="voice_call_history_empty_message">तपाईंले फेरि सुन्न सक्ने गरी कलहरू यो %1$sमा सुरक्षित गरिन्छन्।</string>
     <string name="voice_call_history_delete_all_confirm_title">सबै आवाज कलहरू मेट्ने?</string>
 
     <!-- Call replay -->
@@ -100,6 +100,7 @@
     <string name="voice_provider_state_needs_update">OpenCode अपडेट गर्नुहोस्</string>
     <string name="voice_provider_state_offline">अफलाइन</string>
     <string name="voice_provider_place_phone">यो फोन</string>
+    <string name="voice_provider_place_tablet">यो ट्याब्लेट</string>
     <string name="voice_provider_brand_openai_account">तपाईंको OpenAI खाता</string>
     <string name="voice_provider_name">%2$s मा %1$s</string>
     <string name="voice_provider_subtitle">%1$s मा</string>
@@ -114,6 +115,7 @@
 
     <!-- Call failure fixes and diagnosis -->
     <string name="voice_fix_set_up_on_phone">यो फोनमा सेटअप गर्नुहोस्</string>
+    <string name="voice_fix_set_up_on_tablet">यो ट्याब्लेटमा सेटअप गर्नुहोस्</string>
     <string name="voice_fix_choose_provider">प्रदायक छान्नुहोस्</string>
     <string name="voice_fix_update_opencode">OpenCode अपडेट गर्नुहोस्</string>
     <string name="voice_diagnosis_needs_update">आवाज कलका लागि %1$s मा OpenCode को नयाँ संस्करण चाहिन्छ।</string>
@@ -124,8 +126,8 @@
     <string name="voice_diagnosis_your_server_unreachable">तपाईंको सर्भरमा जडान गर्न सकिएन।</string>
     <string name="voice_diagnosis_failed">%1$s ले कल सुरु गर्न सकेन।</string>
     <string name="voice_diagnosis_your_server_failed">तपाईंको सर्भरले कल सुरु गर्न सकेन।</string>
-    <string name="voice_diagnosis_key_rejected">OpenAI ले यो फोनको कुञ्जी स्वीकार गरेन।</string>
-    <string name="voice_diagnosis_missing_phone_key">यो फोनबाट कल गर्न आफ्नो %1$s API कुञ्जी थप्नुहोस्।</string>
+    <string name="voice_diagnosis_key_rejected">OpenAI ले यो %1$sमा भएको कुञ्जी स्वीकार गरेन।</string>
+    <string name="voice_diagnosis_missing_phone_key">यो %2$sबाट कल गर्न आफ्नो %1$s API कुञ्जी थप्नुहोस्।</string>
 
     <!-- Call errors -->
     <string name="voice_error_microphone_denied">आफ्नो सत्रसँग कुरा गर्न सेटिङहरूमा माइक्रोफोन प्रयोग गर्ने अनुमति दिनुहोस्।</string>

@@ -10,20 +10,9 @@
     <string name="app_servers_title">སར་བར་ཚུ།</string>
     <string name="app_servers_back_description">%1$s ལུ་ལོག་འགྱོ།</string>
     <string name="app_server_fallback_name">སར་བར།</string>
-    <string name="app_connection_intro_new">ཁྱོད་རའི་ %1$s ལས་ཨང་རྟགས་འབྲི་བའི་ལཱ་ཡུན་ཚུ་འཕྲོ་མཐུད།</string>
     <string name="app_connection_intro_returning">བཞག་ས་ལས་འཕྲོ་མཐུད་ ཡང་ན་གློག་རིག་གཞན་ཅིག་དང་ཆ་སྒྲིག་འབད།</string>
     <string name="app_connection_enter_manually">སར་བར་ལག་ཐོག་ལས་བཙུགས།</string>
     <string name="app_connection_scan_pairing_code">ཆ་སྒྲིག་ཨང་རྟགས་པར་བཤུས།</string>
-
-    <!-- Setup steps -->
-    <string name="app_setup_instructions">ཁྱོད་རའི་གློག་རིག་ནང་ OpenCode ཁ་ཕྱེ་སྟེ་ སྒྲིག་སྟངས་ཚུ། → ཆ་སྒྲིག་ ནང་འགྱོ་ ཡང་ན་ ཊར་མི་ནཱལ་ནང་ opencode pair --remote གཡོག་བཀོལ། དེ་ལས་ %1$s འདི་གིས་ཨང་རྟགས་པར་བཤུས།</string>
-    <string name="app_setup_install_title">ད་ལྟོ་ OpenCode མེད་ག?</string>
-    <string name="app_setup_other_ways_to_install">བཙུགས་ཐབས་གཞན་ཚུ།</string>
-    <string name="app_setup_terminal_title">ཡང་ན་འདི་ཊར་མི་ནཱལ་ནང་གཡོག་བཀོལ།</string>
-    <string name="app_setup_terminal_detail">ཡོངས་འབྲེལ་གང་རུང་ལས་ལཱ་འབད་བཏུབ།</string>
-    <string name="app_setup_paste_prompt">ཡང་ན་དེ་གིས་སྟོན་མི་འབྲེལ་མཐུད་འདྲ་བཤུས་རྐྱབ་སྟེ་</string>
-    <string name="app_setup_paste">སྦྱར།</string>
-    <string name="app_setup_copy_command_description">%1$s འདྲ་བཤུས།</string>
 
     <!-- Saved servers -->
     <string name="app_servers_connecting_description">མཐུད་དོ།</string>
@@ -86,6 +75,12 @@
     <string name="app_error_title_pair">ཆ་སྒྲིག་འབད་མ་ཚུགས།</string>
     <string name="app_error_title_load_sessions">ལཱ་ཡུན་ཚུ་མངོན་གསལ་འབད་མ་ཚུགས།</string>
     <string name="app_error_title_connect">%1$s ལུ་མཐུད་མ་ཚུགས།</string>
+    <!-- Title of the onboarding's failure page when the computer didn't answer. %1$s is the computer's name. -->
+    <string name="app_resonance_title_connect">%1$s ལུ་མཐུད་མ་ཚུགས།</string>
+    <!-- Stands in for the computer's name in “Couldn’t Connect to Server” when it has none. -->
+    <string name="app_resonance_server_fallback_name">སར་བར</string>
+    <!-- Placeholder of the onboarding's server name field before anything is typed. -->
+    <string name="app_resonance_name_prompt">མིང་།</string>
     <string name="app_error_announcement">%1$s. %2$s</string>
 
     <!-- App messages (AppFeature) -->

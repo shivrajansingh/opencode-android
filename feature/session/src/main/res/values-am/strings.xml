@@ -8,6 +8,26 @@
     <string name="session_background_work_expanded_description">ተዘርግቷል</string>
     <string name="session_background_work_open_subagent_label">የንዑስ ወኪሉን ክፍለ ጊዜ ክፈት</string>
     <string name="session_background_work_show_shell_label">የሼሉን ውጤት አሳይ</string>
+    <!-- Goal capsule and panel -->
+    <string name="session_goal_show_label">ግቡን አሳይ</string>
+    <string name="session_goal_following">ግቡን በመከተል ላይ</string>
+    <string name="session_goal_paused">ግቡ ለአፍታ ቆሟል</string>
+    <string name="session_goal_reached">ግቡ ላይ ተደርሷል</string>
+    <string name="session_goal_pause">ለአፍታ አቁም</string>
+    <string name="session_goal_resume">ቀጥል</string>
+    <string name="session_goal_clear">አጽዳ</string>
+    <string name="session_goal_command_failed">ግቡን ማዘመን አልተቻለም</string>
+    <string name="session_btw_show_label">የጎን ጥያቄዎችን አሳይ</string>
+    <string name="session_btw_summary">የጎን ጥያቄዎች</string>
+    <string name="session_btw_summary_answering">የጎን ጥያቄ በመመለስ ላይ</string>
+    <string name="session_btw_summary_unread">ለጎን ጥያቄ አዲስ መልስ</string>
+    <string name="session_btw_summary_failed">የጎን ጥያቄ መመለስ አልተቻለም</string>
+    <string name="session_btw_show_answer">መልሱን አሳይ</string>
+    <string name="session_btw_answering">በመመለስ ላይ</string>
+    <string name="session_btw_failed">ያንን ጥያቄ መመለስ አልተቻለም</string>
+    <string name="session_btw_empty">ሞዴሉ ያለ ምንም ጽሑፍ ምላሽ ሰጥቷል።</string>
+    <string name="session_btw_copy">መልሱን ኮፒ አድርግ</string>
+    <string name="session_btw_forget">ይህን ጥያቄ እርሳ</string>
     <!-- The session's images and videos, paged in the full-screen viewer -->
     <string name="session_visual_attached_image">የተያያዘ ምስል</string>
     <string name="session_visual_tool_image">የመሳሪያ ምስል</string>
@@ -71,9 +91,6 @@
     <string name="session_sheet_cost">ወጪ</string>
     <string name="session_sheet_media">ሚዲያ</string>
     <string name="session_sheet_media_value">ፋይሎች እና አገናኞች</string>
-    <string name="session_always_notify">ሁልጊዜ አሳውቅ</string>
-    <string name="session_always_notify_message_phone">ከዚህ ያልተላኩ መልእክቶችንም ጨምሮ፣ ምላሽ ባለቀ ቁጥር በዚህ ስልክ አሳውቅ።</string>
-    <string name="session_always_notify_message_tablet">ከዚህ ያልተላኩ መልእክቶችንም ጨምሮ፣ ምላሽ ባለቀ ቁጥር በዚህ ታብሌት አሳውቅ።</string>
     <string name="session_delete_session">ክፍለ ጊዜን ሰርዝ</string>
     <string name="session_rename_placeholder">ርዕስ</string>
     <string name="session_auto_rename">ራስ-ሰር ስም ቀይር</string>
@@ -258,9 +275,6 @@
     <string name="session_sheet_fork_failed_title">ከክፍለ ጊዜው ቅርንጫፍ መፍጠር አልተቻለም</string>
     <string name="session_sheet_save_export_failed">ወደ ውጭ የተላከውን ማስቀመጥ አልተቻለም</string>
     <string name="session_sheet_export_failed_title">ክፍለ ጊዜውን ወደ ውጭ መላክ አልተቻለም</string>
-    <string name="session_sheet_notifications_off_message">መጀመሪያ በቅንብሮች ውስጥ ማሳወቂያዎችን ያብሩ።</string>
-    <string name="session_sheet_always_notify_on_failed_title">«ሁልጊዜ አሳውቅ»ን ማብራት አልተቻለም</string>
-    <string name="session_sheet_always_notify_off_failed_title">«ሁልጊዜ አሳውቅ»ን ማጥፋት አልተቻለም</string>
 
     <!-- Attachments -->
     <string name="session_attachment_files_unsupported">አገልጋዩ ፋይሎችን አይደግፍም</string>

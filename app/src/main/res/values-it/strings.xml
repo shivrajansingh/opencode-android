@@ -10,20 +10,9 @@
     <string name="app_servers_title">Server</string>
     <string name="app_servers_back_description">Torna a %1$s</string>
     <string name="app_server_fallback_name">server</string>
-    <string name="app_connection_intro_new">Porta avanti le tue sessioni di programmazione dal tuo %1$s.</string>
     <string name="app_connection_intro_returning">Riprendi da dove avevi lasciato o associa un altro computer.</string>
     <string name="app_connection_enter_manually">Inserisci un server manualmente</string>
     <string name="app_connection_scan_pairing_code">Scansiona il codice di associazione</string>
-
-    <!-- Setup steps -->
-    <string name="app_setup_instructions">Sul computer, apri OpenCode e vai a Impostazioni → Associazione, oppure esegui opencode pair --remote in un terminale. Poi scansiona il codice con questo %1$s.</string>
-    <string name="app_setup_install_title">Non hai ancora OpenCode?</string>
-    <string name="app_setup_other_ways_to_install">Altri modi per installarlo</string>
-    <string name="app_setup_terminal_title">Oppure esegui questo in un terminale</string>
-    <string name="app_setup_terminal_detail">Funziona da qualsiasi rete.</string>
-    <string name="app_setup_paste_prompt">Oppure copia il link visualizzato, poi</string>
-    <string name="app_setup_paste">Incolla</string>
-    <string name="app_setup_copy_command_description">Copia %1$s</string>
 
     <!-- Saved servers -->
     <string name="app_servers_connecting_description">Connessione in corso</string>
@@ -86,6 +75,12 @@
     <string name="app_error_title_pair">Impossibile completare l\'associazione</string>
     <string name="app_error_title_load_sessions">Impossibile caricare le sessioni</string>
     <string name="app_error_title_connect">Impossibile connettersi a %1$s</string>
+    <!-- Title of the onboarding's failure page when the computer didn't answer. %1$s is the computer's name. -->
+    <string name="app_resonance_title_connect">Impossibile connettersi a %1$s</string>
+    <!-- Stands in for the computer's name in “Couldn’t Connect to Server” when it has none. -->
+    <string name="app_resonance_server_fallback_name">Server</string>
+    <!-- Placeholder of the onboarding's server name field before anything is typed. -->
+    <string name="app_resonance_name_prompt">Nome</string>
     <string name="app_error_announcement">%1$s. %2$s</string>
 
     <!-- App messages (AppFeature) -->

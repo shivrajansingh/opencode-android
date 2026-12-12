@@ -7,6 +7,8 @@
 
     <!-- Appearance › Themes -->
     <string name="settings_themes_title">Thema\'s</string>
+    <string name="settings_themes_search_placeholder">Zoek thema\'s</string>
+    <string name="settings_themes_no_matches">Geen overeenkomende thema\'s</string>
     <string name="settings_themes_preview_description">Transcriptievoorbeeld</string>
     <string name="settings_themes_preview_user_message">Help me het sessiescherm te verbeteren. Laat zien wat je vindt en leg de wijzigingen uit.</string>
     <string name="settings_themes_preview_reply">Ik heb het lay-outprobleem in %1$s gevonden. De transcriptie en berichtinvoer delen de beschikbare hoogte, dus het toetsenbord is een goede stresstest.</string>
@@ -50,29 +52,41 @@
 
     <!-- Notifications -->
     <string name="settings_notifications_title">Meldingen</string>
-    <string name="settings_notifications_device_header">Deze %1$s</string>
-    <string name="settings_notifications_device_footer">Meldingen gaan via een tussenserver die niets opslaat. Alleen sessies die op deze %1$s zijn gestart, sturen er meldingen naartoe.</string>
-    <string name="settings_notifications_allow">Meldingen toestaan</string>
+    <string name="settings_notifications_notify_about">Meldingen voor</string>
+    <string name="settings_notifications_level_all">Alles</string>
+    <string name="settings_notifications_level_attention">Alleen als ik nodig ben</string>
+    <string name="settings_notifications_off_footer">Ontvang een melding als een sessie klaar is, een vraag stelt of toestemming nodig heeft.</string>
+    <string name="settings_notifications_blocked_footer">Meldingen voor OpenCode staan uit in de Android-instellingen.</string>
+    <string name="settings_notifications_unsupported_footer">Deze server ondersteunt geen meldingen. Werk OpenCode bij op je computer.</string>
     <string name="settings_notifications_open_android_settings">Android-instellingen openen</string>
-    <string name="settings_notifications_turn_on">Meldingen inschakelen</string>
-    <string name="settings_notifications_server_header">Server</string>
-    <string name="settings_notifications_set_up_footer">Opent een sessie met het verzoek aan OpenCode om de plug-in te installeren. Verzend het bericht en controleer opnieuw.</string>
-    <string name="settings_notifications_plugin_needed_footer">De server heeft de OpenCode notify-plug-in nodig.</string>
-    <string name="settings_notifications_notify_plugin">Notify-plug-in</string>
-    <string name="settings_notifications_plugin_installed">Geïnstalleerd</string>
-    <string name="settings_notifications_plugin_not_running">Niet actief</string>
-    <string name="settings_notifications_plugin_not_installed">Niet geïnstalleerd</string>
-    <string name="settings_notifications_plugin_check_failed">Status controleren mislukt</string>
-    <string name="settings_notifications_set_up">Instellen met OpenCode</string>
-    <string name="settings_notifications_check_again">Opnieuw controleren</string>
 
     <!-- Sessions -->
     <string name="settings_sessions_title">Sessies</string>
     <string name="settings_sessions_composer_header">Berichtinvoer</string>
     <string name="settings_sessions_return_key_sends">Verzenden met Enter</string>
+    <string name="settings_sessions_dictation">Dicteren</string>
+    <string name="settings_sessions_transcript_header">Transcriptie</string>
+    <string name="settings_sessions_verbosity">Detailniveau</string>
+    <string name="settings_sessions_verbosity_low">Laag</string>
+    <string name="settings_sessions_verbosity_medium">Gemiddeld</string>
+    <string name="settings_sessions_verbosity_high">Hoog</string>
+    <string name="settings_sessions_verbosity_low_summary">Hulpmiddelacties worden samengevouwen tot één regel.</string>
+    <string name="settings_sessions_verbosity_medium_summary">Elke hulpmiddelactie krijgt een eigen regel.</string>
+    <string name="settings_sessions_verbosity_high_summary">Shell-opdrachten, bewerkingen en gedachten tonen ook details.</string>
+    <string name="settings_sessions_show_thinking">Denken tonen</string>
     <string name="settings_sessions_new_sessions_header">Nieuwe sessies</string>
     <string name="settings_sessions_server_default">Serverstandaard</string>
     <string name="settings_sessions_default_agent">Standaardagent</string>
+    <string name="settings_sessions_list_header">Sessielijst</string>
+    <string name="settings_sessions_group_by">Groeperen op</string>
+    <string name="settings_sessions_open_sessions">Open sessies</string>
+    <string name="settings_sessions_open_sessions_footer">Met Open sessies blijven de sessies die je opent bovenaan de lijst staan tot je ze sluit.</string>
+    <string name="settings_sessions_servers_header">Sessies tonen van</string>
+    <string name="settings_sessions_servers_footer">De sessielijst toont ook sessies van je andere servers. Als je er een opent, wissel je naar die server.</string>
+    <plurals name="settings_sessions_servers_show_all">
+        <item quantity="one">%1$d server tonen</item>
+        <item quantity="other">Alle %1$d servers tonen</item>
+    </plurals>
 
     <!-- Shared values -->
     <string name="settings_value_on">Aan</string>
@@ -126,6 +140,7 @@
     <!-- Voice › API Key -->
     <string name="settings_voice_account_title">Je OpenAI-account</string>
     <string name="settings_voice_account_place">Op deze telefoon</string>
+    <string name="settings_voice_account_place_tablet">Op deze tablet</string>
     <string name="settings_voice_account_key_footer">Oproepen gebruiken je OpenAI-account in plaats van een server.</string>
     <string name="settings_voice_account_use_for_calls">Gebruiken voor oproepen</string>
 

@@ -38,6 +38,9 @@ fun SessionFeature.SwitchSnapshot.Companion.from(state: State): SessionFeature.S
         familyReadAt = state.familyReadAt,
         shells = state.shells,
         jobs = state.jobs,
+        goal = state.goal,
+        // Leaving stops the requests still out, so those questions come back as failed, with Retry.
+        sideQuestions = state.sideQuestions.map { if (it.isAnswering) it.copy(isFailed = true, isUnread = true) else it },
         permissions = state.permissionRequests,
         forms = state.formRequests,
         formAnswers = state.formAnswers,
@@ -148,6 +151,8 @@ fun SessionFeature.SwitchSnapshot.restoreSessionData(state: State): State {
         shells = shells,
         restoredShellIDs = shells.map { it.id }.toSet(),
         jobs = jobs,
+        goal = goal,
+        sideQuestions = sideQuestions,
         queuedInputs = queued.filter { it.id !in promoted && it.id !in localIDs } + local,
         pendingPromptPositions = positions,
         models = models,

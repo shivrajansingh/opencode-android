@@ -27,7 +27,7 @@
     <string name="settings_whatsnew_entry_pair_from_anywhere_title">जहाँबाट पनि जोड्नुहोस्</string>
     <string name="settings_whatsnew_entry_pair_from_anywhere_summary">एउटै Wi-Fi वा Tailscale बिना जुनसुकै नेटवर्कबाट जडान गर्न कम्प्युटरमा opencode pair --remote चलाउनुहोस्।</string>
     <string name="settings_whatsnew_entry_pair_from_anywhere_detail_1">त्यसले देखाएको कोड स्क्यान गर्नुहोस् वा दिएको लिङ्क टाँस्नुहोस्।</string>
-    <string name="settings_whatsnew_entry_pair_from_anywhere_example">opencode pair --remote चलाउनुहोस्, अनि फोनमा सर्भर थप्नुहोस्</string>
+    <string name="settings_whatsnew_entry_pair_from_anywhere_example">opencode pair --remote चलाउनुहोस्, त्यसपछि आफ्नो %1$s मा सर्भर थप्नुहोस्</string>
 
     <!-- 2026-10-08-04-drawer-peek -->
     <string name="settings_whatsnew_entry_drawer_peek_title">सत्रहरू कहिले सक्रिय थिए</string>
@@ -65,18 +65,11 @@
     <string name="settings_whatsnew_entry_math_and_diagrams_example">सन्देश कसरी पठाइन्छ भन्ने प्रवाहचित्र माग्नुहोस्</string>
     <string name="settings_whatsnew_entry_math_and_diagrams_prompt">सन्देश कसरी पठाइन्छ भन्ने प्रवाहचित्र कोर्नुहोस्</string>
 
-    <!-- 2026-10-09-04-always-notify -->
-    <string name="settings_whatsnew_entry_always_notify_title">सकिएपछि सूचना दिनुहोस्</string>
-    <string name="settings_whatsnew_entry_always_notify_summary">यहाँ सुरु गरेको सत्रको काम सकिएपछि के भयो भन्ने छोटो सारांशसहित सूचना पाउनुहोस्।</string>
-    <string name="settings_whatsnew_entry_always_notify_detail_1">कम्प्युटरबाट सुरु भएका समेत हरेक जवाफको सूचना पाउन सत्रको प्यानलमा सधैं सूचना दिनुहोस् खोल्नुहोस्।</string>
-    <string name="settings_whatsnew_entry_always_notify_detail_2">सम्बन्धित सत्र खोल्न सूचनामा ट्याप गर्नुहोस्।</string>
-    <string name="settings_whatsnew_entry_always_notify_example">सन्देश पठाउनुहोस्, अनि फोन लक गर्नुहोस्</string>
-
     <!-- 2026-10-09-05-server-switcher -->
     <string name="settings_whatsnew_entry_server_switcher_title">सर्भर फेर्नुहोस्</string>
     <string name="settings_whatsnew_entry_server_switcher_summary">जडान भएको सर्भरको नाम साइड प्यानलको शीर्षकमा देखिन्छ। अर्को सर्भरमा जान वा थप्न त्यसमा ट्याप गर्नुहोस्।</string>
     <string name="settings_whatsnew_entry_server_switcher_detail_1">सेटिङहरूमा जडानको अवस्था चलिरहेको धड्कनका रूपमा र सर्भरको नामछेउमा सन्देश पुगेर फर्कन लाग्ने समय देखिन्छ।</string>
-    <string name="settings_whatsnew_entry_server_switcher_detail_2">सर्भरको नाम फेर्नुहोस्; यो नाम यही फोनमा मात्र प्रयोग हुन्छ।</string>
+    <string name="settings_whatsnew_entry_server_switcher_detail_2">सर्भर पुन: नामाकरण गर्नुहोस्; त्यो नाम यो %1$s ले मात्र प्रयोग गर्छ।</string>
     <string name="settings_whatsnew_entry_server_switcher_example">साइड प्यानल खोल्नुहोस्, सर्भरको नाममा ट्याप गर्नुहोस् र अर्को कम्प्युटर थप्नुहोस्</string>
 
     <!-- 2026-10-10-01-share-opened-files -->
@@ -178,13 +171,6 @@
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_3">“OpenCode मा जारी राख्नुहोस्” ले तपाईंले साझा गरेको सामग्री सन्देश बाकसमा राखेर सत्र खोल्छ।</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_4">पठाउन नसकेमा, “पछि पठाउनुहोस्” ले अर्को पटक एप खोल्दा पठाउँछ।</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_example">OpenCode मा स्क्रिनसट साझा गर्नुहोस्, प्रश्न लेख्नुहोस् र “पठाउनुहोस्” ट्याप गर्नुहोस्</string>
-
-    <!-- 2026-10-12-08-app-icon-badge -->
-    <string name="settings_whatsnew_entry_app_icon_badge_title">एप आइकनमा ब्याज</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_summary">एप आइकनले नपढिएका वा तपाईंलाई पर्खिरहेका सत्रहरूको सङ्ख्या देखाउँछ, जुन “छुटेका अपडेटहरू” कै सङ्ख्या हो।</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_detail_1">सूचना बन्द गरिएका सत्रहरू गनिँदैनन्।</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_detail_2">यसका लागि सूचनाहरू चालू हुनुपर्छ।</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_example">सत्रमा एउटा प्रश्नको उत्तर नदिई गृह स्क्रिनमा जानुहोस्</string>
 
     <!-- 2026-10-12-09-drawer-keeps-keyboard -->
     <string name="settings_whatsnew_entry_drawer_keeps_keyboard_title">साइड प्यानलसँगै सर्ने किबोर्ड</string>
@@ -607,7 +593,7 @@
 
     <!-- 2026-10-23-04-voice-server-picker -->
     <string name="settings_whatsnew_entry_voice_server_picker_title">आवाजका लागि सर्भर छान्नुहोस्</string>
-    <string name="settings_whatsnew_entry_voice_server_picker_summary">सेटिङहरू › आवाज › आवाज प्रदायकमा कलका लागि सुरक्षित गरिएको सर्भर वा यस फोनमा भएको आफ्नो OpenAI खाता छान्नुहोस्।</string>
+    <string name="settings_whatsnew_entry_voice_server_picker_summary">सेटिङहरू › आवाज › भ्वाइस प्रदायकमा, तपाईंका कलहरू कुन सुरक्षित गरिएको सर्भरमार्फत जाने वा यो %1$s मा भएको आफ्नै OpenAI खाता प्रयोग गर्ने भन्ने छान्नुहोस्।</string>
 
     <!-- 2026-10-24-01-living-orb-floats -->
     <string name="settings_whatsnew_entry_living_orb_floats_title">जीवन्त गोला अब सबै स्क्रिनमा</string>
@@ -710,10 +696,6 @@
     <string name="settings_whatsnew_entry_first_pairing_ready_session_title">पहिलो सत्र तयार</string>
     <string name="settings_whatsnew_entry_first_pairing_ready_session_summary">पहिलो कम्प्युटर जोड्दा अब त्यसको पछिल्लो परियोजनामा नयाँ सत्र खुल्छ, सोधेर हेर्न केही प्रश्नहरूसहित। एक ट्यापले जडान भएको पुष्टि गर्छ। नयाँ स्थापना गर्दा ‘नयाँ के छ’ पनि पहिल्यै पढिएको हुन्छ।</string>
 
-    <!-- 2026-10-28-02-welcome-preview -->
-    <string name="settings_whatsnew_entry_welcome_preview_title">स्वागतको पूर्वावलोकन</string>
-    <string name="settings_whatsnew_entry_welcome_preview_summary">पहिलोपटक देखिने नयाँ स्वागतमा ल्यापटपमा काम गरिरहेको OpenCode लाई फोनले दिशा दिएको देखिन्छ, अनि एकै चरणमा जोडिन्छ। हेर्न सेटिङहरू › प्रयोगात्मक › साइड प्यानलमा स्वागतको पूर्वावलोकन चालु गरी स्वागत देखाउनुहोस् ट्याप गर्नुहोस्; बन्द गर्दा अघिकै ठाउँमा फर्कनुहुन्छ।</string>
-
     <!-- 2026-10-29-01-composer-text-selection -->
     <string name="settings_whatsnew_entry_composer_text_selection_title">सन्देश लेखनमा पाठ चयन</string>
     <string name="settings_whatsnew_entry_composer_text_selection_summary">मस्यौदामा चयनका ह्यान्डल वा आवर्धक तान्दा अब किबोर्ड लुक्दैन र सन्देश लेखन क्षेत्र माथि वा तल सर्दैन।</string>
@@ -730,17 +712,9 @@
     <string name="settings_whatsnew_entry_wisp_orb_title">आवाजको गोला अब Wisp</string>
     <string name="settings_whatsnew_entry_wisp_orb_summary">कलको गोलामा अब Wisp को रूप छ: दुवै आवाजले चम्काउने बिन्दुहरूमाथि काँचको लेन्स, अनि जडान, सुनाइ, काम, बोलाइ र तपाईंको पर्खाइका लागि Wisp का भावहरू। अब यही एक मात्र गोला शैली भएकाले पुराना शैली र गोलाका सेटिङहरू हटेका छन्।</string>
 
-    <!-- 2026-10-31-01-encrypted-notification-previews -->
-    <string name="settings_whatsnew_entry_encrypted_notification_previews_title">गुप्तीकरण गरिएका सूचना पूर्वावलोकन</string>
-    <string name="settings_whatsnew_entry_encrypted_notification_previews_summary">अपडेट गरिएको सूचना प्लगइन र HTTPS जडान हुँदा, सर्भरले यो उपकरणका लागि शीर्षक र सन्देश गुप्तीकरण गर्छ। पूर्वावलोकन खोल्न नसकिएमा सूचनामा ‘नयाँ गतिविधि’ मात्र देखिन्छ।</string>
-
     <!-- 2026-10-31-02-move-session-folder-gone -->
     <string name="settings_whatsnew_entry_move_session_folder_gone_title">फोल्डर हटे पनि सत्र रहन्छ</string>
     <string name="settings_whatsnew_entry_move_session_folder_gone_summary">सत्रको फोल्डर नरहेमा, जस्तै कार्यस्थान हटाइएको अवस्थामा, पठाउन असफल हुँदा सत्रलाई त्यसको परियोजनाको फोल्डरमा सार्ने विकल्प आउँछ र फेरि पठाइन्छ।</string>
-
-    <!-- 2026-10-31-03-notification-plugin-setup -->
-    <string name="settings_whatsnew_entry_notification_plugin_setup_title">OpenCode सँग सूचना सेटअप</string>
-    <string name="settings_whatsnew_entry_notification_plugin_setup_summary">सेटिङहरू → सूचनाहरूमा OpenCode सँग सेटअप गर्नुहोस् ट्याप गरी नभएको सूचना प्लगइन स्थापना गर्ने प्रम्प्ट समीक्षा गर्नुहोस्।</string>
 
     <!-- 2026-11-01-01-call-card-takes-over -->
     <string name="settings_whatsnew_entry_call_card_takes_over_title">तल्लो भागभरि कल कार्ड</string>
@@ -868,14 +842,14 @@
     <string name="settings_whatsnew_entry_server_addresses_title">भरपर्दो सर्भर जडान</string>
     <string name="settings_whatsnew_entry_server_addresses_summary">OpenCode ले सर्भरका सबै ठेगानामा एकैचोटि प्रयास गर्छ र पहिले जवाफ दिने ठेगाना प्रयोग गर्छ। त्यसैले घरबाट निस्कँदा VPN बन्द र चालु नगरी नै फेरि जडान हुन्छ।</string>
     <string name="settings_whatsnew_entry_server_addresses_detail_1">घरको नेटवर्कमा चलेको ठेगानालाई अब अरू सबै ठाउँमा पहिले प्रयास गरिँदैन।</string>
-    <string name="settings_whatsnew_entry_server_addresses_detail_2">जडान क्षणभर टुट्दा, फोन अनलक गर्दा वा द्रुत सेटिङहरू तल तान्दा अब ब्यानर झुल्किँदैन। केही सेकेन्डपछि फेरि जडान हुँदै देखिन्छ र करिब १२ सेकेन्डपछि अफलाइन देखिन्छ, वा फोनमा नेटवर्क नभए ४ सेकेन्डपछि।</string>
+    <string name="settings_whatsnew_entry_server_addresses_detail_2">एकछिन जडान टुट्दा, तपाईंको %1$s अनलक गर्दा वा द्रुत सेटिङहरू तल तान्दा अब ब्यानर झिलिक्क देखिँदैन। केही सेकेन्डपछि “फेरि जडान गर्दै” र करिब 12 सेकेन्डपछि “अफलाइन” देखिन्छ, वा तपाईंको %1$s मा नेटवर्क नहुँदा 4 सेकेन्डमा।</string>
     <string name="settings_whatsnew_entry_server_addresses_example">Tailscale मार्फत जोडिएको सर्भरमा सत्र खुला राखेर Wi-Fi बन्द गर्नुहोस् र काम जारी राख्नुहोस्</string>
 
     <!-- 2026-11-07-01-server-voice -->
     <string name="settings_whatsnew_entry_server_voice_title">सर्भरका कुञ्जीबाट कल</string>
-    <string name="settings_whatsnew_entry_server_voice_summary">सर्भर आवाज अब स्विचबिना सबैका लागि चालु छ। कलले तपाईंको OpenCode सर्भरका कुञ्जीहरू प्रयोग गर्न सक्छ, त्यसैले यो फोनलाई आफ्नै OpenAI कुञ्जी चाहिँदैन।</string>
-    <string name="settings_whatsnew_entry_server_voice_detail_1">स्वतः छान्नुहोस् चालु हुँदा, कलले पहिले हालको सर्भर, त्यसपछि यो फोनको OpenAI कुञ्जी र अन्त्यमा सुरक्षित गरिएको अर्को तयार सर्भर प्रयोग गर्छ।</string>
-    <string name="settings_whatsnew_entry_server_voice_detail_2">यो फोन र सर्भर दुवैमा OpenAI कुञ्जी भए अब कलले सर्भरको कुञ्जी प्रयोग गर्छ। फोनकै कुञ्जी प्रयोग गरिरहन आवाज प्रदायकमा तपाईंको OpenAI खाता खोल्नुहोस् र कलका लागि प्रयोग गर्नुहोस् ट्याप गर्नुहोस्।</string>
+    <string name="settings_whatsnew_entry_server_voice_summary">सर्भर भ्वाइस अब कुनै स्विच बिना सबैका लागि सक्रिय छ। कलहरूले तपाईंको OpenCode सर्भरका कुञ्जीहरू प्रयोग गर्न सक्छन्, त्यसैले यो %1$s मा आफ्नै OpenAI कुञ्जी चाहिँदैन।</string>
+    <string name="settings_whatsnew_entry_server_voice_detail_1">“स्वतः छान्नुहोस्” सक्रिय हुँदा, कलहरूले तपाईं हाल रहेको सर्भर, त्यसपछि यो %1$s मा भएको तपाईंको OpenAI कुञ्जी, र त्यसपछि तयार रहेको अर्को सुरक्षित गरिएको सर्भर प्रयोग गर्छन्।</string>
+    <string name="settings_whatsnew_entry_server_voice_detail_2">यदि यो %1$s र तपाईंको सर्भर दुवैमा OpenAI कुञ्जी छ भने, कलहरूले अब सर्भरको कुञ्जी प्रयोग गर्छन्। आफ्नै प्रयोग गरिरहन, भ्वाइस प्रदायकमा “तपाईंको OpenAI खाता” खोल्नुहोस् र “कलका लागि प्रयोग गर्नुहोस्” मा ट्याप गर्नुहोस्।</string>
     <string name="settings_whatsnew_entry_server_voice_detail_3">Gemini कुञ्जी भएका सर्भरमा अब Gemini Live पनि प्रदायकका रूपमा उपलब्ध छ।</string>
     <string name="settings_whatsnew_entry_server_voice_detail_4">कल सुरु हुन नसके कारण र समाधान गर्ने बटन देखिन्छ।</string>
     <string name="settings_whatsnew_entry_server_voice_example">सेटिङहरू › आवाज खोल्नुहोस् र आवाज प्रदायक ट्याप गर्नुहोस्</string>
@@ -935,4 +909,8 @@
     <!-- 2026-11-19-01-background-scripts -->
     <string name="settings_whatsnew_entry_background_scripts_title">पृष्ठभूमिमा चल्ने स्क्रिप्टहरू</string>
     <string name="settings_whatsnew_entry_background_scripts_summary">एजेन्टले पृष्ठभूमिमा सारेका स्क्रिप्टहरू उप-एजेन्टहरू र शेलहरूसँगै देखिन्छन्। उप-एजेन्टका छवि, भिडियो वा स्क्रिप्टहरूको काम चलिरहेसम्म त्यो सूचीमै रहन्छ। स्क्रिप्ट वा उप-एजेन्टलाई सूचीबाटै रोक्नुहोस्।</string>
+
+    <!-- 2026-12-01-01-resonance-onboarding -->
+    <string name="settings_whatsnew_entry_resonance_onboarding_title">जोड्ने नयाँ स्क्रिनहरू</string>
+    <string name="settings_whatsnew_entry_resonance_onboarding_summary">नयाँ फोन सेटअप अब “आफ्नो कम्प्युटरसँग जोड्नुहोस्” बाट सुरु हुन्छ: तपाईंको औँलाको स्पर्शमा प्रतिक्रिया दिने पृष्ठभूमिमा डेस्कटप एप वा CLI का चरणहरू, अनि कोड स्क्यान गर्नुहोस्, लिङ्क टाँस्नुहोस् वा आफैँ सर्भर थप्नुहोस्।</string>
 </resources>

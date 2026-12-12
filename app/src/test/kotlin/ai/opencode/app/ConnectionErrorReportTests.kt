@@ -63,8 +63,8 @@ class ConnectionErrorReportTests {
         }
         store.send(AppFeature.Action.HealthResponse(2, Result.failure(OpenCodeClientError.unreachable(TransportFailure.NotSent))))
         val report = store.state.errorReport(appVersion = "1", build = "2", generatedAt = Instant.EPOCH)!!
-        assertTrue(report, report.contains("Candidate 1: URLError -1003 cannotFindHost · http://studio.local:4096"))
-        assertTrue(report, report.contains("Candidate 2: URLError -1001 timedOut · https://studio.test.ts.net:4096"))
+        assertTrue(report, report.contains("Candidate 1: UnknownHostException · http://studio.local:4096"))
+        assertTrue(report, report.contains("Candidate 2: SocketTimeoutException · https://studio.test.ts.net:4096"))
         assertTrue(report, report.contains("Resolved address (lookup after failure): 34.117.59.81"))
         store.finish()
     }
@@ -116,6 +116,7 @@ class ConnectionErrorReportTests {
             )
             assertEquals(url, "Unavailable (invalid address)", context.target)
             assertEquals(url, "server", context.friendlyName)
+            assertEquals(url, "Unavailable (invalid address)", context.serverLabel)
             val state = shared.appState().copy(connection = AppFeature.State.Connection.Failed(message = "Couldn’t connect", context = context))
             val report = state.errorReport(appVersion = "1", build = "2", generatedAt = Instant.EPOCH)!!
             assertTrue(url, report.contains("Couldn’t connect to server\n"))

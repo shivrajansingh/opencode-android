@@ -7,6 +7,8 @@
 
     <!-- Appearance › Themes -->
     <string name="settings_themes_title">ገጽታዎች</string>
+    <string name="settings_themes_search_placeholder">ገጽታዎችን ፈልግ</string>
+    <string name="settings_themes_no_matches">የሚዛመዱ ገጽታዎች የሉም</string>
     <string name="settings_themes_preview_description">የውይይት ጽሑፍ ቅድመ እይታ</string>
     <string name="settings_themes_preview_user_message">የክፍለ ጊዜውን ማያ ገጽ እንዳሻሽል እርዳኝ። ያገኘኸውን አሳየኝና ለውጦቹን አብራራ።</string>
     <string name="settings_themes_preview_reply">የአቀማመጡን ችግር በ%1$s ውስጥ አግኝቻለሁ። የውይይት ጽሑፉና የመልዕክት መጻፊያው ያለውን ቁመት ይጋራሉ፤ ስለዚህ ቦታ ሲጠብ ለመፈተሽ የቁልፍ ሰሌዳው ይጠቅማል።</string>
@@ -50,29 +52,41 @@
 
     <!-- Notifications -->
     <string name="settings_notifications_title">ማሳወቂያዎች</string>
-    <string name="settings_notifications_device_header">ይህ %1$s</string>
-    <string name="settings_notifications_device_footer">ማሳወቂያዎች ምንም በማያስቀምጥ አስተላላፊ በኩል ይላካሉ። ለዚህ %1$s ማሳወቂያ የሚላከው በእሱ ላይ ለተጀመሩ ክፍለ ጊዜዎች ብቻ ነው።</string>
-    <string name="settings_notifications_allow">ማሳወቂያዎችን ፍቀድ</string>
+    <string name="settings_notifications_notify_about">ማሳወቂያ የሚላክባቸው</string>
+    <string name="settings_notifications_level_all">ሁሉም ነገር</string>
+    <string name="settings_notifications_level_attention">እኔን ሲፈልግ ብቻ</string>
+    <string name="settings_notifications_off_footer">ክፍለ ጊዜ ሲጠናቀቅ፣ ጥያቄ ሲጠይቅ ወይም ፈቃድ ሲፈልግ ማሳወቂያ ያግኙ።</string>
+    <string name="settings_notifications_blocked_footer">በAndroid ቅንብሮች ውስጥ ለOpenCode ማሳወቂያዎች ጠፍተዋል።</string>
+    <string name="settings_notifications_unsupported_footer">ይህ አገልጋይ ማሳወቂያዎችን አይደግፍም። በኮምፒውተርዎ ላይ OpenCodeን ያዘምኑ።</string>
     <string name="settings_notifications_open_android_settings">የAndroid ቅንብሮችን ክፈት</string>
-    <string name="settings_notifications_turn_on">ማሳወቂያዎችን አብራ</string>
-    <string name="settings_notifications_server_header">አገልጋይ</string>
-    <string name="settings_notifications_set_up_footer">ፕለጊኑን እንዲጭን OpenCodeን የሚጠይቅ ክፍለ ጊዜ ይከፍታል። ጥያቄውን ይላኩና እንደገና ያረጋግጡ።</string>
-    <string name="settings_notifications_plugin_needed_footer">አገልጋዩ የOpenCode notify ፕለጊን ያስፈልገዋል።</string>
-    <string name="settings_notifications_notify_plugin">የማሳወቂያ ፕለጊን</string>
-    <string name="settings_notifications_plugin_installed">ተጭኗል</string>
-    <string name="settings_notifications_plugin_not_running">እየሠራ አይደለም</string>
-    <string name="settings_notifications_plugin_not_installed">አልተጫነም</string>
-    <string name="settings_notifications_plugin_check_failed">ሁኔታውን ማረጋገጥ አልተቻለም</string>
-    <string name="settings_notifications_set_up">በOpenCode አዋቅር</string>
-    <string name="settings_notifications_check_again">እንደገና አረጋግጥ</string>
 
     <!-- Sessions -->
     <string name="settings_sessions_title">ክፍለ-ጊዜዎች</string>
     <string name="settings_sessions_composer_header">የመልዕክት መጻፊያ</string>
     <string name="settings_sessions_return_key_sends">የመመለሻ ቁልፍ ይልካል</string>
+    <string name="settings_sessions_dictation">በድምፅ መጻፍ</string>
+    <string name="settings_sessions_transcript_header">የውይይት ጽሑፍ</string>
+    <string name="settings_sessions_verbosity">የዝርዝር መጠን</string>
+    <string name="settings_sessions_verbosity_low">ዝቅተኛ</string>
+    <string name="settings_sessions_verbosity_medium">መካከለኛ</string>
+    <string name="settings_sessions_verbosity_high">ከፍተኛ</string>
+    <string name="settings_sessions_verbosity_low_summary">የመሳሪያ ጥሪዎች በአንድ መስመር ይጠቃለላሉ።</string>
+    <string name="settings_sessions_verbosity_medium_summary">እያንዳንዱ የመሳሪያ ጥሪ የራሱ መስመር ይኖረዋል።</string>
+    <string name="settings_sessions_verbosity_high_summary">የሼል ትዕዛዞች፣ አርትዖቶች እና ሐሳቦች ዝርዝሮቻቸውንም ያሳያሉ።</string>
+    <string name="settings_sessions_show_thinking">ማሰብን አሳይ</string>
     <string name="settings_sessions_new_sessions_header">አዲስ ክፍለ ጊዜዎች</string>
     <string name="settings_sessions_server_default">የአገልጋዩ ነባሪ</string>
     <string name="settings_sessions_default_agent">ነባሪ ወኪል</string>
+    <string name="settings_sessions_list_header">የክፍለ ጊዜ ዝርዝር</string>
+    <string name="settings_sessions_group_by">በቡድን አደራጅ</string>
+    <string name="settings_sessions_open_sessions">ክፍት ክፍለ ጊዜዎች</string>
+    <string name="settings_sessions_open_sessions_footer">ክፍት ክፍለ ጊዜዎች የሚከፍቷቸውን ክፍለ ጊዜዎች እስኪዘጓቸው ድረስ በዝርዝሩ አናት ላይ ያቆያል።</string>
+    <string name="settings_sessions_servers_header">ክፍለ ጊዜዎችን ከሚከተሉት አሳይ</string>
+    <string name="settings_sessions_servers_footer">የክፍለ ጊዜ ዝርዝሩ የሌሎች አገልጋዮችዎን ክፍለ ጊዜዎችም ያሳያል። አንዱን መክፈት ወደ አገልጋዩ ይቀይራል።</string>
+    <plurals name="settings_sessions_servers_show_all">
+        <item quantity="one">ሁሉንም %1$d አገልጋይ አሳይ</item>
+        <item quantity="other">ሁሉንም %1$d አገልጋዮች አሳይ</item>
+    </plurals>
 
     <!-- Shared values -->
     <string name="settings_value_on">በርቷል</string>
@@ -126,6 +140,7 @@
     <!-- Voice › API Key -->
     <string name="settings_voice_account_title">የእርስዎ OpenAI መለያ</string>
     <string name="settings_voice_account_place">በዚህ ስልክ ላይ</string>
+    <string name="settings_voice_account_place_tablet">በዚህ ታብሌት ላይ</string>
     <string name="settings_voice_account_key_footer">ጥሪዎች ከአገልጋይ ይልቅ የእርስዎን OpenAI መለያ ይጠቀማሉ።</string>
     <string name="settings_voice_account_use_for_calls">ለጥሪዎች ተጠቀም</string>
 

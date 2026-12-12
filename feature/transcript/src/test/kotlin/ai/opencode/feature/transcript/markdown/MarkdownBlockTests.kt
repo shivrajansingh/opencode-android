@@ -357,6 +357,28 @@ class MarkdownBlockTests {
         assertEquals(listOf("runc", "weaker isolation"), table.rows[1].map { it.text })
     }
 
+    @Test fun escapedPipesStayInsideTheirTableCell() {
+        val source = "| Parameter | Purpose |\n| --- | --- |\n| `--format zip\\|tar\\|tar.gz` | Archive format |\n| a \\| b | c |"
+        val blocks = OpenCodeMarkdownBlock.blocks(source)
+        val table = blocks.single().kind as? Kind.Table ?: return fail("expected table")
+        assertEquals(listOf("--format zip|tar|tar.gz", "Archive format"), table.rows[0].map { it.text })
+        assertTrue(table.rows[0][0].runs.single().code)
+        assertEquals(listOf("a | b", "c"), table.rows[1].map { it.text })
+        assertEquals(source, OpenCodeMarkdownBlock.markdown(blocks))
+    }
+
+    @Test fun tableColumnsAlignAndCellsPastTheHeaderAreDropped() {
+        val table = "| Name | Count | Share |\n| --- | :---: | ---: |\n| a | 1 | 2 |"
+        val blocks = OpenCodeMarkdownBlock.blocks("$table extra |")
+        val kind = blocks.single().kind as? Kind.Table ?: return fail("expected table")
+        assertEquals(
+            listOf(OpenCodeMarkdownBlock.TableAlignment.Left, OpenCodeMarkdownBlock.TableAlignment.Center, OpenCodeMarkdownBlock.TableAlignment.Right),
+            kind.alignments,
+        )
+        assertEquals(listOf("a", "1", "2"), kind.rows[0].map { it.text })
+        assertEquals(table, OpenCodeMarkdownBlock.markdown(blocks))
+    }
+
     // Android breaks the line there.
     @Test fun tableCellBreakTagsBecomeLineBreaks() {
         val blocks = OpenCodeMarkdownBlock.blocks(
@@ -369,6 +391,23 @@ class MarkdownBlockTests {
         assertEquals("1. [ ] Beta\n2. [ ] Gamma", table.rows[0][1].text)
         assertEquals("total: 2\ndone: 0\nremaining: 2", table.rows[1][1].text)
         assertEquals("a<br>b", table.rows[2][1].text)
+    }
+
+    @Test fun longJoinerRunsShapeAsWordJoinersAtTheSameLength() {
+        val blocks = OpenCodeMarkdownBlock.blocks(
+            "| Name |\n|---|\n| \u0915" + "\u200D".repeat(4) + "\u0937 \u200C~~\u200C\u200D~~ |",
+        )
+        val table = blocks.single().kind as? Kind.Table ?: return fail("expected table")
+        val shown = present(table.rows[0][0], markdownStyle(standardColors)).text
+        assertEquals("\u0915\u200D" + "\u2060".repeat(3) + "\u0937 \u200C\u2060\u2060", shown)
+    }
+
+    @Test fun runsPastTheStyledRunCapShowAsPlainText() {
+        val blocks = OpenCodeMarkdownBlock.blocks("| Name |\n|---|\n| " + "`x` ".repeat(2_000) + "|")
+        val table = blocks.single().kind as? Kind.Table ?: return fail("expected table")
+        val shown = present(table.rows[0][0], markdownStyle(standardColors))
+        assertEquals("x ".repeat(2_000).trim(), shown.text)
+        assertEquals(200, codeSpans(shown).size)
     }
 
     @Test fun breakTagsOutsideTablesStayLiteral() {

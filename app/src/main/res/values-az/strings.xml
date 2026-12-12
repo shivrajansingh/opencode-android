@@ -10,20 +10,9 @@
     <string name="app_servers_title">Serverlər</string>
     <string name="app_servers_back_description">%1$s bölməsinə qayıt</string>
     <string name="app_server_fallback_name">server</string>
-    <string name="app_connection_intro_new">%1$s ilə kod sessiyalarınıza davam edin.</string>
     <string name="app_connection_intro_returning">Qaldığınız yerdən davam edin və ya başqa kompüteri cütləşdirin.</string>
     <string name="app_connection_enter_manually">Serveri əl ilə daxil et</string>
     <string name="app_connection_scan_pairing_code">Cütləşdirmə kodunu skan et</string>
-
-    <!-- Setup steps -->
-    <string name="app_setup_instructions">Kompüterinizdə OpenCode açıb Tənzimləmələr → Cütləşdirmə bölməsinə keçin və ya terminalda opencode pair --remote əmrini işlədin. Sonra bu %1$s ilə kodu skan edin.</string>
-    <string name="app_setup_install_title">Hələ OpenCode yoxdur?</string>
-    <string name="app_setup_other_ways_to_install">Digər quraşdırma yolları</string>
-    <string name="app_setup_terminal_title">Və ya bunu terminalda işlədin</string>
-    <string name="app_setup_terminal_detail">İstənilən şəbəkədə işləyir.</string>
-    <string name="app_setup_paste_prompt">Və ya göstərilən linki kopyalayın, sonra</string>
-    <string name="app_setup_paste">Yapışdır</string>
-    <string name="app_setup_copy_command_description">%1$s kopyala</string>
 
     <!-- Saved servers -->
     <string name="app_servers_connecting_description">Qoşulur</string>
@@ -86,6 +75,12 @@
     <string name="app_error_title_pair">Cütləşdirmək mümkün olmadı</string>
     <string name="app_error_title_load_sessions">Sessiyalar yüklənə bilmədi</string>
     <string name="app_error_title_connect">%1$s ilə bağlantı qurula bilmədi</string>
+    <!-- Title of the onboarding's failure page when the computer didn't answer. %1$s is the computer's name. -->
+    <string name="app_resonance_title_connect">%1$s ilə bağlantı qurmaq mümkün olmadı</string>
+    <!-- Stands in for the computer's name in “Couldn’t Connect to Server” when it has none. -->
+    <string name="app_resonance_server_fallback_name">Server</string>
+    <!-- Placeholder of the onboarding's server name field before anything is typed. -->
+    <string name="app_resonance_name_prompt">Ad</string>
     <string name="app_error_announcement">%1$s. %2$s</string>
 
     <!-- App messages (AppFeature) -->

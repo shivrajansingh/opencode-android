@@ -2,15 +2,27 @@ package ai.opencode.feature.drawer
 
 import ai.opencode.feature.session.*
 import ai.opencode.core.dependencies.dependency
+import ai.opencode.core.experiments.ExperimentalFeatures
+import ai.opencode.core.log.AppLog
+import ai.opencode.core.sharing.ExperimentalFeature
+import ai.opencode.core.sharing.SharedKeys
+import ai.opencode.core.sharing.shared
 import ai.opencode.core.store.Effect
 import ai.opencode.core.store.PresentationAction
 import ai.opencode.core.store.Reduced
+import ai.opencode.core.store.cancellable
 import ai.opencode.feature.drawer.HomeFeature.Action
 import ai.opencode.feature.drawer.HomeFeature.State
 import ai.opencode.feature.session.SessionFeature
 import ai.opencode.feature.settings.HomeSettingsFeature
-import ai.opencode.feature.settings.onboarding.WelcomeFeature
+import ai.opencode.server.OpenCodeClient
+import ai.opencode.server.OpenCodeClientError
+import ai.opencode.server.OpenCodeServer
 import ai.opencode.server.OpenCodeServerEvent
+import ai.opencode.server.ServerSharedKeys
+import java.time.Duration as JavaDuration
+import kotlinx.coroutines.coroutineScope
+import kotlinx.coroutines.launch
 
 /*
  * Home's own reducer, routing each action to the area that handles it, then absorbing shared drafts
@@ -37,7 +49,44 @@ internal fun HomeFeature.core(state: State, action: Action): Reduced<State, Acti
         else -> false
     }
     if (persists) s = s.persistingSnapshot(dependency(HomeSnapshotDate).now())
-    return Reduced(s, reduced.effect)
+    val readsOtherServers = action == Action.Task || action == Action.SceneBecameActive ||
+        action is Action.SessionDrawerArrived && action.isOpen
+    val stale = if (readsOtherServers) otherServersToRead(s) else emptyList()
+    if (stale.isEmpty()) return Reduced(s, reduced.effect)
+    val now = dependency(HomeSnapshotDate).now()
+    s = s.copy(otherServerReads = s.otherServerReads + stale.map { it.persistenceID to now })
+    return Reduced(s, Effect.merge(reduced.effect, readingOtherServers(stale)))
+}
+
+/** Session List Options: the other saved servers the list shows whose sessions weren't just read or asked for. */
+private fun otherServersToRead(state: State): List<OpenCodeServer> {
+    if (!dependency(ExperimentalFeatures)(ExperimentalFeature.sessionList)) return emptyList()
+    val hidden = shared(SharedKeys.sessionListHiddenServerIDs).value
+    val cached = shared(ServerSharedKeys.cachedHomeSnapshots).value
+    val now = dependency(HomeSnapshotDate).now()
+    return shared(ServerSharedKeys.savedServers).value.filter { server ->
+        val id = server.persistenceID
+        val last = listOfNotNull(cached[id]?.capturedAt, state.otherServerReads[id]).maxOrNull()
+        id != state.server.persistenceID && id !in hidden &&
+            (last == null || JavaDuration.between(last, now).seconds >= HomeFeature.otherServersFreshSeconds)
+    }
+}
+
+private fun readingOtherServers(stale: List<OpenCodeServer>): Effect<Action> {
+    val client = dependency(OpenCodeClient)
+    return Effect.run<Action> { send ->
+        coroutineScope {
+            for (server in stale) {
+                launch {
+                    try {
+                        send(Action.OtherServerSnapshotLoaded(server, client.homeSnapshot(server)))
+                    } catch (error: OpenCodeClientError) {
+                        AppLog.network.notice { "Other server's sessions not read status=${error.statusCode ?: 0}" }
+                    }
+                }
+            }
+        }
+    }.cancellable(HomeFeature.CancelID.OtherServers)
 }
 
 private fun HomeFeature.coreRoute(state: State, action: Action): Reduced<State, Action> = when (action) {
@@ -59,15 +108,7 @@ private fun HomeFeature.coreRoute(state: State, action: Action): Reduced<State, 
         else -> Reduced(state)
     }
 
-    Action.NotificationSettingsRequested,
-    is Action.NotificationPermissionLoaded,
-    Action.EnableNotificationsTapped,
-    is Action.NotificationPermissionRequested,
-    is Action.NotificationSettingsOpened,
-    Action.NotifyPluginCheckRequested,
-    is Action.NotifyPluginChecked,
-    Action.NotifyPluginSetUpTapped,
-    -> reduceNotifications(state, action)
+    is Action.Notifications -> reduceNotifications(state, action.action)
 
     Action.Task,
     Action.TranscriptCacheFlushRequested,
@@ -159,6 +200,10 @@ private fun HomeFeature.coreRoute(state: State, action: Action): Reduced<State, 
     is Action.CachedTranscriptRefreshed,
     is Action.DrawerRowPressed,
     is Action.TogglePin,
+    is Action.OpenSessionClosed,
+    is Action.DrawerProjectChanged,
+    is Action.OtherServerSnapshotLoaded,
+    is Action.NewSessionInProjectTapped,
     is Action.ToggleMute,
     is Action.ToggleHidden,
     is Action.MovePinUp,
@@ -193,8 +238,6 @@ private fun HomeFeature.coreRoute(state: State, action: Action): Reduced<State, 
 
     is Action.WhatsNew -> reduceWhatsNew(state, action.action)
     is Action.SettingsScreen -> reduceSettingsScreen(state, action.action)
-    // Show Welcome: WelcomeFeature reduces it; its pairing requests are the app's (AppFeature+Welcome).
-    is Action.Welcome -> Reduced(state)
 
     is Action.Delegate -> when (val delegate = action.action) {
         // Named here as well as in AppFeature (which persists it), so the publications watching this
@@ -214,12 +257,10 @@ private fun HomeFeature.coreRoute(state: State, action: Action): Reduced<State, 
     is Action.SettingsShownChanged ->
         Reduced(if (action.isShown) state.showingSettings() else state.copy(settings = null))
 
-    // The Onboarding Playground opens inside Settings (`SettingsFeature`), which sends it there.
     is Action.Settings -> {
         val reduced = reducePreferences(state, action.action)
-        if (action.action == HomeSettingsFeature.Action.WelcomeOpened) {
-            // Show Welcome, over Settings and Home.
-            Reduced(state.copy(welcome = WelcomeFeature.State(isPreview = true)))
+        if (action.action is HomeSettingsFeature.Action.ShowThinkingChanged) {
+            Reduced(reduced.state, Effect.merge(reduced.effect, rereadTranscripts(reduced.state)))
         } else if (!action.action.switchesOffSessionLiveActivity) {
             reduced
         } else {

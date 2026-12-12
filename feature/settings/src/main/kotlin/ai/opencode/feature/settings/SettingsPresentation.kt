@@ -2,21 +2,33 @@ package ai.opencode.feature.settings
 
 import ai.opencode.core.diagnostics.HidesFromProblemReports
 import ai.opencode.core.motion.Motion
+import ai.opencode.core.motion.MotionPhase
 import ai.opencode.core.motion.MotionRole
 import ai.opencode.core.motion.PageTransitions
 import ai.opencode.core.motion.rememberReduceMotion
 import ai.opencode.core.ui.LocalScreenCovered
+import ai.opencode.core.ui.OpenCodeSurfaces
+import ai.opencode.core.ui.openCodeHairline
 import androidx.activity.BackEventCompat
 import androidx.activity.compose.PredictiveBackHandler
 import androidx.compose.animation.core.Animatable
 import androidx.compose.animation.core.AnimationSpec
 import androidx.compose.animation.core.FastOutSlowInEasing
 import androidx.compose.animation.core.tween
+import androidx.compose.foundation.background
 import androidx.compose.foundation.gestures.awaitEachGesture
 import androidx.compose.foundation.gestures.awaitFirstDown
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.WindowInsets
+import androidx.compose.foundation.layout.consumeWindowInsets
 import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.safeDrawing
+import androidx.compose.foundation.layout.widthIn
+import androidx.compose.foundation.layout.windowInsetsPadding
 import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material3.MaterialTheme
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.LaunchedEffect
@@ -27,7 +39,9 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.rememberUpdatedState
 import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.shadow
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.platform.LocalDensity
@@ -35,6 +49,7 @@ import androidx.compose.ui.platform.LocalFocusManager
 import androidx.compose.ui.platform.LocalLayoutDirection
 import androidx.compose.ui.semantics.clearAndSetSemantics
 import androidx.compose.ui.unit.LayoutDirection
+import androidx.compose.ui.unit.dp
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.launch
 
@@ -48,6 +63,9 @@ import kotlinx.coroutines.launch
  * Android's predictive back preview. On a pushed page the stack's own back pops it first
  * ([SettingsView]'s `NavDisplay`). Under reduce motion it cross-fades in place.
  *
+ * When [floating] (a window wide enough for the sidebar), Settings is instead a centred panel over
+ * a scrim, about as wide as a form sheet, and Home stays in place beneath it; it fades in and out.
+ *
  * Home (`:feature:drawer`) wraps its content with this and passes Settings' content.
  *
  * While Settings covers Home completely and at rest ([SettingsCover]), what's beneath reads
@@ -58,6 +76,7 @@ import kotlinx.coroutines.launch
  *   gesture close Settings.
  * @param onClose the back gesture committed (send `SettingsFeature.Action.BackTapped`, which closes
  *   at the root via `SettingsDelegate.Close`).
+ * @param floating show Settings as a centred panel instead of full screen.
  * @param settings Settings itself ([SettingsView]); kept composed while it leaves.
  * @param cover Home can hold it to read [SettingsCover.covers] itself.
  * @param content what's beneath (Home).
@@ -67,6 +86,7 @@ fun SettingsPresentation(
     isShown: Boolean,
     atRoot: Boolean,
     onClose: () -> Unit,
+    floating: Boolean,
     settings: @Composable () -> Unit,
     modifier: Modifier = Modifier,
     cover: SettingsCover = remember { SettingsCover() },
@@ -91,6 +111,8 @@ fun SettingsPresentation(
     val cornerPx = with(density) { PageTransitions.BackPreviewCorner.toPx() }
     val direction = if (LocalLayoutDirection.current == LayoutDirection.Rtl) -1f else 1f
 
+    val floatingNow by rememberUpdatedState(floating)
+
     LaunchedEffect(isShown, reduceMotion) {
         if (isShown) {
             // Mounted first, then brought in, so the page moves rather than appearing in place.
@@ -100,12 +122,12 @@ fun SettingsPresentation(
             backProgress.snapTo(0f)
             // Opens Settings fully; Home counts as covered once it lands.
             val move = cover.moving()
-            progress.animateTo(1f, if (reduceMotion) FadeSpec else MoveSpec)
-            if (shown) cover.landedOpen(move)
+            progress.animateTo(1f, if (reduceMotion) FadeSpec else if (floatingNow) PanelInSpec else MoveSpec)
+            if (shown && !floatingNow) cover.landedOpen(move)
         } else if (isMounted) {
             cover.moving()
             closing = true
-            progress.animateTo(0f, if (reduceMotion) FadeSpec else MoveSpec)
+            progress.animateTo(0f, if (reduceMotion) FadeSpec else if (floatingNow) PanelOutSpec else MoveSpec)
             isMounted = false
             backProgress.snapTo(0f)
         }
@@ -116,7 +138,7 @@ fun SettingsPresentation(
             Modifier
                 .fillMaxSize()
                 .graphicsLayer {
-                    if (reduceMotion) return@graphicsLayer
+                    if (reduceMotion || floating) return@graphicsLayer
                     val p = progress.value
                     val back = backProgress.value
                     if (back > 0f) {
@@ -135,14 +157,38 @@ fun SettingsPresentation(
             }
         }
         if (isMounted) {
+            val scrim = MaterialTheme.colorScheme.scrim.copy(alpha = if (floating) SCRIM_ALPHA else 0f)
             // Keeps what's beneath from being touched while Settings is up.
             Box(
                 Modifier
                     .fillMaxSize()
+                    .graphicsLayer { alpha = progress.value * (1f - backProgress.value) }
+                    .background(scrim)
                     .pointerInput(Unit) { awaitEachGesture { awaitFirstDown(requireUnconsumed = false).consume() } }
                     .clearAndSetSemantics {},
             )
-            Box(
+            val panelShape = OpenCodeSurfaces.dialogShape
+            val frame = if (floating) {
+                Modifier.fillMaxSize().windowInsetsPadding(WindowInsets.safeDrawing).padding(PanelMargin)
+            } else {
+                Modifier.fillMaxSize()
+            }
+            val page = if (floating) {
+                Modifier
+                    .widthIn(max = PanelMaxWidth)
+                    .heightIn(max = PanelMaxHeight)
+                    .fillMaxSize()
+                    .graphicsLayer {
+                        alpha = progress.value
+                        // Shrinks while the back gesture previews closing.
+                        val scale = 1f - (1f - PageTransitions.BACK_PREVIEW_SCALE) * backProgress.value
+                        scaleX = scale
+                        scaleY = scale
+                    }
+                    .shadow(OpenCodeSurfaces.popoverShadow, panelShape)
+                    .openCodeHairline(panelShape)
+                    .consumeWindowInsets(WindowInsets.safeDrawing)
+            } else {
                 Modifier
                     .fillMaxSize()
                     .graphicsLayer {
@@ -161,11 +207,14 @@ fun SettingsPresentation(
                         translationX = slidePx * (1 - p) * direction + lean * back
                         shape = RoundedCornerShape(cornerPx * back)
                         clip = back > 0f
-                    },
-            ) {
-                // Settings shows server credentials.
-                HidesFromProblemReports()
-                settings()
+                    }
+            }
+            Box(frame, contentAlignment = Alignment.Center) {
+                Box(page) {
+                    // Settings shows server credentials.
+                    HidesFromProblemReports()
+                    settings()
+                }
             }
             // Registered with Settings' content, each time Settings mounts, so it is the newest
             // back handler: it takes the gesture over anything Home registered beneath (the
@@ -213,6 +262,15 @@ private fun settingsAlpha(p: Float, closing: Boolean): Float {
     val fraction = if (closing) (p - (1f - split)) / split else (p - split) / (1f - split)
     return fraction.coerceIn(0f, 1f)
 }
+
+private val PanelMaxWidth = 640.dp
+private val PanelMaxHeight = 880.dp
+private val PanelMargin = 24.dp
+private const val SCRIM_ALPHA = 0.32f
+
+/** The floating panel's fade in, and its shorter fade out. */
+private val PanelInSpec: AnimationSpec<Float> get() = MotionRole.Swap.animation(MotionPhase.Enter)
+private val PanelOutSpec: AnimationSpec<Float> get() = MotionRole.Swap.animation(MotionPhase.Exit)
 
 /** Material's shared-axis move (built per use so Developer Mode slow motion stretches it). */
 private val MoveSpec: AnimationSpec<Float>

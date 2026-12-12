@@ -45,6 +45,12 @@
     <!-- Section headers, shortcut rows and list footer -->
     <string name="drawer_section_pinned">ปักหมุดแล้ว</string>
     <string name="drawer_section_recents">ล่าสุด</string>
+    <string name="drawer_section_open">เปิดอยู่</string>
+    <string name="drawer_section_today">วันนี้</string>
+    <string name="drawer_section_older">ก่อนหน้านี้</string>
+    <string name="drawer_show_all">แสดงทั้งหมด</string>
+    <string name="drawer_all_projects">ทุกโปรเจกต์</string>
+    <string name="drawer_new_session_in_project">เซสชันใหม่ใน %1$s</string>
     <plurals name="drawer_catch_up_session_count">
         <item quantity="other">%1$d เซสชัน</item>
     </plurals>
@@ -77,6 +83,8 @@
 
     <!-- Drawer button -->
     <string name="drawer_button_open_sessions_description">เปิดรายการเซสชัน</string>
+    <string name="drawer_button_hide_sidebar_description">ซ่อนแถบด้านข้าง</string>
+    <string name="drawer_button_show_sidebar_description">แสดงแถบด้านข้าง</string>
     <string name="drawer_button_attention_state">มีเซสชันที่ต้องการคำตอบจากคุณ</string>
     <string name="drawer_button_unread_state">เซสชันที่ยังไม่อ่าน</string>
 
@@ -125,8 +133,6 @@
     <string name="drawer_row_unsent_sending_state">กำลังส่ง</string>
 
     <!-- Errors -->
-    <string name="drawer_notifications_request_error">ขอสิทธิ์ไม่ได้ ลองอีกครั้ง</string>
-    <string name="drawer_notifications_open_settings_error">เปิดการตั้งค่าไม่ได้ เปิดการตั้งค่า Android แล้วเลือกการแจ้งเตือน → OpenCode</string>
     <string name="drawer_delete_session_error">ลบ “%1$s” ไม่ได้</string>
     <plurals name="drawer_delete_sessions_error">
         <item quantity="other">ลบ %1$d เซสชันไม่ได้</item>
@@ -159,4 +165,9 @@
     <!-- Appearance settings transcript preview -->
     <string name="drawer_appearance_preview_user_text">ช่วยปรับปรุงหน้าจอเซสชันให้หน่อย บอกสิ่งที่พบและอธิบายการเปลี่ยนแปลงด้วย</string>
     <string name="drawer_appearance_preview_assistant_text">พบปัญหาการจัดวางใน `SessionView.swift` บันทึกการสนทนาและช่องเขียนข้อความแบ่งพื้นที่แนวตั้งที่มีอยู่ การเปิดแป้นพิมพ์จึงช่วยทดสอบเมื่อพื้นที่จำกัดได้ดี</string>
+    <string name="drawer_appearance_preview_changes_heading">สิ่งที่จะปรับเปลี่ยน</string>
+    <string name="drawer_appearance_preview_change_composer">ให้ช่องเขียนข้อความอยู่เหนือแป้นพิมพ์</string>
+    <string name="drawer_appearance_preview_change_scroll">คงตำแหน่งการเลื่อนไว้ขณะมีข้อความเข้ามา</string>
+    <string name="drawer_appearance_preview_change_tools">ทำให้**ความคืบหน้าของเครื่องมือ**ดูได้ง่าย</string>
+    <string name="drawer_notifications_change_error">เปลี่ยนการแจ้งเตือนไม่ได้ ลองอีกครั้ง</string>
 </resources>

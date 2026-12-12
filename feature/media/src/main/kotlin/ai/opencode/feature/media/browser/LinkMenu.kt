@@ -294,7 +294,7 @@ class LinkMenuHandler(val perform: (LinkMenuAction, String) -> Unit) {
 val LocalLinkMenu = staticCompositionLocalOf<LinkMenuHandler?> { null }
 
 /** The most custom actions one node may carry: past it Android throws as the tree is read (VoiceOver has no cap). */
-const val MAX_CUSTOM_ACCESSIBILITY_ACTIONS = 32
+const val MAX_CUSTOM_ACCESSIBILITY_ACTIONS = 31
 
 /** [this], cut to what one node may carry ([MAX_CUSTOM_ACCESSIBILITY_ACTIONS]). */
 fun List<CustomAccessibilityAction>.withinNodeLimit(): List<CustomAccessibilityAction> =
@@ -571,7 +571,7 @@ class LinkHitLayout(
  * Holding a web link in [text] opens the link menu with a preview of the link; tapping it still
  * opens it as before ([onOpen], the row's link opener). Touches anywhere else go to the text
  * underneath (selection included). TalkBack gets the menu's actions on the text; when they pass
- * Android's 32-per-node cap, the rest of the links sit behind More Links, a chooser that opens a
+ * Android's 31-per-node cap, the rest of the links sit behind More Links, a chooser that opens a
  * link's menu ([LinkMenuText.accessibilityActions]; Compose's own link nodes take no custom
  * actions). Wrap the text's `Text` in it and pass its latest [TextLayoutResult].
  */

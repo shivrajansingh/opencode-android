@@ -10,20 +10,9 @@
     <string name="app_servers_title">Серверҳо</string>
     <string name="app_servers_back_description">Бозгашт ба %1$s</string>
     <string name="app_server_fallback_name">сервер</string>
-    <string name="app_connection_intro_new">Сессияҳои барномасозиро аз %1$s-и худ идома диҳед.</string>
     <string name="app_connection_intro_returning">Аз ҷои қатъшуда идома диҳед ё компютери дигарро ҷуфт кунед.</string>
     <string name="app_connection_enter_manually">Серверро дастӣ ворид кунед</string>
     <string name="app_connection_scan_pairing_code">Рамзи ҷуфткуниро скан кунед</string>
-
-    <!-- Setup steps -->
-    <string name="app_setup_instructions">Дар компютер OpenCode-ро кушоед ва ба Танзимотҳо → Ҷуфткунӣ гузаред ё дар терминал opencode pair --remote-ро иҷро кунед. Сипас рамзро бо ин %1$s скан кунед.</string>
-    <string name="app_setup_install_title">Ҳанӯз OpenCode надоред?</string>
-    <string name="app_setup_other_ways_to_install">Роҳҳои дигари насб</string>
-    <string name="app_setup_terminal_title">Ё инро дар терминал иҷро кунед</string>
-    <string name="app_setup_terminal_detail">Аз ҳар шабака кор мекунад.</string>
-    <string name="app_setup_paste_prompt">Ё истиноди нишон додаашро нусхабардорӣ карда, сипас</string>
-    <string name="app_setup_paste">Часбонед</string>
-    <string name="app_setup_copy_command_description">%1$s-ро нусхабардорӣ кунед</string>
 
     <!-- Saved servers -->
     <string name="app_servers_connecting_description">Пайваст шуда истодааст</string>
@@ -86,6 +75,12 @@
     <string name="app_error_title_pair">Ҷуфтшавӣ нашуд</string>
     <string name="app_error_title_load_sessions">Бор кардани сессияҳо нашуд</string>
     <string name="app_error_title_connect">Пайвастшавӣ ба %1$s нашуд</string>
+    <!-- Title of the onboarding's failure page when the computer didn't answer. %1$s is the computer's name. -->
+    <string name="app_resonance_title_connect">Ба %1$s пайваст нашуд</string>
+    <!-- Stands in for the computer's name in “Couldn’t Connect to Server” when it has none. -->
+    <string name="app_resonance_server_fallback_name">сервер</string>
+    <!-- Placeholder of the onboarding's server name field before anything is typed. -->
+    <string name="app_resonance_name_prompt">Ном</string>
     <string name="app_error_announcement">%1$s. %2$s</string>
 
     <!-- App messages (AppFeature) -->

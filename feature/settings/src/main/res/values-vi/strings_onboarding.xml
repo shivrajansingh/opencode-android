@@ -1,54 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Onboarding: Welcome -->
-    <string name="settings_onboarding_get_started">Bắt đầu</string>
-    <string name="settings_onboarding_scan_pairing_code">Quét mã ghép cặp</string>
-    <string name="settings_onboarding_other_ways_title">Cách kết nối khác</string>
-    <string name="settings_onboarding_other_ways_terminal_header">Chạy lệnh này trong terminal</string>
-    <string name="settings_onboarding_other_ways_terminal_footer">Lệnh hiển thị mã để quét hoặc liên kết để dán, dùng được trên mọi mạng.</string>
-    <string name="settings_onboarding_other_ways_paste_link">Dán liên kết ghép cặp</string>
-    <string name="settings_onboarding_other_ways_enter_address">Nhập địa chỉ máy chủ</string>
-    <string name="settings_onboarding_other_ways_install_header">Chưa có OpenCode?</string>
-    <string name="settings_onboarding_other_ways_install">Cách cài đặt khác</string>
-    <string name="settings_onboarding_command_copy_description">Sao chép %1$s</string>
-
-    <!-- Onboarding: Welcome scene accessibility labels -->
-    <string name="settings_onboarding_scene_pairing_description">Mã ghép cặp OpenCode trên máy tính xách tay và camera điện thoại đang quét mã</string>
-    <string name="settings_onboarding_scene_story_description">Một người nói nhiệm vụ vào điện thoại, OpenCode thực hiện trên máy tính xách tay rồi chụp màn hình và gửi ảnh về điện thoại</string>
-
-    <!-- Onboarding: Welcome scene, mock website -->
-    <string name="settings_onboarding_site_docs">Tài liệu</string>
-    <string name="settings_onboarding_site_headline">Tác nhân lập trình AI\nmã nguồn mở.</string>
-    <string name="settings_onboarding_site_subhead">Claude, GPT &amp; Gemini — trên terminal, máy tính hoặc điện thoại.</string>
-    <string name="settings_onboarding_site_platforms">macOS &amp; Linux</string>
-    <string name="settings_onboarding_site_download_android">Tải xuống cho Android</string>
-    <string name="settings_onboarding_site_couch_ready">dùng ngay trên sofa →</string>
-
-    <!-- Onboarding: Welcome scene, mock desktop app -->
-    <string name="settings_onboarding_desktop_new_session">Phiên mới</string>
-    <string name="settings_onboarding_tool_exploring">Khám phá</string>
-    <string name="settings_onboarding_tool_explored">Đã khám phá</string>
-    <string name="settings_onboarding_tool_explored_counts">1 lượt đọc, 1 lượt tìm kiếm</string>
-    <string name="settings_onboarding_tool_browser">Trình duyệt</string>
-    <string name="settings_onboarding_tool_edit">Chỉnh sửa</string>
-    <string name="settings_onboarding_tool_screenshot">Ảnh chụp màn hình</string>
-    <string name="settings_onboarding_tool_running_commands">Đang chạy lệnh</string>
-    <string name="settings_onboarding_desktop_composer_placeholder">Hỏi bất cứ điều gì, / để dùng lệnh, @ để thêm ngữ cảnh…</string>
-    <string name="settings_onboarding_desktop_composer_follow_up_placeholder">Thêm yêu cầu tiếp, / để dùng lệnh, @ để thêm ngữ cảnh…</string>
-    <string name="settings_onboarding_desktop_back_to_app">Quay lại ứng dụng</string>
-    <string name="settings_onboarding_desktop_pairing_title">Ghép cặp</string>
-    <string name="settings_onboarding_desktop_pairing_subtitle">Kết nối thiết bị khác với máy chủ OpenCode trên máy này.</string>
-    <string name="settings_onboarding_desktop_pair_device">Ghép cặp thiết bị</string>
-    <string name="settings_onboarding_desktop_pair_device_message">Quét mã bằng ứng dụng OpenCode trên thiết bị khác hoặc sao chép liên kết.</string>
-    <string name="settings_onboarding_desktop_copy_link">Sao chép liên kết</string>
-    <string name="settings_onboarding_desktop_pair_expires">Hết hạn sau 4:52 · Mã mới</string>
-
-    <!-- Onboarding: Welcome scene, mock phone app -->
-    <string name="settings_onboarding_phone_new_session">Phiên mới</string>
-    <string name="settings_onboarding_phone_tool_explored_read_search">Đã khám phá: 1 lượt đọc, 1 lượt tìm kiếm</string>
-    <string name="settings_onboarding_phone_tool_explored_read">Đã khám phá: 1 lượt đọc</string>
-    <string name="settings_onboarding_phone_message_placeholder">Tin nhắn</string>
-
     <!-- What’s New -->
     <string name="settings_whatsnew_developer_updates">Cập nhật từ nhà phát triển</string>
     <string name="settings_whatsnew_smaller_changes">Thay đổi nhỏ</string>
@@ -56,28 +7,6 @@
     <string name="settings_whatsnew_options_description">Tùy chọn cho Có gì mới</string>
     <string name="settings_whatsnew_show_in_drawer">Hiện trong ngăn điều hướng</string>
     <string name="settings_whatsnew_new_state">Mới</string>
-
-    <!-- Onboarding: WelcomeCopy -->
-    <string name="settings_onboarding_headline">OpenCode\nở mọi nơi.</string>
-    <string name="settings_onboarding_headline_spoken">OpenCode ở mọi nơi.</string>
-    <string name="settings_onboarding_subhead">Bắt đầu nhiệm vụ, trả lời câu hỏi và xem lại thay đổi ngay cả khi không ngồi ở bàn.</string>
-    <string name="settings_onboarding_instruction">Trên máy tính, mở OpenCode rồi vào Cài đặt → Ghép cặp.</string>
-
-    <!-- Onboarding: WelcomeStory, the mock conversation (the reply's backticks mark code) -->
-    <string name="settings_onboarding_story_prompt">Thêm nút tải xuống cho Android rồi cho tôi xem</string>
-    <string name="settings_onboarding_story_ship_it">Phát hành thôi</string>
-    <string name="settings_onboarding_story_reply">Xong: đã thêm nút Tải xuống cho Android vào `Hero.tsx` trên trang chủ.</string>
-    <string name="settings_onboarding_story_title">Tải xuống cho Android</string>
-
-    <!-- Onboarding: Welcome scene, mock desktop settings sidebar -->
-    <string name="settings_onboarding_desktop_nav_preferences">Tùy chọn</string>
-    <string name="settings_onboarding_desktop_nav_appearance">Giao diện</string>
-    <string name="settings_onboarding_desktop_nav_notifications">Thông báo</string>
-    <string name="settings_onboarding_desktop_nav_shortcuts">Phím tắt</string>
-    <string name="settings_onboarding_desktop_nav_projects">Dự án</string>
-    <string name="settings_onboarding_desktop_nav_worktrees">Không gian làm việc</string>
-    <string name="settings_onboarding_desktop_nav_providers">Nhà cung cấp</string>
-    <string name="settings_onboarding_desktop_nav_models">Mô hình</string>
 
     <!-- What’s New: WhatsNewActions -->
     <string name="settings_whatsnew_action_new_session">Phiên mới</string>
@@ -89,4 +18,57 @@
     <string name="settings_whatsnew_action_manage_servers">Quản lý máy chủ</string>
     <string name="settings_whatsnew_action_open_page">Mở %1$s</string>
     <string name="settings_whatsnew_page_servers">Máy chủ</string>
+    <string name="settings_resonance_clipboard_empty">Bảng tạm đang trống</string>
+    <string name="settings_resonance_link_problem">Nhập đầy đủ liên kết ghép cặp từ Cài đặt → Ghép cặp hoặc opencode pair --remote.</string>
+    <string name="settings_resonance_title">Ghép cặp với máy tính của bạn</string>
+    <string name="settings_resonance_mode_label">Nơi chạy OpenCode</string>
+    <string name="settings_resonance_mode_desktop">Desktop</string>
+    <string name="settings_resonance_mode_cli">CLI</string>
+    <string name="settings_resonance_desktop_step_open">Mở **OpenCode** trên máy tính của bạn</string>
+    <string name="settings_resonance_desktop_step_settings">Vào **Cài đặt → Ghép cặp**</string>
+    <string name="settings_resonance_desktop_step_pair">Nhấn **Ghép cặp thiết bị**</string>
+    <string name="settings_resonance_cli_step_run">Chạy trong terminal của bạn</string>
+    <string name="settings_resonance_cli_step_scan">Quét mã QR hiển thị</string>
+    <string name="settings_resonance_step">%1$d, %2$s</string>
+    <string name="settings_resonance_copy_command">Sao chép %1$s</string>
+    <string name="settings_resonance_scan_code">Quét mã</string>
+    <string name="settings_resonance_add_manually">Thêm máy chủ thủ công</string>
+    <string name="settings_resonance_scan_hint">Hướng camera vào mã trên máy tính</string>
+    <string name="settings_resonance_paste_link">Dán liên kết</string>
+    <string name="settings_resonance_no_camera_title">Không có camera khả dụng</string>
+    <string name="settings_resonance_camera_off_title">Quyền truy cập camera đang tắt</string>
+    <string name="settings_resonance_camera_off_message">Cho phép quyền truy cập camera trong Cài đặt để quét mã ghép cặp, hoặc dán liên kết thay thế.</string>
+    <string name="settings_resonance_no_camera_message">Sao chép liên kết do `opencode pair --remote` hiển thị trên máy tính rồi dán vào đây.</string>
+    <string name="settings_resonance_pairing">Đang ghép cặp…</string>
+    <string name="settings_resonance_connected">Đã kết nối với\n%1$s</string>
+    <string name="settings_resonance_failure_title">Không thể ghép cặp</string>
+    <string name="settings_resonance_copy_error_report">Sao chép báo cáo lỗi</string>
+    <string name="settings_resonance_add_server">Thêm máy chủ</string>
+    <string name="settings_resonance_link_header">Liên kết ghép cặp</string>
+    <string name="settings_resonance_link_hint">Sao chép từ **Cài đặt → Ghép cặp** trên Desktop hoặc chạy `opencode pair --remote`.</string>
+    <string name="settings_resonance_name_header">Tên máy chủ (tùy chọn)</string>
+    <string name="settings_resonance_name_label">Tên máy chủ</string>
+    <string name="settings_resonance_paste">Dán</string>
+    <string name="settings_resonance_pasted">Đã dán</string>
+    <string name="settings_resonance_connect">Kết nối</string>
+    <string name="settings_resonance_address_header">Địa chỉ máy chủ</string>
+    <string name="settings_resonance_password_header">Mật khẩu (tùy chọn)</string>
+    <string name="settings_resonance_hide_password">Ẩn mật khẩu</string>
+    <string name="settings_resonance_show_password">Hiện mật khẩu</string>
+    <string name="settings_resonance_password_hint">Để xem mật khẩu, chạy `opencode service get password` trên máy tính chạy máy chủ.</string>
+    <string name="settings_resonance_address_problem">Nhập địa chỉ máy chủ HTTP hoặc HTTPS hợp lệ.</string>
+    <string name="settings_resonance_no_link_prompt">Không có liên kết ghép cặp?</string>
+    <string name="settings_resonance_enter_address">Nhập địa chỉ máy chủ</string>
+    <string name="settings_resonance_have_link_prompt">Có liên kết ghép cặp?</string>
+    <string name="settings_resonance_use_link">Dùng liên kết ghép cặp</string>
+    <string name="settings_resonance_username_header">Tên người dùng</string>
+    <string name="settings_resonance_headers_header">Tiêu đề</string>
+    <string name="settings_resonance_header_name">Tên</string>
+    <string name="settings_resonance_header_name_description">Tên tiêu đề %1$d</string>
+    <string name="settings_resonance_header_value">Giá trị</string>
+    <string name="settings_resonance_header_value_description">Giá trị tiêu đề %1$d</string>
+    <string name="settings_resonance_header_remove_description">Xóa tiêu đề %1$d</string>
+    <string name="settings_resonance_header_add">Thêm tiêu đề</string>
+    <string name="settings_resonance_headers_detail">Được gửi kèm mọi yêu cầu, dành cho proxy đứng trước máy chủ như Cloudflare Access.</string>
+    <string name="settings_resonance_pair">Ghép cặp</string>
 </resources>

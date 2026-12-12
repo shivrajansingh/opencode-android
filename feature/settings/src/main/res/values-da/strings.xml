@@ -7,6 +7,8 @@
 
     <!-- Appearance › Themes -->
     <string name="settings_themes_title">Temaer</string>
+    <string name="settings_themes_search_placeholder">Søg efter temaer</string>
+    <string name="settings_themes_no_matches">Ingen matchende temaer</string>
     <string name="settings_themes_preview_description">Forhåndsvisning af transskription</string>
     <string name="settings_themes_preview_user_message">Hjælp mig med at forbedre sessionsskærmen. Vis mig, hvad du finder, og forklar ændringerne.</string>
     <string name="settings_themes_preview_reply">Jeg fandt layoutproblemet i %1$s. Transskriptionen og skrivefeltet deler den ledige højde, så tastaturet er en god stresstest.</string>
@@ -50,29 +52,41 @@
 
     <!-- Notifications -->
     <string name="settings_notifications_title">Meddelelser</string>
-    <string name="settings_notifications_device_header">Denne %1$s</string>
-    <string name="settings_notifications_device_footer">Meddelelser sendes via en relæserver, der ikke gemmer noget. Kun sessioner startet på denne %1$s giver besked her.</string>
-    <string name="settings_notifications_allow">Tillad meddelelser</string>
+    <string name="settings_notifications_notify_about">Giv besked om</string>
+    <string name="settings_notifications_level_all">Alt</string>
+    <string name="settings_notifications_level_attention">Kun når der er brug for mig</string>
+    <string name="settings_notifications_off_footer">Få en meddelelse, når en session er færdig, stiller et spørgsmål eller kræver tilladelse.</string>
+    <string name="settings_notifications_blocked_footer">Meddelelser er slået fra for OpenCode i Android-indstillingerne.</string>
+    <string name="settings_notifications_unsupported_footer">Denne server understøtter ikke meddelelser. Opdater OpenCode på din computer.</string>
     <string name="settings_notifications_open_android_settings">Åbn Android-indstillinger</string>
-    <string name="settings_notifications_turn_on">Slå meddelelser til</string>
-    <string name="settings_notifications_server_header">Server</string>
-    <string name="settings_notifications_set_up_footer">Åbner en session, der beder OpenCode om at installere pluginet. Send beskeden, og tjek igen.</string>
-    <string name="settings_notifications_plugin_needed_footer">Serveren skal bruge OpenCodes notify-plugin.</string>
-    <string name="settings_notifications_notify_plugin">Notify-plugin</string>
-    <string name="settings_notifications_plugin_installed">Installeret</string>
-    <string name="settings_notifications_plugin_not_running">Kører ikke</string>
-    <string name="settings_notifications_plugin_not_installed">Ikke installeret</string>
-    <string name="settings_notifications_plugin_check_failed">Kunne ikke tjekke status</string>
-    <string name="settings_notifications_set_up">Konfigurer med OpenCode</string>
-    <string name="settings_notifications_check_again">Tjek igen</string>
 
     <!-- Sessions -->
     <string name="settings_sessions_title">Sessioner</string>
     <string name="settings_sessions_composer_header">Skrivefelt</string>
     <string name="settings_sessions_return_key_sends">Send med Enter</string>
+    <string name="settings_sessions_dictation">Diktering</string>
+    <string name="settings_sessions_transcript_header">Transskription</string>
+    <string name="settings_sessions_verbosity">Detaljeniveau</string>
+    <string name="settings_sessions_verbosity_low">Lavt</string>
+    <string name="settings_sessions_verbosity_medium">Mellem</string>
+    <string name="settings_sessions_verbosity_high">Højt</string>
+    <string name="settings_sessions_verbosity_low_summary">Værktøjskald samles på én linje.</string>
+    <string name="settings_sessions_verbosity_medium_summary">Hvert værktøjskald får sin egen linje.</string>
+    <string name="settings_sessions_verbosity_high_summary">Shell-kommandoer, redigeringer og tanker viser også detaljer.</string>
+    <string name="settings_sessions_show_thinking">Vis tænkning</string>
     <string name="settings_sessions_new_sessions_header">Nye sessioner</string>
     <string name="settings_sessions_server_default">Serverens standard</string>
     <string name="settings_sessions_default_agent">Standardagent</string>
+    <string name="settings_sessions_list_header">Sessionsliste</string>
+    <string name="settings_sessions_group_by">Gruppér efter</string>
+    <string name="settings_sessions_open_sessions">Åbne sessioner</string>
+    <string name="settings_sessions_open_sessions_footer">Åbne sessioner holder de sessioner, du åbner, øverst på listen, indtil du lukker dem.</string>
+    <string name="settings_sessions_servers_header">Vis sessioner fra</string>
+    <string name="settings_sessions_servers_footer">Sessionslisten viser også sessioner fra dine andre servere. Når du åbner en, skifter du til dens server.</string>
+    <plurals name="settings_sessions_servers_show_all">
+        <item quantity="one">Vis %1$d server</item>
+        <item quantity="other">Vis alle %1$d servere</item>
+    </plurals>
 
     <!-- Shared values -->
     <string name="settings_value_on">Til</string>
@@ -126,6 +140,7 @@
     <!-- Voice › API Key -->
     <string name="settings_voice_account_title">Din OpenAI-konto</string>
     <string name="settings_voice_account_place">På denne telefon</string>
+    <string name="settings_voice_account_place_tablet">På denne tablet</string>
     <string name="settings_voice_account_key_footer">Opkald bruger din OpenAI-konto i stedet for en server.</string>
     <string name="settings_voice_account_use_for_calls">Brug til opkald</string>
 

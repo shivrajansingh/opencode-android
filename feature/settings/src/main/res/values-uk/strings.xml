@@ -7,6 +7,8 @@
 
     <!-- Appearance › Themes -->
     <string name="settings_themes_title">Теми</string>
+    <string name="settings_themes_search_placeholder">Пошук тем</string>
+    <string name="settings_themes_no_matches">Відповідних тем немає</string>
     <string name="settings_themes_preview_description">Попередній перегляд розшифровки</string>
     <string name="settings_themes_preview_user_message">Допоможи покращити екран сесії. Покажи, що знайдеш, і поясни зміни.</string>
     <string name="settings_themes_preview_reply">Знайшов проблему з компонуванням у %1$s. Розшифровка й редактор повідомлень ділять доступну висоту, тож клавіатура добре допомагає перевірити компонування.</string>
@@ -52,29 +54,43 @@
 
     <!-- Notifications -->
     <string name="settings_notifications_title">Сповіщення</string>
-    <string name="settings_notifications_device_header">Цей %1$s</string>
-    <string name="settings_notifications_device_footer">Сповіщення проходять через проміжний сервер, який нічого не зберігає. Цей %1$s отримує сповіщення лише про сесії, розпочаті на ньому.</string>
-    <string name="settings_notifications_allow">Дозволити сповіщення</string>
+    <string name="settings_notifications_notify_about">Сповіщати про</string>
+    <string name="settings_notifications_level_all">Усе</string>
+    <string name="settings_notifications_level_attention">Лише коли потрібна моя увага</string>
+    <string name="settings_notifications_off_footer">Отримуйте сповіщення, коли сесія завершується, ставить запитання або потребує дозволу.</string>
+    <string name="settings_notifications_blocked_footer">Сповіщення для OpenCode вимкнено в налаштуваннях Android.</string>
+    <string name="settings_notifications_unsupported_footer">Цей сервер не підтримує сповіщення. Оновіть OpenCode на комп’ютері.</string>
     <string name="settings_notifications_open_android_settings">Відкрити налаштування Android</string>
-    <string name="settings_notifications_turn_on">Увімкнути сповіщення</string>
-    <string name="settings_notifications_server_header">Сервер</string>
-    <string name="settings_notifications_set_up_footer">Відкриє сесію із запитом до OpenCode встановити плагін. Надішліть запит і перевірте ще раз.</string>
-    <string name="settings_notifications_plugin_needed_footer">Серверу потрібен плагін сповіщень OpenCode.</string>
-    <string name="settings_notifications_notify_plugin">Плагін сповіщень</string>
-    <string name="settings_notifications_plugin_installed">Встановлено</string>
-    <string name="settings_notifications_plugin_not_running">Не працює</string>
-    <string name="settings_notifications_plugin_not_installed">Не встановлено</string>
-    <string name="settings_notifications_plugin_check_failed">Не вдалося перевірити стан</string>
-    <string name="settings_notifications_set_up">Налаштувати з OpenCode</string>
-    <string name="settings_notifications_check_again">Перевірити ще раз</string>
 
     <!-- Sessions -->
     <string name="settings_sessions_title">Сесії</string>
     <string name="settings_sessions_composer_header">Редактор повідомлень</string>
     <string name="settings_sessions_return_key_sends">Надсилати клавішею Enter</string>
+    <string name="settings_sessions_dictation">Диктування</string>
+    <string name="settings_sessions_transcript_header">Розшифровка</string>
+    <string name="settings_sessions_verbosity">Детальність</string>
+    <string name="settings_sessions_verbosity_low">Низька</string>
+    <string name="settings_sessions_verbosity_medium">Середня</string>
+    <string name="settings_sessions_verbosity_high">Висока</string>
+    <string name="settings_sessions_verbosity_low_summary">Виклики інструментів згортаються в один рядок.</string>
+    <string name="settings_sessions_verbosity_medium_summary">Кожен виклик інструмента займає окремий рядок.</string>
+    <string name="settings_sessions_verbosity_high_summary">Команди термінала, редагування й думки також показуються з деталями.</string>
+    <string name="settings_sessions_show_thinking">Показувати міркування</string>
     <string name="settings_sessions_new_sessions_header">Нові сесії</string>
     <string name="settings_sessions_server_default">За замовчуванням на сервері</string>
     <string name="settings_sessions_default_agent">Агент за замовчуванням</string>
+    <string name="settings_sessions_list_header">Список сесій</string>
+    <string name="settings_sessions_group_by">Групувати за</string>
+    <string name="settings_sessions_open_sessions">Відкриті сесії</string>
+    <string name="settings_sessions_open_sessions_footer">Параметр «Відкриті сесії» залишає сесії, які ви відкриваєте, вгорі списку, доки ви їх не закриєте.</string>
+    <string name="settings_sessions_servers_header">Показувати сесії із серверів</string>
+    <string name="settings_sessions_servers_footer">Список сесій також показує сесії з інших ваших серверів. Якщо відкрити одну з них, ви перемкнетеся на її сервер.</string>
+    <plurals name="settings_sessions_servers_show_all">
+        <item quantity="one">Показувати всі %1$d сервер</item>
+        <item quantity="few">Показувати всі %1$d сервери</item>
+        <item quantity="many">Показувати всі %1$d серверів</item>
+        <item quantity="other">Показувати всі %1$d серверів</item>
+    </plurals>
 
     <!-- Shared values -->
     <string name="settings_value_on">Увімкнено</string>
@@ -130,6 +146,7 @@
     <!-- Voice › API Key -->
     <string name="settings_voice_account_title">Ваш обліковий запис OpenAI</string>
     <string name="settings_voice_account_place">На цьому телефоні</string>
+    <string name="settings_voice_account_place_tablet">На цьому планшеті</string>
     <string name="settings_voice_account_key_footer">Для дзвінків використовується ваш обліковий запис OpenAI замість сервера.</string>
     <string name="settings_voice_account_use_for_calls">Використовувати для дзвінків</string>
 

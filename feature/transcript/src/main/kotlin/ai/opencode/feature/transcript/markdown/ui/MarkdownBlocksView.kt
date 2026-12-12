@@ -1,5 +1,6 @@
 package ai.opencode.feature.transcript.markdown.ui
 
+import ai.opencode.feature.media.LocalAgentFileFolders
 import ai.opencode.feature.media.LocalAgentImageOccurrence
 import ai.opencode.feature.media.LocalAgentImageSiblings
 import ai.opencode.feature.transcript.markdown.OpenCodeMarkdownBlock
@@ -46,6 +47,7 @@ fun MarkdownBlocksView(
         LocalAgentImageOccurrence provides (imageScope?.occurrence ?: rowID ?: LocalAgentImageOccurrence.current),
         LocalAgentImageSiblings provides (imageScope?.siblings ?: remember(blocks) { namedImages(blocks) }),
         LocalLinkPreviewRow provides (rowID ?: LocalLinkPreviewRow.current),
+        LocalAgentFileFolders provides remember(blocks) { namedFolders(blocks) },
     ) {
         Column(modifier) {
             for ((index, block) in blocks.withIndex()) {
@@ -66,6 +68,32 @@ fun MarkdownBlocksView(
             }
         }
     }
+}
+
+/** The absolute folders the blocks name in inline code: where a file they name by its bare name may be. */
+fun namedFolders(blocks: List<OpenCodeMarkdownBlock>): List<String> {
+    val folders = mutableListOf<String>()
+    for (block in blocks) {
+        val texts = when (val kind = block.kind) {
+            is OpenCodeMarkdownBlock.Kind.Paragraph -> listOf(kind.text)
+            is OpenCodeMarkdownBlock.Kind.NumberedItem -> listOf(kind.text)
+            is OpenCodeMarkdownBlock.Kind.ListItem -> listOf(kind.text)
+            is OpenCodeMarkdownBlock.Kind.Blockquote -> listOf(kind.text)
+            is OpenCodeMarkdownBlock.Kind.Heading -> listOf(kind.text)
+            is OpenCodeMarkdownBlock.Kind.Table -> kind.header + kind.rows.flatten()
+            else -> emptyList()
+        }
+        for (text in texts) {
+            for (run in text.runs) {
+                if (!run.code || run.link != null) continue
+                if (!run.text.startsWith("/") && !run.text.startsWith("~/")) continue
+                val folder = run.text.trimEnd('/')
+                if (folder.isEmpty() || folder.any { it.isWhitespace() } || folder in folders) continue
+                folders += folder
+            }
+        }
+    }
+    return folders
 }
 
 /** The images the blocks name, in reading order (iOS `MarkdownBlocksView.namedImages(in:)`). */

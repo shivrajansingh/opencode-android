@@ -22,14 +22,15 @@ gh workflow run release.yml --ref dev -f bump=patch   # or minor, major
 A dispatch fails instead of skipping. Each run:
 
 1. **plan** picks the version: the latest `vX.Y.Z` tag bumped by `bump`.
-2. **build** builds the unsigned `:app:bundleRelease` with no secrets and reports the digest of
-   its `SHA256SUMS`.
+2. **build** builds the unsigned `:app:bundleRelease` and `:app:assembleRelease` with no secrets
+   and reports the digest of their `SHA256SUMS`.
 3. **publish** (environment `release`, allowed only on `dev`) checks out only `.github/release/`,
-   verifies the bundle against that digest, signs it with the Play upload key
-   (`sign-bundle.sh`), uploads it to Google Play internal testing and, when the
+   verifies the bundle and APK against that digest, signs the bundle with the Play upload key
+   (`sign-bundle.sh`) and the APK with the sideload key (`sign-apk.sh`), uploads the bundle to
+   Google Play internal testing and, when the
    `PLAY_OPEN_TESTING` variable of the `release` environment is `true`, puts the same build on open testing (`beta`)
-   (`ship-play.sh`). Only then does it tag `v<version>` and create the GitHub release, so a
-   failed run spends no version.
+   (`ship-play.sh`). Only then does it tag `v<version>` and create the GitHub release with the
+   APK attached (`opencode-android.apk`), so a failed run spends no version.
 
 Both Play uploads refuse to commit while Google is reviewing earlier changes (Play's default
 would cancel that review and start it again): the step fails and the track stays as it was. Once
@@ -60,6 +61,12 @@ It reads `opencode-android/release/*` from AWS Secrets Manager, step by step
 
 - `ANDROID_UPLOAD_KEYSTORE_BASE64` and `ANDROID_UPLOAD_KEYSTORE_PASSWORD`: the Play upload key
   (PKCS12), alias from the `release` environment's `ANDROID_UPLOAD_KEY_ALIAS` variable.
+- `ANDROID_SIDELOAD_KEYSTORE_BASE64` and `ANDROID_SIDELOAD_KEYSTORE_PASSWORD`: the sideload key
+  (PKCS12, holding only that key), which signs the APK on each GitHub release. Google holds the
+  key Play installs are signed with, so an install from GitHub and one from Play can't update
+  each other. If this key is lost, everyone who installed from GitHub has to uninstall before
+  they can update. `sign-apk.sh` holds the SHA-256 of its certificate and fails the release
+  before the Play upload when the keystore holds any other key.
 - `PLAY_SERVICE_ACCOUNT_JSON`: the Play publishing service account.
 
 ## Google Play

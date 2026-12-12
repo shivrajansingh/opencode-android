@@ -7,6 +7,8 @@
 
     <!-- Appearance › Themes -->
     <string name="settings_themes_title">主题</string>
+    <string name="settings_themes_search_placeholder">搜索主题</string>
+    <string name="settings_themes_no_matches">没有匹配的主题</string>
     <string name="settings_themes_preview_description">对话记录预览</string>
     <string name="settings_themes_preview_user_message">帮我改进会话界面。告诉我发现了什么，并说明改动。</string>
     <string name="settings_themes_preview_reply">我在 %1$s 中找到了布局问题。对话记录和输入框共用可用高度，所以弹出键盘很适合做压力测试。</string>
@@ -49,29 +51,40 @@
 
     <!-- Notifications -->
     <string name="settings_notifications_title">通知</string>
-    <string name="settings_notifications_device_header">此 %1$s</string>
-    <string name="settings_notifications_device_footer">通知通过不存储任何内容的中继服务发送。只有在此 %1$s 上启动的会话才会向它发送通知。</string>
-    <string name="settings_notifications_allow">允许通知</string>
+    <string name="settings_notifications_notify_about">通知内容</string>
+    <string name="settings_notifications_level_all">全部</string>
+    <string name="settings_notifications_level_attention">仅在需要我时</string>
+    <string name="settings_notifications_off_footer">会话完成、提出问题或需要权限时接收通知。</string>
+    <string name="settings_notifications_blocked_footer">已在 Android 设置中关闭 OpenCode 的通知。</string>
+    <string name="settings_notifications_unsupported_footer">此服务器不支持通知。请在电脑上更新 OpenCode。</string>
     <string name="settings_notifications_open_android_settings">打开 Android 设置</string>
-    <string name="settings_notifications_turn_on">开启通知</string>
-    <string name="settings_notifications_server_header">服务器</string>
-    <string name="settings_notifications_set_up_footer">打开一个会话，请 OpenCode 安装插件。发送后，再检查一次。</string>
-    <string name="settings_notifications_plugin_needed_footer">服务器需要安装 OpenCode notify 插件。</string>
-    <string name="settings_notifications_notify_plugin">通知插件</string>
-    <string name="settings_notifications_plugin_installed">已安装</string>
-    <string name="settings_notifications_plugin_not_running">未运行</string>
-    <string name="settings_notifications_plugin_not_installed">未安装</string>
-    <string name="settings_notifications_plugin_check_failed">无法检查状态</string>
-    <string name="settings_notifications_set_up">通过 OpenCode 设置</string>
-    <string name="settings_notifications_check_again">再次检查</string>
 
     <!-- Sessions -->
     <string name="settings_sessions_title">会话</string>
     <string name="settings_sessions_composer_header">输入框</string>
     <string name="settings_sessions_return_key_sends">回车键发送</string>
+    <string name="settings_sessions_dictation">听写</string>
+    <string name="settings_sessions_transcript_header">对话记录</string>
+    <string name="settings_sessions_verbosity">详细程度</string>
+    <string name="settings_sessions_verbosity_low">低</string>
+    <string name="settings_sessions_verbosity_medium">中</string>
+    <string name="settings_sessions_verbosity_high">高</string>
+    <string name="settings_sessions_verbosity_low_summary">工具调用折叠为一行。</string>
+    <string name="settings_sessions_verbosity_medium_summary">每次工具调用单独占一行。</string>
+    <string name="settings_sessions_verbosity_high_summary">Shell 命令、编辑和思考也会显示详情。</string>
+    <string name="settings_sessions_show_thinking">显示思考过程</string>
     <string name="settings_sessions_new_sessions_header">新建会话</string>
     <string name="settings_sessions_server_default">服务器默认</string>
     <string name="settings_sessions_default_agent">默认智能体</string>
+    <string name="settings_sessions_list_header">会话列表</string>
+    <string name="settings_sessions_group_by">分组方式</string>
+    <string name="settings_sessions_open_sessions">已打开的会话</string>
+    <string name="settings_sessions_open_sessions_footer">“已打开的会话”会将你打开的会话保留在列表顶部，直到你关闭它们。</string>
+    <string name="settings_sessions_servers_header">显示以下服务器的会话</string>
+    <string name="settings_sessions_servers_footer">会话列表也会显示其他服务器上的会话。打开时会切换到对应的服务器。</string>
+    <plurals name="settings_sessions_servers_show_all">
+        <item quantity="other">显示全部 %1$d 台服务器</item>
+    </plurals>
 
     <!-- Shared values -->
     <string name="settings_value_on">开启</string>
@@ -124,6 +137,7 @@
     <!-- Voice › API Key -->
     <string name="settings_voice_account_title">你的 OpenAI 账户</string>
     <string name="settings_voice_account_place">在此手机上</string>
+    <string name="settings_voice_account_place_tablet">在此平板上</string>
     <string name="settings_voice_account_key_footer">通话使用你的 OpenAI 账户，而非服务器。</string>
     <string name="settings_voice_account_use_for_calls">用于通话</string>
 

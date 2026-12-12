@@ -10,20 +10,9 @@
     <string name="app_servers_title">Strežniki</string>
     <string name="app_servers_back_description">Nazaj na %1$s</string>
     <string name="app_server_fallback_name">strežnik</string>
-    <string name="app_connection_intro_new">Nadaljujte seje programiranja kar prek naprave %1$s.</string>
     <string name="app_connection_intro_returning">Nadaljujte, kjer ste ostali, ali seznanite drug računalnik.</string>
     <string name="app_connection_enter_manually">Ročno vnesi strežnik</string>
     <string name="app_connection_scan_pairing_code">Skeniraj kodo za seznanjanje</string>
-
-    <!-- Setup steps -->
-    <string name="app_setup_instructions">V računalniku odprite OpenCode in pojdite v Nastavitve → Seznanjanje ali v terminalu zaženite opencode pair --remote. Nato skenirajte kodo s to napravo: %1$s.</string>
-    <string name="app_setup_install_title">Še nimate OpenCode?</string>
-    <string name="app_setup_other_ways_to_install">Drugi načini namestitve</string>
-    <string name="app_setup_terminal_title">Ali v terminalu zaženite to</string>
-    <string name="app_setup_terminal_detail">Deluje v katerem koli omrežju.</string>
-    <string name="app_setup_paste_prompt">Ali kopirajte izpisano povezavo in nato</string>
-    <string name="app_setup_paste">Prilepi</string>
-    <string name="app_setup_copy_command_description">Kopiraj %1$s</string>
 
     <!-- Saved servers -->
     <string name="app_servers_connecting_description">Povezovanje</string>
@@ -86,6 +75,12 @@
     <string name="app_error_title_pair">Seznanjanje ni uspelo</string>
     <string name="app_error_title_load_sessions">Sej ni bilo mogoče naložiti</string>
     <string name="app_error_title_connect">Povezava s strežnikom %1$s ni uspela</string>
+    <!-- Title of the onboarding's failure page when the computer didn't answer. %1$s is the computer's name. -->
+    <string name="app_resonance_title_connect">%1$s ni dosegljiv</string>
+    <!-- Stands in for the computer's name in “Couldn’t Connect to Server” when it has none. -->
+    <string name="app_resonance_server_fallback_name">Strežnik</string>
+    <!-- Placeholder of the onboarding's server name field before anything is typed. -->
+    <string name="app_resonance_name_prompt">Ime</string>
     <string name="app_error_announcement">%1$s. %2$s</string>
 
     <!-- App messages (AppFeature) -->

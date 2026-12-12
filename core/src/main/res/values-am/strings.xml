@@ -9,18 +9,23 @@
 
     <!-- Text field -->
     <string name="core_text_field_invalid_input_description">ልክ ያልሆነ ግቤት</string>
+    <!-- Session list grouping -->
+    <string name="core_session_list_grouping_none_title">ምንም</string>
+    <string name="core_session_list_grouping_date_title">ቀን</string>
+    <string name="core_session_list_grouping_project_title">ፕሮጀክት</string>
     <!-- Experimental features -->
     <string name="core_experiment_agent_selection_title">የወኪል ምርጫ</string>
     <string name="core_experiment_hide_models_title">የማይጠቀሙባቸውን ሞዴሎች ደብቅ</string>
+    <string name="core_experiment_auto_accept_permissions_title">ፍቃዶችን በራስ-ሰር ተቀበል</string>
     <string name="core_experiment_background_call_intent_title">የዳራ ጥሪ አቋራጭ</string>
     <string name="core_experiment_voice_session_delegator_title">የOpenCode ክፍለ ጊዜ አስተላላፊ</string>
     <string name="core_experiment_share_screen_with_agents_title">ማያ ገጹን ለወኪሎች አጋራ</string>
     <string name="core_experiment_inbox_sidebar_title">የገቢ መልዕክቶች የጎን አሞሌ</string>
+    <string name="core_experiment_session_list_title">የክፍለ ጊዜ ዝርዝር አማራጮች</string>
     <string name="core_experiment_session_live_activity_title">የክፍለ ጊዜ ቀጥታ ዝማኔዎች</string>
     <string name="core_experiment_sound_effects_title">የድምጽ ተጽዕኖዎች</string>
     <string name="core_experiment_server_address_links_title">በአገልጋይ አድራሻ አገናኞችን ክፈት</string>
     <string name="core_experiment_in_app_browser_title">የመተግበሪያ ውስጥ አሳሽ</string>
-    <string name="core_experiment_welcome_preview_title">የእንኳን ደህና መጡ ቅድመ እይታ</string>
     <string name="core_experiment_since_you_left_title">ከወጡ በኋላ</string>
     <string name="core_experiment_session_switcher_title">የክፍለ ጊዜ መቀየሪያ</string>
     <string name="core_experiment_server_title_switch_title">መቀየሪያው ርዕሱ ነው</string>

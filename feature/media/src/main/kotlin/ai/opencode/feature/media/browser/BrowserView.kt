@@ -48,6 +48,7 @@ import androidx.compose.foundation.layout.safeDrawing
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.statusBars
 import androidx.compose.foundation.layout.union
+import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.layout.windowInsetsPadding
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
@@ -214,8 +215,9 @@ fun BrowserPage(
         Column(
             Modifier
                 .align(Alignment.BottomCenter)
-                .fillMaxWidth()
                 .windowInsetsPadding(WindowInsets.safeDrawing)
+                .widthIn(max = TranscriptMetrics.readableColumnWidth)
+                .fillMaxWidth()
                 .onSizeChanged { bottomHeight = with(density) { it.height.toDp() } }
                 .padding(horizontal = 16.dp)
                 .padding(bottom = 4.dp),

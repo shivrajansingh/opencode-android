@@ -1,54 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Onboarding: Welcome -->
-    <string name="settings_onboarding_get_started">Kezdés</string>
-    <string name="settings_onboarding_scan_pairing_code">Párosítási kód beolvasása</string>
-    <string name="settings_onboarding_other_ways_title">Más csatlakozási módok</string>
-    <string name="settings_onboarding_other_ways_terminal_header">Futtassa ezt egy terminálban</string>
-    <string name="settings_onboarding_other_ways_terminal_footer">Beolvasható kódot vagy beilleszthető linket ad, és bármilyen hálózatról működik.</string>
-    <string name="settings_onboarding_other_ways_paste_link">Párosítási link beillesztése</string>
-    <string name="settings_onboarding_other_ways_enter_address">Szerver címének megadása</string>
-    <string name="settings_onboarding_other_ways_install_header">Még nincs OpenCode?</string>
-    <string name="settings_onboarding_other_ways_install">Más telepítési módok</string>
-    <string name="settings_onboarding_command_copy_description">Másolás: %1$s</string>
-
-    <!-- Onboarding: Welcome scene accessibility labels -->
-    <string name="settings_onboarding_scene_pairing_description">Az OpenCode párosítási kódja egy laptopon, amelyet egy telefon kamerája olvas be</string>
-    <string name="settings_onboarding_scene_story_description">Valaki feladatot diktál a telefonján, az OpenCode elvégzi egy laptopon, képernyőképet készít, majd elküldi a telefonra</string>
-
-    <!-- Onboarding: Welcome scene, mock website -->
-    <string name="settings_onboarding_site_docs">Dokumentáció</string>
-    <string name="settings_onboarding_site_headline">A nyílt forráskódú\nAI-kódoló ügynök.</string>
-    <string name="settings_onboarding_site_subhead">Claude, GPT és Gemini — terminálon, számítógépen vagy telefonon.</string>
-    <string name="settings_onboarding_site_platforms">macOS és Linux</string>
-    <string name="settings_onboarding_site_download_android">Letöltés Androidra</string>
-    <string name="settings_onboarding_site_couch_ready">Kanapéról is →</string>
-
-    <!-- Onboarding: Welcome scene, mock desktop app -->
-    <string name="settings_onboarding_desktop_new_session">Új munkamenet</string>
-    <string name="settings_onboarding_tool_exploring">Feltárása</string>
-    <string name="settings_onboarding_tool_explored">Feltárva</string>
-    <string name="settings_onboarding_tool_explored_counts">1 olvasás, 1 keresés</string>
-    <string name="settings_onboarding_tool_browser">Böngésző</string>
-    <string name="settings_onboarding_tool_edit">Szerkesztés</string>
-    <string name="settings_onboarding_tool_screenshot">Képernyőkép</string>
-    <string name="settings_onboarding_tool_running_commands">Parancsok futtatása</string>
-    <string name="settings_onboarding_desktop_composer_placeholder">Kérdezzen bármit, / parancsokhoz, @ kontextushoz…</string>
-    <string name="settings_onboarding_desktop_composer_follow_up_placeholder">Írjon folytatást, / parancsokhoz, @ kontextushoz…</string>
-    <string name="settings_onboarding_desktop_back_to_app">Vissza az alkalmazáshoz</string>
-    <string name="settings_onboarding_desktop_pairing_title">Párosítás</string>
-    <string name="settings_onboarding_desktop_pairing_subtitle">Csatlakoztasson másik eszközt a gép OpenCode-kiszolgálójához.</string>
-    <string name="settings_onboarding_desktop_pair_device">Eszköz párosítása</string>
-    <string name="settings_onboarding_desktop_pair_device_message">Olvassa be a kódot az OpenCode alkalmazással egy másik eszközön, vagy másolja ki a linket.</string>
-    <string name="settings_onboarding_desktop_copy_link">Link másolása</string>
-    <string name="settings_onboarding_desktop_pair_expires">Lejár: 4:52 múlva · Új kód</string>
-
-    <!-- Onboarding: Welcome scene, mock phone app -->
-    <string name="settings_onboarding_phone_new_session">Új munkamenet</string>
-    <string name="settings_onboarding_phone_tool_explored_read_search">Feltárva: 1 olvasás, 1 keresés</string>
-    <string name="settings_onboarding_phone_tool_explored_read">Feltárva: 1 olvasás</string>
-    <string name="settings_onboarding_phone_message_placeholder">Üzenet</string>
-
     <!-- What’s New -->
     <string name="settings_whatsnew_developer_updates">Fejlesztői frissítések</string>
     <string name="settings_whatsnew_smaller_changes">Kisebb változások</string>
@@ -56,28 +7,6 @@
     <string name="settings_whatsnew_options_description">Újdonságok beállításai</string>
     <string name="settings_whatsnew_show_in_drawer">Megjelenítés az oldalmenüben</string>
     <string name="settings_whatsnew_new_state">Új</string>
-
-    <!-- Onboarding: WelcomeCopy -->
-    <string name="settings_onboarding_headline">OpenCode\nbárhol.</string>
-    <string name="settings_onboarding_headline_spoken">OpenCode bárhol.</string>
-    <string name="settings_onboarding_subhead">Indítson feladatokat, válaszoljon kérdésekre és tekintse át a változásokat az íróasztalától távol is.</string>
-    <string name="settings_onboarding_instruction">Nyissa meg az OpenCode-ot a számítógépén, majd válassza a Beállítások → Párosítás menüpontot.</string>
-
-    <!-- Onboarding: WelcomeStory, the mock conversation (the reply's backticks mark code) -->
-    <string name="settings_onboarding_story_prompt">Adj hozzá egy Android-letöltési gombot, és mutasd meg</string>
-    <string name="settings_onboarding_story_ship_it">Mehet</string>
-    <string name="settings_onboarding_story_reply">Kész: hozzáadtam a Letöltés Androidra gombot a kezdőlap `Hero.tsx` fájljához.</string>
-    <string name="settings_onboarding_story_title">Letöltés Androidra</string>
-
-    <!-- Onboarding: Welcome scene, mock desktop settings sidebar -->
-    <string name="settings_onboarding_desktop_nav_preferences">Beállítások</string>
-    <string name="settings_onboarding_desktop_nav_appearance">Megjelenés</string>
-    <string name="settings_onboarding_desktop_nav_notifications">Értesítések</string>
-    <string name="settings_onboarding_desktop_nav_shortcuts">Parancsikonok</string>
-    <string name="settings_onboarding_desktop_nav_projects">Projektek</string>
-    <string name="settings_onboarding_desktop_nav_worktrees">Munkaterületek</string>
-    <string name="settings_onboarding_desktop_nav_providers">Szolgáltatók</string>
-    <string name="settings_onboarding_desktop_nav_models">Modellek</string>
 
     <!-- What’s New: WhatsNewActions -->
     <string name="settings_whatsnew_action_new_session">Új munkamenet</string>
@@ -89,4 +18,57 @@
     <string name="settings_whatsnew_action_manage_servers">Szerverek kezelése</string>
     <string name="settings_whatsnew_action_open_page">%1$s megnyitása</string>
     <string name="settings_whatsnew_page_servers">Szerverek</string>
+    <string name="settings_resonance_clipboard_empty">A vágólap üres</string>
+    <string name="settings_resonance_link_problem">Adjon meg egy teljes párosítási linket a Beállítások → Párosítás menüből vagy az opencode pair --remote segítségével.</string>
+    <string name="settings_resonance_title">Párosítás a számítógéppel</string>
+    <string name="settings_resonance_mode_label">Hol fut az OpenCode</string>
+    <string name="settings_resonance_mode_desktop">Asztali</string>
+    <string name="settings_resonance_mode_cli">CLI</string>
+    <string name="settings_resonance_desktop_step_open">Nyissa meg az **OpenCode**-ot a számítógépén</string>
+    <string name="settings_resonance_desktop_step_settings">Lépjen a **Beállítások → Párosítás** menübe</string>
+    <string name="settings_resonance_desktop_step_pair">Kattintson az **Eszköz párosítása** gombra</string>
+    <string name="settings_resonance_cli_step_run">Futtassa a terminálban</string>
+    <string name="settings_resonance_cli_step_scan">Olvassa be a megjelenő QR-kódot</string>
+    <string name="settings_resonance_step">%1$d., %2$s</string>
+    <string name="settings_resonance_copy_command">Másolás: %1$s</string>
+    <string name="settings_resonance_scan_code">Kód beolvasása</string>
+    <string name="settings_resonance_add_manually">Szerver kézi hozzáadása</string>
+    <string name="settings_resonance_scan_hint">Irányítsa a kamerát a számítógépen lévő kódra</string>
+    <string name="settings_resonance_paste_link">Link beillesztése</string>
+    <string name="settings_resonance_no_camera_title">Nincs elérhető kamera</string>
+    <string name="settings_resonance_camera_off_title">A kamerahozzáférés ki van kapcsolva</string>
+    <string name="settings_resonance_camera_off_message">Engedélyezze a kamerahozzáférést a Beállításokban a párosítási kód beolvasásához, vagy illessze be inkább a linket.</string>
+    <string name="settings_resonance_no_camera_message">Másolja ki a számítógépén az `opencode pair --remote` által kiírt linket, majd illessze be ide.</string>
+    <string name="settings_resonance_pairing">Párosítás…</string>
+    <string name="settings_resonance_connected">Csatlakoztatva:\n%1$s</string>
+    <string name="settings_resonance_failure_title">Nem sikerült a párosítás</string>
+    <string name="settings_resonance_copy_error_report">Hibajelentés másolása</string>
+    <string name="settings_resonance_add_server">Szerver hozzáadása</string>
+    <string name="settings_resonance_link_header">Párosítási link</string>
+    <string name="settings_resonance_link_hint">Másolja ki az asztali alkalmazás **Beállítások → Párosítás** menüjéből, vagy futtassa az `opencode pair --remote` parancsot.</string>
+    <string name="settings_resonance_name_header">Szerver neve (nem kötelező)</string>
+    <string name="settings_resonance_name_label">Szerver neve</string>
+    <string name="settings_resonance_paste">Beillesztés</string>
+    <string name="settings_resonance_pasted">Beillesztve</string>
+    <string name="settings_resonance_connect">Csatlakozás</string>
+    <string name="settings_resonance_address_header">Szerver címe</string>
+    <string name="settings_resonance_password_header">Jelszó (nem kötelező)</string>
+    <string name="settings_resonance_hide_password">Jelszó elrejtése</string>
+    <string name="settings_resonance_show_password">Jelszó megjelenítése</string>
+    <string name="settings_resonance_password_hint">A megtekintéséhez futtassa az `opencode service get password` parancsot a szerver számítógépén.</string>
+    <string name="settings_resonance_address_problem">Adjon meg egy érvényes HTTP- vagy HTTPS-szervercímet.</string>
+    <string name="settings_resonance_no_link_prompt">Nincs párosítási linkje?</string>
+    <string name="settings_resonance_enter_address">Szerver címének megadása</string>
+    <string name="settings_resonance_have_link_prompt">Van párosítási linkje?</string>
+    <string name="settings_resonance_use_link">Párosítási link használata</string>
+    <string name="settings_resonance_username_header">Felhasználónév</string>
+    <string name="settings_resonance_headers_header">Fejlécek</string>
+    <string name="settings_resonance_header_name">Név</string>
+    <string name="settings_resonance_header_name_description">%1$d. fejléc neve</string>
+    <string name="settings_resonance_header_value">Érték</string>
+    <string name="settings_resonance_header_value_description">%1$d. fejléc értéke</string>
+    <string name="settings_resonance_header_remove_description">%1$d. fejléc eltávolítása</string>
+    <string name="settings_resonance_header_add">Fejléc hozzáadása</string>
+    <string name="settings_resonance_headers_detail">Minden kéréssel elküldve a kiszolgáló előtti proxynak, például a Cloudflare Accessnek.</string>
+    <string name="settings_resonance_pair">Párosítás</string>
 </resources>

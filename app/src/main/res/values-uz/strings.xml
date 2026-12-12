@@ -10,20 +10,9 @@
     <string name="app_servers_title">Serverlar</string>
     <string name="app_servers_back_description">%1$s ga qaytish</string>
     <string name="app_server_fallback_name">server</string>
-    <string name="app_connection_intro_new">%1$s orqali kod yozish sessiyalarini davom ettiring.</string>
     <string name="app_connection_intro_returning">Qolgan joyingizdan davom eting yoki boshqa kompyuterni juftlang.</string>
     <string name="app_connection_enter_manually">Serverni qo\'lda kiritish</string>
     <string name="app_connection_scan_pairing_code">Juftlash kodini skanerlash</string>
-
-    <!-- Setup steps -->
-    <string name="app_setup_instructions">Kompyuteringizda OpenCode ilovasini ochib, Sozlamalar → Juftlash bo\'limiga o\'ting yoki terminalda opencode pair --remote buyrug\'ini bajaring. So\'ng bu %1$s orqali kodni skanerlang.</string>
-    <string name="app_setup_install_title">Hali OpenCode yo\'qmi?</string>
-    <string name="app_setup_other_ways_to_install">O\'rnatishning boshqa usullari</string>
-    <string name="app_setup_terminal_title">Yoki buni terminalda bajaring</string>
-    <string name="app_setup_terminal_detail">Istalgan tarmoqda ishlaydi.</string>
-    <string name="app_setup_paste_prompt">Yoki chiqarilgan havolani nusxalang, so\'ng</string>
-    <string name="app_setup_paste">Joylashtirish</string>
-    <string name="app_setup_copy_command_description">%1$s ni nusxalash</string>
 
     <!-- Saved servers -->
     <string name="app_servers_connecting_description">Ulanmoqda</string>
@@ -86,6 +75,12 @@
     <string name="app_error_title_pair">Juftlab bo‘lmadi</string>
     <string name="app_error_title_load_sessions">Sessiyalarni yuklab bo‘lmadi</string>
     <string name="app_error_title_connect">%1$sga ulanib bo‘lmadi</string>
+    <!-- Title of the onboarding's failure page when the computer didn't answer. %1$s is the computer's name. -->
+    <string name="app_resonance_title_connect">%1$s bilan ulanib bo‘lmadi</string>
+    <!-- Stands in for the computer's name in “Couldn’t Connect to Server” when it has none. -->
+    <string name="app_resonance_server_fallback_name">Server</string>
+    <!-- Placeholder of the onboarding's server name field before anything is typed. -->
+    <string name="app_resonance_name_prompt">Nomi</string>
     <string name="app_error_announcement">%1$s. %2$s</string>
 
     <!-- App messages (AppFeature) -->

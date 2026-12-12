@@ -29,9 +29,11 @@ import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.async
 import kotlinx.coroutines.coroutineScope
 import kotlinx.serialization.Serializable
+import kotlinx.serialization.json.JsonObject
 import java.net.URI
 import java.text.Collator
 import java.util.Locale
+import kotlin.time.Duration.Companion.minutes
 import kotlin.time.Duration.Companion.seconds
 
 // Composer autocomplete.
@@ -268,6 +270,41 @@ internal suspend fun requestSetMCPConnected(server: OpenCodeServer, name: String
         server = server,
     )
 }
+
+@Serializable private data class MCPAppResourceBody(val sessionID: String, val uri: String)
+
+@Serializable private data class MCPAppResource(val contents: List<JsonObject>)
+
+/** `POST /api/experimental/mcp/{server}/app/resource`. A read of anything but the server's `ui://` resources waits for the person's permission. */
+internal suspend fun requestMCPAppResource(server: OpenCodeServer, directory: String?, sessionID: String, mcpServer: String, uri: String): List<JsonObject> =
+    request<DataPayload<MCPAppResource>>(
+        "/api/experimental/mcp/${pathComponent(mcpServer)}/app/resource",
+        query = locationQuery(directory),
+        method = "POST",
+        body = encodedBody(MCPAppResourceBody(sessionID, uri)),
+        timeout = 5.minutes,
+        server = server,
+    ).data.contents
+
+@Serializable private data class MCPAppCallBody(val sessionID: String, val name: String, val arguments: JsonObject)
+
+/** `POST /api/experimental/mcp/{server}/app/call`. The answer waits for the tool, and for the person when the call asks permission. */
+internal suspend fun requestCallMCPAppTool(
+    server: OpenCodeServer,
+    directory: String?,
+    sessionID: String,
+    mcpServer: String,
+    name: String,
+    arguments: JsonObject,
+): JsonObject =
+    request<DataPayload<JsonObject>>(
+        "/api/experimental/mcp/${pathComponent(mcpServer)}/app/call",
+        query = locationQuery(directory),
+        method = "POST",
+        body = encodedBody(MCPAppCallBody(sessionID, name, arguments)),
+        timeout = 5.minutes,
+        server = server,
+    ).data
 
 /**
  * Connect stops then starts the MCP server, so a repeat restarts it again: retried only when

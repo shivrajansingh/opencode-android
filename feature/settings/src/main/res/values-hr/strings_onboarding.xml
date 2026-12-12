@@ -1,54 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Onboarding: Welcome -->
-    <string name="settings_onboarding_get_started">Započni</string>
-    <string name="settings_onboarding_scan_pairing_code">Skeniraj kod za uparivanje</string>
-    <string name="settings_onboarding_other_ways_title">Drugi načini povezivanja</string>
-    <string name="settings_onboarding_other_ways_terminal_header">Pokreni ovo u terminalu</string>
-    <string name="settings_onboarding_other_ways_terminal_footer">Prikazuje kod za skeniranje ili vezu za lijepljenje i radi na bilo kojoj mreži.</string>
-    <string name="settings_onboarding_other_ways_paste_link">Zalijepi vezu za uparivanje</string>
-    <string name="settings_onboarding_other_ways_enter_address">Unesi adresu poslužitelja</string>
-    <string name="settings_onboarding_other_ways_install_header">Još nemaš OpenCode?</string>
-    <string name="settings_onboarding_other_ways_install">Drugi načini instalacije</string>
-    <string name="settings_onboarding_command_copy_description">Kopiraj %1$s</string>
-
-    <!-- Onboarding: Welcome scene accessibility labels -->
-    <string name="settings_onboarding_scene_pairing_description">Kod za uparivanje u aplikaciji OpenCode na prijenosnom računalu i kamera telefona koja ga skenira</string>
-    <string name="settings_onboarding_scene_story_description">Netko diktira zadatak na telefonu, OpenCode ga izvršava na prijenosnom računalu i snima zaslon, a snimka se vraća na telefon</string>
-
-    <!-- Onboarding: Welcome scene, mock website -->
-    <string name="settings_onboarding_site_docs">Dokumentacija</string>
-    <string name="settings_onboarding_site_headline">AI agent za programiranje\notvorenog koda.</string>
-    <string name="settings_onboarding_site_subhead">Claude, GPT i Gemini — terminal, računalo ili telefon.</string>
-    <string name="settings_onboarding_site_platforms">macOS i Linux</string>
-    <string name="settings_onboarding_site_download_android">Preuzmi za Android</string>
-    <string name="settings_onboarding_site_couch_ready">Spremno za kauč →</string>
-
-    <!-- Onboarding: Welcome scene, mock desktop app -->
-    <string name="settings_onboarding_desktop_new_session">Nova sesija</string>
-    <string name="settings_onboarding_tool_exploring">Istražujući</string>
-    <string name="settings_onboarding_tool_explored">Istraženo</string>
-    <string name="settings_onboarding_tool_explored_counts">1 čitanje, 1 pretraživanje</string>
-    <string name="settings_onboarding_tool_browser">Preglednik</string>
-    <string name="settings_onboarding_tool_edit">Uredi</string>
-    <string name="settings_onboarding_tool_screenshot">Snimka zaslona</string>
-    <string name="settings_onboarding_tool_running_commands">Izvršavanje naredbi</string>
-    <string name="settings_onboarding_desktop_composer_placeholder">Pitaj bilo što, / za naredbe, @ za kontekst…</string>
-    <string name="settings_onboarding_desktop_composer_follow_up_placeholder">Dodaj nastavak, / za naredbe, @ za kontekst…</string>
-    <string name="settings_onboarding_desktop_back_to_app">Natrag u aplikaciju</string>
-    <string name="settings_onboarding_desktop_pairing_title">Uparivanje</string>
-    <string name="settings_onboarding_desktop_pairing_subtitle">Poveži drugi uređaj s OpenCode poslužiteljem na ovom računalu.</string>
-    <string name="settings_onboarding_desktop_pair_device">Upari uređaj</string>
-    <string name="settings_onboarding_desktop_pair_device_message">Skeniraj kod aplikacijom OpenCode na drugom uređaju ili kopiraj vezu.</string>
-    <string name="settings_onboarding_desktop_copy_link">Kopiraj vezu</string>
-    <string name="settings_onboarding_desktop_pair_expires">Istječe za 4:52 · Novi kod</string>
-
-    <!-- Onboarding: Welcome scene, mock phone app -->
-    <string name="settings_onboarding_phone_new_session">Nova sesija</string>
-    <string name="settings_onboarding_phone_tool_explored_read_search">Istraženo: 1 čitanje, 1 pretraživanje</string>
-    <string name="settings_onboarding_phone_tool_explored_read">Istraženo: 1 čitanje</string>
-    <string name="settings_onboarding_phone_message_placeholder">Poruka</string>
-
     <!-- What’s New -->
     <string name="settings_whatsnew_developer_updates">Novosti za razvojne programere</string>
     <string name="settings_whatsnew_smaller_changes">Manje promjene</string>
@@ -56,28 +7,6 @@
     <string name="settings_whatsnew_options_description">Opcije za Što je novo</string>
     <string name="settings_whatsnew_show_in_drawer">Prikaži u bočnom izborniku</string>
     <string name="settings_whatsnew_new_state">Novo</string>
-
-    <!-- Onboarding: WelcomeCopy -->
-    <string name="settings_onboarding_headline">OpenCode\nbilo gdje.</string>
-    <string name="settings_onboarding_headline_spoken">OpenCode bilo gdje.</string>
-    <string name="settings_onboarding_subhead">Pokreći zadatke, odgovaraj na pitanja i pregledavaj promjene i kad nisi za računalom.</string>
-    <string name="settings_onboarding_instruction">Na računalu otvori OpenCode i idi na Postavke → Uparivanje.</string>
-
-    <!-- Onboarding: WelcomeStory, the mock conversation (the reply's backticks mark code) -->
-    <string name="settings_onboarding_story_prompt">Dodaj gumb za preuzimanje za Android i pokaži mi</string>
-    <string name="settings_onboarding_story_ship_it">Objavi</string>
-    <string name="settings_onboarding_story_reply">Gotovo: gumb Preuzmi za Android dodan je u `Hero.tsx` na početnoj stranici.</string>
-    <string name="settings_onboarding_story_title">Preuzmi za Android</string>
-
-    <!-- Onboarding: Welcome scene, mock desktop settings sidebar -->
-    <string name="settings_onboarding_desktop_nav_preferences">Postavke</string>
-    <string name="settings_onboarding_desktop_nav_appearance">Izgled</string>
-    <string name="settings_onboarding_desktop_nav_notifications">Obavijesti</string>
-    <string name="settings_onboarding_desktop_nav_shortcuts">Prečaci</string>
-    <string name="settings_onboarding_desktop_nav_projects">Projekti</string>
-    <string name="settings_onboarding_desktop_nav_worktrees">Radni prostori</string>
-    <string name="settings_onboarding_desktop_nav_providers">Pružatelji usluga</string>
-    <string name="settings_onboarding_desktop_nav_models">Modeli</string>
 
     <!-- What’s New: WhatsNewActions -->
     <string name="settings_whatsnew_action_new_session">Nova sesija</string>
@@ -89,4 +18,57 @@
     <string name="settings_whatsnew_action_manage_servers">Upravljanje poslužiteljima</string>
     <string name="settings_whatsnew_action_open_page">Otvori %1$s</string>
     <string name="settings_whatsnew_page_servers">Poslužitelji</string>
+    <string name="settings_resonance_clipboard_empty">Međuspremnik je prazan</string>
+    <string name="settings_resonance_link_problem">Unesite cijelu poveznicu za uparivanje iz Postavke → Uparivanje ili opencode pair --remote.</string>
+    <string name="settings_resonance_title">Upari s računalom</string>
+    <string name="settings_resonance_mode_label">Gdje radi OpenCode</string>
+    <string name="settings_resonance_mode_desktop">Desktop</string>
+    <string name="settings_resonance_mode_cli">CLI</string>
+    <string name="settings_resonance_desktop_step_open">Otvorite **OpenCode** na računalu</string>
+    <string name="settings_resonance_desktop_step_settings">Idite na **Postavke → Uparivanje**</string>
+    <string name="settings_resonance_desktop_step_pair">Kliknite **Upari uređaj**</string>
+    <string name="settings_resonance_cli_step_run">Pokrenite u terminalu</string>
+    <string name="settings_resonance_cli_step_scan">Skenirajte QR kod koji se ispiše</string>
+    <string name="settings_resonance_step">%1$d, %2$s</string>
+    <string name="settings_resonance_copy_command">Kopiraj %1$s</string>
+    <string name="settings_resonance_scan_code">Skeniraj kod</string>
+    <string name="settings_resonance_add_manually">Dodaj poslužitelj ručno</string>
+    <string name="settings_resonance_scan_hint">Usmjerite prema kodu na računalu</string>
+    <string name="settings_resonance_paste_link">Zalijepi poveznicu</string>
+    <string name="settings_resonance_no_camera_title">Kamera nije dostupna</string>
+    <string name="settings_resonance_camera_off_title">Pristup kameri je isključen</string>
+    <string name="settings_resonance_camera_off_message">Dopustite pristup kameri u Postavkama za skeniranje koda za uparivanje ili umjesto toga zalijepite poveznicu.</string>
+    <string name="settings_resonance_no_camera_message">Kopirajte poveznicu koju `opencode pair --remote` ispiše na računalu pa je zalijepite ovdje.</string>
+    <string name="settings_resonance_pairing">Uparivanje…</string>
+    <string name="settings_resonance_connected">Povezano s\n%1$s</string>
+    <string name="settings_resonance_failure_title">Nije moguće upariti</string>
+    <string name="settings_resonance_copy_error_report">Kopiraj izvješće o grešci</string>
+    <string name="settings_resonance_add_server">Dodaj poslužitelj</string>
+    <string name="settings_resonance_link_header">Poveznica za uparivanje</string>
+    <string name="settings_resonance_link_hint">Kopirajte iz **Postavke → Uparivanje** u Desktop aplikaciji ili pokrenite `opencode pair --remote`.</string>
+    <string name="settings_resonance_name_header">Naziv poslužitelja (neobavezno)</string>
+    <string name="settings_resonance_name_label">Naziv poslužitelja</string>
+    <string name="settings_resonance_paste">Zalijepi</string>
+    <string name="settings_resonance_pasted">Zalijepljeno</string>
+    <string name="settings_resonance_connect">Poveži se</string>
+    <string name="settings_resonance_address_header">Adresa poslužitelja</string>
+    <string name="settings_resonance_password_header">Lozinka (nije obavezno)</string>
+    <string name="settings_resonance_hide_password">Sakrij lozinku</string>
+    <string name="settings_resonance_show_password">Prikaži lozinku</string>
+    <string name="settings_resonance_password_hint">Da biste je vidjeli, pokrenite `opencode service get password` na računalu poslužitelja.</string>
+    <string name="settings_resonance_address_problem">Unesite valjanu HTTP ili HTTPS adresu poslužitelja.</string>
+    <string name="settings_resonance_no_link_prompt">Nemate poveznicu za uparivanje?</string>
+    <string name="settings_resonance_enter_address">Unesi adresu poslužitelja</string>
+    <string name="settings_resonance_have_link_prompt">Imate poveznicu za uparivanje?</string>
+    <string name="settings_resonance_use_link">Koristi poveznicu za uparivanje</string>
+    <string name="settings_resonance_username_header">Korisničko ime</string>
+    <string name="settings_resonance_headers_header">Zaglavlja</string>
+    <string name="settings_resonance_header_name">Naziv</string>
+    <string name="settings_resonance_header_name_description">Naziv zaglavlja %1$d</string>
+    <string name="settings_resonance_header_value">Vrijednost</string>
+    <string name="settings_resonance_header_value_description">Vrijednost zaglavlja %1$d</string>
+    <string name="settings_resonance_header_remove_description">Ukloni zaglavlje %1$d</string>
+    <string name="settings_resonance_header_add">Dodaj zaglavlje</string>
+    <string name="settings_resonance_headers_detail">Šalju se uz svaki zahtjev za posrednički poslužitelj kao što je Cloudflare Access.</string>
+    <string name="settings_resonance_pair">Upari</string>
 </resources>

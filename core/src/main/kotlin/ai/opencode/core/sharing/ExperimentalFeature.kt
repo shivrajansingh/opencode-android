@@ -23,7 +23,7 @@ enum class ExperimentalFeature(
     @StringRes private val titleRes: Int,
     /**
      * The Settings › Experimental section it sits in; null for a switch that lives on another
-     * Settings page (Welcome Preview, in Developer › Playgrounds).
+     * Settings page.
      */
     val group: ExperimentalGroup?,
     /** SF Symbol name, drawn through `OpenCodeIcons`. */
@@ -41,6 +41,11 @@ enum class ExperimentalFeature(
 ) {
     // Composer
     hideModels("hide-models", R.string.core_experiment_hide_models_title, ExperimentalGroup.composer, "eye.slash"),
+    autoAcceptPermissions(
+        "auto-accept-permissions", R.string.core_experiment_auto_accept_permissions_title, ExperimentalGroup.composer, "checkmark.circle",
+        // Approves what an agent asks to do without showing it.
+        joinsAll = false,
+    ),
 
     // Calls
     backgroundCallIntent(
@@ -57,6 +62,7 @@ enum class ExperimentalFeature(
 
     // Drawer
     inboxSidebar("inbox-sidebar", R.string.core_experiment_inbox_sidebar_title, ExperimentalGroup.drawer, "tray"),
+    sessionList("session-list", R.string.core_experiment_session_list_title, ExperimentalGroup.drawer, "list.bullet"),
     sessionLiveActivity(
         "session-live-activity", R.string.core_experiment_session_live_activity_title, ExperimentalGroup.drawer, "platter.filled.top.iphone",
     ),
@@ -65,9 +71,6 @@ enum class ExperimentalFeature(
 
     // Transcript
     inAppBrowser("in-app-browser", R.string.core_experiment_in_app_browser_title, ExperimentalGroup.transcript, "safari"),
-
-    // Settings › Developer › Playgrounds, beside Show Welcome
-    welcomePreview("welcome-preview", R.string.core_experiment_welcome_preview_title, null, "hand.wave"),
 
     // Removed; kept only until the modules that still read them port the removal.
 

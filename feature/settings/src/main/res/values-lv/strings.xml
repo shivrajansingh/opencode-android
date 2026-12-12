@@ -7,6 +7,8 @@
 
     <!-- Appearance › Themes -->
     <string name="settings_themes_title">Tēmas</string>
+    <string name="settings_themes_search_placeholder">Meklēt tēmas</string>
+    <string name="settings_themes_no_matches">Nav atbilstošu tēmu</string>
     <string name="settings_themes_preview_description">Sarunas pieraksta priekšskatījums</string>
     <string name="settings_themes_preview_user_message">Palīdzi uzlabot sesijas ekrānu. Parādi, ko atradi, un izskaidro izmaiņas.</string>
     <string name="settings_themes_preview_reply">Atradu izkārtojuma problēmu failā %1$s. Sarunas pieraksts un ziņas ievade dala pieejamo augstumu, tāpēc tastatūra labi noder pārbaudei.</string>
@@ -51,29 +53,42 @@
 
     <!-- Notifications -->
     <string name="settings_notifications_title">Paziņojumi</string>
-    <string name="settings_notifications_device_header">Šī ierīce (%1$s)</string>
-    <string name="settings_notifications_device_footer">Paziņojumi tiek pārsūtīti caur starpniekserveri, kas neko nesaglabā. Šī ierīce (%1$s) saņem paziņojumus tikai par tajā sāktām sesijām.</string>
-    <string name="settings_notifications_allow">Atļaut paziņojumus</string>
+    <string name="settings_notifications_notify_about">Paziņot par</string>
+    <string name="settings_notifications_level_all">Viss</string>
+    <string name="settings_notifications_level_attention">Tikai tad, kad nepieciešama uzmanība</string>
+    <string name="settings_notifications_off_footer">Saņem paziņojumu, kad sesija pabeidz darbu, uzdod jautājumu vai prasa atļauju.</string>
+    <string name="settings_notifications_blocked_footer">OpenCode paziņojumi Android iestatījumos ir izslēgti.</string>
+    <string name="settings_notifications_unsupported_footer">Šis serveris neatbalsta paziņojumus. Atjaunini OpenCode savā datorā.</string>
     <string name="settings_notifications_open_android_settings">Atvērt Android iestatījumus</string>
-    <string name="settings_notifications_turn_on">Ieslēgt paziņojumus</string>
-    <string name="settings_notifications_server_header">Serveris</string>
-    <string name="settings_notifications_set_up_footer">Atver sesiju ar lūgumu OpenCode instalēt spraudni. Nosūti ziņu un pārbaudi vēlreiz.</string>
-    <string name="settings_notifications_plugin_needed_footer">Serverim nepieciešams OpenCode paziņojumu spraudnis.</string>
-    <string name="settings_notifications_notify_plugin">Paziņojumu spraudnis</string>
-    <string name="settings_notifications_plugin_installed">Instalēts</string>
-    <string name="settings_notifications_plugin_not_running">Nedarbojas</string>
-    <string name="settings_notifications_plugin_not_installed">Nav instalēts</string>
-    <string name="settings_notifications_plugin_check_failed">Neizdevās pārbaudīt statusu</string>
-    <string name="settings_notifications_set_up">Iestatīt ar OpenCode</string>
-    <string name="settings_notifications_check_again">Pārbaudīt vēlreiz</string>
 
     <!-- Sessions -->
     <string name="settings_sessions_title">Sesijas</string>
     <string name="settings_sessions_composer_header">Ziņas ievade</string>
     <string name="settings_sessions_return_key_sends">Sūtīt ar Enter</string>
+    <string name="settings_sessions_dictation">Diktēšana</string>
+    <string name="settings_sessions_transcript_header">Sarunas pieraksts</string>
+    <string name="settings_sessions_verbosity">Detalizācija</string>
+    <string name="settings_sessions_verbosity_low">Zema</string>
+    <string name="settings_sessions_verbosity_medium">Vidēja</string>
+    <string name="settings_sessions_verbosity_high">Augsta</string>
+    <string name="settings_sessions_verbosity_low_summary">Instrumentu izsaukumi sakļaujas vienā rindā.</string>
+    <string name="settings_sessions_verbosity_medium_summary">Katram instrumenta izsaukumam ir sava rinda.</string>
+    <string name="settings_sessions_verbosity_high_summary">Rāda arī čaulas komandu, labojumu un domu detaļas.</string>
+    <string name="settings_sessions_show_thinking">Rādīt domāšanu</string>
     <string name="settings_sessions_new_sessions_header">Jaunas sesijas</string>
     <string name="settings_sessions_server_default">Servera noklusējums</string>
     <string name="settings_sessions_default_agent">Noklusējuma aģents</string>
+    <string name="settings_sessions_list_header">Sesiju saraksts</string>
+    <string name="settings_sessions_group_by">Grupēt pēc</string>
+    <string name="settings_sessions_open_sessions">Atvērtās sesijas</string>
+    <string name="settings_sessions_open_sessions_footer">“Atvērtās sesijas” patur sesijas, kuras atver, saraksta augšpusē, līdz tās aizver.</string>
+    <string name="settings_sessions_servers_header">Rādīt sesijas no</string>
+    <string name="settings_sessions_servers_footer">Sesiju sarakstā redzamas arī sesijas no citiem taviem serveriem. Atverot kādu no tām, pārslēgsies uz attiecīgo serveri.</string>
+    <plurals name="settings_sessions_servers_show_all">
+        <item quantity="zero">Rādīt visus %1$d serverus</item>
+        <item quantity="one">Rādīt visus %1$d serveri</item>
+        <item quantity="other">Rādīt visus %1$d serverus</item>
+    </plurals>
 
     <!-- Shared values -->
     <string name="settings_value_on">Ieslēgts</string>
@@ -128,6 +143,7 @@
     <!-- Voice › API Key -->
     <string name="settings_voice_account_title">Tavs OpenAI konts</string>
     <string name="settings_voice_account_place">Šajā tālrunī</string>
+    <string name="settings_voice_account_place_tablet">Šajā planšetdatorā</string>
     <string name="settings_voice_account_key_footer">Zvaniem izmanto tavu OpenAI kontu, nevis serveri.</string>
     <string name="settings_voice_account_use_for_calls">Izmantot zvaniem</string>
 

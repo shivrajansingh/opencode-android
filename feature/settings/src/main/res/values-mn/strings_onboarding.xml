@@ -1,54 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Onboarding: Welcome -->
-    <string name="settings_onboarding_get_started">Эхлэх</string>
-    <string name="settings_onboarding_scan_pairing_code">Хослуулах кодыг сканнердах</string>
-    <string name="settings_onboarding_other_ways_title">Холбох бусад арга</string>
-    <string name="settings_onboarding_other_ways_terminal_header">Үүнийг терминалд ажиллуулна уу</string>
-    <string name="settings_onboarding_other_ways_terminal_footer">Сканнердах код эсвэл буулгах холбоос гарч ирнэ. Аль ч сүлжээнээс холбогдоно.</string>
-    <string name="settings_onboarding_other_ways_paste_link">Хослуулах холбоосыг буулгах</string>
-    <string name="settings_onboarding_other_ways_enter_address">Серверийн хаяг оруулах</string>
-    <string name="settings_onboarding_other_ways_install_header">OpenCode суулгаагүй юу?</string>
-    <string name="settings_onboarding_other_ways_install">Суулгах бусад арга</string>
-    <string name="settings_onboarding_command_copy_description">%1$s хуулах</string>
-
-    <!-- Onboarding: Welcome scene accessibility labels -->
-    <string name="settings_onboarding_scene_pairing_description">Зөөврийн компьютер дээрх OpenCode-ийн хослуулах кодыг утасны камераар сканнердаж байна</string>
-    <string name="settings_onboarding_scene_story_description">Хүн утсандаа даалгавар хэлж өгнө. OpenCode зөөврийн компьютер дээр гүйцэтгэж, дэлгэцийн зураг аваад утас руу илгээнэ</string>
-
-    <!-- Onboarding: Welcome scene, mock website -->
-    <string name="settings_onboarding_site_docs">Заавар</string>
-    <string name="settings_onboarding_site_headline">Нээлттэй эхтэй\nкод бичих AI агент.</string>
-    <string name="settings_onboarding_site_subhead">Claude, GPT ба Gemini — терминал, компьютер эсвэл утсан дээр.</string>
-    <string name="settings_onboarding_site_platforms">macOS ба Linux</string>
-    <string name="settings_onboarding_site_download_android">Android-д татах</string>
-    <string name="settings_onboarding_site_couch_ready">буйдан дээрээс ч →</string>
-
-    <!-- Onboarding: Welcome scene, mock desktop app -->
-    <string name="settings_onboarding_desktop_new_session">Шинэ сесс</string>
-    <string name="settings_onboarding_tool_exploring">Судалж байна</string>
-    <string name="settings_onboarding_tool_explored">Судалсан</string>
-    <string name="settings_onboarding_tool_explored_counts">1 уншилт, 1 хайлт</string>
-    <string name="settings_onboarding_tool_browser">Хөтөч</string>
-    <string name="settings_onboarding_tool_edit">Засварлах</string>
-    <string name="settings_onboarding_tool_screenshot">Дэлгэцийн зураг</string>
-    <string name="settings_onboarding_tool_running_commands">Тушаалуудыг ажиллуулж байна</string>
-    <string name="settings_onboarding_desktop_composer_placeholder">Юу ч асуугаарай, тушаалд /, контекстэд @…</string>
-    <string name="settings_onboarding_desktop_composer_follow_up_placeholder">Үргэлжлүүлэн бичих, тушаалд /, контекстэд @…</string>
-    <string name="settings_onboarding_desktop_back_to_app">Апп руу буцах</string>
-    <string name="settings_onboarding_desktop_pairing_title">Хослуулж байна</string>
-    <string name="settings_onboarding_desktop_pairing_subtitle">Энэ компьютерийн OpenCode серверт өөр төхөөрөмж холбоно уу.</string>
-    <string name="settings_onboarding_desktop_pair_device">Төхөөрөмж хослуулах</string>
-    <string name="settings_onboarding_desktop_pair_device_message">Өөр төхөөрөмжийн OpenCode аппаар кодыг сканнердах эсвэл холбоосыг хуулна уу.</string>
-    <string name="settings_onboarding_desktop_copy_link">Холбоосыг хуулах</string>
-    <string name="settings_onboarding_desktop_pair_expires">4:52 дараа хүчингүй болно · Шинэ код</string>
-
-    <!-- Onboarding: Welcome scene, mock phone app -->
-    <string name="settings_onboarding_phone_new_session">Шинэ сесс</string>
-    <string name="settings_onboarding_phone_tool_explored_read_search">Судалсан: 1 уншилт, 1 хайлт</string>
-    <string name="settings_onboarding_phone_tool_explored_read">Судалсан: 1 уншилт</string>
-    <string name="settings_onboarding_phone_message_placeholder">Мессеж</string>
-
     <!-- What’s New -->
     <string name="settings_whatsnew_developer_updates">Хөгжүүлэгчийн шинэчлэлтүүд</string>
     <string name="settings_whatsnew_smaller_changes">Жижиг өөрчлөлтүүд</string>
@@ -56,28 +7,6 @@
     <string name="settings_whatsnew_options_description">Шинэ зүйлсийн сонголтууд</string>
     <string name="settings_whatsnew_show_in_drawer">Хажуугийн цэсэнд харуулах</string>
     <string name="settings_whatsnew_new_state">Шинэ</string>
-
-    <!-- Onboarding: WelcomeCopy -->
-    <string name="settings_onboarding_headline">OpenCode\nхаана ч.</string>
-    <string name="settings_onboarding_headline_spoken">OpenCode хаана ч.</string>
-    <string name="settings_onboarding_subhead">Ширээнээсээ хол байсан ч даалгавар эхлүүлж, асуултад хариулж, өөрчлөлтүүдийг хянаарай.</string>
-    <string name="settings_onboarding_instruction">Компьютер дээрээ OpenCode-ийг нээгээд Тохиргоо → Хослуулж байна руу орно уу.</string>
-
-    <!-- Onboarding: WelcomeStory, the mock conversation (the reply's backticks mark code) -->
-    <string name="settings_onboarding_story_prompt">Android-д татах товч нэмээд харуулаарай</string>
-    <string name="settings_onboarding_story_ship_it">Нийтэлчих</string>
-    <string name="settings_onboarding_story_reply">Болсон: нүүр хуудасны `Hero.tsx` файлд Android-д татах товч нэмлээ.</string>
-    <string name="settings_onboarding_story_title">Android-д татах</string>
-
-    <!-- Onboarding: Welcome scene, mock desktop settings sidebar -->
-    <string name="settings_onboarding_desktop_nav_preferences">Тохируулга</string>
-    <string name="settings_onboarding_desktop_nav_appearance">Гадаад төрх</string>
-    <string name="settings_onboarding_desktop_nav_notifications">Мэдэгдэл</string>
-    <string name="settings_onboarding_desktop_nav_shortcuts">Товчлолууд</string>
-    <string name="settings_onboarding_desktop_nav_projects">Төслүүд</string>
-    <string name="settings_onboarding_desktop_nav_worktrees">Ажлын талбарууд</string>
-    <string name="settings_onboarding_desktop_nav_providers">Үйлчилгээ үзүүлэгчид</string>
-    <string name="settings_onboarding_desktop_nav_models">Загварууд</string>
 
     <!-- What’s New: WhatsNewActions -->
     <string name="settings_whatsnew_action_new_session">Шинэ сесс</string>
@@ -89,4 +18,57 @@
     <string name="settings_whatsnew_action_manage_servers">Серверүүдийг удирдах</string>
     <string name="settings_whatsnew_action_open_page">%1$s нээх</string>
     <string name="settings_whatsnew_page_servers">Серверүүд</string>
+    <string name="settings_resonance_clipboard_empty">Түр санах ой хоосон байна</string>
+    <string name="settings_resonance_link_problem">Тохиргоо → Хослуулах хэсгээс эсвэл opencode pair --remote тушаалаас авсан бүрэн хослуулах холбоосыг оруулна уу.</string>
+    <string name="settings_resonance_title">Компьютертайгаа хослуулах</string>
+    <string name="settings_resonance_mode_label">OpenCode ажиллаж буй орчин</string>
+    <string name="settings_resonance_mode_desktop">Десктоп</string>
+    <string name="settings_resonance_mode_cli">CLI</string>
+    <string name="settings_resonance_desktop_step_open">Компьютер дээрээ **OpenCode**-ийг нээнэ үү</string>
+    <string name="settings_resonance_desktop_step_settings">**Тохиргоо → Хослуулах** руу орно уу</string>
+    <string name="settings_resonance_desktop_step_pair">**Төхөөрөмж хослуулах** дээр дарна уу</string>
+    <string name="settings_resonance_cli_step_run">Терминал дээрээ ажиллуулна уу</string>
+    <string name="settings_resonance_cli_step_scan">Гарч ирэх QR кодыг сканнердана уу</string>
+    <string name="settings_resonance_step">%1$d, %2$s</string>
+    <string name="settings_resonance_copy_command">%1$s хуулах</string>
+    <string name="settings_resonance_scan_code">Код сканнердах</string>
+    <string name="settings_resonance_add_manually">Сервер гараар нэмэх</string>
+    <string name="settings_resonance_scan_hint">Компьютер дээрх код руу чиглүүлнэ үү</string>
+    <string name="settings_resonance_paste_link">Холбоос буулгах</string>
+    <string name="settings_resonance_no_camera_title">Камер байхгүй байна</string>
+    <string name="settings_resonance_camera_off_title">Камерын зөвшөөрөл унтраалттай</string>
+    <string name="settings_resonance_camera_off_message">Хослуулах кодыг сканнердахын тулд Тохиргооноос камерын зөвшөөрөл олгоно уу, эсвэл холбоосыг буулгана уу.</string>
+    <string name="settings_resonance_no_camera_message">Компьютер дээр `opencode pair --remote` тушаалын гаргах холбоосыг хуулаад, энд буулгана уу.</string>
+    <string name="settings_resonance_pairing">Хослуулж байна…</string>
+    <string name="settings_resonance_connected">%1$s рүү\nхолбогдлоо</string>
+    <string name="settings_resonance_failure_title">Хослуулж чадсангүй</string>
+    <string name="settings_resonance_copy_error_report">Алдааны тайланг хуулах</string>
+    <string name="settings_resonance_add_server">Сервер нэмэх</string>
+    <string name="settings_resonance_link_header">Хослуулах холбоос</string>
+    <string name="settings_resonance_link_hint">Десктопын **Тохиргоо → Хослуулах** хэсгээс хуулна уу, эсвэл `opencode pair --remote` ажиллуулна уу.</string>
+    <string name="settings_resonance_name_header">Серверийн нэр (заавал биш)</string>
+    <string name="settings_resonance_name_label">Серверийн нэр</string>
+    <string name="settings_resonance_paste">Буулгах</string>
+    <string name="settings_resonance_pasted">Буулгалаа</string>
+    <string name="settings_resonance_connect">Холбох</string>
+    <string name="settings_resonance_address_header">Серверийн хаяг</string>
+    <string name="settings_resonance_password_header">Нууц үг (заавал биш)</string>
+    <string name="settings_resonance_hide_password">Нууц үгийг нуух</string>
+    <string name="settings_resonance_show_password">Нууц үгийг үзүүлэх</string>
+    <string name="settings_resonance_password_hint">Үүнийг харахын тулд серверийн компьютер дээр `opencode service get password` ажиллуулна уу.</string>
+    <string name="settings_resonance_address_problem">Зөв HTTP эсвэл HTTPS серверийн хаяг оруулна уу.</string>
+    <string name="settings_resonance_no_link_prompt">Хослуулах холбоос алга уу?</string>
+    <string name="settings_resonance_enter_address">Серверийн хаяг оруулах</string>
+    <string name="settings_resonance_have_link_prompt">Хослуулах холбоос байгаа юу?</string>
+    <string name="settings_resonance_use_link">Хослуулах холбоос ашиглах</string>
+    <string name="settings_resonance_username_header">Хэрэглэгчийн нэр</string>
+    <string name="settings_resonance_headers_header">Толгой талбарууд</string>
+    <string name="settings_resonance_header_name">Нэр</string>
+    <string name="settings_resonance_header_name_description">%1$d-р толгой талбарын нэр</string>
+    <string name="settings_resonance_header_value">Утга</string>
+    <string name="settings_resonance_header_value_description">%1$d-р толгой талбарын утга</string>
+    <string name="settings_resonance_header_remove_description">%1$d-р толгой талбарыг арилгах</string>
+    <string name="settings_resonance_header_add">Толгой талбар нэмэх</string>
+    <string name="settings_resonance_headers_detail">Серверийн урд байрлах Cloudflare Access зэрэг проксид зориулж хүсэлт бүртэй илгээнэ.</string>
+    <string name="settings_resonance_pair">Хослуулах</string>
 </resources>

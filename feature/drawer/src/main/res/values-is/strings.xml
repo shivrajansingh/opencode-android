@@ -46,6 +46,12 @@
     <!-- Section headers, shortcut rows and list footer -->
     <string name="drawer_section_pinned">Festar</string>
     <string name="drawer_section_recents">Nýlegt</string>
+    <string name="drawer_section_open">Opið</string>
+    <string name="drawer_section_today">Í dag</string>
+    <string name="drawer_section_older">Eldri</string>
+    <string name="drawer_show_all">Sýna allt</string>
+    <string name="drawer_all_projects">Öll verkefni</string>
+    <string name="drawer_new_session_in_project">Ný seta í %1$s</string>
     <plurals name="drawer_catch_up_session_count">
         <item quantity="one">%1$d seta</item>
         <item quantity="other">%1$d setur</item>
@@ -81,6 +87,8 @@
 
     <!-- Drawer button -->
     <string name="drawer_button_open_sessions_description">Opna setur</string>
+    <string name="drawer_button_hide_sidebar_description">Fela hliðarstiku</string>
+    <string name="drawer_button_show_sidebar_description">Sýna hliðarstiku</string>
     <string name="drawer_button_attention_state">Seta þarf svar frá þér</string>
     <string name="drawer_button_unread_state">Ólesnar setur</string>
 
@@ -129,8 +137,6 @@
     <string name="drawer_row_unsent_sending_state">Sendir</string>
 
     <!-- Errors -->
-    <string name="drawer_notifications_request_error">Ekki tókst að biðja um leyfi. Reyndu aftur.</string>
-    <string name="drawer_notifications_open_settings_error">Ekki tókst að opna stillingar. Opnaðu stillingar Android og veldu Tilkynningar → OpenCode.</string>
     <string name="drawer_delete_session_error">Ekki tókst að eyða „%1$s“</string>
     <plurals name="drawer_delete_sessions_error">
         <item quantity="one">Ekki tókst að eyða %1$d setu</item>
@@ -169,4 +175,9 @@
     <!-- Appearance settings transcript preview -->
     <string name="drawer_appearance_preview_user_text">Hjálpaðu mér að bæta setuskjáinn. Sýndu mér hvað þú finnur og útskýrðu breytingarnar.</string>
     <string name="drawer_appearance_preview_assistant_text">Ég fann vandann í uppsetningunni í `SessionView.swift`. Samtalsskráin og innslátturinn deila lausu hæðinni, svo lyklaborðið reynir vel á uppsetninguna.</string>
+    <string name="drawer_appearance_preview_changes_heading">Hverju ég myndi breyta</string>
+    <string name="drawer_appearance_preview_change_composer">Halda innslættinum fyrir ofan lyklaborðið.</string>
+    <string name="drawer_appearance_preview_change_scroll">Halda skrunstöðunni á meðan texti berst.</string>
+    <string name="drawer_appearance_preview_change_tools">Gera **framvindu verkfæra** auðvelda yfirferðar.</string>
+    <string name="drawer_notifications_change_error">Ekki tókst að breyta tilkynningum. Reyndu aftur.</string>
 </resources>

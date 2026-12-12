@@ -160,6 +160,7 @@
     <string name="composer_autocomplete_skill">스킬</string>
     <string name="composer_autocomplete_subagent">하위 에이전트</string>
     <string name="composer_autocomplete_command">명령어</string>
+    <string name="composer_autocomplete_btw">따로 질문하기</string>
     <string name="composer_autocomplete_no_matches">“%1$s”에 일치하는 항목 없음</string>
     <string name="composer_autocomplete_skill_description">스킬, %1$s</string>
     <string name="composer_autocomplete_subagent_description">하위 에이전트, %1$s</string>
@@ -184,8 +185,6 @@
     <!-- File attachments -->
     <string name="composer_file_uploading_description">업로드 중, %1$s</string>
     <!-- Diff preview -->
-    <string name="composer_diff_added_description">추가됨: %1$s</string>
-    <string name="composer_diff_removed_description">삭제됨: %1$s</string>
     <!-- Request dock -->
     <string name="composer_request_dismiss_failed">요청을 닫을 수 없어요</string>
     <string name="composer_request_answer_failed">답변을 보낼 수 없어요</string>

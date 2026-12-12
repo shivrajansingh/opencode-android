@@ -46,6 +46,12 @@
     <!-- Section headers, shortcut rows and list footer -->
     <string name="drawer_section_pinned">Собитшуда</string>
     <string name="drawer_section_recents">Охиринҳо</string>
+    <string name="drawer_section_open">Кушода</string>
+    <string name="drawer_section_today">Имрӯз</string>
+    <string name="drawer_section_older">Пешина</string>
+    <string name="drawer_show_all">Ҳамаро нишон диҳед</string>
+    <string name="drawer_all_projects">Ҳамаи лоиҳаҳо</string>
+    <string name="drawer_new_session_in_project">Сеанси нав дар %1$s</string>
     <plurals name="drawer_catch_up_session_count">
         <item quantity="one">%1$d сессия</item>
         <item quantity="other">%1$d сессия</item>
@@ -81,6 +87,8 @@
 
     <!-- Drawer button -->
     <string name="drawer_button_open_sessions_description">Сессияҳоро кушоед</string>
+    <string name="drawer_button_hide_sidebar_description">Менюи паҳлуиро пинҳон кунед</string>
+    <string name="drawer_button_show_sidebar_description">Менюи паҳлуиро нишон диҳед</string>
     <string name="drawer_button_attention_state">Сессия ба посухи шумо ниёз дорад</string>
     <string name="drawer_button_unread_state">Сессияҳои нохонда</string>
 
@@ -129,8 +137,6 @@
     <string name="drawer_row_unsent_sending_state">Фиристода мешавад</string>
 
     <!-- Errors -->
-    <string name="drawer_notifications_request_error">Дархости иҷозат нашуд. Аз нав кӯшиш кунед.</string>
-    <string name="drawer_notifications_open_settings_error">Кушодани танзимот нашуд. Танзимоти Android-ро кушоед ва Огоҳиҳо → OpenCode-ро интихоб кунед.</string>
     <string name="drawer_delete_session_error">Нест кардани «%1$s» нашуд</string>
     <plurals name="drawer_delete_sessions_error">
         <item quantity="one">Нест кардани %1$d сессия нашуд</item>
@@ -169,4 +175,9 @@
     <!-- Appearance settings transcript preview -->
     <string name="drawer_appearance_preview_user_text">Барои беҳтар кардани экрани сессия кӯмак кун. Он чизеро, ки ёфтӣ, нишон деҳ ва тағйиротро шарҳ деҳ.</string>
     <string name="drawer_appearance_preview_assistant_text">Мушкили тарҳбандиро дар `SessionView.swift` ёфтам. Матни суҳбат ва майдони паём баландии дастрасро тақсим мекунанд, бинобар ин клавиатура барои санҷиши тарҳ дар фазои маҳдуд муфид аст.</string>
+    <string name="drawer_appearance_preview_changes_heading">Ман чиро тағйир медодам</string>
+    <string name="drawer_appearance_preview_change_composer">Майдони паёмро болои клавиатура нигоҳ доштан.</string>
+    <string name="drawer_appearance_preview_change_scroll">Ҳангоми омадани матн мавқеи саҳифаро нигоҳ доштан.</string>
+    <string name="drawer_appearance_preview_change_tools">**Раванди кори абзорро** барои зуд дидан осон кардан.</string>
+    <string name="drawer_notifications_change_error">Огоҳиҳоро тағйир додан нашуд. Аз нав кӯшиш кунед.</string>
 </resources>

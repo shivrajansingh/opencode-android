@@ -62,14 +62,16 @@ class AllExperimentsTests {
         val store = store(shared, log)
         store.send(HomeSettingsFeature.Action.AllExperimentsChanged(true))
         store.finish()
-        val left = setOf(ExperimentalFeature.backgroundCallIntent, ExperimentalFeature.shareScreenWithAgents, ExperimentalFeature.inboxSidebar)
+        val left = setOf(
+            ExperimentalFeature.backgroundCallIntent, ExperimentalFeature.shareScreenWithAgents, ExperimentalFeature.autoAcceptPermissions,
+            ExperimentalFeature.inboxSidebar,
+        )
         for (feature in listed) {
             assertEquals("$feature", feature !in left, shared.on(feature))
         }
         assertFalse(ExperimentalFeature.backgroundCallIntent.joinsAll)
         assertFalse(ExperimentalFeature.shareScreenWithAgents.joinsAll)
-        assertFalse("switches outside the pane aren't in it", ExperimentalFeature.welcomePreview.joinsAll)
-        assertFalse(shared.on(ExperimentalFeature.welcomePreview))
+        assertFalse(ExperimentalFeature.autoAcceptPermissions.joinsAll)
         assertEquals("Sound Effects preloads as All turns it on", listOf("sound.prepare"), log.value)
         assertTrue(shared.get(AllExperiments.key))
     }

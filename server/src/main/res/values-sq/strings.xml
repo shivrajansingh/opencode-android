@@ -40,7 +40,6 @@
     <string name="server_run_error_rate_limit">U arrit kufiri i shpeshtësisë së kërkesave</string>
     <string name="server_run_error_quota">U arrit kufiri i përdorimit</string>
     <string name="server_run_error_auth">Ofruesi refuzoi tastin API</string>
-    <string name="server_run_error_context_overflow">Sesioni është tepër i gjatë për këtë model</string>
     <string name="server_run_error_invalid_request">Ofruesi refuzoi kërkesën</string>
     <string name="server_run_error_overloaded">Modeli është i mbingarkuar</string>
     <string name="server_run_error_internal">Ofruesi pati një problem</string>
@@ -50,6 +49,14 @@
     <string name="server_run_error_unavailable">Ky model nuk është i disponueshëm</string>
     <string name="server_run_error_unsupported_operation">Ky model nuk mund ta bëjë këtë</string>
     <string name="server_run_error_tool_execution">Një mjet dështoi dhe ekzekutimi u ndal</string>
+    <string name="server_run_error_free_limit">I ke përdorur mesazhet falas të sotme.</string>
+    <string name="server_run_error_free_limit_reset">I ke përdorur mesazhet falas të sotme. Rivendosen në %1$s.</string>
+    <string name="server_run_error_go_limit">Ke arritur kufirin e përdorimit të OpenCode Go.</string>
+    <string name="server_run_error_go_limit_reset">Ke arritur kufirin e përdorimit të OpenCode Go. Rivendoset në %1$s.</string>
+    <string name="server_run_error_budget_limit">U arrit buxheti i hapësirës së punës · modelet me pagesë në pauzë derisa të rivendoset · modelet falas punojnë ende</string>
+    <string name="server_run_error_budget_limit_reset">U arrit buxheti i hapësirës së punës · modelet me pagesë në pauzë deri në %1$s · modelet falas punojnë ende</string>
+    <string name="server_run_error_model_budget_limit">U arrit buxheti i modelit · ky model është në pauzë derisa të rivendoset</string>
+    <string name="server_run_error_model_budget_limit_reset">U arrit buxheti i modelit · ky model është në pauzë deri në %1$s</string>
     <string name="server_run_error_other">Ekzekutimi u ndal me një gabim</string>
     <string name="server_run_retry_in_seconds">%1$s · duke u përpjekur përsëri pas %2$d s</string>
     <string name="server_run_retry_now">%1$s · duke u përpjekur përsëri</string>
@@ -107,7 +114,6 @@
     <!-- LiveConnection.kt -->
     <string name="server_error_pairing_expired">Ky kod çiftimi ka skaduar ose është përdorur tashmë. Ekzekuto sërish `opencode pair --remote`.</string>
     <string name="server_error_pairing_unsupported">Ky server nuk mbështet lidhje çiftimi. Përditëso OpenCode në kompjuter ose shto serverin manualisht.</string>
-    <string name="server_error_notification_previews_need_https">Pamjet paraprake të enkriptuara të njoftimeve kërkojnë lidhje HTTPS me serverin.</string>
 
     <!-- LiveEvents.kt, LiveTransport.kt, LiveFiles.kt, MediaReferenceFetch.kt, SharedEvents.kt -->
     <string name="server_error_invalid_url">Fut një URL të vlefshme HTTP ose HTTPS të serverit.</string>
@@ -115,6 +121,7 @@
     <string name="server_error_http_status">Serveri ktheu HTTP %1$d.</string>
     <string name="server_error_event_stream_http">Rrjedha e ngjarjeve ktheu HTTP %1$d.</string>
     <string name="server_error_event_stream_oversized_frame">Rrjedha e ngjarjeve dërgoi një kornizë tepër të madhe.</string>
+    <string name="server_error_response_too_large">Përgjigjja e serverit është tepër e madhe për këtë pajisje.</string>
     <string name="server_error_event_stream_ended">Rrjedha e ngjarjeve përfundoi.</string>
     <string name="server_error_event_stream_server_failure">Rrjedha e ngjarjeve raportoi një dështim të serverit.</string>
     <string name="server_tool_failed">Mjeti dështoi</string>
@@ -123,7 +130,6 @@
     <!-- LiveFamily.kt, LiveSessions.kt, OpenCodeReadCache.kt -->
     <string name="server_error_load_projects_and_sessions">Nuk u ngarkuan dot projektet dhe sesionet</string>
     <string name="server_error_load_session_family">Nuk u ngarkua dot familja e sesionit</string>
-    <string name="server_error_update_session">Nuk u përditësua dot sesioni</string>
     <string name="server_error_load_session_ancestry">Nuk u ngarkua dot prejardhja e sesionit aktiv</string>
 
     <!-- LiveRequests.kt: a question settled elsewhere -->

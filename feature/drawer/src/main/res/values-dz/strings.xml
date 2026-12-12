@@ -45,6 +45,12 @@
     <!-- Section headers, shortcut rows and list footer -->
     <string name="drawer_section_pinned">གཏན་བཟུང་འབད་ཡོདཔ།</string>
     <string name="drawer_section_recents">འཕྲལ་གྱི།</string>
+    <string name="drawer_section_open">ཕྱེ་ཕྱེཝ</string>
+    <string name="drawer_section_today">ད་རེས</string>
+    <string name="drawer_section_older">རྙིང་སུ</string>
+    <string name="drawer_show_all">ཆ་མཉམ་སྟོན།</string>
+    <string name="drawer_all_projects">ལས་གཞི་ཆ་མཉམ།</string>
+    <string name="drawer_new_session_in_project">%1$s ནང་ལཱ་ཡུན་གསརཔ།</string>
     <plurals name="drawer_catch_up_session_count">
         <item quantity="other">ལཱ་ཡུན་ %1$d</item>
     </plurals>
@@ -77,6 +83,8 @@
 
     <!-- Drawer button -->
     <string name="drawer_button_open_sessions_description">ལཱ་ཡུན་ཚུ་ཁ་ཕྱེ།</string>
+    <string name="drawer_button_hide_sidebar_description">ཟུར་ཐོ་སྦ་བཞག</string>
+    <string name="drawer_button_show_sidebar_description">ཟུར་ཐོ་སྟོན།</string>
     <string name="drawer_button_attention_state">ལཱ་ཡུན་ཅིག་ལུ་ཁྱོད་ཀྱི་ལན་དགོཔ་ཨིན།</string>
     <string name="drawer_button_unread_state">མ་ལྷག་པའི་ལཱ་ཡུན་ཚུ།</string>
 
@@ -125,8 +133,6 @@
     <string name="drawer_row_unsent_sending_state">གཏང་དོ།</string>
 
     <!-- Errors -->
-    <string name="drawer_notifications_request_error">གནང་བ་ཞུ་མ་ཚུགས། བསྐྱར་དུ་ཚོད་ལྟ་འབད།</string>
-    <string name="drawer_notifications_open_settings_error">སྒྲིག་སྟངས་ཁ་ཕྱེ་མ་ཚུགས། Android གི་སྒྲིག་སྟངས་ཁ་ཕྱེ་སྟེ་ བརྡ་བསྐུལ་ཚུ་ → OpenCode གདམ།</string>
     <string name="drawer_delete_session_error">“%1$s” བཏོན་གཏང་མ་ཚུགས།</string>
     <plurals name="drawer_delete_sessions_error">
         <item quantity="other">ལཱ་ཡུན་ %1$d བཏོན་གཏང་མ་ཚུགས།</item>
@@ -159,4 +165,9 @@
     <!-- Appearance settings transcript preview -->
     <string name="drawer_appearance_preview_user_text">ལཱ་ཡུན་གྱི་གསལ་གཞི་ལེགས་བཅོས་འབད་ནི་ལུ་ཆ་རོགས་འབད། འཚོལ་ཐོབ་མི་ཚུ་སྟོན་ཏེ་ བསྒྱུར་བཅོས་ཚུ་འགྲེལ་བཤད་འབད།</string>
     <string name="drawer_appearance_preview_assistant_text">`SessionView.swift` ནང་བཀོད་རིས་ཀྱི་དཀའ་ངལ་འཚོལ་ཐོབ་ཅི། ཁ་སླབ་ཡིག་འབེབས་དང་འཕྲིན་དོན་འབྲི་ས་གཉིས་ཀྱིས་ ཡོད་པའི་མཐོ་ཚད་བགོ་སྟེ་ལག་ལེན་འཐབ་དོ། དེ་འབདཝ་ལས་ ལྡེ་སྒྲོམ་ཁ་ཕྱེ་སྟེ་ས་སྟོང་ཉུངམ་ད་ཚོད་ལྟ་འབད་བཏུབ།</string>
+    <string name="drawer_appearance_preview_changes_heading">ང་གིས་བསྒྱུར་བཅོས་འབད་ནི་ཨིན་མི།</string>
+    <string name="drawer_appearance_preview_change_composer">འཕྲིན་དོན་འབྲི་ས་འདི་ལྡེ་སྒྲོམ་གྱི་ལྟག་ལུ་བཞག</string>
+    <string name="drawer_appearance_preview_change_scroll">ཡིག་གུ་ལྷོད་སྐབས་བཤུད་པའི་གནས་ས་བཟུང་བཞག</string>
+    <string name="drawer_appearance_preview_change_tools">**ལག་ཆའི་འགྲོ་རིམ** བལྟ་སྟེ་ཧ་གོ་སླ་བ་སྦེ་བཟོ།</string>
+    <string name="drawer_notifications_change_error">བརྡ་བསྐུལ་ཚུ་བསྒྱུར་བཅོས་འབད་མ་ཚུགས། ལོག་འབད་རྩོལ་བསྐྱེད།</string>
 </resources>

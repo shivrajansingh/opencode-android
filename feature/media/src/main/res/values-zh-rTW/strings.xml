@@ -192,4 +192,11 @@
     <string name="media_mermaid_type_radar">雷達圖</string>
     <string name="media_mermaid_type_treemap">矩形式樹狀圖</string>
     <string name="media_viewer_page_counter">%1$d / %2$d</string>
+    <string name="media_diff_added_description">已新增：%1$s</string>
+    <string name="media_diff_removed_description">已移除：%1$s</string>
+
+    <!-- MCP App: a view an MCP server's tool draws under its call in the transcript. %1$s is the MCP server's name -->
+    <string name="media_mcp_app_title">%1$s 應用程式</string>
+    <string name="media_mcp_app_loading">正在載入應用程式</string>
+    <string name="media_mcp_app_failed">無法顯示 %1$s 應用程式</string>
 </resources>

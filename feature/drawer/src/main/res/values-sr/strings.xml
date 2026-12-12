@@ -47,6 +47,12 @@
     <!-- Section headers, shortcut rows and list footer -->
     <string name="drawer_section_pinned">Закачене</string>
     <string name="drawer_section_recents">Недавне</string>
+    <string name="drawer_section_open">Отворене</string>
+    <string name="drawer_section_today">Данас</string>
+    <string name="drawer_section_older">Старије</string>
+    <string name="drawer_show_all">Прикажи све</string>
+    <string name="drawer_all_projects">Сви пројекти</string>
+    <string name="drawer_new_session_in_project">Нова сесија у %1$s</string>
     <plurals name="drawer_catch_up_session_count">
         <item quantity="one">%1$d сесија</item>
         <item quantity="few">%1$d сесије</item>
@@ -85,6 +91,8 @@
 
     <!-- Drawer button -->
     <string name="drawer_button_open_sessions_description">Отвори сесије</string>
+    <string name="drawer_button_hide_sidebar_description">Сакриј бочни панел</string>
+    <string name="drawer_button_show_sidebar_description">Прикажи бочни панел</string>
     <string name="drawer_button_attention_state">Сесија захтева ваш унос</string>
     <string name="drawer_button_unread_state">Непрочитане сесије</string>
 
@@ -133,8 +141,6 @@
     <string name="drawer_row_unsent_sending_state">Слање</string>
 
     <!-- Errors -->
-    <string name="drawer_notifications_request_error">Није могуће затражити дозволу. Покушајте поново.</string>
-    <string name="drawer_notifications_open_settings_error">Није могуће отворити подешавања. Отворите подешавања Android система и изаберите Обавештења → OpenCode.</string>
     <string name="drawer_delete_session_error">Није могуће избрисати „%1$s“</string>
     <plurals name="drawer_delete_sessions_error">
         <item quantity="one">Није могуће избрисати %1$d сесију</item>
@@ -179,4 +185,9 @@
     <!-- Appearance settings transcript preview -->
     <string name="drawer_appearance_preview_user_text">Помози ми да побољшам екран сесије. Покажи шта пронађеш и објасни измене.</string>
     <string name="drawer_appearance_preview_assistant_text">Пронашао сам проблем са распоредом у `SessionView.swift`. Транскрипт и унос поруке деле расположиву висину, па тастатура добро служи за проверу у скученом простору.</string>
+    <string name="drawer_appearance_preview_changes_heading">Шта бих променио</string>
+    <string name="drawer_appearance_preview_change_composer">Држи унос поруке изнад тастатуре.</string>
+    <string name="drawer_appearance_preview_change_scroll">Задржи позицију скроловања док текст стиже.</string>
+    <string name="drawer_appearance_preview_change_tools">Учини **напредак алата** прегледним.</string>
+    <string name="drawer_notifications_change_error">Није могуће променити обавештења. Покушајте поново.</string>
 </resources>

@@ -24,6 +24,8 @@ import ai.opencode.feature.drawer.style.DrawerHeaderScrollState
 import ai.opencode.feature.drawer.style.DrawerSectionHeaderKind
 import ai.opencode.feature.drawer.style.DrawerTunables
 import ai.opencode.feature.drawer.visibleSessions
+import ai.opencode.server.OpenCodeServer
+import ai.opencode.server.model.OpenCodeProject
 import androidx.compose.foundation.interaction.DragInteraction
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.PaddingValues
@@ -88,6 +90,10 @@ class DrawerListActions(
     val openWhatsNew: () -> Unit,
     val hideWhatsNew: () -> Unit,
     val openArchived: () -> Unit,
+    /** Session List Options: + on a project's header. */
+    val newSessionInProject: (directory: String) -> Unit,
+    /** Session List Options: a session of another saved server. */
+    val selectOnServer: (server: OpenCodeServer, sessionID: String) -> Unit,
 )
 
 @Stable
@@ -191,13 +197,17 @@ fun DrawerListView(
                 // Today and the projects worked out once for every row.
                 val day = DrawerTimestamp.Day(Instant.now(), hour24 = hour24)
                 val projects = OpenCodeProjectLookup(state.projects)
+                val otherProjects = HashMap<List<OpenCodeProject>, OpenCodeProjectLookup>()
                 DrawerListModel.build(
                     state = state,
                     inputs = currentInputs.value,
                     liftedID = liftedID.value,
                     now = Instant.now(),
                     timestamp = { date, _ -> day.text(date) },
-                    project = { session, _ -> projects.resolved(session) },
+                    project = { session, listed ->
+                        if (listed === state.projects) projects.resolved(session)
+                        else otherProjects.getOrPut(listed) { OpenCodeProjectLookup(listed) }.resolved(session)
+                    },
                 )
             }
         }
@@ -388,6 +398,14 @@ fun DrawerListView(
     // Pin, Unpin and Move Up/Down outside a drag (the menu, TalkBack) move the row to its new place
     // as the rows between make room, in one move; not on another server's Home or a changed search,
     // and a drag lands its own.
+    val scopeID = model.sections[DrawerListSection.recents]?.firstOrNull().let { if (it is DrawerListItem.ProjectHeader && it.isScope) it.projectID else null }
+    val shownScopeID = remember { arrayOf(scopeID) }
+    LaunchedEffect(scopeID) {
+        if (shownScopeID[0] == scopeID) return@LaunchedEffect
+        shownScopeID[0] = scopeID
+        listState.scrollToItem(0)
+    }
+
     val shownPins = remember { arrayOfNulls<DrawerShownPins>(1) }
     val pins = DrawerShownPins(
         serverID = model.serverID,
@@ -395,7 +413,7 @@ fun DrawerListView(
         pinned = model.sections[DrawerListSection.pinned].orEmpty(),
     )
     shownPins[0]?.let { previous ->
-        if (previous.movesPins(pins) && isDrawerVisible) pinDrag.pinMove.begin(model.reducedMotion)
+        if (previous.movesPins(pins) && isDrawerVisible && inputs.sessionList == null) pinDrag.pinMove.begin(model.reducedMotion)
     }
     shownPins[0] = pins
 
@@ -452,9 +470,23 @@ fun DrawerListView(
                     DrawerListItem.ServerNote -> current.serverNote?.let { note ->
                         DrawerServerNoteRow(note, onAction = { store.send(HomeFeature.Action.ServerSwitchNoteActionTapped) })
                     }
+                    is DrawerListItem.ProjectHeader -> current.projects[item.projectID]?.let { group ->
+                        val directory = if (group.remote) null else group.project.directory
+                        DrawerListProjectHeaderCell(
+                            project = group.project,
+                            serverLabel = group.serverLabel,
+                            isScope = item.isScope,
+                            onBack = { store.send(HomeFeature.Action.DrawerProjectChanged(null)) },
+                            onNewSession = directory?.let { { currentActions.newSessionInProject(it) } },
+                        )
+                    }
+                    is DrawerListItem.ShowAll -> current.projects[item.projectID]?.let { group ->
+                        val server = if (group.remote) group.server else null
+                        DrawerListShowAllRow(group.project, onClick = { store.send(HomeFeature.Action.DrawerProjectChanged(group.project, server)) })
+                    }
                     is DrawerListItem.Session -> {
                         val row = current.rows[item.id] ?: return@itemsIndexed
-                        val rowActions = remember(row.session.id, row.unread, row.isPinnedSection) {
+                        val rowActions = remember(row.session.id, row.unread, row.isPinnedSection, row.remote, row.server) {
                             rowActions(row, store, pinDrag, liftedID, listState, { currentActions }, ::beginPinDrag)
                         }
                         DrawerListSessionCell(
@@ -502,7 +534,7 @@ private fun rowActions(
     val id = row.session.id
     val unread = row.unread
     return DrawerListRowActions(
-        select = { actions().select(id) },
+        select = { if (row.remote) actions().selectOnServer(row.server, id) else actions().select(id) },
         pressed = { store.send(HomeFeature.Action.DrawerRowPressed(id)) },
         held = { actions().held(id) },
         isListMoving = { listState.isScrollInProgress },
@@ -526,6 +558,7 @@ private fun rowActions(
         delete = { store.send(HomeFeature.Action.DeleteSessionTapped(id)) },
         movePinUp = { store.send(HomeFeature.Action.MovePinUp(id)) },
         movePinDown = { store.send(HomeFeature.Action.MovePinDown(id)) },
+        close = { store.send(HomeFeature.Action.OpenSessionClosed(id, row.server)) },
     )
 }
 
@@ -577,6 +610,8 @@ private fun contentType(item: DrawerListItem): Int = when (item) {
     is DrawerListItem.Ghost -> 5
     DrawerListItem.ServerNote -> 6
     DrawerListItem.Footer -> 7
+    is DrawerListItem.ProjectHeader -> 8
+    is DrawerListItem.ShowAll -> 9
 }
 
 /** What the list showed of its pins, to tell a Pin, Unpin or Move outside a drag. */

@@ -27,11 +27,13 @@ import kotlinx.coroutines.launch
 
 /**
  * Port of the wide-window metrics `SessionDrawerContainer` uses: a window at least
- * [minimumWindowWidth] wide lists the sessions in a [width]-wide sidebar beside the session instead
- * of a drawer under it.
+ * [minimumWindowWidth] wide and [minimumWindowHeight] tall lists the sessions in a [width]-wide
+ * sidebar beside the session instead of a drawer under it.
  */
 object SidebarMetrics {
-    val minimumWindowWidth: Dp = 700.dp
+    /** Material's expanded width, so the session beside the sidebar stays wider than a phone. */
+    val minimumWindowWidth: Dp = 840.dp
+    val minimumWindowHeight: Dp = 480.dp
     val width: Dp = 320.dp
 }
 

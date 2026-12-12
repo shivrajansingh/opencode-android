@@ -48,6 +48,12 @@
     <!-- Section headers, shortcut rows and list footer -->
     <string name="drawer_section_pinned">Připnuté</string>
     <string name="drawer_section_recents">Nedávné</string>
+    <string name="drawer_section_open">Otevřené</string>
+    <string name="drawer_section_today">Dnes</string>
+    <string name="drawer_section_older">Starší</string>
+    <string name="drawer_show_all">Zobrazit vše</string>
+    <string name="drawer_all_projects">Všechny projekty</string>
+    <string name="drawer_new_session_in_project">Nová relace v projektu %1$s</string>
     <plurals name="drawer_catch_up_session_count">
         <item quantity="one">%1$d relace</item>
         <item quantity="few">%1$d relace</item>
@@ -89,6 +95,8 @@
 
     <!-- Drawer button -->
     <string name="drawer_button_open_sessions_description">Otevřít relace</string>
+    <string name="drawer_button_hide_sidebar_description">Skrýt postranní panel</string>
+    <string name="drawer_button_show_sidebar_description">Zobrazit postranní panel</string>
     <string name="drawer_button_attention_state">Relace potřebuje vaši reakci</string>
     <string name="drawer_button_unread_state">Nepřečtené relace</string>
 
@@ -137,8 +145,6 @@
     <string name="drawer_row_unsent_sending_state">Odesílání</string>
 
     <!-- Errors -->
-    <string name="drawer_notifications_request_error">Nepodařilo se požádat o oprávnění. Zkuste to znovu.</string>
-    <string name="drawer_notifications_open_settings_error">Nepodařilo se otevřít nastavení. Otevřete nastavení Androidu a vyberte Oznámení → OpenCode.</string>
     <string name="drawer_delete_session_error">Nepodařilo se odstranit „%1$s“</string>
     <plurals name="drawer_delete_sessions_error">
         <item quantity="one">Nepodařilo se odstranit %1$d relaci</item>
@@ -189,4 +195,9 @@
     <!-- Appearance settings transcript preview -->
     <string name="drawer_appearance_preview_user_text">Pomoz mi vylepšit obrazovku relace. Ukaž mi, co najdeš, a vysvětli změny.</string>
     <string name="drawer_appearance_preview_assistant_text">Našel jsem problém s rozložením v `SessionView.swift`. Přepis a editor zpráv sdílejí dostupnou výšku, takže klávesnice dobře prověří, jak rozložení funguje.</string>
+    <string name="drawer_appearance_preview_changes_heading">Co bych změnil</string>
+    <string name="drawer_appearance_preview_change_composer">Držet editor zpráv nad klávesnicí.</string>
+    <string name="drawer_appearance_preview_change_scroll">Zachovat pozici posuvu, když přibývá text.</string>
+    <string name="drawer_appearance_preview_change_tools">Zpřehlednit **průběh nástrojů**.</string>
+    <string name="drawer_notifications_change_error">Nepodařilo se změnit oznámení. Zkuste to znovu.</string>
 </resources>

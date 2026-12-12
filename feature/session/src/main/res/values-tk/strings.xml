@@ -8,6 +8,26 @@
     <string name="session_background_work_expanded_description">Giňeldilen</string>
     <string name="session_background_work_open_subagent_label">Kiçi agentiň sessiýasyny açyň</string>
     <string name="session_background_work_show_shell_label">Shell-iň çykyşyny görkez</string>
+    <!-- Goal capsule and panel -->
+    <string name="session_goal_show_label">Maksady görkez</string>
+    <string name="session_goal_following">Maksat yzarlanýar</string>
+    <string name="session_goal_paused">Maksat sägindirildi</string>
+    <string name="session_goal_reached">Maksada ýetildi</string>
+    <string name="session_goal_pause">Sägin</string>
+    <string name="session_goal_resume">Dowam et</string>
+    <string name="session_goal_clear">Arassala</string>
+    <string name="session_goal_command_failed">Maksady täzeläp bolmady</string>
+    <string name="session_btw_show_label">Goşmaça soraglary görkez</string>
+    <string name="session_btw_summary">Goşmaça soraglar</string>
+    <string name="session_btw_summary_answering">Goşmaça soraga jogap berilýär</string>
+    <string name="session_btw_summary_unread">Goşmaça soraga täze jogap</string>
+    <string name="session_btw_summary_failed">Goşmaça soraga jogap berip bolmady</string>
+    <string name="session_btw_show_answer">Jogaby görkez</string>
+    <string name="session_btw_answering">Jogap berilýär</string>
+    <string name="session_btw_failed">Şol soraga jogap berip bolmady</string>
+    <string name="session_btw_empty">Model tekstsiz jogap berdi.</string>
+    <string name="session_btw_copy">Jogaby göçüriň</string>
+    <string name="session_btw_forget">Bu soragy unut</string>
     <!-- The session's images and videos, paged in the full-screen viewer -->
     <string name="session_visual_attached_image">Goşulan surat</string>
     <string name="session_visual_tool_image">Guralyň suraty</string>
@@ -71,9 +91,6 @@
     <string name="session_sheet_cost">Çykdajy</string>
     <string name="session_sheet_media">Media</string>
     <string name="session_sheet_media_value">Faýllar we baglanyşyklar</string>
-    <string name="session_always_notify">Elmydama habar ber</string>
-    <string name="session_always_notify_message_phone">Her jogap taýýar bolanda, hatda habar bu ýerden iberilmedik bolsa-da, bu telefona bildiriş iber.</string>
-    <string name="session_always_notify_message_tablet">Her jogap taýýar bolanda, hatda habar bu ýerden iberilmedik bolsa-da, bu planşete bildiriş iber.</string>
     <string name="session_delete_session">Sessiýany poz</string>
     <string name="session_rename_placeholder">At</string>
     <string name="session_auto_rename">Adyny awtomatik üýtgetmek</string>
@@ -258,9 +275,6 @@
     <string name="session_sheet_fork_failed_title">Sessiýany şahalandyryp bolmady</string>
     <string name="session_sheet_save_export_failed">Eksporty saklap bolmady</string>
     <string name="session_sheet_export_failed_title">Sessiýany eksport edip bolmady</string>
-    <string name="session_sheet_notifications_off_message">Ilki Sazlamalarda bildirişleri açyň.</string>
-    <string name="session_sheet_always_notify_on_failed_title">Elmydama habar bermegi açyp bolmady</string>
-    <string name="session_sheet_always_notify_off_failed_title">Elmydama habar bermegi öçürip bolmady</string>
 
     <!-- Attachments -->
     <string name="session_attachment_files_unsupported">Serwer faýllary goldamaýar</string>

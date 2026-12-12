@@ -27,7 +27,7 @@
     <string name="settings_whatsnew_entry_pair_from_anywhere_title">Хаанаас ч хослуулах</string>
     <string name="settings_whatsnew_entry_pair_from_anywhere_summary">Компьютер дээрээ opencode pair --remote ажиллуулж, нэг Wi-Fi эсвэл Tailscale ашиглахгүйгээр дурын сүлжээнээс холбогдоорой.</string>
     <string name="settings_whatsnew_entry_pair_from_anywhere_detail_1">Гарч ирсэн кодыг сканнердах эсвэл холбоосыг хуулж буулгана уу.</string>
-    <string name="settings_whatsnew_entry_pair_from_anywhere_example">opencode pair --remote ажиллуулаад утсан дээрээ сервер нэмнэ үү</string>
+    <string name="settings_whatsnew_entry_pair_from_anywhere_example">opencode pair --remote ажиллуулаад, %1$s дээрээ серверээ нэмнэ үү</string>
 
     <!-- 2026-10-08-04-drawer-peek -->
     <string name="settings_whatsnew_entry_drawer_peek_title">Сүүлд идэвхтэй байсан үе</string>
@@ -65,18 +65,11 @@
     <string name="settings_whatsnew_entry_math_and_diagrams_example">Мессеж хэрхэн илгээгддэгийг урсгалын диаграммаар харуулахыг хүсээрэй</string>
     <string name="settings_whatsnew_entry_math_and_diagrams_prompt">Мессеж хэрхэн илгээгддэгийг урсгалын диаграммаар зур</string>
 
-    <!-- 2026-10-09-04-always-notify -->
-    <string name="settings_whatsnew_entry_always_notify_title">Дуусахад мэдэгдэх</string>
-    <string name="settings_whatsnew_entry_always_notify_summary">Энд эхлүүлсэн сессийн ажил дуусахад юу хийснийг товч дүгнэсэн мэдэгдэл ирнэ.</string>
-    <string name="settings_whatsnew_entry_always_notify_detail_1">Сессийн самбарт Үргэлж мэдэгдэхийг асаавал компьютерээс эхлүүлсэн ажлынхыг оролцуулан хариулт бүрд мэдэгдэл ирнэ.</string>
-    <string name="settings_whatsnew_entry_always_notify_detail_2">Мэдэгдэл дээр товшиж сессийг нь нээнэ.</string>
-    <string name="settings_whatsnew_entry_always_notify_example">Мессеж илгээгээд утсаа түгжээрэй</string>
-
     <!-- 2026-10-09-05-server-switcher -->
     <string name="settings_whatsnew_entry_server_switcher_title">Сервер солих</string>
     <string name="settings_whatsnew_entry_server_switcher_summary">Хажуугийн цэсийн гарчигт холбогдсон сервер харагдана. Түүн дээр товшиж өөр сервер рүү шилжих эсвэл сервер нэмнэ.</string>
     <string name="settings_whatsnew_entry_server_switcher_detail_1">Тохиргоонд холболтыг лугшилтаар харуулж, серверийн нэрийн хажууд хүсэлт очоод хариу ирэх хугацааг үзүүлнэ.</string>
-    <string name="settings_whatsnew_entry_server_switcher_detail_2">Серверийн нэрийг өөрчилж болно. Шинэ нэр зөвхөн энэ утсанд харагдана.</string>
+    <string name="settings_whatsnew_entry_server_switcher_detail_2">Серверийн нэрийг өөрчлөхөд зөвхөн энэ %1$s уг нэрийг ашиглана.</string>
     <string name="settings_whatsnew_entry_server_switcher_example">Хажуугийн цэсийг нээгээд серверийн нэр дээр товшиж, өөр компьютерээ нэмээрэй</string>
 
     <!-- 2026-10-10-01-share-opened-files -->
@@ -178,13 +171,6 @@
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_3">«OpenCode-д үргэлжлүүлэх» нь хуваалцсан зүйлсийг мессеж бичих талбарт оруулж, сессийг нээнэ.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_4">Илгээж чадахгүй бол «Дараа илгээх» нь аппыг дараагийн удаа нээхэд илгээнэ.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_example">Дэлгэцийн зургаа OpenCode руу хуваалцаж, асуултаа бичээд «Илгээх» дээр товшино уу</string>
-
-    <!-- 2026-10-12-08-app-icon-badge -->
-    <string name="settings_whatsnew_entry_app_icon_badge_title">Аппын дүрс дээрх тоо</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_summary">Аппын дүрс дээр уншаагүй эсвэл таныг хүлээж буй сессийн тоо харагдана. Энэ нь «Шинэ зүйлсийг үзэх» хэсгийн тоотой ижил.</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_detail_1">Мэдэгдлийг нь хаасан сессийг тооцохгүй.</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_detail_2">Мэдэгдлийг асаасан байх шаардлагатай.</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_example">Сессийг асуултын хариу хүлээж байхад нь үлдээгээд үндсэн дэлгэц рүү очно уу</string>
 
     <!-- 2026-10-12-09-drawer-keeps-keyboard -->
     <string name="settings_whatsnew_entry_drawer_keeps_keyboard_title">Гар хажуугийн цэстэй хамт гулсана</string>
@@ -607,7 +593,7 @@
 
     <!-- 2026-10-23-04-voice-server-picker -->
     <string name="settings_whatsnew_entry_voice_server_picker_title">Дуут дуудлагын сервер сонгох</string>
-    <string name="settings_whatsnew_entry_voice_server_picker_summary">Тохиргоо › Дуу хоолой › Дуу хоолойн үйлчилгээ үзүүлэгч хэсгээс дуудлагаа дамжуулах хадгалсан сервер эсвэл энэ утсан дээрх өөрийн OpenAI бүртгэлийг сонгоорой.</string>
+    <string name="settings_whatsnew_entry_voice_server_picker_summary">Тохиргоо › Дуу хоолой › Дуу хоолойн үйлчилгээ үзүүлэгч хэсгээс дуудлагаа аль хадгалсан серверээр дамжуулах, эсвэл энэ %1$s дээрх өөрийн OpenAI бүртгэлийг ашиглахаа сонгоно уу.</string>
 
     <!-- 2026-10-24-01-living-orb-floats -->
     <string name="settings_whatsnew_entry_living_orb_floats_title">Амьд бөмбөлөг бүх дэлгэцэд</string>
@@ -710,10 +696,6 @@
     <string name="settings_whatsnew_entry_first_pairing_ready_session_title">Эхний сесс бэлэн</string>
     <string name="settings_whatsnew_entry_first_pairing_ready_session_summary">Анхны компьютерээ хослуулахад сүүлд ашигласан төсөлд нь шинэ сесс нээгдэж, туршиж асуух хэдэн асуулт гарна. Нэг товшоод холбогдсоноо баталгаажуулна. Шинээр суулгахад Шинэ зүйлсийг мөн уншсан гэж тэмдэглэнэ.</string>
 
-    <!-- 2026-10-28-02-welcome-preview -->
-    <string name="settings_whatsnew_entry_welcome_preview_title">Угтах дэлгэцийг урьдчилан үзэх</string>
-    <string name="settings_whatsnew_entry_welcome_preview_summary">Анх нээхэд шинэ угтах дэлгэц OpenCode зөөврийн компьютер дээр ажиллаж, утаснаас чиглүүлж байгааг үзүүлээд нэг алхмаар хослуулна. Үзэхийн тулд Тохиргоо › Туршилтын › Хажуугийн цэс дэх Угтах дэлгэцийг урьдчилан үзэхийг асааж, Угтах дэлгэцийг харуулахыг товшино уу. Хаахад өмнөх дэлгэц рүү буцна.</string>
-
     <!-- 2026-10-29-01-composer-text-selection -->
     <string name="settings_whatsnew_entry_composer_text_selection_title">Бичих хэсэгт текст сонгох</string>
     <string name="settings_whatsnew_entry_composer_text_selection_summary">Ноорог дахь сонголтын бариул эсвэл томруулагчийг чирэхэд гар хаагдахгүй, мессеж бичих хэсэг дээш доош хөдлөхгүй боллоо.</string>
@@ -730,17 +712,9 @@
     <string name="settings_whatsnew_entry_wisp_orb_title">Дуут бөмбөлөг одоо Wisp боллоо</string>
     <string name="settings_whatsnew_entry_wisp_orb_summary">Дуудлагын бөмбөлөг одоо Wisp-ийн төрхтэй: хоёр талын дуугаар гэрэлтэх цэгүүдийг шилэн линз бүрхэнэ. Холбогдох, сонсох, ажиллах, ярих, таныг хүлээх бүрд Wisp-ийн төлөвийг харуулна. Энэ нь цорын ганц загвар болсон тул хуучин загварууд болон Бөмбөлгийн тохиргоог хаслаа.</string>
 
-    <!-- 2026-10-31-01-encrypted-notification-previews -->
-    <string name="settings_whatsnew_entry_encrypted_notification_previews_title">Мэдэгдлийн шифрлэсэн урьдчилсан харагдац</string>
-    <string name="settings_whatsnew_entry_encrypted_notification_previews_summary">Мэдэгдлийн шинэчилсэн нэмэлт болон HTTPS холболттой үед сервер гарчиг, мессежийг зөвхөн энэ төхөөрөмжид зориулан шифрлэнэ. Урьдчилсан харагдацыг нээж чадахгүй бол мэдэгдэлд зөвхөн “Шинэ үйлдэл” гэж гарна.</string>
-
     <!-- 2026-10-31-02-move-session-folder-gone -->
     <string name="settings_whatsnew_entry_move_session_folder_gone_title">Фолдергүй ч сесс үргэлжилнэ</string>
     <string name="settings_whatsnew_entry_move_session_folder_gone_summary">Ажлын талбарыг устгасан гэх мэтээр сессийн фолдер байхгүй болсон бол илгээлт амжилтгүй болоход сессийг төслийн фолдер руу зөөгөөд дахин илгээхийг санал болгоно.</string>
-
-    <!-- 2026-10-31-03-notification-plugin-setup -->
-    <string name="settings_whatsnew_entry_notification_plugin_setup_title">OpenCode-оор мэдэгдэл тохируулах</string>
-    <string name="settings_whatsnew_entry_notification_plugin_setup_summary">Тохиргоо → Мэдэгдэл хэсэгт OpenCode-оор тохируулахыг товшоод, дутуу мэдэгдлийн нэмэлтийг суулгах промптыг хянаарай.</string>
 
     <!-- 2026-11-01-01-call-card-takes-over -->
     <string name="settings_whatsnew_entry_call_card_takes_over_title">Дуудлагын карт доод хэсгийг эзэлнэ</string>
@@ -868,14 +842,14 @@
     <string name="settings_whatsnew_entry_server_addresses_title">Серверийн холболт тогтвортой боллоо</string>
     <string name="settings_whatsnew_entry_server_addresses_summary">OpenCode серверийн бүх хаягт зэрэг холбогдож үзээд, эхэлж хариу өгснийг ашиглана. Тиймээс гэрээс гарахад VPN-ээ унтрааж асаахгүйгээр дахин холбогдоно.</string>
     <string name="settings_whatsnew_entry_server_addresses_detail_1">Гэрийн сүлжээнд ажилласан хаягийг бусад сүлжээнд үргэлж эхэлж туршихаа болилоо.</string>
-    <string name="settings_whatsnew_entry_server_addresses_detail_2">Холболт түр тасрах, утасны түгжээ тайлах эсвэл Шуурхай тохиргоог доош татахад мэдэгдэл гялс гарахаа болилоо. Хэдэн секундын дараа Дахин холбогдож байна, ойролцоогоор 12 секундын дараа Офлайн гэж гарна. Утас сүлжээгүй бол 4 секундын дараа Офлайн гэж гарна.</string>
+    <string name="settings_whatsnew_entry_server_addresses_detail_2">Холболт түр тасрах, таны %1$s түгжээнээс гарах эсвэл Шуурхай тохиргоог доош татахад баннер анивчихаа больсон. Хэдхэн секундийн дараа “Дахин холбож байна”, ойролцоогоор 12 секундийн дараа (таны %1$s сүлжээгүй үед 4 секундийн дараа) “Офлайн” гэж харагдана.</string>
     <string name="settings_whatsnew_entry_server_addresses_example">Tailscale-ээр хослуулсан серверт сесс нээгээд, Wi-Fi-гаа унтраан ажлаа үргэлжлүүлээрэй</string>
 
     <!-- 2026-11-07-01-server-voice -->
     <string name="settings_whatsnew_entry_server_voice_title">Серверийн түлхүүрээр дуудлага хийх</string>
-    <string name="settings_whatsnew_entry_server_voice_summary">Серверийн дуу хоолой одоо бүгдэд идэвхтэй, унтраалгагүй боллоо. Дуудлагад OpenCode серверийн түлхүүрийг ашиглаж болох тул энэ утсанд тусдаа OpenAI түлхүүр хэрэггүй.</string>
-    <string name="settings_whatsnew_entry_server_voice_detail_1">Автоматаар сонгох асаалттай бол дуудлагад эхлээд одоо холбогдсон серверийг, дараа нь энэ утасны OpenAI түлхүүрийг, эцэст нь хадгалсан, бэлэн өөр серверийг ашиглана.</string>
-    <string name="settings_whatsnew_entry_server_voice_detail_2">Энэ утас болон сервер хоёул OpenAI түлхүүртэй бол дуудлагад одоо серверийнхийг ашиглана. Утасныхаа түлхүүрийг үргэлжлүүлэн ашиглах бол Дуу хоолойн үйлчилгээ үзүүлэгч доторх Таны OpenAI бүртгэлийг нээгээд Дуудлагад ашиглах гэдгийг товшино уу.</string>
+    <string name="settings_whatsnew_entry_server_voice_summary">Серверийн дуу хоолой одоо хүн бүрт унтраалгагүйгээр асаалттай байна. Дуудлага таны OpenCode серверийн түлхүүрүүдийг ашиглах боломжтой тул энэ %1$s өөрийн OpenAI түлхүүртэй байх шаардлагагүй.</string>
+    <string name="settings_whatsnew_entry_server_voice_detail_1">“Автоматаар сонгох” асаалттай үед дуудлага эхлээд таны холбогдсон серверийг, дараа нь энэ %1$s дээрх таны OpenAI түлхүүрийг, эцэст нь бэлэн байгаа өөр хадгалсан серверийг ашиглана.</string>
+    <string name="settings_whatsnew_entry_server_voice_detail_2">Хэрэв энэ %1$s болон таны сервер хоёулаа OpenAI түлхүүртэй бол дуудлага одоо серверийнхийг ашиглана. Өөрийнхийгөө үргэлжлүүлэн ашиглахын тулд “Дуу хоолойн үйлчилгээ үзүүлэгч” хэсгээс “Таны OpenAI бүртгэл”-ийг нээгээд “Дуудлагад ашиглах” дээр товшино уу.</string>
     <string name="settings_whatsnew_entry_server_voice_detail_3">Gemini түлхүүртэй серверт Gemini Live-ийг мөн үйлчилгээ үзүүлэгчээр сонгож болно.</string>
     <string name="settings_whatsnew_entry_server_voice_detail_4">Дуудлага эхлэхгүй бол шалтгааныг нь тайлбарлаж, засах товчийг харуулна.</string>
     <string name="settings_whatsnew_entry_server_voice_example">Тохиргоо › Дуу хоолойг нээгээд Дуу хоолойн үйлчилгээ үзүүлэгчийг товшино уу</string>
@@ -935,4 +909,8 @@
     <!-- 2026-11-19-01-background-scripts -->
     <string name="settings_whatsnew_entry_background_scripts_title">Далд ажиллаж буй скриптүүд</string>
     <string name="settings_whatsnew_entry_background_scripts_summary">Агентын далд горимд шилжүүлсэн скриптүүд дэд агентууд болон shell-үүдийн хажууд харагдана. Дэд агентын зураг, видео эсвэл скриптүүд ажиллаж байгаа бол дэд агент жагсаалтад хэвээр үлдэнэ. Аль алийг нь жагсаалтаас зогсоож болно.</string>
+
+    <!-- 2026-12-01-01-resonance-onboarding -->
+    <string name="settings_whatsnew_entry_resonance_onboarding_title">Хослуулах шинэ дэлгэцүүд</string>
+    <string name="settings_whatsnew_entry_resonance_onboarding_summary">Шинэ утас тохируулах нь одоо “Компьютертэйгээ хослуулах” дэлгэцээс эхэлнэ: десктоп апп эсвэл CLI-д зориулсан алхмууд, дараа нь код сканнердах, холбоос буулгах эсвэл сервер гараар нэмэх — бүгд хурууны хүрэлтэд хариу өгөх дэвсгэр дээр.</string>
 </resources>

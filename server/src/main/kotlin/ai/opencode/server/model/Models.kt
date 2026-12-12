@@ -236,8 +236,6 @@ data class OpenCodeSession(
     val agent: String? = null,
     /** Spend in USD for this session alone (`Session.Info.cost`). */
     val cost: Double? = null,
-    /** Always Notify (`metadata.notification.always`). */
-    val alwaysNotify: Boolean = false,
     /** A staged undo (V2's `Session.Revert`): this message and everything after it are hidden. */
     val revertMessageID: String? = null,
     /**
@@ -298,6 +296,22 @@ data class OpenCodeJob(
 
     /** The session whose tree the work keeps busy. */
     val ownerSessionID: String get() = if (kind == Kind.Subagent) childSessionID ?: sessionID else sessionID
+}
+
+/** A session's goal (`Goal.State`): what `/goal` set, and where the server's loop stands on it. */
+data class OpenCodeGoal(
+    val objective: String,
+    val status: Status,
+    /** Why it last changed: the reviewer's words, or what paused it. */
+    val reason: String? = null,
+) {
+    enum class Status(val rawValue: String) {
+        Active("active"), Paused("paused"), Complete("complete");
+
+        companion object {
+            fun of(raw: String): Status? = entries.firstOrNull { it.rawValue == raw }
+        }
+    }
 }
 
 /** A running server shell (`Shell.Info`). `metadata.sessionID` names the owner. */

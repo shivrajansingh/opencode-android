@@ -163,6 +163,7 @@
     <string name="composer_autocomplete_skill">Հմտություն</string>
     <string name="composer_autocomplete_subagent">Ենթագործակալ</string>
     <string name="composer_autocomplete_command">Հրաման</string>
+    <string name="composer_autocomplete_btw">Կողմնակի հարց տալ</string>
     <string name="composer_autocomplete_no_matches">«%1$s»-ի համար համընկնումներ չկան</string>
     <string name="composer_autocomplete_skill_description">Հմտություն, %1$s</string>
     <string name="composer_autocomplete_subagent_description">Ենթագործակալ, %1$s</string>
@@ -187,8 +188,6 @@
     <!-- File attachments -->
     <string name="composer_file_uploading_description">Վերբեռնվում է, %1$s</string>
     <!-- Diff preview -->
-    <string name="composer_diff_added_description">Ավելացված է՝ %1$s</string>
-    <string name="composer_diff_removed_description">Հեռացված է՝ %1$s</string>
     <!-- Request dock -->
     <string name="composer_request_dismiss_failed">Չհաջողվեց փակել հարցումը</string>
     <string name="composer_request_answer_failed">Չհաջողվեց ուղարկել պատասխանը</string>

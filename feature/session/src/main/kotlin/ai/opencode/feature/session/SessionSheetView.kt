@@ -4,10 +4,9 @@ import androidx.annotation.StringRes
 import ai.opencode.core.R as CoreR
 import ai.opencode.core.ui.OpenCodeTextField
 import ai.opencode.core.ui.OpenCodeSheetHandle
-import ai.opencode.core.ui.OpenCodeSwitch
 import ai.opencode.core.ui.openCodeHairline
 import ai.opencode.core.ui.OpenCodeRadius
-import ai.opencode.core.dependencies.dependency
+import ai.opencode.core.ui.OpenCodeSpacing
 import ai.opencode.core.motion.Motion
 import ai.opencode.core.motion.MotionRollDirection
 import ai.opencode.core.motion.MotionTransition
@@ -27,7 +26,6 @@ import ai.opencode.feature.session.header.BreathingTitleHold
 import ai.opencode.feature.session.header.SessionContextRing
 import ai.opencode.feature.session.header.SessionContextText
 import ai.opencode.feature.session.header.titleBreathing
-import ai.opencode.feature.system.notifications.SessionNotificationsClient
 import ai.opencode.server.model.ModelVariant
 import ai.opencode.server.model.isUntitled
 import ai.opencode.server.model.OpenCodeContextUsage
@@ -84,6 +82,7 @@ import androidx.compose.foundation.text.TextAutoSize
 import androidx.compose.foundation.text.modifiers.TextAutoSizeLayoutScope
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.withFrameNanos
+import androidx.compose.ui.layout.Layout
 import androidx.compose.ui.layout.layout
 import androidx.compose.ui.text.AnnotatedString
 import androidx.compose.ui.text.TextLayoutResult
@@ -98,7 +97,6 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.focus.FocusRequester
 import androidx.compose.ui.focus.focusRequester
 import androidx.compose.runtime.LaunchedEffect
-import androidx.compose.foundation.selection.toggleable
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.layout.FirstBaseline
 import androidx.compose.ui.layout.onSizeChanged
@@ -110,7 +108,6 @@ import androidx.compose.animation.core.snap
 import androidx.compose.ui.unit.max
 import androidx.compose.ui.draw.alpha
 import androidx.compose.ui.graphics.Color
-import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.clearAndSetSemantics
@@ -265,7 +262,6 @@ private fun SessionSheetContent(
 ) {
     val state by sheet.collectState()
     val isListRow = context.isPinned != null
-    val notificationsAvailable = remember { dependency(SessionNotificationsClient).isAvailable }
     Column(
         Modifier
             .verticalScroll(rememberScrollState())
@@ -279,11 +275,6 @@ private fun SessionSheetContent(
         Tiles(state, isListRow, context, details.session?.title, sheet::send)
         DetailsCard(details, onModelTapped, providerIcon)
         MediaCard(onMediaTapped)
-        if (isListRow && notificationsAvailable) {
-            AlwaysNotifyCard(isOn = state.alwaysNotifyPending ?: details.session?.alwaysNotify ?: false, isPending = state.alwaysNotifyPending != null) {
-                sheet.send(SessionSheetFeature.Action.AlwaysNotifyToggled(it))
-            }
-        }
         if (isListRow) {
             DeleteRow(enabled = state.operation == null) { sheet.send(SessionSheetFeature.Action.DeleteTapped) }
         }
@@ -366,7 +357,6 @@ fun SessionSheetPrewarm(
                 3 -> DetailsCard(warm.details, onModelTapped = { }, providerIcon)
                 else -> {
                     MediaCard { }
-                    AlwaysNotifyCard(isOn = false, isPending = false) { }
                     DeleteRow(enabled = true) { }
                     rememberModalBottomSheetState(skipPartiallyExpanded = true)
                     OpenCodeSheetHandle()
@@ -856,40 +846,6 @@ private fun MediaCard(onClick: () -> Unit) {
     }
 }
 
-// MARK: Always Notify
-
-@Composable
-private fun AlwaysNotifyCard(isOn: Boolean, isPending: Boolean, onToggle: (Boolean) -> Unit) {
-    val message = if (LocalConfiguration.current.smallestScreenWidthDp >= 600) {
-        stringResource(R.string.session_always_notify_message_tablet)
-    } else {
-        stringResource(R.string.session_always_notify_message_phone)
-    }
-    Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
-        Row(
-            Modifier
-                .fillMaxWidth()
-                .heightIn(min = 48.dp)
-                .testTag("session-sheet-always-notify")
-                .background(cardFill(), cardShape)
-                .openCodeHairline(cardShape)
-                .clip(cardShape)
-                .toggleable(value = isOn, enabled = !isPending, role = Role.Switch, onValueChange = onToggle)
-                .padding(horizontal = 16.dp, vertical = if (isAccessibilitySize) 10.dp else 0.dp),
-            verticalAlignment = Alignment.CenterVertically,
-        ) {
-            Text(stringResource(R.string.session_always_notify), style = OpenCodeTextStyles.callout, color = OpenCodeTheme.colors.text, modifier = Modifier.weight(1f))
-            OpenCodeSwitch(checked = isOn, onCheckedChange = null, enabled = !isPending)
-        }
-        Text(
-            message,
-            style = OpenCodeTextStyles.footnote,
-            color = OpenCodeTheme.colors.secondaryText,
-            modifier = Modifier.padding(horizontal = 16.dp),
-        )
-    }
-}
-
 // MARK: Delete
 
 @Composable
@@ -977,12 +933,37 @@ fun SessionActionPresentations(sheet: StoreOf<SessionSheetFeature.State, Session
                     modifier = Modifier.fillMaxWidth().focusRequester(focus),
                 )
             },
-            // Three actions stack, Cancel last.
+            // One row when all three fit (Cancel, Auto Rename, Rename); otherwise stacked with Cancel last.
             confirmButton = {
-                Column(horizontalAlignment = Alignment.End) {
-                    TextButton(onClick = { sheet.send(SessionSheetFeature.Action.AutoRenameTapped) }) { Text(stringResource(R.string.session_auto_rename)) }
-                    TextButton(onClick = { sheet.send(SessionSheetFeature.Action.RenameSubmitted) }) { Text(stringResource(CoreR.string.common_rename)) }
-                    TextButton(onClick = { sheet.send(SessionSheetFeature.Action.IsRenamingChanged(false)) }) { Text(stringResource(CoreR.string.common_cancel)) }
+                Layout(
+                    content = {
+                        TextButton(onClick = { sheet.send(SessionSheetFeature.Action.IsRenamingChanged(false)) }) { Text(stringResource(CoreR.string.common_cancel)) }
+                        TextButton(onClick = { sheet.send(SessionSheetFeature.Action.AutoRenameTapped) }) { Text(stringResource(R.string.session_auto_rename)) }
+                        TextButton(onClick = { sheet.send(SessionSheetFeature.Action.RenameSubmitted) }) { Text(stringResource(CoreR.string.common_rename)) }
+                    },
+                ) { measurables, constraints ->
+                    val buttons = measurables.map { it.measure(constraints.copy(minWidth = 0)) }
+                    val gap = OpenCodeSpacing.s8.roundToPx()
+                    val rowWidth = buttons.sumOf { it.width } + gap * (buttons.size - 1)
+                    if (rowWidth <= constraints.maxWidth) {
+                        layout(rowWidth, buttons.maxOf { it.height }) {
+                            var x = 0
+                            for (button in buttons) {
+                                button.placeRelative(x, 0)
+                                x += button.width + gap
+                            }
+                        }
+                    } else {
+                        val stacked = listOf(buttons[1], buttons[2], buttons[0])
+                        val width = buttons.maxOf { it.width }
+                        layout(width, buttons.sumOf { it.height }) {
+                            var y = 0
+                            for (button in stacked) {
+                                button.placeRelative(width - button.width, y)
+                                y += button.height
+                            }
+                        }
+                    }
                 }
             },
         )

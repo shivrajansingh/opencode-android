@@ -27,7 +27,7 @@
     <string name="settings_whatsnew_entry_pair_from_anywhere_title">Para allastaðni</string>
     <string name="settings_whatsnew_entry_pair_from_anywhere_summary">Koyr opencode pair --remote á telduni fyri at fáa samband frá øllum netum, uttan felags Wi-Fi ella Tailscale.</string>
     <string name="settings_whatsnew_entry_pair_from_anywhere_detail_1">Skanna kotuna, sum verður víst, ella set leinkjuna inn, sum verður skrivað út.</string>
-    <string name="settings_whatsnew_entry_pair_from_anywhere_example">Koyr opencode pair --remote og legg so ambætaran afturat á telefonini</string>
+    <string name="settings_whatsnew_entry_pair_from_anywhere_example">Koyr opencode pair --remote, og legg síðan ambætaran til á %1$s hjá tær</string>
 
     <!-- 2026-10-08-04-drawer-peek -->
     <string name="settings_whatsnew_entry_drawer_peek_title">Nær setur vóru virknar</string>
@@ -65,18 +65,11 @@
     <string name="settings_whatsnew_entry_math_and_diagrams_example">Bið um eitt renslurit, ið vísir, hvussu boð verða send</string>
     <string name="settings_whatsnew_entry_math_and_diagrams_prompt">Tekna eitt renslurit, ið vísir, hvussu boð verða send</string>
 
-    <!-- 2026-10-09-04-always-notify -->
-    <string name="settings_whatsnew_entry_always_notify_title">Boða frá, tá liðugt er</string>
-    <string name="settings_whatsnew_entry_always_notify_summary">Fá eina fráboðan, tá ein seta, sum tú byrjaði her, er liðug, við einum stuttum yvirliti yvir tað, sum hendi.</string>
-    <string name="settings_whatsnew_entry_always_notify_detail_1">Slá Boða altíð frá til í setuvalmyndini fyri at fáa boð um hvørt svar, eisini tey, ið vórðu sett í gongd á telduni.</string>
-    <string name="settings_whatsnew_entry_always_notify_detail_2">Trýst á eina fráboðan fyri at opna setuna.</string>
-    <string name="settings_whatsnew_entry_always_notify_example">Send boð og læs so telefonina</string>
-
     <!-- 2026-10-09-05-server-switcher -->
     <string name="settings_whatsnew_entry_server_switcher_title">Skift ambætara</string>
     <string name="settings_whatsnew_entry_server_switcher_summary">Ambætarin, tú ert á, er heitið á síðukarminum. Trýst á tað fyri at skifta ambætara ella leggja ein afturat.</string>
     <string name="settings_whatsnew_entry_server_switcher_detail_1">Innstillingar vísa sambandið sum ein livandi hjartaslátt, við svartíðini við síðuna av ambætaranavninum.</string>
-    <string name="settings_whatsnew_entry_server_switcher_detail_2">Umnevn ein ambætara. Navnið verður bara brúkt á hesi telefonini.</string>
+    <string name="settings_whatsnew_entry_server_switcher_detail_2">Umnevna ein ambætara; bert tín %1$s her brúkar navnið.</string>
     <string name="settings_whatsnew_entry_server_switcher_example">Opna síðukarmin, trýst á ambætaranavnið og legg hina telduna afturat</string>
 
     <!-- 2026-10-10-01-share-opened-files -->
@@ -178,13 +171,6 @@
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_3">Halt fram í OpenCode opnar setuna við tí, tú deildi, í boðareitinum.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_detail_4">Ber ikki til at senda, sendir Send seinni tað næstu ferð, tú opnar forritið.</string>
     <string name="settings_whatsnew_entry_share_sheet_sends_example">Deil eina skíggjamynd við OpenCode, skriva ein spurning og trýst á Send</string>
-
-    <!-- 2026-10-12-08-app-icon-badge -->
-    <string name="settings_whatsnew_entry_app_icon_badge_title">Tal á forritsikoninum</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_summary">Forritsikonið vísir, hvussu nógvar setur eru ólisnar ella bíða eftir tær, sama tal sum í Fá yvirlit.</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_detail_1">Setur við sløktum fráboðanum telja ikki við.</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_detail_2">Fráboðanir mugu vera tendraðar.</string>
-    <string name="settings_whatsnew_entry_app_icon_badge_example">Lat eina setu bíða eftir svari til ein spurning og far so á heimaskíggjan</string>
 
     <!-- 2026-10-12-09-drawer-keeps-keyboard -->
     <string name="settings_whatsnew_entry_drawer_keeps_keyboard_title">Knappaborðið fylgir síðukarminum</string>
@@ -607,7 +593,7 @@
 
     <!-- 2026-10-23-04-voice-server-picker -->
     <string name="settings_whatsnew_entry_voice_server_picker_title">Vel raddambætara</string>
-    <string name="settings_whatsnew_entry_voice_server_picker_summary">Í Innstillingar › Rødd › Raddveitari velur tú, hvønn goymdan ambætara samrøðurnar fara ígjøgnum, ella tína egnu OpenAI-kontu á hesi telefonini.</string>
+    <string name="settings_whatsnew_entry_voice_server_picker_summary">Í Innstillingar › Rødd › Raddveitari kanst tú velja, hvønn goymdan ambætara samrøðurnar hjá tær fara ígjøgnum, ella tína egnu OpenAI-kontu á %1$s hjá tær.</string>
 
     <!-- 2026-10-24-01-living-orb-floats -->
     <string name="settings_whatsnew_entry_living_orb_floats_title">Livandi kúla flýtur allastaðni</string>
@@ -710,10 +696,6 @@
     <string name="settings_whatsnew_entry_first_pairing_ready_session_title">Fyrsta setan klár</string>
     <string name="settings_whatsnew_entry_first_pairing_ready_session_summary">Tá tú parar fyrstu telduna, opnar nú ein nýggj seta í seinast brúktu verkætlanini við nøkrum spurningum at royna. Eitt trýst váttar, at samband er fingið. Við nýggjari uppseting er Hvat er nýtt eisini longu merkt sum lisið.</string>
 
-    <!-- 2026-10-28-02-welcome-preview -->
-    <string name="settings_whatsnew_entry_welcome_preview_title">Forskoðan av vælkomuheilsan</string>
-    <string name="settings_whatsnew_entry_welcome_preview_summary">Ein nýggj vælkomuheilsan við fyrstu byrjan vísir OpenCode arbeiða á einari farteldu, meðan ein telefon stýrir, og parar síðani í einum stigi. Tendra Forskoðan av vælkomuheilsan í Innstillingar › Royndar › Síðukarmur og trýst á Vís vælkomuheilsan fyri at síggja hana. Tá tú letur hana aftur, kemur tú aftur har, tú vart.</string>
-
     <!-- 2026-10-29-01-composer-text-selection -->
     <string name="settings_whatsnew_entry_composer_text_selection_title">Vel tekst í skriviteiginum</string>
     <string name="settings_whatsnew_entry_composer_text_selection_summary">Tá tú dregur handtøkini á einum tekstvali ella sjóneykuna í einum uppkasti, verður knappaborðið ikki longur goymt, og skriviteigurin verður ikki drigin upp ella niður.</string>
@@ -730,17 +712,9 @@
     <string name="settings_whatsnew_entry_wisp_orb_title">Røddarkúlan er nú Wisp</string>
     <string name="settings_whatsnew_entry_wisp_orb_summary">Samrøðukúlan hevur nú útsjóndina hjá Wisp: eina glaslinsu oman á glógvandi prikkum, sum báðar røddirnar lýsa upp, við støðunum hjá Wisp fyri samband, lurting, arbeiði, talu og bíðan eftir tær. Hetta er einasta kúlusniðið, so gomlu sniðini og kúluinnstillingarnar eru burtur.</string>
 
-    <!-- 2026-10-31-01-encrypted-notification-previews -->
-    <string name="settings_whatsnew_entry_encrypted_notification_previews_title">Bronglaðar fráboðanarforskoðanir</string>
-    <string name="settings_whatsnew_entry_encrypted_notification_previews_summary">Við dagførda fráboðanartilskotinum og HTTPS-sambandi bronglar ambætarin heiti og boð til hetta tólið. Kann ein forskoðan ikki opnast, stendur bert „Nýtt virksemi“ í fráboðanini.</string>
-
     <!-- 2026-10-31-02-move-session-folder-gone -->
     <string name="settings_whatsnew_entry_move_session_folder_gone_title">Setur liva longur enn mappan</string>
     <string name="settings_whatsnew_entry_move_session_folder_gone_summary">Er mappan hjá einari setu burtur, til dømis eitt strikað workspace, fært tú við miseydnaðari sending boð um at flyta setuna í verkætlanarmappuna og senda aftur.</string>
-
-    <!-- 2026-10-31-03-notification-plugin-setup -->
-    <string name="settings_whatsnew_entry_notification_plugin_setup_title">Set fráboðanir upp við OpenCode</string>
-    <string name="settings_whatsnew_entry_notification_plugin_setup_summary">Í Innstillingar → Fráboðanir kanst tú trýsta á Set upp við OpenCode fyri at lesa eina umbøn, sum setur manglandi fráboðanartilskotið inn.</string>
 
     <!-- 2026-11-01-01-call-card-takes-over -->
     <string name="settings_whatsnew_entry_call_card_takes_over_title">Samrøðukortið fyllir niðasta partin</string>
@@ -868,14 +842,14 @@
     <string name="settings_whatsnew_entry_server_addresses_title">Støðugari ambætarasambond</string>
     <string name="settings_whatsnew_entry_server_addresses_summary">OpenCode roynir allar adressurnar hjá einum ambætara í senn og brúkar ta, sum svarar fyrst. So fæst samband aftur, tá tú fert heimanífrá, uttan at tú sløkkir og tendrar VPN.</string>
     <string name="settings_whatsnew_entry_server_addresses_detail_1">Ein adressa, sum riggaði á heimanetinum, verður ikki longur roynd fyrst allastaðni aðrastaðni.</string>
-    <string name="settings_whatsnew_entry_server_addresses_detail_2">Eitt stutt sambandsbrot, at læsa telefonina upp ella draga skundstillingarnar niður fær ikki longur ein boðbjálka at blunka. Endurstovnar samband sæst eftir fá sekund, og Uttan samband eftir umleið 12, ella 4, um telefonin einki net hevur.</string>
+    <string name="settings_whatsnew_entry_server_addresses_detail_2">Eitt stutt sambandsslit, at læsa %1$s hjá tær upp ella at draga snarinnstillingar niður fær ikki longur ein bannara at blunka fram. “Fær samband aftur” kemur fram eftir nøkrum sekundum, og “Uttan samband” eftir umleið 12, ella 4 tá ið tín %1$s ikki hevur net.</string>
     <string name="settings_whatsnew_entry_server_addresses_example">Hav eina setu opna á einum ambætara paraðum við Tailscale, sløkk Wi-Fi og halt fram at arbeiða</string>
 
     <!-- 2026-11-07-01-server-voice -->
     <string name="settings_whatsnew_entry_server_voice_title">Samrøður við ambætaralyklum</string>
-    <string name="settings_whatsnew_entry_server_voice_summary">Rødd á ambætara er nú virkin hjá øllum, uttan til/frá-knøtt. Samrøður kunnu brúka lyklarnar hjá tínum OpenCode-ambætara, so henda telefonin ikki tørvar sín egna OpenAI-lykil.</string>
-    <string name="settings_whatsnew_entry_server_voice_detail_1">Tá Vel sjálvvirkandi er virkið, brúka samrøður fyrst ambætaran, tú ert á, síðani OpenAI-lykilin á hesi telefonini og at enda ein annan goymdan ambætara, sum er klárur.</string>
-    <string name="settings_whatsnew_entry_server_voice_detail_2">Hava bæði telefonin og ambætarin ein OpenAI-lykil, brúka samrøður nú lykilin hjá ambætaranum. Vilt tú framvegis brúka tín egna, opna Tín OpenAI-konta undir Røddarveitari og trýst á Brúka til samrøður.</string>
+    <string name="settings_whatsnew_entry_server_voice_summary">Ambætararødd er nú tendrað fyri øll, uttan skiftara. Samrøður kunnu brúka lyklarnar á tínum OpenCode-ambætara, so tín %1$s her ikki hevur brúk fyri egnum OpenAI-lykli.</string>
+    <string name="settings_whatsnew_entry_server_voice_detail_1">Tá ið “Vel sjálvvirkandi” er tendrað, brúka samrøður ambætaran, sum tú ert á, síðan tín OpenAI-lykil á %1$s hjá tær, og síðan ein annan goymdan ambætara, sum er klárur.</string>
+    <string name="settings_whatsnew_entry_server_voice_detail_2">Um bæði tín %1$s her og tín ambætari hava ein OpenAI-lykil, brúka samrøður nú tann hjá ambætaranum. Fyri at halda fram at brúka tín kanst tú opna “Tín OpenAI-konta” í Raddveitari og trýsta á “Brúka til samrøður”.</string>
     <string name="settings_whatsnew_entry_server_voice_detail_3">Gemini Live er nú eisini veitari á ambætarum við einum lykli til Gemini.</string>
     <string name="settings_whatsnew_entry_server_voice_detail_4">Kann ein samrøða ikki byrja, sært tú orsøkina og knøttin, sum loysir trupulleikan.</string>
     <string name="settings_whatsnew_entry_server_voice_example">Opna Innstillingar › Rødd og trýst á Røddarveitari</string>
@@ -935,4 +909,8 @@
     <!-- 2026-11-19-01-background-scripts -->
     <string name="settings_whatsnew_entry_background_scripts_title">Skript í bakgrundsarbeiði</string>
     <string name="settings_whatsnew_entry_background_scripts_summary">Skript, sum agenturin flytur í bakgrundina, verða víst saman við undirumboðum og shellum. Eitt undirumboð verður verandi á listanum, meðan myndir, sjónbond ella skript tess enn koyra. Tú kanst steðga bæði skriptum og undirumboðum av listanum.</string>
+
+    <!-- 2026-12-01-01-resonance-onboarding -->
+    <string name="settings_whatsnew_entry_resonance_onboarding_title">Nýggir paringarskíggjar</string>
+    <string name="settings_whatsnew_entry_resonance_onboarding_summary">At seta eina nýggja telefon upp byrjar nú við Para við tína teldu: stig til skriviborðsforritið ella CLI, og síðani skannar tú kotuna, setir leinkjuna inn ella leggur ambætaran til við hond, yvir einum felti, sum svarar fingrinum.</string>
 </resources>

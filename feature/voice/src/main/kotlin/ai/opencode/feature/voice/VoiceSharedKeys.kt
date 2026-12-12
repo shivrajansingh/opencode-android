@@ -25,16 +25,12 @@ object VoiceSharedKeys {
     /** The voice new calls speak with. A call on an engine that doesn't offer it uses the default instead (`CallVoice.resolved(engine)`). */
     val callVoice = SharedKey.appStorage("voice-call-voice", CallVoice.default)
 
-    /** Settings › Voice › Speech Servers: every saved server, in saved order. */
     val speechServers = SharedKey.appStorage("voice-speech-servers", emptyList<SpeechServer>())
 
-    /** The speech server calls use, by id; empty falls back to the first saved. */
     val speechServerID = SharedKey.appStorage("voice-speech-server-id", "")
 
-    /** Each speech server's voice, by server id. */
     val speechVoiceByServer = SharedKey.appStorage<Map<String, String>>("voice-speech-voices", emptyMap())
 
-    /** Each speech server's last voices answer, by server id. */
     val speechVoiceListsByServer =
         SharedKey.inMemory<Map<String, SpeechVoiceList>>("voice-speech-voice-lists", emptyMap())
 

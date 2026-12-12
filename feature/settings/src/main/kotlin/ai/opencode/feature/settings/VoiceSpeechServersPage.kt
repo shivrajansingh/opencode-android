@@ -46,7 +46,6 @@ import androidx.compose.ui.semantics.stateDescription
 import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.unit.dp
 
-/** Settings › Voice › Speech Servers: every saved server, the one calls use, and adding or editing one. */
 @Composable
 internal fun SpeechServersPage(store: SettingsStore) {
     val voice = rememberVoiceStore(store)
@@ -217,7 +216,6 @@ private fun SpeechServerDialog(
     )
 }
 
-/** Settings › Voice › Voice: the chosen speech server's voices, each with a spoken preview. */
 @Composable
 internal fun SpeechVoicesPage(store: SettingsStore) {
     val voice = rememberVoiceStore(store)

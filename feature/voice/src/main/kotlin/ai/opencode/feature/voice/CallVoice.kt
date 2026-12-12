@@ -179,7 +179,6 @@ object VoicePreviewRequest {
         return "$trimmed/v1/audio/speech"
     }
 
-    /** A speech server's own synthesis request, spoken in the voice it names. */
     fun serverRequest(server: SpeechServer, voiceID: String, text: String): Request? {
         val url = server.speechURL() ?: return null
         val body = encoder.encodeToString(
@@ -239,7 +238,6 @@ class VoicePreviewCache(val directory: File = defaultDirectory()) {
         write(data, url)
     }
 
-    /** A speech server's voice clip, keyed by the server and the voice it names. */
     fun serverFileURL(server: SpeechServer, voiceID: String): File {
         val safe = voiceID.replace(Regex("[^A-Za-z0-9._-]"), "_")
         return File(directory, "server-${server.baseURL.hashCode()}-$safe.wav")
@@ -280,7 +278,6 @@ class VoicePreviewClient(
     /** Throws [VoicePreviewError] (or cancellation). */
     val play: suspend (voice: CallVoice, provider: VoiceProvider, apiKey: String) -> Unit,
     val stop: suspend () -> Unit,
-    /** Speaks one of a speech server's own voices, cached on disk per server and voice. */
     val playVoice: suspend (voice: SpeechVoice, server: SpeechServer) -> Unit = { _, _ -> },
 ) {
     companion object Key : DependencyKey<VoicePreviewClient> {
@@ -413,7 +410,6 @@ class VoicePreviewCoordinator(
         stopAudio()
     }
 
-    /** Speaks one of the server's voices: its clip is cached per server and voice. */
     suspend fun playServer(voice: SpeechVoice, server: SpeechServer) {
         val id = UUID.randomUUID()
         synchronized(lock) { activeID = id }

@@ -347,7 +347,6 @@ internal fun VoiceFeature.startCall(state: VoiceFeature.State): Reduced<VoiceFea
                     currentCoroutineContext().ensureActive()
                     // Server Voice pins one broker; a call on another server would prompt that
                     // other server's session ID and be refused (404 / "no key"). Run it here.
-                    // A speech server makes this phone's call: no broker, no key.
                     val localHere = localSessionID?.let { startLocal(target.server) }
                     val events = localHere ?: when (val chosen = resolvedRoute) {
                         is VoiceRoute.Server -> {

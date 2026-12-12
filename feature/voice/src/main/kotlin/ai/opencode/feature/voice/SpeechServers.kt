@@ -16,10 +16,6 @@ import kotlinx.serialization.json.contentOrNull
 import kotlinx.serialization.json.jsonPrimitive
 import okhttp3.Request
 
-/**
- * A self-hosted, OpenAI-compatible speech server: where calls and previews speak from
- * (`POST /v1/audio/speech`) and where their voices are read (`GET /v1/audio/voices`).
- */
 @Serializable
 data class SpeechServer(
     val id: String,
@@ -40,7 +36,6 @@ data class SpeechServer(
     fun voicesURL(): String? = if (baseURL.isEmpty()) null else "$baseURL/v1/audio/voices"
 }
 
-/** One voice a speech server offers. */
 @Serializable
 data class SpeechVoice(
     val id: String,
@@ -60,7 +55,6 @@ data class SpeechVoice(
     val previewPrompt: String get() = "Hi, I’m $title. Ready when you are."
 }
 
-/** What a speech server last said of its voices. */
 @Serializable
 sealed interface SpeechVoiceList {
     @Serializable
@@ -72,7 +66,6 @@ sealed interface SpeechVoiceList {
     val voices: List<SpeechVoice> get() = (this as? Listed)?.voices.orEmpty()
 }
 
-/** Reads `GET /v1/audio/voices` from a speech server; [VoicePreviewRequest.localTTSModel] servers answer it. */
 class SpeechVoicesClient(val voices: suspend (SpeechServer) -> SpeechVoiceList) {
     companion object Key : DependencyKey<SpeechVoicesClient> {
         override val liveValue: SpeechVoicesClient by lazy { makeLive() }
@@ -101,7 +94,6 @@ class SpeechVoicesClient(val voices: suspend (SpeechServer) -> SpeechVoiceList) 
     }
 }
 
-/** Reading a speech server's voices answer, however the server spells it. */
 object SpeechVoices {
     const val timeoutSeconds = 8L
 
@@ -137,12 +129,7 @@ object SpeechVoices {
         (this[name] as? JsonPrimitive)?.contentOrNull?.trim()?.takeIf { it.isNotEmpty() }
 }
 
-/**
- * The saved speech servers, the one calls use, and the voice each one speaks with. A build that
- * had the single Speech Server setting keeps that server as its first entry.
- */
 object SpeechServers {
-    /** The entry a build's single Speech Server address becomes. */
     const val legacyID = "speech-server"
 
     fun saved(): List<SpeechServer> {
@@ -159,17 +146,14 @@ object SpeechServers {
         return servers.firstOrNull { it.id == id } ?: servers.first()
     }
 
-    /** Calls go local only while a speech server is set. */
     fun isConfigured(): Boolean = active()?.isUsable == true
 
-    /** The same, read from the shared values a screen already holds. */
     fun isConfigured(servers: List<SpeechServer>, selectedID: String, legacyAddress: String): Boolean {
         val server = servers.firstOrNull { it.id == selectedID } ?: servers.firstOrNull()
         val address = server?.baseURL ?: legacyAddress.trim()
         return address.startsWith("http://") || address.startsWith("https://")
     }
 
-    /** Saves [servers], selects [selectedID] when it is still saved, and points calls at the pick. */
     fun save(servers: List<SpeechServer>, selectedID: String? = null) {
         shared(VoiceSharedKeys.speechServers).set(servers)
         val wanted = selectedID ?: shared(VoiceSharedKeys.speechServerID).value
@@ -180,7 +164,6 @@ object SpeechServers {
 
     fun select(server: SpeechServer) = save(saved(), server.id)
 
-    /** The voice [server] speaks with: the person's pick, its default, its first, or empty. */
     fun voiceID(server: SpeechServer? = active()): String {
         server ?: return ""
         shared(VoiceSharedKeys.speechVoiceByServer).value[server.id]?.trim()?.takeIf { it.isNotEmpty() }?.let { return it }
@@ -202,7 +185,6 @@ object SpeechServers {
     fun voices(server: SpeechServer? = active()): SpeechVoiceList? =
         server?.let { shared(VoiceSharedKeys.speechVoiceListsByServer).value[it.id] }
 
-    /** The saved voice's name for Settings, or the id while the list is unknown. */
     fun voiceTitle(server: SpeechServer? = active()): String? {
         server ?: return null
         val id = voiceID(server)

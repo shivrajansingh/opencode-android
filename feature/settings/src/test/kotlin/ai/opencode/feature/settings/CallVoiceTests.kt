@@ -152,7 +152,6 @@ class CallVoiceTests {
             )
         }
 
-        // No speech server: preview is disabled with a hint and tapping is a no-op.
         store.withDependencies {
             assertFalse(store.state.canPreviewVoices)
             assertEquals("Add your OpenAI key to preview voices", store.state.previewDisabledHint)
@@ -160,7 +159,6 @@ class CallVoiceTests {
         store.send(Action.PreviewVoiceTapped(CallVoice.marin))
         assertTrue(played.value.isEmpty())
 
-        // A speech server: previewing Marin starts playback.
         shared.set(SharedKeys.voiceSpeechServer, "https://kokoro.example.com")
         store.withDependencies {
             assertTrue(store.state.canPreviewVoices)

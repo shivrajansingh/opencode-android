@@ -129,8 +129,7 @@ internal fun rememberVoiceState(voice: VoiceStore): VoiceSettingsFeature.State {
 }
 
 /**
- * Settings › Voice. 1. Enable Voice; 2. the Voice Provider row and Model; for Grok, Model (provider
- * plus model) and its xAI Key row. Then Voice; 3. Raise to Talk and Call History.
+ * Settings › Voice. 1. Enable Voice; 2. Speech Servers and Voice; 3. Raise to Talk and Call History.
  */
 @Composable
 fun VoiceSettingsView(store: SettingsStore) {

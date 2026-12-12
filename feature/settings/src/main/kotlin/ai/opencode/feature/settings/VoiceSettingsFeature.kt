@@ -60,8 +60,7 @@ class VoiceSettingsFeature : Reducer<VoiceSettingsFeature.State, VoiceSettingsFe
         val keyVerificationError: String? = null,
         val previewingVoice: CallVoice? = null,
         val previewError: String? = null,
-        /** A speech server's voice being previewed. */
-        val previewingSpeechVoice: String? = null,
+                val previewingSpeechVoice: String? = null,
         val isLoadingSpeechVoices: Boolean = false,
         val speechVoicesError: String? = null,
     ) {
@@ -93,8 +92,7 @@ class VoiceSettingsFeature : Reducer<VoiceSettingsFeature.State, VoiceSettingsFe
 
         val speechVoiceList: SpeechVoiceList? get() = SpeechServers.voices(speechServer)
 
-        /** The Voice row's value: the picked voice's name, else the server's first, else none. */
-        val speechVoiceTitle: String? get() = SpeechServers.voiceTitle(speechServer)
+                val speechVoiceTitle: String? get() = SpeechServers.voiceTitle(speechServer)
 
         val activeProvider: VoiceProvider get() = voiceEngine.provider
         /** The model alone while Voice Provider names who runs it. */

@@ -80,6 +80,17 @@ internal fun retargetCall(state: VoiceFeature.State): Reduced<VoiceFeature.State
         val delta = if (sendsDelta) VoiceInstructions.buildRetarget(withMessages, route = route) else null
         if (recorder != null && log != null && delta != null) recorder.note(log, VoiceCallLog.Note.Kind.injected, delta)
         voiceCall.updateInstructions(VoiceInstructions.build(withMessages, route = route), delta)
+        target.sessionID?.let { movedSessionID ->
+            voiceCall.updateLocalSessionContext(
+                LocalSessionContext(
+                    sessionId = movedSessionID,
+                    sessionTitle = withMessages.sessionTitle,
+                    directory = withMessages.directoryName,
+                    recentMessages = withMessages.recentMessages,
+                    isRunning = withMessages.status == "working",
+                ),
+            )
+        }
     }.cancellable(VoiceFeature.CancelID.Instructions, cancelInFlight = true)
     return Reduced(next, update.merge(release))
 }

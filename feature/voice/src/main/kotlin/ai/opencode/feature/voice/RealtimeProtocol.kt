@@ -96,6 +96,7 @@ data class RealtimeSessionConfig(
      * this session, and speaks the reply with the speech server. Null for every hosted call.
      */
     val localSessionID: String? = null,
+    val localSessionContext: LocalSessionContext? = null,
     /** The provider the broker runs, while a server brokers the session. */
     val provider: ServerVoiceProvider = ServerVoiceProvider.openAI,
     /**

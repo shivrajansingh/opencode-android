@@ -38,7 +38,12 @@ class VoiceCallHost {
         pendingAtEar = null; startingAttemptID = null
         initial.localSessionID?.let { sessionID ->
             val server = initial.serverVoice ?: throw ServerVoiceError.InvalidResponse
-            val coordinator = LocalCallCoordinator(server, sessionID)
+            val coordinator = LocalCallCoordinator(
+                server = server,
+                sessionID = sessionID,
+                initialAtEar = initial.isAtEar,
+                initialContext = initial.localSessionContext,
+            )
             current = coordinator
             localCurrent = coordinator
             return@withContext coordinator.start()
@@ -108,6 +113,10 @@ class VoiceCallHost {
         }
     }
     suspend fun updateInstructions(full: String, delta: String?) = withContext(dispatcher) { coordinator?.updateInstructions(full, delta); Unit }
+    suspend fun updateLocalSessionContext(context: LocalSessionContext) = withContext(dispatcher) {
+        localCurrent?.updateSessionContext(context)
+        Unit
+    }
     suspend fun delegatorRound(id: String): Result<VoiceDelegator.Response> = withContext(dispatcher) {
         (current as? LiveCallCoordinator)?.delegatorRound(id) ?: Result.failure(OpenCodeClientError("The voice call ended."))
     }

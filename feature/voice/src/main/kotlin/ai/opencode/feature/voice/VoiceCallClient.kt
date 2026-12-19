@@ -87,6 +87,7 @@ class VoiceCallClient(
      * only once cancelled.
      */
     val nextUserWords: suspend () -> Unit = { untilCancelled() },
+    val updateLocalSessionContext: suspend (LocalSessionContext) -> Unit = { },
 ) {
     suspend fun announce(text: String) = announce.invoke(null, emptyList(), text)
 
@@ -118,6 +119,7 @@ class VoiceCallClient(
                     setMuted = host::setMuted,
                     setAtEar = host::setAtEar,
                     updateInstructions = host::updateInstructions,
+                    updateLocalSessionContext = host::updateLocalSessionContext,
                     end = host::end,
                     delegatorRound = host::delegatorRound,
                     submitDelegatorInput = host::submitDelegatorInput,

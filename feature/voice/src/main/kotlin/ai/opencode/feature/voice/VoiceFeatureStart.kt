@@ -311,6 +311,12 @@ internal fun VoiceFeature.startCall(state: VoiceFeature.State): Reduced<VoiceFea
                         isAtEar = atEarBox.current,
                         serverVoice = server,
                         localSessionID = id,
+                        localSessionContext = LocalSessionContext(
+                            sessionId = id,
+                            sessionTitle = context.sessionTitle,
+                            directory = context.directoryName,
+                            recentMessages = context.recentMessages,
+                        ),
                     ),
                 )
             }
@@ -392,6 +398,12 @@ internal fun VoiceFeature.startCall(state: VoiceFeature.State): Reduced<VoiceFea
                                     isAtEar = atEarBox.current,
                                     serverVoice = target.server,
                                     localSessionID = localID,
+                                    localSessionContext = LocalSessionContext(
+                                        sessionId = localID,
+                                        sessionTitle = context.sessionTitle,
+                                        directory = context.directoryName,
+                                        recentMessages = context.recentMessages,
+                                    ),
                                 ),
                             )
                         }

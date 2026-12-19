@@ -228,11 +228,12 @@ class VoiceRTCSession private constructor(private val setup: VoiceRTCSetup) {
         // Standbys negotiate but NEVER capture/play. Activation belongs to the coordinator.
         peer.setAudioRecording(false); peer.setAudioPlayout(false)
         audioDevice.bind(peer)
+        val localBridge = setup.engine == "LocalWebRTC"
         val constraints = MediaConstraints().apply {
             mandatory.add(MediaConstraints.KeyValuePair("googEchoCancellation", (!audioDevice.hardwareAEC).toString()))
             mandatory.add(MediaConstraints.KeyValuePair("googNoiseSuppression", (!audioDevice.hardwareNS).toString()))
-            mandatory.add(MediaConstraints.KeyValuePair("googAutoGainControl", "false"))
-            mandatory.add(MediaConstraints.KeyValuePair("googHighpassFilter", "false"))
+            mandatory.add(MediaConstraints.KeyValuePair("googAutoGainControl", localBridge.toString()))
+            mandatory.add(MediaConstraints.KeyValuePair("googHighpassFilter", localBridge.toString()))
         }
         val source = factory.createAudioSource(constraints)
         this.source = source
